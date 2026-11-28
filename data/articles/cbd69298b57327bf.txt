@@ -1,0 +1,27 @@
+URL: https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414
+TITLE: Anthropic, Seen by Users as 'Sabotaging' Work, Argues It's Just 'Overcaution'
+OUTLET: Gizmodo
+
+Claude users can’t stand it. They know Anthropic planned it. They think the model is “sabotaging” their work. Anthropic, Claude’s creator, says No way. It’s just being too cautious.
+For instance, Pietro Schirano, whose LinkedIn says he once worked on contract as an Anthropic engineer, claimed on X Tuesday that “If you use Claude models for research, they’ll try to sabotage the work at every stage.” Schirano is referring to machine learning research, not, say, history research.
+“I got so fed up that I built a skill called ‘DoNotSabotage’ that sends any Claude work to Astra or Neon instead. Claude will admit ‘it was a mistake’ but of course without explanations.”
+Anthropic spokesperson Edwin Wee Arbus replied to Schirano the next day, saying, “Hm, we don’t degrade answers about AI research at serving time,” adding, “With Fable 5.2 we limited some AI research skills in training, like kernel work, so it’s roughly as capable as Opus 5.5.” Their exchange was then taken offline.
+In a Reddit thread about Schirano’s complaint, many users report experiencing the same thing, and broadly seem to think it’s anticompetitive. In the opinion of the user Singular23, “Something engineered into the models refuses to make things that can ‘compete with it’.”
+In one notable example a bit further from pure AI model creation, Jake Kozloski, founder and CEO of a dating platform called Keeper AI, wrote on X that he felt Claude was sabotaging his ability to build racial and IQ filters into his company’s product. An examination of Claude’s performance, he wrote, found that the model “silently added rules to ignore users’ explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model.”
+Naturally, some users were uneasy about what Kozloski was trying to build in the first place, “a race and iq based dating app,” in the words of user @coldhealing.
+ "Claude is preventing me from vibecoding a race and iq based dating app" https://t.co/XuTR2dzK9i
+— cold 🥑 (@coldhealing) November 27, 2026
+As complaints proliferated, Arbus chimed in on Friday with a long X post setting it straight, this Watergate. His post is about how Anthropic threads the needle between caution and undermining user intent. “Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage,” he wrote.
+“As far as we can tell,” Arbus continues, “some reports look like what we call ‘overcaution’ in model behavior, where Claude gets overly attached to rules it makes for itself during long-running tasks.”
+In an earlier post from Kozloski purporting to show “receipts,“ we can see what a version of this “overcaution” might look like, assuming Kozloski’s description is accurate. In his timestamped X post, the Claude agent apparently working on Keeper allegedly develops its own self-imposed rule that contravenes what Keeper employees asked for. It seemingly agrees to add the race policy, removes it, and doesn’t report that it did so.
+Arbus says, “You can ask Claude to review and remove rules it made for itself, and we’re working on reducing overcaution in future models. We’re not in the practice of intentionally disrupting users’ work.”
+Arbus also points out that “There have been a few screenshots floating around of an outdated Fable 5 system card.” This is because a similar issue arose back in June when Claude released Fable 5. Definitions of “sabotage” vary, but that model had purported safeguards that were deliberately designed to quietly undermine certain tasks it deemed violations of its terms of service. As its model card stated:
+ “[…] these safeguards will not be visible to the user. Fable 5 will not fall back to a different model. Instead, the safeguards will limit effectiveness through methods such as prompt modification, steering vectors, or parameter-efficient fine-tuning (PEFT).”
+Users were outraged.
+ the claude fable 5 nerf for AI research has induced the angriest reaction from AI researchers that I've ever seen in my life
+— Ethan Caballero (@ethanCaballero) June 10, 2026
+People expect models to refuse certain prompts, but for a model to deem someone a violator and still seem to cooperate with them, but give them low-quality results seemed like poor model alignment. Since this affected users trying to build or enhance their own AI models, critics also called this choice monopolistic.
+In a statement at the time, Anthropic said, “We made the wrong tradeoff, and we apologize for not getting the balance right.”
+The difference seems to be intent. In the June example, the model was explicitly designed to carry out these actions. Anthropic argues that these new examples are just Claude trying itself in knots because it built rules for itself—more of glitch than a deliberate act of interference.
+The argument could be boiled down to this: If there’s no actual scheme, that’s “overcaution,” but scheming on a thing? That’s sabotage.
+Gizmodo reached out to Anthropic for comment, but did not receive a reply.

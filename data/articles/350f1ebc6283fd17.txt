@@ -1,0 +1,63 @@
+URL: https://ppc.land/campaign-name/
+TITLE: Campaign name
+OUTLET: PPC Land
+
+Campaign name is a dimension in Amazon Ads unified reporting that holds the human-readable label of a campaign: the top level of buying beneath an advertiser account, where budget, dates and the overall goal are set. It exists because the identifier Amazon attaches to every campaign, a long number, tells a reader nothing. A label such as "SP - garlic press - exact - DE" tells a trader the product, the targeting style and the country before a single metric is read. The field makes reports legible to people, while Campaign ID does the work of keeping them correct for software.
+The field sits in the campaign category of the unified reporting dimensions reference, which Amazon updated on November 11, 2026. That reference lists 156 attributes and gives Campaign name a former name for DVA+, the programmatic campaign type that took over much of what was called Amazon DSP until September 29, 2026. That former name is "Order". PPC Land's field-by-field reading of the reference summarised the shift in one sentence: "What DSP reports called an order is now a campaign." For sponsored ads the label was already a campaign name.
+Where the name sits
+Amazon accounts follow a four-level hierarchy. An advertiser account holds campaigns. Campaigns hold ad groups, which in programmatic buying were called line items. Ad groups hold ads, formerly creatives in DSP reports, and in sponsored ads they also hold targets such as keywords, products and audiences.
+Each level has an identifier and a label. Campaign ID and Campaign name form the top pair, mirrored by Ad group ID and Ad group name, and by Ad ID and Ad name. For DVA+, flights split a campaign's budget into dated segments, each with its own ID and name. Labels are free text written by whoever builds the object; identifiers are assigned by Amazon and never change.
+Rules for the label
+The constraints are modest. Documentation for the version 3 Sponsored Products campaign endpoints, mirrored by the open-source python-amazon-ad-api library, calls the name required at creation and says it "must be unique to the Amazon Advertising account to which the campaign is associated", with a maximum of 128 characters. Perpetua, an Amazon ads software company, gives 128 characters for sellers and 116 for vendors in a help page dated March 3, 2026, and adds that leading or trailing spaces are not allowed. The library now marks those endpoints deprecated in favour of the version 1 Amazon Ads API.
+Uniqueness holds within one advertising account, and each marketplace is a separate account profile. The rule therefore stops at the border. Names can be edited at any time in the console, in bulk sheets or through the API, without touching budget, bids or targeting. Third-party tools complicate that: Perpetua's documentation, updated March 13, 2026, says a name edited in the Amazon console "may or may not" be overwritten by its software, citing "a limitation imposed by Amazon's API".
+How the field behaves in a report
+Campaign name is a descriptive dimension, not a key. Added to a report already grouped by Campaign ID, it attaches the label to each row without changing how metrics are summed. Grouped by name alone, the report sums every campaign that happens to share a label, which can merge unrelated spend.
+Where a dimension does not fit an ad product, Amazon's documentation says its value "appears as null". Campaign name rarely hits that case: every buying tool has campaigns, and every campaign has a name.
+Names are labels, not keys
+The behaviour that matters most is what happens on a rename. Amazon's reference does not say whether a renamed campaign's history shows the old label or the new one, and reporting tools differ. Some display the current name on every historical row; others keep whichever name applied when the data was pulled. Either way, an export taken before a change and one taken after it disagree on text while agreeing on Campaign ID.
+That makes the name unreliable as a join key. Dashboards that match on names can split one campaign into two rows, or fold two identically labelled campaigns into one.
+Multi-country campaigns add a wrinkle. Since October 26, 2021, Amazon has let advertisers in North America build one Sponsored Products campaign that "will automatically be duplicated in each target country", according to its announcement. Each copy has its own Campaign ID, linked by a Global Campaign ID, and the copies can share a label, so grouping by name can merge marketplaces billed in different currencies.
+Naming conventions
+Because the field is free text, its value depends on discipline. Conventions typically stack short codes behind a fixed delimiter. Ad Badger, an Amazon ads software company, published a three-level structure in May 2024 built from product name and ASIN (Amazon Standard Identification Number), ad type, targeting, objective and bid adjustment, with the example "BlueYeti_B07JMF5BLK_SP_Exact_RankingASIN". It recommends underscores or pipes as separators and warns against ampersands, percent signs, hash marks and quotation marks, which it says break bulk sheets and report filters. Software that builds campaigns writes its own pattern. Perpetua's default chains goal name, its own tag, ad type, campaign type, version and a random code, as in "Banana Bag Drink - Perpetua - SP - Auto - v1 - qc3onu9g".
+Such conventions turn the name into a parsing source, split on the delimiter to rebuild attributes old reports did not expose. Unified reporting reduces that need: the November 2026 reference gives campaign budget, budget type, dates, bid strategy, cost type, PO (purchase order) number and country their own columns.
+A worked example
+Consider a kitchenware brand with three campaigns in one unified report. A Sponsored Products campaign named "SP | garlic press | exact | DE" runs in Germany. A Sponsored Brands campaign named "SB | kitchen tools | video | DE" runs alongside it. A DVA+ campaign named "DVA+ | Q4 streaming TV | UK", which a year earlier would have appeared as an order, buys streaming inventory in the United Kingdom.
+Grouped by Campaign ID with Campaign name added, the report shows three rows with readable labels. If a second Sponsored Products campaign in France is given the same label by mistake, Amazon will accept it, because France is a separate account profile. Then a report grouped by name alone adds French and German spend together. Grouped by ID, the error stays visible.
+Origin and evolution
+Named campaigns predate Amazon's ad business; search platforms such as Google AdWords used them, and Sponsored Products adopted the same structure.
+Amazon's programmatic arm took a different path. Launched as Amazon Advertising Platform and renamed Amazon DSP in September 2018, it used the order-and-line-item model inherited from display ad servers, with order names and line item names in its reports. Its campaign management APIs reached general availability on January 9, 2025, already calling the order a campaign in code. A single campaign manager for DSP and sponsored ads followed in late 2025.
+Reporting caught up next. Unified reporting opened in beta on November 11, 2025 and reached general availability on June 8, 2026. The DSP name gave way to DVA on September 29, 2026, with DVA+ entering a US closed beta. The November 11, 2026 reference fixed "Campaign name" as the shared label and recorded "Order" as its programmatic predecessor.
+Why it matters
+Campaign name is the column people read. Client reports, pacing sheets and weekly reviews are built on names, because nobody recognises an 18-digit number.
+The renaming carries a migration cost. DSP exports and dashboards built on an "Order" or "Order name" column must be remapped to Campaign name before legacy reports close. Under the timeline Amazon published on November 12, 2026, creation and editing of legacy reports stop on December 17, 2026, and unmigrated reports and their history are deleted on January 31, 2027. Amazon had first set December 31, 2026.
+Limitations and disputes
+The central weakness is that names are not identifiers. They repeat across marketplaces, change and carry typos. Amazon's reference does not say whether unified reporting can show the name as it stood on a given date, and no historical-name field appears among the 156 attributes. A shared column does not mean shared meaning either: a Sponsored Products campaign may hold one product and a few keywords, while a DVA+ campaign is a contracted programmatic buy.
+Sources disagree on what a name may contain. Ad Badger lists letters, numbers, underscores, hyphens, pipes and spaces; Perpetua says its rules are "the same as Amazon's" and accepts Japanese hiragana, katakana and kanji. Amazon's own character table did not load for this article.
+Coverage is also uneven. Sponsored TV carries markers on many attributes, yet Amazon's page states "We do not support Streaming TV Smart mode/ Sponsored TV yet". And automated builders generate default names that follow no advertiser's convention, as Perpetua's pattern shows.
+Campaign name is not...
+Campaign ID. The fixed numeric identifier Amazon assigns at creation, formerly Order ID for DVA+. The ID never changes; the name can.
+Ad group name. The label of the unit below the campaign, formerly the DSP line item name. One campaign holds many ad groups.
+Flight name. The label of a dated budget segment inside a DVA+ campaign. Flights split a campaign; they do not replace it.
+UTM campaign or Amazon Attribution tag. A free-text value appended to a landing page URL for web analytics. It may copy the campaign name but lives in a separate system and is not read from Amazon's campaign settings.
+Recent developments
+PPC Land's analysis of the November 11, 2026 dimensions reference set out the order-to-campaign renaming. A day later Amazon pushed the legacy reporting shutdown to January 31, 2027, the deadline for moving reports built on order names. DVA+ remains in US closed beta, with general availability in 35 markets planned for the first quarter of 2027.
+Timeline
+- September 2018 - Amazon Advertising Platform renamed Amazon DSP; programmatic buys organised as named orders and line items.
+- October 26, 2021 - Cross-country Sponsored Products campaign creation launches in the United States, Canada and Mexico, duplicating one campaign in each target country.
+- January 9, 2025 - Amazon DSP campaign management APIs, using campaign objects, reach general availability.
+- November 11, 2025 - Unified reporting opens in beta.
+- June 8, 2026 - Unified reporting reaches general availability in the Ads Console.
+- September 29, 2026 - Amazon DSP name retired in favour of DVA; DVA+ enters US closed beta.
+- November 11, 2026 - Dimensions reference lists Campaign name, with "Order" as its former DVA+ name.
+- November 12, 2026 - Amazon moves the final legacy reporting shutdown from December 31, 2026 to January 31, 2027.
+- December 17, 2026 - Legacy report creation and editing scheduled to stop.
+- January 31, 2027 - Legacy reports and unmigrated data scheduled for deletion.
+Related PPC Land coverage
+- 85 of Amazon's 156 unified report dimensions apply to Sponsored Products - The November 2026 field-by-field count, including the order-to-campaign renaming.
+- Amazon launches unified reporting system across advertising products - The November 2025 beta launch of unified reporting.
+- Amazon Ads unified reporting exits beta - and takes two old tools with it - General availability in June 2026.
+- Amazon advertisers will lose unmigrated reports on January 31, 2027 - The legacy shutdown timeline.
+- Amazon unifies DSP and sponsored ads in single campaign manager platform - The merger of programmatic and sponsored ads campaign management.
+- Explaining campaign - The general concept of a campaign as the level above ad groups and insertion orders.
+Summary
+Who: Advertisers, agencies and automated tools set campaign names in the Ads Console, bulk sheets or the Amazon Ads API. Traders, analysts, finance teams and softw

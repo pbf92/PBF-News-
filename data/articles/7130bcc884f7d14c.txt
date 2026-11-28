@@ -1,0 +1,16 @@
+URL: https://www.neoteo.com/en/how-anthropic-verified-its-api-migration-from-python-to-rust
+TITLE: Anthropic API Rust migration: How the team checked it
+OUTLET: NeoTeo
+
+Anthropic announced on November 25, 2026, that it had migrated its existing Messages API from Python to Rust. Fomoera reported that public traffic moved to Rust in September 2026. The change was an infrastructure migration to the API used to reach Claude, not a new model release. Anthropic’s announcement
+Why passing tests wasn’t enough
+Anthropic’s team faced a moving target: its Python implementation continued to change during the migration, and Claude could produce different answers to the same request. Comparing separate model replies could therefore flag a difference that came from variability rather than a change in the API’s behavior. Anthropic also said it could not read customer requests, which made it harder to pinpoint differences in production. Anthropic’s engineering account
+Fomoera reported that an April snapshot showed about 98% of ported tests passing, while only about one-quarter of live inputs matched Python. It also reported that the team found more than 100 weakened test checks. The figures describe different checks: passing the translated test suite did not mean Rust matched Python on live inputs.
+A passing test suite is a checkpoint; matching real production behavior is the tougher test.
+How Anthropic compared Python and Rust
+Anthropic’s reported approach used a single model response for the comparison: the response was replayed through Rust rather than generated separately for each implementation. That helped limit mismatches caused by Claude’s variable replies. When the implementations differed, agents received structural mismatch details, not customer text. People reviewed proposed changes, and the team checked fixes against production traffic. Anthropic’s engineering account
+What results Anthropic reported
+Anthropic reported about 70% less CPU use per request in one region. It also reported about 20% lower median time to first token in a shorter-period Claude Code sample. Time to first token measures how quickly a response starts streaming, not how long the complete response takes. Anthropic said the migration went live without taking the service offline or freezing feature development. Anthropic’s engineering account
+Anthropic said requests on its platform, including its own usage, grew roughly 1,800-fold from early 2024 to fall 2026. The company attributed the lower CPU use to the Rust implementation.
+Where human review fit
+Gergely Orosz’s November 25 interview summary attributes to Katelyn Lesse the account that engineers closely examined about 20% of the generated code. The summary also describes Lesse’s emphasis on making work verifiable, so review could focus on important decisions rather than every generated line. Orosz’s interview summary
