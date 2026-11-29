@@ -1,0 +1,28 @@
+URL: https://www.tradingview.com/chart/QQQ/qWhzQPuG-3x-QQQ-when-the-4h-cloud-is-up-backtests-and-where-it-breaks/
+TITLE: 3x QQQ when the 4h cloud is up: backtests (and where it breaks) for NASDAQ:QQQ by YieldTerminalPro
+OUTLET: TradingView
+
+I wanted to know whether a simple trend filter makes leveraged index funds survivable, or whether it's just a nice-looking backtest. So I tested one rule on QQQ, SPY and DIA from 2006:
+- 4-hour Ichimoku cloud (9/26/52), regular-session bars
+- IN after a 4h close above the whole cloud, OUT after a 4h close below it
+- IN = 3x fund, OUT = 1x (never cash, never short)
+The cloud state is exactly what my free indicator YTP Trend State shows (linked below).
+What I found (simulated Mar 2006 to Nov 20, 2026, $100k):
+- QQQ: rule 27.84%/yr, hold QQQ 14.69%, hold 3x 24.64%
+- Worst drop: rule -71.8%, hold QQQ -53.4%, hold 3x -94.5%
+On real fund prices since 2010 the order flips: holding TQQQ made more (37.2%/yr vs 33.5%), with an 81.7% worst drop vs 51.5% for the rule. In simulation, the rule's edge over 3x came from surviving the 2008 and 2022 crashes, not from beating 3x in bull markets.
+The uncomfortable parts:
+- In every big sell-off (2008, 2018 Q4, 2020, 2022, 2025) the rule lost MORE than plain QQQ, because it is at 3x when a fast drop starts and exits with a lag.
+- Choppy years hurt: 2011 -28.3% while QQQ made +3.5%.
+- Before 2006 (daily stand-in signal) the worst drop was -96.8%.
+- I chose the settings after seeing this history. 9 of 12 nearby 4h settings also beat both benchmarks on QQQ (a plateau, not a spike), but the best-on-old-data setting failed out of sample on SPY and DIA.
+How I checked it: the Python signal matched TradingView's on 474/474 recent days and 5,152/5,152 days since 2006, and a separate AI system rebuilt Mar 2024 to Nov 2026 from the written rules and matched to the second decimal.
+The simulation includes a 0.95%/yr fee and 0.05% per switch; taxes and slippage aren't modelled. I also picked QQQ knowing it was the strongest index of the period.
+This is research, not advice. Leveraged ETFs can lose most of their value; past results, simulated or real, don't predict future returns.
+Disclosure: I own QQQ shares; no position in TQQQ, SPY, UPRO, DIA or UDOW. This is research, not a recommendation.
+Questions and pushback welcome, especially on the 2006-2010 simulation.
+Related publications
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.

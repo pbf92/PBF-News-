@@ -1,0 +1,30 @@
+URL: https://www.thekeyword.co/news/google-ios-app-campaigns-value-bidding
+TITLE: Google Ads Moves iOS App Campaigns to Value-Based Bidding
+OUTLET: https://www.thekeyword.co/
+
+Google Ads is moving iOS App campaigns away from buying installs and toward buying conversion value, with Target ROAS and other value-based bid strategies now available for iOS. Google has packaged it with two measurement upgrades in one iOS guide on its Accelerate with Google hub, which calls the three together a new "performance foundation" for iOS app advertising.
+The guide is a marketing hub, not a release note. Its articles are dated October 2026 and Search Engine Land reported the package on 25 November, but no Google page says when value-based bidding reached iOS, which advertisers have it or in which markets.
+Why iOS Needed New Signals
+Apple's App Tracking Transparency (ATT) prompt asks users whether an app may track them across other companies' apps, and it cut the data ad systems use to see what happens after an install. Google says its app ads have had to adapt to a "post-ATT reality".
+Value-based bidding needs that data most. A Target ROAS (return on ad spend) campaign bids on what each user is expected to spend, which an install count cannot show.
+App Events Now Feed On-Device Measurement
+The first change widens Google's on-device conversion measurement, which counts conversions without traditional device identifiers. It now takes in-app event data as well. Advertisers switch it on by integrating the Google Analytics for Firebase SDK, version 12.12.1 or later. A second variant uses first-party data, such as the email address or phone number a user signs in with.
+Google says the same signals are being built into Google Ads reporting, so iOS results should look more consistent across Google Ads, third-party tools and in-house dashboards. It also recommends showing the ATT prompt within a user's first one to three sessions, after a screen explaining why personalisation helps.
+Campaign Data Lands in Third-Party Dashboards
+The second change is Integrated Conversion Measurement (ICM), which sends probabilistic attribution of Google campaigns into the dashboards of app attribution partners, the third-party tools many app marketers use to compare channels. Google says ICM delivers event-level data in near real time and lookback windows for post-install events of up to 180 days, which is what makes Target ROAS workable.
+Google presents ICM as a fix for the limits of SKAdNetwork (SKAN), Apple's aggregate attribution framework, which it says suffers from delayed reporting and little visibility into in-app activity. Google says advertisers running iOS App campaigns see an average 159% increase in reported installs in their attribution partner after turning ICM on, based on its own measurement data from October and November 2025.
+That figure counts installs the partner now credits to Google, not new installs. Google also warns that ICM, SKAN and Google Ads will report different numbers, because each treats conversion windows, delays and reinstalls differently. Google says it is extending ICM to users in the European Economic Area, the UK and Switzerland, and to web-to-app journeys and view-through conversions.
+Bidding on Value Instead of Volume
+The third change is the one the other two make possible. Google's iOS bidding guide now lists Maximize conversions, Target ROAS and Target ROAS for ad revenue, the last aimed at apps that earn from showing ads. Advertisers can bid for installs, for in-app actions, or for total conversion value.
+Google sets conditions on the switch. Bidding on Firebase events is mandatory for value-based strategies, and it recommends dynamic conversion values that report the revenue of each action. That is the same advice Google gave search advertisers on 28 November. Google also asks for at least 30 conversions a day and recommends starting with a Target CPA campaign before moving to Target ROAS.
+Google says its recent improvements to iOS App campaigns produced a 6% to 12% average increase in conversions or conversion value. The figure is Google's own internal data, covering July to December 2025, and Google has not published how it was measured.
+A Wider Push Toward Value
+The iOS package follows the same direction as Google's other recent bidding guidance, which asks advertisers to give its automated bidding better values rather than more volume. Other app ad platforms are building on in-app events too. Reddit added App Event Optimization alongside Max campaigns for app ads in May.
+For iOS app marketers, the order matters more than any single feature. Signals come first, then a value-based bid strategy, then third-party measurement to check it. A Target ROAS campaign is only as accurate as the conversion values it receives.
+Recap
+What has Google changed in iOS App campaigns?
+Google has added value-based bid strategies such as Target ROAS to iOS App campaigns, alongside two measurement upgrades. On-device conversion measurement now uses in-app event data, and Integrated Conversion Measurement sends campaign data to third-party attribution partners.
+How do advertisers set up the iOS upgrades?
+Google says advertisers need the Google Analytics for Firebase SDK version 12.12.1 or later, the latest attribution partner SDK, and probabilistic attribution switched on in that partner's settings. Value-based strategies also require bidding on Firebase events.
+What changes for iOS app advertisers as a result?
+Advertisers can bid on the revenue a user is expected to generate rather than on installs alone. Google recommends starting with Target CPA, sending dynamic conversion values and reaching at least 30 conversions a day before moving to Target ROAS.

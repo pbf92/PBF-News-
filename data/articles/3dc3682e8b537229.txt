@@ -1,0 +1,66 @@
+URL: https://felloai.com/claude-superpowers/
+TITLE: Claude Superpowers: What It Is, How to Install It and How to Use It
+OUTLET: Fello AI
+
+Claude Superpowers is a free plugin that stops Claude Code from jumping straight into code. It makes Claude ask what you actually want, write a design, turn it into a plan, and then build it with tests and code review. The plugin had 1,009,371 installs in Anthropic's official marketplace and 329,554 GitHub stars on 29 November 2026.
+Superpowers changes fast, and much of what ranks for it is out of date. The slash commands most guides still tell you to type were removed in April 2026. Version 7 also rebuilt the brainstorming step from scratch in October. This guide covers the current version: who makes Superpowers, how to install it, all 15 skills, how to drive it, its token cost, and when GSD or plain Claude Code is the better pick.
+The Key Takeaways
+- What it is: obra/superpowers, an MIT-licensed set of 15 skills by Jesse Vincent and Prime Radiant. It is not an Anthropic product, but Anthropic lists it as verified in its official plugin marketplace.
+- Install in one line: run /plugin install superpowers@claude-plugins-official in Claude Code, pick a scope, then start a new session.
+- No more /brainstorm: the old /brainstorm, /write-plan and /execute-plan commands were removed in v5.1.0 (30 April 2026). Skills trigger on their own, or you call one by name, such as /superpowers:brainstorming.
+- Token cost depends on the job: in one public build test, Superpowers took 60 minutes and about 250,000 tokens, against 20 minutes and 200,000 for plain Claude Code and 105 minutes and 1.2 million for GSD.
+- Best for medium and large features that need a plan and tests. For a one-line fix, the ceremony costs more than the fix.
+What Is Claude Superpowers?
+Claude Superpowers is a software development method for coding agents, packaged as a plugin of skills. Its README calls it "a complete software development methodology for your coding agents, built on top of a set of composable skills". Each skill is a SKILL.md file that tells Claude how to do one part of the job, such as brainstorming, planning, testing or debugging.
+What makes Superpowers different from a loose skill collection is that the skills fire on their own. A start-up hook loads a short skill called using-superpowers into every session. That skill tells Claude to check for a relevant skill before it does anything, even before it asks you a clarifying question. So when you type build me a habit tracker, Claude Code with Superpowers does not open a file. It starts the brainstorming skill and asks what the tracker is for.
+The README describes the full loop. Claude teases a spec out of the conversation and shows it to you in chunks short enough to read. After you approve it, Claude writes a plan "clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow". Once you say go, subagents work through the plan task by task, with a review after each one. The README says it is "not uncommon" for the agent to work on its own for a couple of hours without leaving the plan.
+Is Superpowers made by Anthropic?
+No. Superpowers is built by Jesse Vincent, who goes by obra on GitHub, and the team at Prime Radiant. Vincent released it on 9 October 2025, the morning Anthropic shipped the plugin system for Claude Code. Anthropic's launch, he wrote on his blog, "seemed like the right impetus to ship". Anthropic distributes Superpowers through its official marketplace, claude-plugins-official, and marks it "Anthropic verified". The code, the roadmap and the support all come from Prime Radiant, through the obra/superpowers repository on GitHub.
+Superpowers is also not tied to Claude. The same skills install in OpenAI's Codex, Cursor, GitHub Copilot CLI, OpenCode and other coding agents, each with its own install command in the README.
+How to Install Claude Superpowers in Claude Code
+To install Claude Superpowers, run one command inside a Claude Code session and restart. Claude Code adds Anthropic's official marketplace for you the first time you open an interactive terminal session, so there is nothing to add first.
+- Start Claude Code in your project with claude.
+- Run the install command:
+/plugin install superpowers@claude-plugins-official
+- Claude Code opens the plugin's details instead of installing at once. Read what it will add (skills and a session-start hook), then pick a scope, such as just you in every project or only this repository.
+- Start a new session so the start-up hook loads.
+The details pane is worth a look before you confirm. For plugins in Anthropic's official marketplace, Claude Code shows a Context cost estimate there. "Every turn" is what the plugin adds to each message, and "When invoked" is what its skills add once Claude loads them. Superpowers is free. You pay only for Claude Code itself, which our Claude Code pricing guide breaks down plan by plan.
+The Superpowers marketplace route
+Prime Radiant also runs its own marketplace, which carries Superpowers plus a few related plugins. This was the original install route in 2025:
+/plugin marketplace add obra/superpowers-marketplace
+/plugin install superpowers@superpowers-marketplace
+Pick one route, not both. The official route has one practical advantage: Claude Code turns on auto-update by default for claude-plugins-official and leaves it off for third-party marketplaces. With the official install, new Superpowers releases arrive on their own. Our Claude marketplace guide explains how the catalogs differ.
+How to check Superpowers is working
+Start a fresh session and type Let's make a react todo list. This is the project's own acceptance test. A working install starts the brainstorming skill before any code is written: Claude announces it is using brainstorming and asks you a question. If Claude starts writing components instead, the plugin did not load. Open /plugin and check the Errors tab.
+To remove Superpowers later, run /plugin uninstall superpowers@claude-plugins-official, or disable it from the Installed tab in /plugin if you only want a break.
+All 15 Superpowers Skills
+Superpowers v7.0.2 ships 15 skills, grouped the way the README groups them. You rarely call them by hand. Each one fires at the point in the workflow where it applies.
+Older guides list 14 skills. The fifteenth, diagnosing-superpowers, arrived in v6.4.1 in September 2026. If you want to add your own skills next to these, our guide on how to write your own Claude Code skills walks through the SKILL.md format. For other skills worth installing, see our 30 best Claude Code skills, where Superpowers is number 25.
+How to Use Claude Superpowers
+To use Claude Superpowers, describe what you want to build in plain words and answer Claude's questions. The skills take it from there. The rest of this section shows what happens at each step and where you can steer.
+The Superpowers workflow, step by step
+- Brainstorm. Claude reads your project first, then asks why you want the thing, if you have not said. It lays out two or three ways to build it, recommends one and asks you to pick.
+- Design. Claude writes a design doc, short for a small change and full for a project. It builds nothing until you approve it.
+- Worktree. Superpowers creates a separate git worktree on a new branch, so parallel tasks do not clobber each other.
+- Plan. The writing-plans skill turns the design into small tasks, each with exact file paths and a check that proves it is done.
+- Build. Claude works through the plan with test-driven development: a failing test, then the minimum code to pass it, then a commit.
+- Review. A reviewer checks each task against the plan. Critical issues block the next task.
+- Finish. Claude runs the tests and asks whether to merge, open a pull request, keep the branch or throw it away.
+Version 7 changed step 1 the most. Superpowers 7.0.0, released on 9 October 2026, rebuilt brainstorming so it sizes the work before it asks for a design. A clear task like "make the icon cornflower blue", the skill's own example, just gets done. Users then complained that the new questions felt formulaic, and 7.0.1 and 7.0.2 retuned them. According to the Superpowers release notes, filler questions dropped from 41 to 23 in the team's blind-graded test conversations. Claude now asks a question only when the answer would change what gets built.
+How to call a Superpowers skill by name
+Call a skill by its namespaced name, such as /superpowers:brainstorming or /superpowers:systematic-debugging. Claude Code names every plugin skill as /plugin-name:skill-name, so all 15 Superpowers skills sit under the superpowers: prefix. You can also just ask in words, such as use the systematic debugging skill on this test failure.
+The commands /brainstorm, /write-plan and /execute-plan no longer exist. They became stubs that only pointed to the skills, and the Superpowers release notes record their removal in v5.1.0 on 30 April 2026. Anthropic's own marketplace listing still mentions /execute-plan, so expect to see them in older guides.
+How to skip brainstorming on a small task
+Tell Claude to just do it. When brainstorming starts on its own, its first message ends with a one-line offer to dive in instead. Take it, and Claude states any big choice, such as the language or platform, in one line and gets on with the job. If you call brainstorming by name, it skips that offer, because you asked for the conversation.
+Your own rules also win. The using-superpowers skill says your instructions in CLAUDE.md, AGENTS.md or a direct request take precedence over its skills. Claude respects a line like this in your project's CLAUDE.md:
+Skip the brainstorming skill for changes under 20 lines. Just make the change and tell me what you did.
+Subagent-driven development or executing-plans?
+Pick subagent-driven development for long, risky builds and executing-plans for straightforward ones. This choice is the biggest lever on time and tokens. Subagent-driven development sends each task to a fresh subagent with a clean context and reviews it before moving on. The README calls it the most thorough. Executing-plans implements every task inline in your current session, with one review of the whole branch at the end. The README calls it the cheapest. Subagents earn their cost when one bad task would poison the rest.
+Claude Superpowers Token Usage
+Claude Superpowers usually costs more tokens and time than plain Claude Code on a small build, because the planning happens up front. The best public measurement is a build-off by Chase Hannegan of Chase AI, published on 13 April 2026. He had each setup build the same website with a landing page, a blog and a hidden blog-generator tool.
+Hannegan called the final outputs "effectively indistinguishable". Most of the Superpowers cost was planning. Brainstorming, design and a 28-task plan took about 200,000 tokens and 40 minutes. Building it inline then took about 50,000 tokens and 15 minutes. Treat the test as one project, one person and an older version.
+What Superpowers has done about cost since
+Prime Radiant has cut costs in later releases. According to the release notes, v6.0.0 (16 June 2026) produced similar results "roughly twice as fast and while spending almost 50% fewer tokens" in the team's own evals. The team adds that the numbers will not hold for every workload. Version 6.1.0 trimmed the bootstrap that rides along in every session. In 6.4.2, plans took about a third of the tokens when the team re-ran the case that prompted the change. These are the developer's own measurements, not independent tests.
+To see what Superpowers costs you, run /usage in Claude Code. API users see the session's token count. Pro, Max and Ultra subscribers see their plan usage bars, since usage is included in the subscription. The cheapest habits are to take the "dive in" offer on small tasks and pick executing-plans over subagents when the plan is simple.
+Claude Superpowers vs GSD and Plain Claude Code
+Claude Superpowers stops Claude before any code exists and makes you appro

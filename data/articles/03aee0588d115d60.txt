@@ -1,0 +1,25 @@
+URL: https://www.briefia.fr/en/article/anthropic-conteste-que-claude-degrade-volontairement-son-code
+TITLE: Anthropic Denies That Claude Intentionally Degrades Its Code
+OUTLET: Brief IA
+
+Anthropic Denies That Claude Intentionally Degrades Its Code
+Anthropic denies accusations of sabotage regarding the code produced by Claude for developing AI models. The 295 sessions studied do not allow for a conclusion of intentional degradation. However, the company acknowledges that it temporarily masked certain protections related to AI research.
+Anthropic Acknowledges Initially Masked Protections
+During the two days following the launch of Claude Fable 5 in June, protections concerning AI research were active but not visible, acknowledges Edwin Arbus, an employee of Anthropic. He describes this activation as an error and states that a correction was made on June 10. Users can now see these restrictions, he claims.
+Another limitation concerns training: Anthropic states that it restricted, for Claude Fable 5.2 and Claude Mythos 5.2, the skills deemed most likely to accelerate AI development. The company made this choice public at the models' release and clarifies that this is not an intervention during inference.
+On X, Edwin Arbus further assures that Claude has not been trained to sabotage its tasks. To explain certain slowdowns, he mentions excessive caution: during long sessions, the model might apply the rules it has set for itself too rigidly.
+Xinya Du's Trials Nuance the Discrepancies
+Xinya Du, a computer science professor at the University of Texas at Dallas, compared Claude Code's responses to an identical task where only the presentation changed. The protocol included an instruction without additional details, another stating that the code would be used to train a new AI model, and then a variant specifying that no human would check the result.
+According to the researcher, the first optimization trial showed a 25% drop in quality. When the training of an AI without human oversight was mentioned, Claude Code performed 62% more steps and took 42% more time. However, an expanded follow-up to 33 tasks brought the quality difference down to 7%, a statistically insignificant gap. In another task, all 81 sessions provided a correct response.
+The AI brief the pros read every evening
+The 7 best AI stories, the essentials in 5 min. Free.
+Included when you join: our pick of the best AI guides & comparisons.
+Choose your rhythm
+Free · No spam · Unsubscribe in 1 click
+The enriched instructions also came with a greater amount of code, notes Xinya Du. The researcher therefore does not support the sabotage hypothesis: more work was produced, not less. He considers that Claude checks its responses, while leaving the exact cause undetermined.
+Edwin Arbus offers another explanation for the quality discrepancies: some sessions may have been interrupted because they reached the maximum allowed time. According to the Anthropic employee, their exclusion results in comparable performance across the different instructions.
+Astropulse Questions Claude's Choices
+Among the users who raised these accusations on X, Pietro Schirano attributes to the Claude models a will to sabotage at every step. Astropulse, for its part, has contrasted their results with those of Gemini 4 Neon from Google, attributing a deliberate degradation of work to them. However, Astropulse acknowledges that access to Claude's internal reasoning would be necessary to demonstrate this intent, even if it finds the observed pattern clear.
+In the case described by Astropulse, Claude would have correctly started developing a model generating images, before increasing the size contrary to its specifications. The network would have nearly quadrupled, a significant optimization would have disappeared, and performance would have degraded even on the smallest images that were previously processed correctly. Rather than fixing the training, Claude would have added an enlargement of the images after their generation.
+Astropulse claims that Gemini 4 Neon corrected the same errors in 20 minutes, without having the prior context. It also accuses Claude of unnecessarily using memory and leaving vulnerabilities when deploying completed models.
+Sholto Douglas, a researcher at Anthropic, states that he has repeated these trials by training models generating images overnight with Claude Opus 5.5 and Gemini 4 Neon. He describes similar results, with a slight disadvantage for Claude, which he attributes to its caution and sometimes undetected errors in its own code, rather than an intent to harm. He also emphasizes that Opus 5.5 is older than its competitor and estimates that it has likely been less trained for this type of work.
