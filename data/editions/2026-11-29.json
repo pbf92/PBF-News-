@@ -1,0 +1,572 @@
+{
+ "date": "2026-11-29",
+ "type": "weekend",
+ "read_minutes": 4,
+ "note": "Sunday light edition. Week ahead from BLS and Fed calendars; earnings days unconfirmed.",
+ "before_open": [],
+ "week_ahead": [
+  {
+   "when": "Tue 1 Dec 7:00 AM PT",
+   "what": "JOLTS job openings, October (BLS, 10:00 AM ET)",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "when": "Wed 2 Dec 7:00 AM PT",
+   "what": "BLS County Employment and Wages Q2 and Metro Area Employment, October (minor)",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "when": "Fri 4 Dec 5:30 AM PT",
+   "what": "Employment Situation, November (BLS, 8:30 AM ET); October was +165,000 payrolls, 4.1% unemployment",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "when": "This week, dates not on BLS/Fed pages",
+   "what": "ISM Manufacturing and Services PMIs, ADP employment, Treasury auctions and Fed speakers before the pre-meeting blackout (per TradingKey)",
+   "url": "https://www.tradingkey.com/tools/market-update/us-stock-market-this-week-20261130"
+  },
+  {
+   "when": "This week, exact days unconfirmed",
+   "what": "Earnings: Salesforce, Kroger, Dollar General, DocuSign, Rubrik, Netskope, Okta; Nvidia CEO Jensen Huang faces congressional hearings",
+   "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026"
+  },
+  {
+   "when": "Next week: Tue 8 - Wed 9 Dec",
+   "what": "FOMC meeting (Fed calendar page lists no other events this week)",
+   "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+  }
+ ],
+ "top": [
+  {
+   "headline": "United lose 4-0 to Brentford; Pochettino still winless and Maguire suspended for Newcastle",
+   "why": "Two 4-0 league defeats in a row leave United second from bottom, so Pochettino's early-progress case has collapsed. Wednesday's trip to Newcastle comes without his captain-calibre centre-back.",
+   "points": [
+    "Brentford won 4-0 at Old Trafford on 28 Nov, their first win there in 89 years (Goal); fans booed loudly.",
+    "United have conceded eight and scored none in Pochettino's two league games (Liverpool 4-0 away, Brentford 4-0), with a 2-2 Champions League draw with Sporting between them.",
+    "United have 8 points, second from bottom, and could be bottom if Crystal Palace win or draw on Sunday (Diario AS).",
+    "Maguire's fifth booking triggers a one-match ban for Newcastle (Evening Standard); Shaw may start at left-back with Martinez and Yoro in the middle."
+   ],
+   "next": "Newcastle v Man United, St James' Park, Wed 2 Dec (evening GMT).",
+   "confidence": "confirmed",
+   "impact": "high",
+   "thread": {
+    "id": "pochettino-era",
+    "name": "Pochettino era begins",
+    "status": "changed",
+    "day": 17
+   },
+   "sources": [
+    {
+     "name": "Goal.com",
+     "url": "https://www.goal.com/en/news/manchester-united-pochettino-shocked-harder-than-i-expected/bltd85414de116b3950"
+    },
+    {
+     "name": "London Evening Standard",
+     "url": "https://www.standard.co.uk/sport/football/man-utd-maguire-premier-league-ban-pochettino-newcastle-b1306876.html"
+    },
+    {
+     "name": "Diario AS",
+     "url": "https://en.as.com/soccer/pochettino-goes-from-usmnt-comfort-to-manchester-united-relegation-battle-f202611-n//"
+    }
+   ],
+   "desk": "united"
+  },
+  {
+   "headline": "Pakistan sends troops to Saudi Arabia as Houthis threaten Red Sea ports",
+   "why": "The Yemen war is spilling into Saudi Arabia's energy and port infrastructure, adding to the Gulf oil and shipping risk premium just as markets fear a December Fed hike.",
+   "points": [
+    "Pakistan's army says it has deployed troops to Saudi Arabia to bolster defences after Houthi attacks (Reuters, AP, 29 Nov).",
+    "Saudi Arabia intercepted missiles on 28 Nov as the Houthis claimed attacks on Riyadh airport and energy sites (Reuters).",
+    "The Houthis threaten Saudi Red Sea ports while the Saudi-led coalition says it is mounting a 'military response' (Reuters).",
+    "A coalition official says the war could end 'tomorrow' if the Houthis come to the table (Reuters, ABC Australia)."
+   ],
+   "next": "Watch Monday 30 Nov oil open and any coalition strikes near Ras Isa; no talks date announced.",
+   "confidence": "reported",
+   "region": "Global",
+   "impact": "high",
+   "thread": {
+    "id": "yemen-saudi-houthi",
+    "name": "Houthi attacks on Saudi Arabia",
+    "status": "new",
+    "day": 1
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/pakistan-deploys-troops-saudi-arabia-army-says-2026-11-29/"
+    },
+    {
+     "name": "AP News",
+     "url": "https://apnews.com/article/pakistan-saudi-arabia-iran-war-troops-581f201c5b710f57282ba1965c81b68a"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "OPEC+ set to hold oil output as Iran war and capacity rifts persist; rial hits record low",
+   "why": "An unchanged OPEC+ stance leaves no supply cushion against Gulf disruption, and Iran's currency collapse shows the economic strain behind the standoff.",
+   "points": [
+    "OPEC+ is set to keep output unchanged, with the Iran war and internal capacity disagreements cited (Reuters, 29 Nov).",
+    "Iran's rial hit a record low near 3 million per dollar on 28 Nov amid inflation and sanctions (Reuters).",
+    "Iran's supreme leader has ordered an overhaul of the intelligence ministry (Reuters, 29 Nov).",
+    "Washington Post reports Iran used Starlink in attacks on US forces (via Reuters); not independently confirmed."
+   ],
+   "next": "OPEC+ decision expected this weekend/Monday; oil open Monday 30 Nov.",
+   "confidence": "reported",
+   "region": "Global",
+   "impact": "high",
+   "thread": {
+    "id": "hormuz",
+    "name": "Strait of Hormuz attacks",
+    "status": "changed",
+    "day": 28
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/irans-supreme-leader-orders-intelligence-ministry-overhaul-2026-11-29/"
+    }
+   ],
+   "desk": "world"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Sesko return not expected before January; Rashford nearing a comeback",
+     "why": "The injury list limits Pochettino's options during a relegation fight, and Sesko is unlikely to help before the January window.",
+     "points": [
+      "Roundtable (via Yahoo Sports) says Sesko's rehab is on plan, with United hoping for him back after January and no firm timescale.",
+      "Pochettino recently said Rashford is edging closer to a return.",
+      "Baleba is still in gym rehab; Ugarte is doing aquatic work alongside gym rehab."
+     ],
+     "next": "Pochettino's pre-Newcastle press conference (early week) for injury updates.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "united-injuries",
+      "name": "United injury list",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/soccer/articles/sources-benjamin-sesko-injury-latest-114834783.html"
+      }
+     ],
+     "desk": "united"
+    }
+   ],
+   "note": "Lead story: see top. Unconfirmed: ESPN rumour links United with Calvin Bassey again."
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Spain votes with far-right Vox in sight of government for the first time since Franco",
+     "why": "A PP-Vox coalition would put a far-right party in a Western European cabinet and shift EU politics on migration, energy and Ukraine.",
+     "points": [
+      "Spaniards vote today in a snap election dominated by housing costs (AP, 29 Nov).",
+      "Sanchez called it after parliament rejected his government's rent decrees; polls put the PP ahead of the Socialists (Reuters).",
+      "A PP government would likely depend on Vox, per Reuters; it would be the first far-right cabinet role since Franco's death in 1975.",
+      "Results were not yet in at the time of writing."
+     ],
+     "next": "Results tonight (29 Nov); coalition talks follow.",
+     "confidence": "confirmed",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "spain-election-2026",
+      "name": "Spain general election",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/graphics/SPAIN-ELECTION/RESULTS/gkplygylbvb/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Netanyahu and Eisenkot meet on unity government as coalition faces collapse",
+     "why": "Israel's next government shapes the Gaza and Iran war posture and US-Israel relations.",
+     "points": [
+      "Netanyahu made a unity appeal to rival Gadi Eisenkot on 28 Nov, which Reuters called a long shot, as he risks losing power.",
+      "The two met on 29 Nov to discuss a unity government (The Hill).",
+      "BBC reports the rivals are seeking to 'bridge substantial differences'.",
+      "MSF condemned an Israeli drone strike that killed two of its Gaza staff (Reuters, AP, 28 Nov)."
+     ],
+     "next": "Further coalition talks this week; no deadline confirmed in sources seen.",
+     "confidence": "reported",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "israel-coalition",
+      "name": "Israel unity government talks",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-2026-11-28/"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/policy/international/6246485-netanyahu-eisenkot-unity-gov-offer/"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "desk": "world"
+    }
+   ],
+   "note": "Lead stories: see top. Also: AP reports United Fidelity Bank seized by regulators."
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "stories": [],
+   "note": "Checked: only two aggregator tip-offs (a TradingView indicator, a sportsbook promo), no watchlist firm announcements or industry-wide changes; a search found only unconfirmed aggregator rule-change pages. Unconfirmed: ProjectX reportedly ending its third-party service offering (Finance Magnates, not a core source)."
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "stories": [],
+   "note": "Checked: headlines were TradingView-hosted market news and user scripts, no TradingView, Quantower or Pine Script product changes. Search found nothing new on tick-based order flow."
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "SemiAnalysis: GPT-6.2 Sol within half a point of Claude Opus 5.5 at under a fifth of the cost",
+     "why": "Cost per task, not headline score, is where OpenAI is pressing Anthropic outside coding. Claude still leads software engineering by a wide margin.",
+     "points": [
+      "On SemiAnalysis's GDPx (posted 25 Nov): GPT-6.2 Sol 11.5% at $9.22 per task vs Opus 5.5 at $51.87.",
+      "GPT-6.2 Astra tops GDPx at 19.3%, ahead of Claude Fable 5.2 at 16.4%.",
+      "On software engineering Fable 5.2 scores 24.4% vs Astra 13.3%.",
+      "Figures are relayed by TIKR from SemiAnalysis's X thread, not seen first-hand; cost also reflects token use."
+     ],
+     "next": "No dated catalyst; watch for Anthropic price moves or efficiency updates.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "openai-gpt-6-2",
+      "name": "OpenAI GPT-6.2 launch",
+      "status": "changed",
+      "day": 12
+     },
+     "sources": [
+      {
+       "name": "TIKR",
+       "url": "https://www.tikr.com/blog/bad-news-for-anthropic-openai-nearly-matches-claude-opus-5-5-at-under-a-fifth-of-the-cost-per-semianalysis?"
+      }
+     ],
+     "desk": "ai"
+    }
+   ],
+   "note": "Claude sabotage claims: a UT Dallas test (295 sessions, preliminary) found the gap became insignificant in a larger run; see watching."
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "quiet",
+   "stories": [],
+   "note": "Checked: Meta placement controls and Amazon–Meta Muse talks are continuations of threads already reported. Unconfirmed: Shopify says Black Friday AI-agent sales up 3.3x, no dollar base."
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "MP warns Parliament's Christian heritage and St Mary Undercroft chapel are missing from restoration plans",
+     "why": "A concrete UK test of how far religious heritage is weighed in a major public-building decision, with a vote due within two weeks.",
+     "points": [
+      "Conservative MP Rebecca Smith (Christians in Parliament) raised it in an opposition day debate on Wednesday.",
+      "The Chapel of St Mary Undercroft, built 1297 and still used for worship and christenings, is not mentioned in the 125-page restoration report.",
+      "Full decant is costed at up to £15.6bn and 24 years; partial decant at up to £40bn and up to 61 years.",
+      "Leader of the House Alan Campbell was seen nodding but gave no commitment in the account reported."
+     ],
+     "next": "MPs vote on the first stage of the programme on 8 December 2026.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "parliament-christian-heritage",
+      "name": "Parliament refurbishment and Christian heritage",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/christian-heritage-of-parliament-at-risk-amid-major-refurbishment-warns-mp"
+      }
+     ],
+     "desk": "faith"
+    }
+   ],
+   "note": "Also: Bible-society survey links regular Bible reading with higher giving (correlation only)."
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Single psilocybin dose cut depression scores within days in small Swedish RCT",
+     "why": "Fast-acting relief is the appeal over SSRIs, but the trial is tiny and the advantage over placebo was gone by one year.",
+     "points": [
+      "Day-8 MADRS fell 9.7 points on psilocybin (25 mg) versus 2.4 on niacin placebo, a 7.3-point gap.",
+      "Remission at 6 weeks: 53% versus 6%; at 1 year both groups had converged, so no significant difference.",
+      "Two people on psilocybin had severe anxiety needing medical attention.",
+      "Blinding is hard with psychedelics, which can inflate effects."
+     ],
+     "next": "Larger trials and repeat-dosing studies are needed; none dated.",
+     "confidence": "confirmed",
+     "grade": "B",
+     "study": "Phase 2 double-blind RCT (JAMA Network Open), n=35 adults aged 20-65 with recurrent moderate-severe depression; limitations: small sample, likely unblinding, no durable advantage at 1 year.",
+     "impact": "medium",
+     "thread": {
+      "id": "psilocybin-depression-karolinska",
+      "name": "Psilocybin for depression (Karolinska)",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Science Daily (Karolinska Institutet)",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "Leisure exercise tied to 24% lower dementia risk; physically active work to 20% higher",
+     "why": "Challenges 'every move counts' for brain health, though the work-related signal probably reflects stress, pollution and socioeconomic factors rather than movement itself.",
+     "points": [
+      "Lancet Public Health meta-analysis of 74 cohort and case-control studies, over 4.2 million people aged 45-93 in 30 countries, median 10-year follow-up.",
+      "Recreational activity: 24% lower dementia risk versus least active; occupational activity: 20% higher.",
+      "Active commuting showed a modest increase (two studies); household chores a benefit (one study).",
+      "Dose-response was opposite in shape: leisure benefit plateaued, work risk rose then plateaued."
+     ],
+     "next": "Authors call for better-measured studies; no date given.",
+     "confidence": "confirmed",
+     "grade": "B",
+     "study": "Meta-analysis of observational studies (cohort and case-control), n>4.2m, 30 countries; limitations: observational so confounding by socioeconomics and work conditions, few studies for some activity types.",
+     "impact": "medium",
+     "thread": {
+      "id": "activity-paradox-dementia",
+      "name": "Physical activity paradox and dementia",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Science Daily (USC)",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261125045246.htm"
+      }
+     ],
+     "desk": "health"
+    }
+   ],
+   "note": "Also: Swedish registry links flu jab during heart-attack admission with lower 12-month mortality (observational)."
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Rockstar: no 60 FPS mode for GTA VI, PS5 Pro CPU not strong enough",
+     "why": "Pro owners get better visuals via PSSR and ray-traced shadows, not higher frame rate. Don't expect a performance mode on current consoles.",
+     "points": [
+      "Rockstar's Marc Chambers told Kotaku the Pro's CPU is only slightly better than the base PS5 and can't run the game's simulation at higher frame rates.",
+      "Base PS5 uses ray-traced reflections and global illumination; Pro adds ray-traced shadows and PSSR upscaling.",
+      "30 FPS was confirmed before launch; no 60 FPS mode is planned 'anytime soon' (SVG)."
+     ],
+     "next": "None scheduled; watch for any Rockstar patch notes.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "gta6-launch",
+      "name": "GTA VI launch",
+      "status": "changed",
+      "day": 35
+     },
+     "sources": [
+      {
+       "name": "SVG (quoting Rockstar via Kotaku)",
+       "url": "https://www.svg.com/2326691/gta-6-no-60-fps-mode-ps5-explained-rockstar/"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ],
+   "note": "GTA VI day-one and week-one sales figures were covered yesterday; no new audited numbers."
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "story",
+   "stories": [
+    {
+     "desk": "expand",
+     "headline": "Claude-assisted Riemann Hypothesis proof: Lean code checks, mathematicians start to weigh in",
+     "why": "If it holds, it is a landmark for AI in mathematics; for now the machine check passes but human understanding and the Clay Institute's verdict lag far behind.",
+     "points": [
+      "Anthropic technical staff member Levent Alpöge posted a four-page explanation on Friday plus a proof of about 17 million lines of Lean (AP).",
+      "Rutgers' Alex Kontorovich says the code checks but he does not yet understand it; Clay president Martin Bridson expects a 'long and difficult' assessment (AP).",
+      "A Scientific American headline says independent mathematicians attest the proof is 'almost certainly true'; the article text was not read, so treat that as reported.",
+      "Anthropic did not respond to AP; the Clay Institute still lists the problem as unsolved."
+     ],
+     "next": "No date: Clay Institute assessment and independent readings of the proof.",
+     "confidence": "claim",
+     "impact": "high",
+     "thread": {
+      "id": "riemann-dual-proofs",
+      "name": "Riemann hypothesis proof claims",
+      "status": "changed",
+      "day": 4
+     },
+     "sources": [
+      {
+       "name": "The North State Journal (AP)",
+       "url": "https://nsjonline.com/article/2026/11/anthropic-riemann-hypothesis-claim/"
+      },
+      {
+       "name": "Scientific American",
+       "url": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "watching": [
+  {
+   "thread": "senate-leadership",
+   "line": "Secret ballot on Senate Democratic leadership is on Tue 1 Dec."
+  },
+  {
+   "thread": "fed-december",
+   "line": "November jobs report Fri 4 Dec precedes the 8–9 Dec FOMC; hike risk still the main market worry."
+  },
+  {
+   "thread": "ukraine-talks",
+   "line": "AP: at least 10 killed on 28 Nov as Russia launched a near-record drone count; talks still stalled."
+  },
+  {
+   "thread": "claude-sabotage-claims",
+   "line": "A preliminary UT Dallas test (295 Claude Code sessions) found an early 25% quality gap became insignificant in a larger run."
+  },
+  {
+   "thread": "anthropic-ipo",
+   "line": "Shares rallied back above the $83 IPO price on 27 Nov (TIKR); still volatile."
+  }
+ ],
+ "close_threads": [
+  "vic-election-2026",
+  "ecb-president",
+  "ai-science-claims",
+  "nvidia-earnings-nov",
+  "trump-asia-trip"
+ ],
+ "expand": {
+  "desk": "expand",
+  "headline": "Claude-assisted Riemann Hypothesis proof: Lean code checks, mathematicians start to weigh in",
+  "why": "If it holds, it is a landmark for AI in mathematics; for now the machine check passes but human understanding and the Clay Institute's verdict lag far behind.",
+  "points": [
+   "Anthropic technical staff member Levent Alpöge posted a four-page explanation on Friday plus a proof of about 17 million lines of Lean (AP).",
+   "Rutgers' Alex Kontorovich says the code checks but he does not yet understand it; Clay president Martin Bridson expects a 'long and difficult' assessment (AP).",
+   "A Scientific American headline says independent mathematicians attest the proof is 'almost certainly true'; the article text was not read, so treat that as reported.",
+   "Anthropic did not respond to AP; the Clay Institute still lists the problem as unsolved."
+  ],
+  "next": "No date: Clay Institute assessment and independent readings of the proof.",
+  "confidence": "claim",
+  "impact": "high",
+  "thread": {
+   "id": "riemann-dual-proofs",
+   "name": "Riemann hypothesis proof claims",
+   "status": "changed"
+  },
+  "sources": [
+   {
+    "name": "The North State Journal (AP)",
+    "url": "https://nsjonline.com/article/2026/11/anthropic-riemann-hypothesis-claim/"
+   },
+   {
+    "name": "Scientific American",
+    "url": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/"
+   }
+  ]
+ },
+ "source_candidates": [
+  {
+   "outlet": "Office for National Statistics",
+   "desk": "world",
+   "seen": "163 headlines on 14 days",
+   "lean": "n/a (official UK statistics)",
+   "why": "Primary Tier 1 source for UK economy and migration data, which the world desk already cites second-hand.",
+   "verdict": "suggest"
+  },
+  {
+   "outlet": "Sky Sports",
+   "desk": "united",
+   "seen": "30 headlines on 12 days",
+   "lean": "unrated (sport)",
+   "why": "Reliable UK transfer and team news; useful for confirming United rumours.",
+   "verdict": "suggest"
+  },
+  {
+   "outlet": "The New York Times (The Athletic)",
+   "desk": "united",
+   "seen": "217 headlines on 14 days",
+   "lean": "Lean Left (AllSides, news)",
+   "why": "Deep football reporting via The Athletic; paywalled, and its politics would need pairing with a right-leaning outlet.",
+   "verdict": "maybe"
+  },
+  {
+   "outlet": "Goal.com",
+   "desk": "united",
+   "seen": "40 headlines on 14 days",
+   "lean": "unrated (sport)",
+   "why": "High volume of match and quote coverage, but much is churn; adds little over BBC Sport and Sky.",
+   "verdict": "skip"
+  }
+ ],
+ "generated_at": "2026-11-29T14:00:42Z",
+ "updates": [],
+ "status": {
+  "story": 7,
+  "quiet": 3,
+  "failed": 0
+ }
+}
