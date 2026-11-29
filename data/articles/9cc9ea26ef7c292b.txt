@@ -1,0 +1,63 @@
+URL: https://ppc.land/e-164/
+TITLE: E.164
+OUTLET: PPC Land
+
+E.164 is the international numbering plan of the International Telecommunication Union (ITU), and by extension the written format that follows from it: a plus sign, a country code, then the rest of the number, with no spaces, brackets or hyphens and no more than 15 digits in total. A London landline written locally as 020 7946 0000 becomes +442079460000. A United States number written as (800) 555-0100 becomes +18005550100. The standard exists so that every public telephone number has one globally unique form that any network can route. Advertising adopted it for another reason. Phone numbers uploaded to Google, Meta or other platforms for matching are usually hashed first, and a hash only matches if the input is identical character for character.
+How an E.164 number is built
+ITU-T Recommendation E.164, "The international public telecommunication numbering plan", is maintained by ITU-T Study Group 2. The current edition, the seventh, was approved on February 13, 2026, according to the ITU.
+A number for a geographic area has three parts. The country code (CC) is one to three digits long and is assigned by the ITU: 1 for the North American Numbering Plan, 44 for the United Kingdom, 49 for Germany, 353 for Ireland. The national destination code (NDC), which may be an area code or a mobile network prefix, comes next. The subscriber number (SN) closes the string. The whole sequence cannot exceed 15 digits, a ceiling that the 2026 edition left unchanged, according to a summary of the revision published by the CADE project on April 30, 2026. The ceiling excludes dialling prefixes such as 00 or 011.
+The plus sign is not, strictly, part of E.164. It comes from a companion recommendation, E.123, where "+" stands for whatever international prefix applies locally. In practice, software treats "+ followed by digits" as the E.164 form. Google's Ads Help Center defines the format as [+][CC][NDC][SN], "only" digits "with no spaces, hyphens, parentheses, or other separators", and gives +14151231234 as its example.
+Not every E.164 number belongs to a country. The ITU's 2026 summary lists eight categories, including global services, satellite services, international networks, trial resources and numbers for the internet of things (IoT) and machine-to-machine (M2M) communication.
+Converting messy input into E.164 is harder than stripping punctuation. A national number often carries a trunk prefix, the leading 0 in the UK or Germany, which must be dropped when the country code is added: 020 becomes +4420, not +44020. Italy is the well-known exception, where the leading 0 of landline numbers is kept. Software therefore needs country-specific metadata. The common open-source tool is libphonenumber, Google's library for "parsing, formatting, and validating international phone numbers", used by Android since version 4.0, according to its GitHub page. It turns the Swiss number 044 668 18 00 into +41446681800.
+Where E.164 enters advertising
+Phone numbers are identity keys. A customer relationship management (CRM) system may hold a phone number for a buyer who never gave an email address, and platforms hold numbers used for account verification. Matching proceeds in three stages. First comes normalisation: the number is converted to a single canonical string. Second, the string is hashed with SHA-256, a one-way cryptographic function that produces a 64-character hexadecimal fingerprint. Third, the platform compares that hash with hashes of phone numbers attached to its own accounts. The hash of "+18005550100" shares nothing with the hash of "18005550100" or "(800) 555-0100", so a list normalised inconsistently simply fails to match.
+Platforms do not agree on what canonical means. Google's Customer Match file guidelines tell advertisers to "use E.164 standard with country code (for example, +12345678910)" and add that "the + sign is optional for unhashed plain text, but required for hashed data." Google's Data Manager API formatting guide, last updated on November 17, 2026, says to "include the plus sign (+) and the country code", that "all characters after the plus sign must be digits", and that (800)555-0100 should become +18005550100.
+Meta's rule differs in one character. Its Conversions API documentation tells advertisers to "remove symbols, letters, and any leading zeros" from phone numbers and to always include the country code, "even if all of your data is from the same country". Meta's worked example normalises (650)555-1212 to 16505551212, with no plus sign. The same rule applies to the ph parameter in Meta's pixel-based advanced matching. A data team that hashes one canonical string and sends it to both platforms will therefore lose matches on one of them.
+The IAB Tech Lab's ECAPI specification, finalised on May 3, 2026, requires phone numbers to carry a country code and a plus prefix before hashing, aligning with Google.
+Call tracking and call conversions
+E.164 also governs call measurement. Advertisers that track calls with their own systems can upload completed calls to Google Ads as conversions, identified by caller number and call start time. On November 4, 2026, Google added call conversions to its Data Manager API, and the new route accepts only hashed caller numbers: numbers are converted to E.164, hashed with SHA-256 and encoded as hex or Base64. The legacy Google Ads API call conversion accepts the raw number. Data Manager adds a dedicated warning, WARNING_REASON_INVALID_NUMBER_FORMAT, for numbers that fail the format check, and does not support encryption for call data.
+Origin and evolution
+The first edition of E.164 was approved in October 1984 by the International Telegraph and Telephone Consultative Committee (CCITT), the ITU body later renamed ITU-T. The 1988 edition, published in the CCITT's Blue Book under the title "Numbering plan for the ISDN era", tied the plan to the integrated services digital network (ISDN). A third edition followed in August 1991.
+The fourth edition, approved in May 1997, absorbed parts of E.163, the older numbering plan for the analogue telephone network, which was then withdrawn. Further editions came in February 2005 and November 2010. The 2026 edition, published on April 30, recognises the eight categories while keeping the 15-digit limit, according to the CADE project.
+The Internet Engineering Task Force built the "tel" link scheme, RFC 3966 of 2004, on E.164. Facebook's Custom Audiences, launched in September 2012, accepted hashed phone numbers, and Google added phone numbers to Customer Match in November 2017, according to Search Engine Land, two years after the product launched with email addresses only.
+Why it matters for the marketing community
+For advertisers, E.164 compliance is a match rate question. A list in which a third of numbers lack a country code, or carry a stray trunk zero, will match a third fewer people, and nothing in the platform interface explains which rows failed. Phone numbers weigh most for businesses whose customers buy by phone, such as insurers, utilities and home services.
+The format also feeds conversion measurement. Enhanced conversions for web and leads send hashed customer details, including phone numbers, alongside conversion tags, and incorrect formatting lowers the share of conversions Google can attribute. Google required Customer Match uploads to move to that API by April 1, 2026, and the API's formatting rules have required E.164 since its launch in December 2025.
+Limitations and disputes
+The first limitation is privacy. Phone numbers are drawn from a small space. A ten-digit North American number has at most ten billion combinations, few enough that every possible SHA-256 hash can be computed and the hashes reversed by lookup. The US Federal Trade Commission (FTC) made the general point on July 24, 2024, when its Office of Technology wrote that "hashes aren't 'anonymous' and can still be used to identify users", naming phone numbers among the identifiers concerned, a warning PPC Land covered at the time.
+The second is that E.164 says nothing about whether a number is current. Numbers are recycled when subscribers leave, and a hash computed from a CRM record several years old may match a different person.
+The third is the platform split described above. Plus or no plus, multi-platform advertisers must maintain two pipelines. ECAPI offers a common rule, but adoption by the largest platforms has not been confirmed.
+E.164 versus adjacent terms
+E.123 is the ITU recommendation on how to write numbers for people, including the plus sign and spacing such as +44 20 7946 0000. E.164 defines the number itself; E.123 governs its presentation.
+National format is the way a number is dialled within a country, often with a trunk prefix, such as 020 7946 0000. It is not globally unique and must be converted before matching.
+The tel URI (RFC 3966) is a web and messaging addressing scheme that wraps an E.164 number, as in tel:+442079460000.
+A hashed phone number is the SHA-256 output of a normalised number. E.164 is the input standard; the hash is what platforms receive.
+Recent developments
+Two Google changes this autumn pull in different directions. A Google email reported on October 18, 2026 said that from November 16, 2026, Google Ads Data Manager would no longer require SHA-256 hashed customer data. Instead it would accept encrypted data and decrypt, normalise and match it inside a hardware-isolated trusted execution environment, building on Confidential Matching. That shifts normalisation to Google.
+Call conversions went the other way: the November 4 release requires hashed E.164 numbers and rejects encrypted call data. As of November 2026, advertisers face both rules at Google, depending on data type, while Meta's no-plus convention is unchanged.
+Timeline
+- October 1984 - CCITT approves the first edition of Recommendation E.164.
+- November 1988 - Second edition, "Numbering plan for the ISDN era", published in the Blue Book.
+- August 1991 - Third edition issued jointly as E.164/I.331.
+- May 1997 - Fourth edition absorbs parts of E.163, which is withdrawn.
+- December 2004 - IETF publishes RFC 3966, the tel URI built on E.164 global numbers.
+- February 2005 - Fifth edition approved.
+- November 2010 - Sixth edition approved.
+- September 2012 - Facebook launches Custom Audiences, accepting hashed phone numbers.
+- November 2017 - Google adds phone numbers to Customer Match.
+- July 24, 2024 - FTC Office of Technology says hashed identifiers are not anonymous.
+- December 2025 - Google's Data Manager API launches with E.164 phone formatting rules.
+- February 13, 2026 - Seventh edition of E.164 approved, recognising eight number categories.
+- April 1, 2026 - Customer Match uploads move to the Data Manager API.
+- April 30, 2026 - 2026 edition published; 15-digit limit retained.
+- May 3, 2026 - IAB Tech Lab finalises ECAPI 1.0 with plus-prefixed phone normalisation.
+- November 4, 2026 - Data Manager API adds call conversions, requiring hashed E.164 caller numbers.
+- November 16, 2026 - Google Ads Data Manager stops requiring SHA-256 hashed customer data.
+Related PPC Land coverage
+- Google's Data Manager API accepts call conversions, but only hashed numbers - The November 2026 release that requires E.164, SHA-256 hashed caller numbers.
+- Google Ads Data Manager stops requiring hashed customer data November 16 - Google's switch from SHA-256 hashes to encrypted data normalised inside a trusted environment.
+- Google forces Customer Match uploads to Data Manager API by April 1 - The deadline that moved list uploads onto the API with E.164 rules.
+- Google introduces Confidential Matching to enhance advertiser data - The trusted execution environment behind Customer Match processing.
+- FTC warns hashed data not anonymous - The regulator's view that hashed identifiers such as phone numbers remain personal data.
+- Explaining Customer Match - Google's feature for matching hashed customer lists, including phone numbers.
+- Explaining adva
