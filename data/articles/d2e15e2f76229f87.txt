@@ -1,0 +1,44 @@
+URL: https://www.tradingview.com/script/DCzS7bN1-Breakaway-by-Kairo/
+TITLE: Breakaway by Kairo — Indicator by ByKairo
+OUTLET: TradingView
+
+Breakaway by Kairo
+🔶 OVERVIEW
+Breakaway is an intraday breakout tool built around one of the most watched reference levels in any market: yesterday's high and yesterday's low. When price closes beyond one of these levels with a strong, decisive candle, it often signals that the market is accepting a new range rather than just poking through it. Breakaway marks that candle, plots the trade plan (entry, stop loss and take profit) sized from the instrument's own average daily range, and tracks the results on the chart.
+🔶 HOW IT WORKS
+1. Yesterday's High / Low
+At the start of each new day the script stores the previous day's high and low and plots them as reference lines (optional).
+2. Average Daily Range (ADR)
+The script averages the last N completed daily ranges (default 14). Stop and target are expressed as a fraction of this ADR, so the tool adapts to quiet and volatile periods and can be used on any symbol.
+3. The breakaway candle
+- BUY: a candle closes above yesterday's high AND closes in the upper part of its own range - by default the close must be at least 70% of the way from the low to the high (a strong, full-bodied close with little upper wick).
+- SELL: the mirror case - a close below yesterday's low, in the lowest 30% of the candle's range.
+- Only the first qualifying signal of each day is taken, and no new signal is allowed while a trade is open.
+- Signals are evaluated on confirmed bar closes and do not repaint.
+4. Trade plan
+- Entry: close of the signal candle.
+- Stop loss and take profit: 0.30 x ADR each by default (1:1 reward-to-risk), both adjustable.
+- An open trade is closed at the end of the day (prior close) if neither level is reached.
+- If stop and target are both touched inside the same candle, the level closer to the open is assumed to be hit first (conservative).
+5. Statistics table
+A small table shows the number of trades, win rate and net result in R (multiples of the initial risk) for the history loaded on the current chart. It does not include spread, commission or slippage, so real results will be lower.
+🔶 HOW TO USE
+- Designed for intraday timeframes (15m to 1h) on liquid markets such as gold, indices, FX and crypto.
+- The cleanest signals tend to appear when the break happens during the active sessions (London / New York) and in the direction of the higher-timeframe trend.
+- A false break that closes back inside yesterday's range after the signal is a warning that the breakout has failed.
+- Check the statistics table on your symbol and timeframe before relying on the default settings, and adjust the ADR multiples to your market.
+🔶 SETTINGS
+- ADR length (days): number of days in the average daily range (14)
+- Close strength: how close to the candle's extreme the close must be, in % of the candle range (70%)
+- Take profit / Stop loss: distances in multiples of ADR (0.30 / 0.30)
+- Show yesterday's High / Low: reference lines on/off
+- Statistics table on/off, colors
+🔶 ALERTS
+- "Breakaway BUY" and "Breakaway SELL" alert conditions.
+- "Any alert() function call" sends the full message with side, symbol, entry, stop loss and take profit, once per bar close.
+🔶 DISCLAIMER
+This script is an educational and analytical tool. The statistics describe past behaviour on the loaded chart history only and are not a promise or forecast of future results. Nothing here is financial advice. Always manage your risk.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.

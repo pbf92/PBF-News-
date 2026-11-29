@@ -1,0 +1,46 @@
+URL: https://www.tradingview.com/script/KBIWk6Mf-Twin-Peaks-by-Kairo/
+TITLE: Twin Peaks by Kairo — Indicator by ByKairo
+OUTLET: TradingView
+
+Twin Peaks by Kairo
+🔶 OVERVIEW
+Twin Peaks is an intraday reversal tool built on a simple market observation: after price has already travelled a meaningful part of its normal daily range, a second test of the day's high (or low) that gets rejected often marks short-term exhaustion. The script looks for that "double top / double bottom of the day", plots the signal, and draws a complete trade plan (entry, stop loss and take profit) sized from the instrument's own average daily range.
+🔶 HOW IT WORKS
+1. Average Daily Range (ADR)
+At every new day the script stores the previous day's high-low range and averages the last N days (default 14). All distances (stop, target, tolerance) are expressed as a fraction of this ADR, so the tool adapts automatically to quiet and volatile markets and works on any symbol.
+2. Range condition
+A signal is only allowed once the current day's range (high - low so far) is larger than a set share of the ADR (default 60%). This filters out quiet, directionless sessions and focuses on days where price has already made a real move into an extreme.
+3. The "second test" (twin peak)
+- The script tracks the day's high and low and the bar on which each was printed.
+- SELL: the current bar comes back to the day's high (within a tolerance of 5% of ADR by default), at least 3 bars after the first peak, and closes bearish (close < open) - the second test was rejected.
+- BUY: the mirror case at the day's low with a bullish close.
+- The day's high/low is updated only after the signal check, so the first peak is always an earlier candle. Signals are evaluated on confirmed bar closes and do not repaint.
+- Only one trade per day, and no new signal while a trade is open.
+4. Trade plan
+- Entry: close of the signal candle.
+- Stop loss: 0.30 x ADR beyond the entry. Take profit: 0.50 x ADR (both adjustable).
+- A trade that has not hit either level may stay open for a configurable number of extra days, then it is closed at the prior close.
+- If stop and target are both touched inside the same candle, the level closer to the open is assumed to be hit first (conservative).
+5. Statistics table
+A small table shows the number of trades, win rate and net result in R (multiples of the initial risk) for the history loaded on the current chart. It does not include spread, commission or slippage, so real results will be lower.
+🔶 HOW TO USE
+- Works on intraday timeframes (5m to 1h) of liquid markets: metals, indices, FX and crypto.
+- Treat a signal as a context-based setup, not an automatic order: check higher-timeframe trend, news and session.
+- Use the statistics table to see how the default settings behaved on your symbol and timeframe before relying on them, and adjust the ADR multiples to your market.
+🔶 SETTINGS
+- ADR length (days): number of days in the average daily range (14)
+- Day range needed first: share of ADR the day must cover before signals are allowed (60%)
+- Retest tolerance: how close the second test must come to the first peak, in % of ADR (5%)
+- Candles since the first peak: minimum bars between the two peaks (3)
+- Take profit / Stop loss: distances in multiples of ADR (0.50 / 0.30)
+- Extra days a trade may stay open (1)
+- Statistics table on/off, colors
+🔶 ALERTS
+- "Twin Peaks BUY" and "Twin Peaks SELL" alert conditions.
+- "Any alert() function call" sends the full message with side, symbol, entry, stop loss and take profit, once per bar close.
+🔶 DISCLAIMER
+This script is an educational and analytical tool. The statistics describe past behaviour on the loaded chart history only and are not a promise or forecast of future results. Nothing here is financial advice. Always manage your risk.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.

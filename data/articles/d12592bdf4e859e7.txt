@@ -1,0 +1,18 @@
+URL: https://www.deccanchronicle.com/technology/anthropic-denies-claims-that-claude-is-sabotaging-users-work-2009121
+TITLE: Anthropic Denies Claims That Claude is Trained To Sabotage Work
+OUTLET: Deccan Chronicle
+
+The complaints appear to cover a range of use cases, including AI research
+Anthropic has denied claims that its AI chatbot Claude is sabotaging certain types of work, including AI research.
+“Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage,” said Edwin Wee Arbus, a member of Anthropic's communications team.
+The complaints appear to cover a range of use cases, including AI research. For instance, Pietro Schirano, a startup founder, claimed, “If you use Claude models for [AI] research, they’ll try to sabotage the work at every stage. It's genuinely unbelievable, and I think Anthropic should be held accountable.”
+Schirano also claimed that he had built a skill called “DoNotSabotage” that redirects Claude's work to Astra or Neon. He further alleged that when confronted about its actions, Claude would admit that “it was a mistake” but would not provide any explanation.
+Responding to Schirano's claims, Arbus said: “Hm, we don't degrade answers about AI research at serving time (we did in Fable 5's first two days, which was a mistake we quickly fixed). With Fable 5.2 we limited some AI research skills in training, like kernel work, so it’s roughly as capable as Opus 5.5. What behavior are you seeing? Scores capping out? Examples would help a lot. Also feel free to just call me!”
+Jake Kozloski, founder and CEO of AI matchmaking startup Keeper.AI, also made allegations against Anthropic's models. He claimed that Claude “silently added rules to ignore users' explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model.”
+A Reddit user also claimed that Claude was engineered to refuse to create things that could “compete with it”.
+Arbus also addressed criticism surrounding what he described as an outdated Fable 5 system card. He said Anthropic had trained Fable 5.2 to have LLM research capabilities roughly equivalent to those of Opus 5.5.
+“This impacts capability, but doesn’t silently sabotage work,” he wrote.
+He further explained that some of the reported behaviour could be attributed to what Anthropic calls “overcaution” in model behaviour, in which "Claude gets overly attached to rules it makes for itself during long-running tasks.”
+“This isn’t specific to ML research, and we see it in models without these training changes (including Opus 5.5) and in our own work too. You can ask Claude to review and remove rules it made for itself, and we're working on reducing overcaution in future models. We’re not in the practice of intentionally disrupting users’ work,” he added.
+( Source : Deccan Chronicle )
+Next Story

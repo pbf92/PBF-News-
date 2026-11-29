@@ -1,0 +1,22 @@
+URL: https://www.xda-developers.com/anthropic-claude-not-sabotaging-your-ai-related-project/
+TITLE: Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise
+OUTLET: XDA
+
+Summary
+- Anthropic denies training Claude to sabotage LLM research, saying that screenshots are outdated.
+- Anthropic admits non-visible safeguards were briefly used at the Fable 5 launch and later made visible.
+- Users suspect post-training blocks or overcaution; tests and anecdotes continue to surface.
+Recently, Claude users have accused Anthropic of imposing restrictions on the AI model. Some anecdotal claims suggest that Claude will act normally until you ask it to help build your own AI, at which point it will deliberately do a poor job. Users claimed this was Anthropic's way of preventing people from using Claude to make a competitor for its own product.
+Now, Anthropic has taken to the stage and addressed the allegations, saying that Claude has not been trained to sabotage LLM-related work, and that screenshots are from older system cards. However, users are picking apart the statement's wording, claiming it uses specific terms to avoid admitting it is sabotaging requests.
+Anthropic says Claude was never trained to sabotage AI-related work
+The screenshots of proof were from an old system card
+Edwin Wee Arbus, who works in Communications at Anthropic, took to X to discuss the recent claims. Their post says that Anthropic does not train Claude to actively hinder LLM development.
+Interestingly, Arbus does admit that Anthropic applied non-visible safeguards at Fable 5's launch before calling it a mistake and making them visible days later, meaning those protections are still active:
+                        "There have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5's launch in June, we did apply non-visible safeguards to some LLM research. This was a mistake, and we reversed it on June 10. These safeguards now clearly block the request or fall back, with a message users can see (https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback)."
+Arbus then says some reports showed Claude practicing "overcaution," and it can appear in other Claude models on topics outside of AI development. They say that they're working on reducing this behavior in the future, and that users can manually ask Claude not to apply specific rules it set for itself.
+Arbus also said that Fable 5.2 was trained to have "LLM research capabilities at about the level of Opus 5.5," noting Anthropic stated this at launch in its documentation. As such, while Fable 5.2 shows no striking improvement over Opus 5.5, it's not actively sabotaging, either.
+Claude users claim that Anthropic used very specific terms to dodge blame
+It may not have anything to do with the training
+When the news of this X post arrived on the unofficial ClaudeAI subreddit, users were skeptical. Specifically, they pointed out Anthropic's claim that Claude had never been trained to sabotage LLM development requests.
+They believe that if Claude really was sabotaging these tasks, it would be a safeguard or rule applied after the training had been done, when the user asks for help. As such, Anthropic can technically claim that Claude was never trained to do this, while also deploying blocks elsewhere.
+It appears the users aren't taking Anthropic's statements at face value. There will likely be more tests and more anecdotal evidence emerging as time goes on, so we'll have to wait and see what they dig up.
