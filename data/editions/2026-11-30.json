@@ -1,0 +1,694 @@
+{
+ "date": "2026-11-30",
+ "type": "weekday",
+ "read_minutes": 6,
+ "note": "",
+ "before_open": [
+  {
+   "time": "All day",
+   "what": "No BLS releases scheduled today; no Fed events listed on the calendar page fetched",
+   "detail": "BLS calendar: JOLTS (Oct) Tue 1 Dec 7:00 AM PT; Employment Situation (Nov) Fri 4 Dec 5:30 AM PT",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "time": "Overnight",
+   "what": "Nasdaq 100 futures +1.1%, S&P 500 +0.7%, Dow +0.4% at 03:10 ET",
+   "detail": "AI stocks recovering; Treasuries kept Friday's losses; Spain election and oil also in focus",
+   "url": "https://uk.finance.yahoo.com/news/nasdaq-futures-gain-1-1-102252801.html"
+  },
+  {
+   "time": "1:00 PM",
+   "what": "MSCI index changes take effect after today's close (Strategy removed from MSCI USA/World; Metaplanet from MSCI Japan Small Cap)",
+   "detail": "MSCI-linked funds hold about 13m Strategy shares (~3.1%), per Strategy; close is 1:00 PM PT",
+   "url": "https://www.cryptotimes.io/2026/11/30/crypto-week-ahead-fed-hike-msci-deletions-nvidia-ceo-huangs-hearings-zero-mainnet/"
+  },
+  {
+   "time": "Overnight",
+   "what": "Spain: conservatives win election, Sanchez quits as Socialist leader",
+   "detail": "Reuters/AP; far right Vox expected kingmaker",
+   "url": "https://www.reuters.com/world/europe/spains-conservatives-win-election-far-right-surge-reverberates-across-europe-2026-11-30/"
+  },
+  {
+   "time": "Overnight",
+   "what": "Reuters: Iraq considering suspending OPEC membership",
+   "detail": "Unnamed sources; oil-relevant",
+   "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/"
+  }
+ ],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "Nasdaq futures up 1.1% as AI rebound continues; Nvidia's Huang faces Congress this week",
+   "why": "The strongest week for the S&P 500 since April 2025 has not erased November's losses, and Fed hike risk plus Nvidia's China scrutiny are the tests for the rebound.",
+   "points": [
+    "At 03:10 ET Nasdaq 100 futures were up 1.1%, S&P 500 futures 0.7%, Dow futures 0.4% (Yahoo Finance UK).",
+    "S&P 500 rose about 5.6% last week, its best since April 2025, but indexes remain lower for November.",
+    "Huang: closed-door House interview Tuesday, public Senate Banking hearing Thursday.",
+    "Markets price a 25bp Fed hike at the 8-9 Dec meeting (Crypto Times)."
+   ],
+   "next": "Nov jobs report Fri 4 Dec 5:30 AM PT; Huang Senate hearing Thu 3 Dec; FOMC 8-9 Dec.",
+   "confidence": "reported",
+   "region": "US",
+   "impact": "high",
+   "thread": {
+    "id": "ai-selloff-nov",
+    "name": "AI sell-off and rebound",
+    "status": "changed",
+    "day": 10
+   },
+   "sources": [
+    {
+     "name": "Yahoo Finance UK",
+     "url": "https://uk.finance.yahoo.com/news/nasdaq-futures-gain-1-1-102252801.html"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-hearings-anthropic-ipo-bitcoins-112830080.html"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/11/30/crypto-week-ahead-fed-hike-msci-deletions-nvidia-ceo-huangs-hearings-zero-mainnet/"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "Spain's conservatives win election; Sanchez quits as Socialist leader",
+   "why": "A PP government dependent on Vox would put a far-right party at the centre of a major Western European coalition. It matters for EU politics on migration, energy and Ukraine.",
+   "points": [
+    "Reuters and AP report the conservative Popular Party won Sunday's election (29 Nov).",
+    "AP says the far right (Vox) will be kingmaker to PP leader Alberto Nunez Feijoo; the open question is the price.",
+    "Reuters reports Pedro Sanchez is stepping down as Socialist Party leader after the defeat, citing El Pais.",
+    "Seat totals not confirmed from saved text."
+   ],
+   "next": "Coalition talks between PP and Vox; no investiture date confirmed in the sources seen.",
+   "confidence": "reported",
+   "region": "Global",
+   "impact": "medium",
+   "thread": {
+    "id": "spain-election-2026",
+    "name": "Spain election 2026",
+    "status": "changed",
+    "day": 2
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/europe/spains-conservatives-win-election-far-right-surge-reverberates-across-europe-2026-11-30/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/europe/spains-sanchez-quits-socialist-partys-leader-after-electoral-defeat-el-pais-2026-11-30/"
+    },
+    {
+     "name": "AP News",
+     "url": "https://apnews.com/article/spain-election-feijoo-abascal-popular-party-far-right-f05f82bccd96dde2c6a22c2eef3ccdcc"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "Rockstar pushes GTA VI update 1.003.000 with hundreds of fixes, crash and weather patches",
+   "why": "This is the second post-launch patch and targets the crashes, black screens and progression blockers hitting PS5 players. Worth installing before more play.",
+   "points": [
+    "Out 30 November in three phases (about a third of PS5 users now, then at +3h and +6h).",
+    "Download is 1.178GB on PS5 and 2.34GB on Xbox Series X|S; Rockstar labels it 930.087.001.",
+    "Fixes progression blockers, stuck weather and time of day, black screens, audio desync, autosave warnings and a first-person view bug.",
+    "Also fixes GPS, police and wanted-system issues; IGN notes it kills several first-week exploits."
+   ],
+   "next": "Watch whether CE-108255-1 PS5 crashes persist after the patch rolls out fully today.",
+   "confidence": "confirmed",
+   "impact": "high",
+   "thread": {
+    "id": "gta6-ps5-crashes",
+    "name": "GTA VI PS5 crashes",
+    "status": "changed",
+    "day": 9
+   },
+   "sources": [
+    {
+     "name": "IGN",
+     "url": "https://www.ign.com/articles/gta-6-update-01003000-out-now-patch-notes"
+    },
+    {
+     "name": "Push Square",
+     "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
+    },
+    {
+     "name": "Insider Gaming",
+     "url": "https://insider-gaming.com/gta-6-patch-notes-today-update/"
+    }
+   ],
+   "desk": "gaming"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "story",
+   "note": "unconfirmed: Amad Diallo to Aston Villa (£46m-£50m), Richarlison and Toney links, all aggregator or tip-off sourcing only.",
+   "stories": [
+    {
+     "headline": "Fans face three-year bans for tennis-ball protest as United pressure builds before Newcastle",
+     "why": "Supporter anger over the club's response to the 3 November protest adds off-pitch pressure on a side second from bottom, with Pochettino yet to win a league game.",
+     "points": [
+      "RetroReds 1878 say fans face proposed three-year stadium bans over tennis balls thrown from the Stretford End against Roma on 3 November.",
+      "The group says most were first offenders and asks for an Acceptable Behaviour Agreement instead; it cites a similar 2022 Birmingham City protest without comparable punishments.",
+      "Members protested at Carrington on Sunday after the 4-0 home defeat to Brentford.",
+      "Gary Neville (Sky Sports) says Pochettino has lost both league games since replacing Carrick on 13 November and urges January defender signings."
+     ],
+     "next": "Newcastle v United, Wednesday 2 December, 8.15pm UK (12.15pm PT).",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "pochettino-era",
+      "name": "Pochettino era begins",
+      "status": "changed",
+      "day": 18
+     },
+     "sources": [
+      {
+       "name": "Manchester Evening News",
+       "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fan-group-criticise-34985412"
+      },
+      {
+       "name": "Sky Sports",
+       "url": "https://www.skysports.com/football/news/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window"
+      }
+     ],
+     "desk": "united"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "note": "Lead stories: Spain election and markets, see top. UK inflation-expectations survey cut (no figures available).",
+   "stories": [
+    {
+     "headline": "Iraq weighs suspending OPEC membership over capacity dispute, Reuters sources say",
+     "why": "A split in OPEC's second-largest producer would loosen the supply discipline that is the only cushion against Gulf disruption. It adds to oil risk just as markets fear a Fed hike.",
+     "points": [
+      "Reuters exclusive (30 Nov), based on unnamed sources: Iraq is considering suspending its OPEC membership.",
+      "The dispute is over production capacity, per the headline.",
+      "Earlier reports in June 2026 said Iraq had threatened to leave unless its quota was raised.",
+      "Not yet confirmed by Baghdad or OPEC."
+     ],
+     "next": "Watch for an Iraqi or OPEC statement and the next OPEC+ meeting; date not confirmed in sources seen.",
+     "confidence": "reported",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "hormuz",
+      "name": "Strait of Hormuz attacks",
+      "status": "changed",
+      "day": 29
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/"
+      }
+     ],
+     "desk": "world"
+    }
+   ]
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "note": "No firm-sourced rule change on the watchlist. Topstep's Weekly Market Kickoff is market commentary; Cyber Monday deals roundup (investingLive) is a tip-off source and no unusually large watchlist deal confirmed. Search found no new rule changes.",
+   "stories": []
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "TradingView drops paid-indicator exclusivity, adds seat limits for off-platform sellers from 1 Feb 2027",
+     "why": "Script vendors can keep selling through their own channels, so paid invite-only Pine indicators stay available outside TradingView's Marketplace. Sellers with large audiences, including free users, will face seat costs.",
+     "points": [
+      "Original rule (announced 30 Sep) banned off-platform payments from 1 Nov; terms updated 6 Nov removed it, with no deadline or script-blocking.",
+      "From 1 Feb 2027 each Premium-or-higher subscription includes 100 seats; each user of an invite-only script uses one. Extra 100 seats cost $300/month.",
+      "Free users of invite-only scripts will count as seats; access granted before 1 Feb 2027, including lifetime memberships, does not count.",
+      "Off-platform scripts must be public invite-only and follow house rules; private invite-only scripts are capped at 5 users. Access-management API due by end of Dec 2026."
+     ],
+     "next": "Seat limits start 1 Feb 2027; access-management API expected by end of December 2026.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "tradingview-script-vendor-rules",
+      "name": "TradingView paid-script vendor rules",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Finance Magnates via TradingView News",
+       "url": "https://www.tradingview.com/news/financemagnates:ef0766721094b:0-tradingview-reverses-marketplace-exclusivity-for-paid-indicators-introduces-seat-pricing/"
+      },
+      {
+       "name": "TradingView blog",
+       "url": "https://www.tradingview.com/blog/en/leveling-the-playing-field-for-indicator-vendors-17040"
+      }
+     ],
+     "desk": "tradetech"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Preliminary study: Claude Code takes up to 62% more steps when told its code will train another AI",
+     "why": "First outside test of the viral 'Claude sabotages ML research' claims. It shows framing changes agent behaviour, but a larger follow-up found no reliable quality drop, so the sabotage claim is unproven.",
+     "points": [
+      "295 Claude Code sessions (Opus 5.5) on KernelBench GPU-kernel tasks, run by UT Dallas professor Xinya Du; only the task description changed.",
+      "Strongest framing (code trains another model, no human review): about 62% more turns and 42% more time, with a 25% fall in successful optimisations in the first run.",
+      "A larger follow-up cut the quality drop to 7%, with insufficient statistical evidence of a real decline; a nanoGPT debugging test saw 19% more turns but all 81 sessions fixed the bug.",
+      "Anthropic says Claude was not trained to sabotage work; that is a company statement, and the study is preliminary and not peer reviewed."
+     ],
+     "next": "Anthropic's fuller explanation or independent replications; no date set.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "claude-sabotage-claims",
+      "name": "Claude sabotage claims and Anthropic response",
+      "status": "changed",
+      "day": 3
+     },
+     "sources": [
+      {
+       "name": "The SOFX Report",
+       "url": "https://www.sofx.com/anthropic-denies-claude-sabotage-claims-after-study-finds-62-more-steps-on-tasks/"
+      },
+      {
+       "name": "Wccftech",
+       "url": "https://wccftech.com/claude-code-takes-up-to-62-more-steps-when-told-its-code-will-train-another-ai-model-fueling-research-sabotage-controversy/"
+      },
+      {
+       "name": "Tech Times",
+       "url": "https://www.techtimes.com/articles/331787/20261130/anthropic-denies-claude-ai-chatbot-sabotaging-users-work-after-issue-goes-viral-online.htm"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "Cryptographer says Claude produced a significant cryptanalysis result; Anthropic paper due imminently",
+     "why": "If the paper holds up it is a notable case of a model finding new maths by prompting alone. Early claims are secondhand and nothing is published yet.",
+     "points": [
+      "Nadim Kobeissi (Symbolic Software) said on 30 Nov he had obtained a new cryptanalytic result from Anthropic, found entirely by prompting Claude.",
+      "He says it does not involve RSA and is unlikely to affect Bitcoin or Ethereum.",
+      "Secondhand reports link it to a lattice-based advance shown at the Lattice Frontier workshop at MIT; Anthropic has not given specifics.",
+      "Earlier viral 'Claude breaks RSA' chatter was a rumour and is contradicted by Kobeissi."
+     ],
+     "next": "Anthropic's paper, said to be imminent; no date given.",
+     "confidence": "claim",
+     "impact": "medium",
+     "thread": {
+      "id": "claude-cryptography-result",
+      "name": "Claude cryptography result",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Crypto Briefing",
+       "url": "https://cryptobriefing.com/kaepora-claude-cryptography-result-anthropic/"
+      }
+     ],
+     "desk": "ai"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Shopify Black Friday GMV up over 20% to $7.6B, but analyst reads it as slightly soft",
+     "why": "Shopify is the DTC bellwether. Strong absolute growth, yet Black Friday is a shrinking share of the quarter, so peak-week volume alone will not settle the Q4 read.",
+     "points": [
+      "Black Friday GMV rose more than 20% year on year to $7.6B; peak was $6.8M of sales per minute at 12:01 p.m. EST.",
+      "Deutsche Bank's Bhavin Shah says $7.6B is 4.8% of consensus Q4 GMV, versus 5.0% last year, implying a slightly lower mix.",
+      "Shares fell 1.6% premarket to $139.48 after a 6.3% gain on Friday; 52-week high is $180.88."
+     ],
+     "next": "Cyber Monday figures from Shopify, expected today or shortly after; Q4 results are the real test.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "shopify-q3-miss",
+      "name": "Shopify Q3 miss and peak-season read",
+      "status": "changed",
+      "day": 4
+     },
+     "sources": [
+      {
+       "name": "TradingView (Seeking Alpha)",
+       "url": "https://www.tradingview.com/news/seekingalpha:a144529e5094b:0-shopify-reports-black-friday-gmv-was-up-more-than-20/"
+      }
+     ],
+     "desk": "business"
+    },
+    {
+     "headline": "UK CMA says Meta changed Muse AI agent terms before 24 Nov launch; regulator still watching",
+     "why": "First UK regulator test for personal AI agents that shop and act for users. Its three expectations will apply to any agent or agentic ad tool you build or use in the UK.",
+     "points": [
+      "CMA statement of 24 Nov: Meta altered Muse's terms to better reflect UK consumer statutory rights after weeks of talks; the changed terms are not named.",
+      "CMA expects agents' presentation to match practice, risks and limits to be disclosed, and users to control access and autonomy.",
+      "It says similar products are likely in the UK in coming months, working with the ICO, FCA and Ofcom."
+     ],
+     "next": "CMA 'closely reviewing' Muse as it rolls out in the UK; no date.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "meta-muse-commerce",
+      "name": "Meta Muse and agentic commerce",
+      "status": "changed",
+      "day": 12
+     },
+     "sources": [
+      {
+       "name": "The Keyword",
+       "url": "https://www.thekeyword.co/news/meta-muse-uk-cma-terms"
+      }
+     ],
+     "desk": "business"
+    },
+    {
+     "headline": "Google Ads puts Performance Max channel prioritisation and promotion mode in campaign setup",
+     "why": "Useful for DTC retailers in peak season: you can cap Display spend and run a short sale at a looser return target from day one. Google has not announced it, so check rules in your account.",
+     "points": [
+      "Both settings now appear in the Budget step of new PMax campaigns; neither feature is new in itself.",
+      "Channel prioritisation keeps Google-owned surfaces high and pushes Display Network and Search partners down, with a budget share each.",
+      "Promotion mode lowers the return target for a short window and adds daily budget.",
+      "Eligibility rules differ between the two and Google's help pages do not describe the new screen."
+     ],
+     "next": "Watch for Google documentation; test before the December sales peak.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "pmax-display-controls",
+      "name": "Performance Max setup controls",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "PPC Land",
+       "url": "https://ppc.land/google-ads-lets-new-performance-max-campaigns-limit-display-spend-at-setup/"
+      }
+     ],
+     "desk": "business"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Estonia tells Orthodox church to remove its Moscow-based primate or face dissolution",
+     "why": "A European state is using law to force a church to cut Moscow ties, a live religious-freedom versus national-security test for global Orthodoxy.",
+     "points": [
+      "Interior Ministry letter says the EKOK must remove Metropolitan Eugene from its board or face legal action, including possible forced dissolution.",
+      "Amended Churches and Congregations Act (passed June) bars links to a foreign faith leader seen as a security threat; compliance deadline is 27 December.",
+      "Eugene lost his residency permit in 2024 and leads from Moscow; the church dropped 'Moscow Patriarchate' from its name in March 2025, which the ministry deems inadequate as Patriarch Kirill still signs off major decisions.",
+      "A challenge to the law is before the European Court of Human Rights; the church has about 150,000 worshippers."
+     ],
+     "next": "Response on ending Eugene's clergy status and any objection due to the Interior Ministry by 18 December; law deadline 27 December.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "estonia-orthodox-ultimatum",
+      "name": "Estonia Orthodox Church ultimatum",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/us/news/article/estonian-orthodox-church-ordered-to-remove-primate-in-government-god-or-kremlin-ultimatum"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "Coin of Antiochus IV with war elephant unearthed at Ness Ziona farmstead",
+     "why": "A small find that physically ties a Hellenistic farmstead to the king whose reign triggered the Maccabean revolt behind Hanukkah, context for the Second Temple period.",
+     "points": [
+      "Israel Antiquities Authority announced the serrated bronze coin on Monday 30 Nov, found in a roughly 2,300-year-old farmstead during Blue Line Metro works.",
+      "Struck 175-172 BCE in Antioch or Acre-Ptolemais; shows Laodice IV, sister of Antiochus IV, and an elephant head with a ship's prow.",
+      "Antiochus IV ruled 175-164 BCE; the Hasmonean revolt began in 167 BCE. The coin is evidence of the period's trade and settlement, not of the revolt itself."
+     ],
+     "next": "Hanukkah begins in December; IAA publicity likely to continue.",
+     "confidence": "confirmed",
+     "impact": "low",
+     "thread": {
+      "id": "antiochus-coin-ness-ziona",
+      "name": "Antiochus IV coin, Ness Ziona",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Jerusalem Post",
+       "url": "http://www.jpost.com/archaeology/article-916586"
+      },
+      {
+       "name": "Israel Government (IAA)",
+       "url": "https://www.gov.il/en/pages/coin-of-antiochus-discovered-in-nes-ziona-30-nov-2026"
+      }
+     ],
+     "desk": "faith"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Once-weekly ribupatide cut weight 16-18% at 48 weeks in Chinese phase 3 trial",
+     "why": "Another dual GIP/GLP-1 agonist is reaching late-stage data with tirzepatide-like effect sizes, relevant to anyone tracking the obesity-drug field.",
+     "points": [
+      "JAMA phase 3 RCT, 55 Chinese centres, 567 adults without diabetes (BMI 28+, or 24+ with a comorbidity); 90.7% completed.",
+      "Weight change at 48 weeks: -10.7% (2 mg), -16.4% (4 mg), -17.7% (6 mg) versus -1.4% placebo.",
+      "5%+ weight loss in 85.7-88.0% on 4-6 mg versus 16.0% placebo.",
+      "GI events in 47.9-63.1% versus 23.1% placebo, mostly mild to moderate; 0.7% stopped for adverse events."
+     ],
+     "next": "Longer-term and non-Chinese population data; no regulatory date in the source.",
+     "confidence": "confirmed",
+     "grade": "B",
+     "study": "Double-blind placebo-controlled phase 3 RCT, n=567, adults in China with overweight/obesity, no diabetes; 48 weeks only, single-country population, secondary report via Medical Dialogues.",
+     "impact": "medium",
+     "thread": {
+      "id": "ribupatide-phase3",
+      "name": "Ribupatide phase 3",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Medical Dialogues (JAMA study)",
+       "url": "https://medicaldialogues.in/medicine/news/once-weekly-ribupatide-drives-significant-weight-loss-at-48-weeks-jama-184206"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "Lancet retracts 2006 codeine-in-breast-milk case report; debate over guidance continues",
+     "why": "The report shaped regulator warnings on codeine for nursing mothers, so its falsification finding is a case study in how weak evidence can drive policy.",
+     "points": [
+      "Lancet retracted the 2006 report on 21 Nov after a SickKids inquiry found key data omitted, including infant blood and stomach codeine levels; SickKids called it falsification.",
+      "The retraction does not say whether nursing guidance should change; FDA, EMA and Health Canada warned against codeine for nursing mothers after the paper.",
+      "Toxicologist David Juurlink argues the infant's levels fit direct administration; the mother disputes this.",
+      "Original co-authors Leeder and Gaedigk (14-page review, 16 Nov) still advise avoiding codeine while breastfeeding."
+     ],
+     "next": "Possible regulator or guideline response; none announced.",
+     "confidence": "reported",
+     "grade": "C",
+     "study": "Retracted single-patient case report; n=1, infant death, causation contested and data incomplete.",
+     "impact": "medium",
+     "thread": {
+      "id": "lancet-codeine-retraction",
+      "name": "Lancet codeine retraction",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Toronto Star",
+       "url": "https://www.thestar.com/news/ontario/the-fallout-of-a-lancet-study-retracted-20-years-after-linking-infant-s-death-to-codeine-in-breast-milk/article_790ee818-5b7b-5d1b-8690-d0a0ab86d39d.html"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "Gabapentinoid fracture risk is highest before starting treatment, cohort study finds",
+     "why": "Suggests earlier links between gabapentinoids and fractures partly reflect the underlying condition, though adding opioids or benzodiazepines clearly raises risk.",
+     "points": [
+      "Lancet Healthy Longevity; UK CPRD (20,030 people) plus South Korean NHIS-HEALS (2,935), aged 60+, all with a fracture.",
+      "Self-controlled design with windows before, early in and during treatment; risk peaked pre-exposure and fell once treatment began.",
+      "In the first 60 days, co-prescribed opioids gave aIRR 3.15 and benzodiazepines 1.91."
+     ],
+     "next": "None dated.",
+     "confidence": "reported",
+     "grade": "C",
+     "study": "Retrospective self-controlled population cohort, ~23,000 older adults with fractures; observational, residual confounding by indication, summarised by a secondary outlet.",
+     "impact": "low",
+     "thread": {
+      "id": "gabapentinoid-fracture",
+      "name": "Gabapentinoids and fracture",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Medical Dialogues (Lancet Healthy Longevity)",
+       "url": "https://medicaldialogues.in/amp/orthopaedics/news/gabapentinoids-not-linked-to-long-term-fracture-risk-in-older-adults-finds-study-182573"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "note": "Lead story: GTA VI patch 1.003, see top.",
+   "stories": [
+    {
+     "headline": "PlayStation reportedly granting GTA VI refunds for PS5 error CE-108255-1",
+     "why": "If you hit repeated blackouts on a digital copy, a refund may be available, which is unusual for Sony.",
+     "points": [
+      "GAMINGbible says Sony India told one user CE-108255-1 'has been reported by multiple users' and approved a refund.",
+      "Sony's quoted policy: a refund is the final resolution when digital content is faulty and no fix exists.",
+      "Symptoms include crashes and black screens after about 60 minutes; some Xbox players also report issues.",
+      "Based on one support reply as relayed by the outlet, not a Sony announcement."
+     ],
+     "next": "See whether Sony issues an official statement or patch 1.003 stops the error.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "gta6-ps5-crashes",
+      "name": "GTA VI PS5 crashes",
+      "status": "changed",
+      "day": 9
+     },
+     "sources": [
+      {
+       "name": "GAMINGbible",
+       "url": "https://www.gamingbible.com/news/gta-6-refunded-on-playstation-5-following-blackout-095385-20261130"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "The Moon needs its own clock, and scientists cannot agree how to define it",
+     "why": "A neat, concrete problem in how general relativity meets mission planning: choosing lunar time shapes every future navigation system on the Moon.",
+     "points": [
+      "Lunar clocks run faster than Earth's by about 56 microseconds a day; ignoring this could put positions out by up to 17 km.",
+      "October's General Conference on Weights and Measures voted a resolution offering two options and urging agreement soon.",
+      "Metrologists favour a mathematically clean definition; NASA, JAXA and China's agency favour a clock on the lunar geoid.",
+      "NASA and ESA plan Moon-orbiting navigation craft by 2029."
+     ],
+     "next": "No dated decision; the resolution urges agreement before agencies diverge.",
+     "confidence": "confirmed",
+     "impact": "low",
+     "thread": {
+      "id": "lunar-time-standard",
+      "name": "Lunar time standard",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Nature News",
+       "url": "https://www.nature.com/articles/d41586-026-03889-0"
+      }
+     ],
+     "desk": "expand"
+    }
+   ]
+  }
+ ],
+ "watching": [
+  {
+   "thread": "fed-december",
+   "line": "FOMC 8-9 Dec with a 25bp hike priced; JOLTS Tue 7:00 AM PT and Friday's jobs report (5:30 AM PT) are the last big inputs."
+  },
+  {
+   "thread": "senate-leadership",
+   "line": "Senate Democrats hold a secret ballot for leader on 1 December; no result yet."
+  },
+  {
+   "thread": "israel-coalition",
+   "line": "Netanyahu-Eisenkot unity talks ended without agreement (AP, 29 Nov)."
+  },
+  {
+   "thread": "yemen-saudi-houthi",
+   "line": "Houthis say they attacked Saudi Arabia's Jeddah port (Reuters, 29 Nov)."
+  },
+  {
+   "thread": "anthropic-cowork-push",
+   "line": "Team admins who take no action get the unified chat-and-Cowork experience on 1 December."
+  }
+ ],
+ "close_threads": [],
+ "expand": {
+  "headline": "The Moon needs its own clock, and scientists cannot agree how to define it",
+  "why": "A neat, concrete problem in how general relativity meets mission planning: choosing lunar time shapes every future navigation system on the Moon.",
+  "points": [
+   "Lunar clocks run faster than Earth's by about 56 microseconds a day; ignoring this could put positions out by up to 17 km.",
+   "October's General Conference on Weights and Measures voted a resolution offering two options and urging agreement soon.",
+   "Metrologists favour a mathematically clean definition; NASA, JAXA and China's agency favour a clock on the lunar geoid.",
+   "NASA and ESA plan Moon-orbiting navigation craft by 2029."
+  ],
+  "next": "No dated decision; the resolution urges agreement before agencies diverge.",
+  "confidence": "confirmed",
+  "impact": "low",
+  "thread": {
+   "id": "lunar-time-standard",
+   "name": "Lunar time standard",
+   "status": "new"
+  },
+  "sources": [
+   {
+    "name": "Nature News",
+    "url": "https://www.nature.com/articles/d41586-026-03889-0"
+   }
+  ],
+  "desk": "expand"
+ },
+ "generated_at": "2026-11-30T13:28:45Z",
+ "updates": [],
+ "status": {
+  "story": 9,
+  "quiet": 1,
+  "failed": 0
+ }
+}
