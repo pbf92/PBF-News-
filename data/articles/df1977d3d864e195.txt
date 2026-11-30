@@ -1,0 +1,40 @@
+URL: https://de.tradingview.com/script/Rx8GOlle-QTP-WaveTrend-Slope-State/
+TITLE: QTP WaveTrend + Slope State — Indikator von QTP-CB
+OUTLET: TradingView
+
+QTP WaveTrend + Slope State
+This indicator plots the WaveTrend oscillator and grades every WT1/WT2 cross by the slope state of a trend EMA on price. Instead of treating all crosses the same, it tells you whether a cross agrees with the current slope of price, happens while price is flat, or fights the slope.
+Credit
+The WaveTrend calculation follows the open-source "WaveTrend Oscillator [WT]" published by LazyBear (itself a port of a well-known WaveTrend formula from other platforms). The WaveTrend part was rewritten here from the formula; the slope-state engine, the cross grading, the spacing rule, the pane tint and the dashboard are new in this script.
+What is different from the common WaveTrend
+The usual WaveTrend marks every cross, so a strong downtrend produces a long row of bullish crosses that never go anywhere. This version adds a separate market-state filter: the slope of a trend EMA, measured in ATR units per bar with a dead zone. Because the slope is divided by ATR, one threshold works on index futures, stocks, FX or crypto and on any timeframe, without retuning for tick size. Each cross then gets a grade, and you choose whether to see all of them (graded by marker size and colour), only the crosses that agree with the slope, or only the with-slope crosses that start from the far side of zero.
+How it works
+1. WaveTrend: ap = hlc3. esa = EMA(ap, channel length). d = EMA(|ap - esa|, channel length). ci = (ap - esa) / (0.015 x d). WT1 = EMA(ci, average length). WT2 = SMA(WT1, signal length). Defaults 10 / 21 / 4, overbought +53, oversold -53.
+2. Slope state: trend EMA (default 50) on close. Slope = (EMA - EMA[lookback]) / lookback / ATR(14), default lookback 5 bars. Above +0.03 ATR per bar = Rising, below -0.03 = Falling, in between = Flat. The WT1 line takes the state colour and the pane is lightly tinted with it.
+3. Cross grading, evaluated on closed bars only:
+- Grade 3 (triangle): the cross agrees with the slope and starts from the far side of zero (a bullish cross with WT2 below zero while the slope is Rising, or the bearish mirror). This is a pullback inside a sloping market that is turning back with the slope.
+- Grade 2 (coloured dot): the cross agrees with the slope.
+- Grade 1 (grey x): the slope is Flat.
+- Grade 0: the cross is against the slope. Hidden by default; switch it on to study counter-slope crosses.
+4. A minimum spacing between same-side signals (default 3 bars) removes the double prints WaveTrend gives when WT1 and WT2 run together.
+Why combine these
+WaveTrend is a fast oscillator: it describes the swing, not the direction of the market. The EMA slope state describes the direction and ignores the swings. They work together because each answers the question the other cannot: the slope says which side has the market, WaveTrend says when a pullback against that side is turning. Grading the cross by the slope state turns one undifferentiated stream of crosses into a ranked list of context.
+How to use it
+- Use the pane tint and WT1 colour as the backdrop: Rising, Falling or Flat.
+- Grade 3 triangles are the cleanest pullback-recovery events in a sloping market; grade 2 dots are with-slope crosses from any level; grey crosses happen in flat conditions, where WaveTrend tends to whip.
+- "With-slope only" or "With-slope + zone" in the Signal mode setting hides everything else if you prefer a quiet pane.
+- The dashboard (bottom left) shows the slope state and how many bars it has lasted, the live slope in ATR per bar, the WT1 zone and the signal mode.
+- Alerts: bull/bear cross with slope from the far side of zero, bull/bear cross with slope, slope state changed.
+Inputs
+WaveTrend channel, average and signal lengths, overbought/oversold levels; trend EMA length, slope lookback, ATR length and dead zone; signal mode, counter-slope crosses on/off, minimum bars between same-side signals; histogram, pane tint, dashboard and colours.
+Limitations
+- The EMA slope lags, so the state changes after a turn in price; the first cross of a new trend is often graded as counter-slope or flat.
+- In choppy markets the slope can sit near the dead zone and flip between Flat and Rising or Falling; a larger dead zone or a longer lookback calms it.
+- Crosses are confirmed on the bar close and do not repaint afterwards; WT1, WT2 and the colours on the still-open bar can change until it closes.
+- A graded cross describes market state; it is not a trading system and no performance is implied.
+The chart shows NQ1! on the 5-minute timeframe with default settings.
+For educational purposes only. Not financial advice.
+Haftungsausschluss
+Die Informationen und Veröffentlichungen sind nicht als Finanz-, Anlage-, Handels- oder andere Arten von Ratschlägen oder Empfehlungen gedacht, die von TradingView bereitgestellt oder gebilligt werden, und stellen diese nicht dar. Lesen Sie mehr in den Nutzungsbedingungen.
+Haftungsausschluss
+Die Informationen und Veröffentlichungen sind nicht als Finanz-, Anlage-, Handels- oder andere Arten von Ratschlägen oder Empfehlungen gedacht, die von TradingView bereitgestellt oder gebilligt werden, und stellen diese nicht dar. Lesen Sie mehr in den Nutzungsbedingungen.
