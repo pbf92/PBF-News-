@@ -1,0 +1,30 @@
+URL: https://www.thekeyword.co/news/google-begin-to-render-impressions
+TITLE: Google Is Moving Display Ad Impressions to Begin-to-Render
+OUTLET: https://www.thekeyword.co/
+
+Google is changing how Ad Manager and AdSense count a display impression, and from 17 February 2027 a banner ad will count only once it has loaded and started to render on the user's device. Today an impression counts as soon as the ad starts to download, a method Google calls count-on-download. The new method, begin-to-render, moves that moment later in the serving process, and Google's Ad Manager help page tells publishers they "may notice a decrease in total display impressions" once it switches.
+Google first told AdSense publishers about the change by email at the start of September, an email Search Engine Land reported on 1 September. Ad Manager's 16 November release notes list it again under "Coming soon", and Google has still put no figure on the size of the drop.
+The switch lands while Google reworks both sides of its display business. In May, Google said it would move Display campaigns inside Demand Gen, and in June it began adding a Gemini agent to Ad Manager for publishers.
+What Counts as an Impression Now
+Count-on-download counts an impression when an ad starts to download to a user's device. Begin-to-render waits until the creative "has successfully loaded and has started to render on the user's device."
+The difference between the two is the ad that was fetched but never drawn. Google gives the example of a user who quickly navigates away before the ad appears, an impression that counts today and will not count after February.
+Why Google Is Making the Change
+Google says begin-to-render is the industry standard, pointing to the Interactive Advertising Bureau's (IAB) desktop display measurement guidelines. It says the switch brings publisher counts into line with demand-side platforms (DSPs), the tools advertisers buy through, and is designed to reduce discrepancies with the impressions counted by advertisers and third-party measurement providers.
+Publishers also lose a workaround. Google says begin-to-render removes the need to buffer count-on-download campaigns that are sold against begin-to-render terms. Ad Manager keeps its Media Rating Council (MRC) accreditation for display, video and rich media creatives on desktop, mobile web and mobile apps.
+Begin-to-render is still not a viewability measure. Google says it "presents a greater likelihood that the user can view the ad", not that anyone saw it.
+What Buyers and Publishers Will See
+For advertisers buying through Authorized Buyers and Open Bidders, Google's buyer-side notice calls begin-to-render "the stricter billable methodology" and says it expects the change "to increase the effectiveness of in-scope impressions." It says buyers need to take no action, and neither page describes a change to pricing.
+Advertisers comparing display delivery across February 2027 will see the counting method change partway through the comparison, so a lower impression total after 17 February reflects the new method rather than lost reach alone.
+Publishers can size their own gap now. The help page sets out an interactive report that puts Ad server impressions beside new begin-to-render metrics for the ad server, Ad Exchange and yield groups, and advises a start date after 12 August 2026. The difference between the two is Google's estimated decrease.
+The change touches banner display only. Native, interstitial, app and video inventory already count on a basis Google describes as begin-to-render compliant, and webview impressions are counted the same way as mobile web, so they move too.
+What Widens the Gap
+The help page's FAQ names what pushes impressions out of the count. More creative assets lengthen download times, and synchronous scripts make those downloads run one after another. Each extra partner in the supply chain adds time too and "can result in fewer creatives that begin to render."
+Lazy rendering matters more under the new method, because it decides when an ad starts to render. Google says raising the renderMarginPercent or fetchMarginPercent settings makes ads render earlier, at the cost of more load on the network and the user's device.
+Publishers who see a steep decline are told to check whether it is isolated to one creative or one buyer, then confirm those ads render visibly on the page. Google adds that its "measurement heuristics will continue to evolve over the coming months", so extensive changes to a setup may not be needed yet.
+Recap
+What is changing in Google Ad Manager impression counting?
+From 17 February 2027, Ad Manager and AdSense will count a display banner impression only when the creative has loaded and started to render on the user's device, rather than when it starts to download.
+How does begin-to-render differ from count-on-download?
+Count-on-download counts an ad as soon as it starts downloading, including ads a user leaves before they appear. Begin-to-render waits until the creative starts to render, so those abandoned ads no longer count.
+What does the change mean for reported impressions?
+Google says publishers may see fewer total display impressions. Publishers can estimate the gap by comparing Ad server impressions with the new begin-to-render metrics in Ad Manager reporting, and buyers need to take no action.

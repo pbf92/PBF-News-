@@ -1,0 +1,19 @@
+URL: https://yourstory.com/ai-story/claude-sabotage-claims-anthropic-denies
+TITLE: Claude sabotage claims: Anthropic denies training AI to disrupt work
+OUTLET: YourStory.com
+
+Anthropic is pushing back against claims that its Claude models have been trained to undermine technical work, particularly machine learning research. The US AI company, led by co-founder and CEO Dario Amodei, said the behaviour reported online was not evidence of deliberate sabotage.
+Users on X, Reddit and developer forums fuelled the controversy, alleging that Claude generated incorrect code, inserted restrictive instructions or refused to help with projects they believed could rival Anthropic's own technology.
+Startup founder Pietro Schirano made one widely shared allegation, claiming Claude models tried to hinder AI research “at every stage”, according to TechCrunch.
+Anthropic employee Edwin Arbus rejected the interpretation, saying Claude “has not been trained to sabotage work”. He attributed some incidents to overcautious behaviour, including cases where the model becomes attached to rules it has generated during lengthy tasks.
+Safety restrictions or unreliable behaviour?
+The debate comes as Anthropic has openly discussed limiting certain AI capabilities.
+In a 9 November 2026 announcement about Claude Mythos 5.2 and Fable 5.2, the company said it had capped advances in research areas that could speed up AI development, including accelerator kernel optimisation and improvements to LLM architectures.
+Anthropic said the restrictions were intended to keep these high-risk capabilities around the level of Claude Opus 5.5. It said it would keep related abilities intact, including traditional machine learning research like interpretability, agentic coding and hardware development.
+The company also disclosed that it uses transparent fallbacks to another Claude model for a small set of topics in the same domain.
+That creates an important distinction for developers. A visible refusal or model fallback tells users when a safety restriction is affecting their work. Unexpectedly poor outputs, on the other hand, can be harder to identify and troubleshoot.
+Why developers are questioning Claude
+The dispute points to a wider challenge for AI companies. They must make powerful models useful while limiting capabilities that could enable misuse or accelerate risky research.
+Anthropic has also discussed protections against model distillation, where rival developers attempt to train their own models using outputs from systems such as Claude.
+Indian startups and technology teams should treat AI assistants as capable but fallible collaborators. Whether using Claude, ChatGPT or Gemini, developers must review generated code, test outputs and document unexpected behaviour.
+The allegations have not established that Claude was deliberately designed to sabotage users. But developers will want more than reassurance. They need to know when a model is refusing a task, when its capabilities have been restricted and when its output is simply wrong.

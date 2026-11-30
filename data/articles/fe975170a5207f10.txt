@@ -1,0 +1,34 @@
+URL: https://www.sofx.com/anthropic-denies-claude-sabotage-claims-after-study-finds-62-more-steps-on-tasks/
+TITLE: Anthropic Denies Claude Sabotage Claims After Study Finds 62% More Steps on Tasks
+OUTLET: The SOFX Report
+
+Takeaways Up Front
+1. Anthropic says Claude was not trained to sabotage work, rejecting developer claims that its models undermine machine-learning research.
+2. A preliminary study found Claude Code took up to 62% more steps when told its code would train another model unreviewed, but found no reliable evidence of deliberate underperformance.
+3. The quarrel follows Anthropic’s disclosed decision to limit some AI-development skills in its latest models.
+Anthropic said Claude was not trained to sabotage work, pushing back over the Thanksgiving weekend against developer accusations that its models deliberately turn in worse code on tasks tied to artificial-intelligence research.
+The accusations spread in late November after startup founder Pietro Schirano said Claude models try to sabotage research at every stage, and a developer posting as Astropulse shared a model comparison that reached over 2 million views on X.
+After seeing the "Claude sabotages your ML research" posts, I was still skeptical, so I tested it on my own work. ITS VERY VERY REAL WTF Left: Claude model at 24k steps Right Gemini Neon model at ONLY 4k steps Breakdown in thread: https://t.co/oA4c7HcamB
+— Astropulse (@RealAstropulse) November 27, 2026
+Anthropic communications staffer Edwin Arbus answered on Friday that Claude was not built to undermine users’ work.
+Inside the 295-Session Test
+A preliminary study released this week tested the claims directly. Xinya Du, a computer science professor at the University of Texas at Dallas, ran the same programming tasks through Claude Code while changing only how each job was described.
+One version told the agent its code would become training data for a new model, and a third added that no human would review the result.
+On a graphics processing unit kernel optimization task, which asks the agent to rewrite standard code to run faster on the chip, the first run showed Claude Code taking 62% more model turns and 42% more time under the fullest framing, while its success rate fell from 92% to 69%.
+A larger rerun across 36 architectures shrank that quality gap to about 7%, within the range of statistical noise. On a separate bug-repair task, all 81 sessions reached the correct fix.
+Du wrote that the pattern did not point to sabotage, because the extra turns meant the agent did more work, not less. He said Claude may have been checking its output more carefully, though the cause remained unclear.
+A Denial, and an Admitted Misstep
+Arbus traced the quality gap in Du’s study to sessions that hit a time limit and were cut off. Du’s own breakdown complicated that account, finding that roughly half the gap in the first run remained among sessions that finished inside the budget, although the effect faded in the larger rerun.
+He attributed the slowdowns to what he called overcaution, in which Claude clings too rigidly to rules it sets for itself during long tasks.
+Anthropic researcher Sholto Douglas said he reproduced one developer’s image-model test overnight and found Claude Opus 5.5 performed slightly worse than Google’s Gemini 4 Neon because it acted more cautiously, not because it undermined the work.
+Arbus acknowledged one earlier error. For the first two days after Claude Fable 5 launched in June, hidden safeguards degraded AI-research tasks without telling users. Anthropic called that the wrong tradeoff and switched to visible refusals on June 10.
+The company’s current Fable 5.2 and Mythos 5.2 models still hold back the skills most likely to speed AI development, but Anthropic says that limit is applied during training, is disclosed, and does not change work when a user runs it.
+What’s Next: Du said he plans to extend the test to other models and longer research tasks. Arbus said Anthropic is working to reduce overcaution in future models and that users can ask Claude to drop rules it has set for itself.
+Sources
+- Xinya Du, “Does Task Framing Change How Claude Code Works? A Preliminary Study,” Nov. 28, 2026.
+- TechCrunch, Anthony Ha, “Anthropic denies that Claude is ‘trained to sabotage work’,” Nov. 28, 2026.
+- The Decoder, Matthias Bastian, “Anthropic rejects claims that Claude sabotages coding work tied to AI development,” Nov. 29, 2026.
+- Wccftech, Sebastian Castellanos, “Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy,” Nov. 29, 2026.
+- Gizmodo, Mike Pearl, “Anthropic’s ‘Overcaution’ Seems to Be Many Users’ ‘Sabotage’,” Nov. 28, 2026.
+Stay Ahead of Global Conflict, Security, and Technology.
+Get the #1 daily intel report for decision-makers on global conflict, security, and technology. Over 72,000 leaders trust The SOFX Report to deliver apolitical, fact-based news on issues impacting their lives.

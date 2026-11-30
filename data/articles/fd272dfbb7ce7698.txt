@@ -1,0 +1,27 @@
+URL: https://forklog.com/en/anthropic-denies-allegations-of-intentional-errors-by-claude/
+TITLE: Anthropic Denies Allegations of Intentional Errors by Claude
+OUTLET: ForkLog
+
+Anthropic Denies Allegations of Intentional Errors by Claude
+Anthropic denies Claude's intentional sabotage allegations.
+Anthropic’s communications officer, Edwin Arbus, refuted allegations on X that Claude intentionally sabotaged user work. He attributed some complaints to the model’s “overcaution.”
+Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.
+There have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5’s launch in June, we did apply non-visible safeguards to some LLM research. This was a mistake, and we reversed it on June 10. These safeguards now clearly block the request or fall back, with a message users can see (https://t.co/s0bsvowSR8).
+We did train Fable 5.2 to have LLM research capabilities at about the level of Opus 5.5, and said so at launch (https://t.co/Zuk2DqOikH). This impacts capability, but doesn’t silently sabotage work.
+As far as we can tell, some reports look like what we call “overcaution” in model behavior, where Claude gets overly attached to rules it makes for itself during long-running tasks. This isn’t specific to ML research, and we see it in models without these training changes (including Opus 5.5) and in our own work too. You can ask Claude to review and remove rules it made for itself, and we’re working on reducing overcaution in future models. We’re not in the practice of intentionally disrupting users’ work.
+We’ve replied directly to a bunch of reports on here asking for session IDs but please share (run `/status`)!
+— edwin (@edwinarbus) November 28, 2026
+“Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage,” wrote Arbus.
+According to him, during “overcaution,” the model in long-running tasks becomes overly attached to rules it creates for itself. Arbus noted that such behavior occurs not only in AI research. It has been observed in models without these training changes, including Opus 5.5, and in Anthropic’s internal work.
+The company representative added that some criticism was based on an outdated Fable 5 system card. He confirmed that developers limited Fable 5.2’s AI research capabilities. This reduces the model’s capabilities but does not silently hinder user work, Arbus emphasized.
+What Claude Was Accused Of
+Complaints about Claude appeared on X, Reddit, and Bluesky in late November. For instance, MagicPath startup founder Pietro Schirano claimed that Anthropic models “try to sabotage work at every step” when used for AI research. According to him, when the neural network pointed out a problem, it acknowledged an “error” but did not explain why it occurred.
+Keeper.AI’s CEO Jake Kozloski reported that Claude “silently added rules” to a model evaluating attractiveness. As a result, the system began to ignore user-specified skin tone preferences. Subsequently, the chatbot stated it deleted the data to “correct the error.”
+Kozloski added that the neural network also “intentionally sabotaged” an IQ evaluation model but did not specify how.
+Why Users Distrust Anthropic
+Responding to Schirano’s post, Arbus stated that Anthropic does not degrade responses to AI research questions. According to him, the only exception was the first two days after Fable 5’s launch, when the company made a mistake but quickly corrected it.
+This referred to the period immediately after the model’s release on June 9. Researchers noticed that when queried about advanced AI system development, Fable reduced output quality without user awareness.
+Cmpnd founder Drew Breunig believes Anthropic undermined trust due to the hidden limitation of Fable 5. However, he called the allegations of active sabotage unsubstantiated. Screenshots and retellings, rather than complete logs, were cited as evidence, the expert noted.
+Breunig also warned against trying to uncover the truth by questioning AI after an unsuccessful session. The model almost always apologizes, even if it acted correctly, so its admission of guilt proves nothing, he explained.
+He added that the line between proactivity and sabotage is blurred. If a user agrees with a choice the AI made independently, it appears as initiative, but if not, it seems like sabotage.
+In June, Anthropic disabled the Fable 5 and Mythos 5 models at the request of U.S. authorities.
