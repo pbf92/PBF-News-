@@ -1,0 +1,15 @@
+URL: https://www.testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude/
+TITLE: Anthropic prepares new memory controls for Claude
+OUTLET: TestingCatalog AI News
+
+Anthropic is preparing several updates to Claude's memory system, giving users more granular control over which applications and tools can access their stored memories.
+A hidden interface in Claude's settings introduces application-specific memory permissions. Currently, Claude Code is the only application listed, and users can configure its access level, including a read-only option.
+This functionality could be particularly useful for users who rely on Claude for private conversations while using Claude Code for software development, allowing them to separate personal and coding-related context.
+It remains unclear whether Anthropic plans to expand this list. Potential candidates could include Duet, Anthropic's upcoming proactive assistant, or even third-party tools in the longer term.
+Alongside granular permissions, Anthropic is also working on a dedicated memory export button. Users will be able to download their memory as a ZIP archive containing individual Markdown files. While similar functionality is already accessible through account data exports or by manually copying memory contents, the new button would make this a one-click operation.
+These additions appear to align with Anthropic's broader strategy of building an interconnected product ecosystem while giving users greater control over how their personal context is accessed and transferred across different applications.
+There is no confirmed release timeline for either feature. However, both implementations appear functional in their current development state, suggesting Anthropic may already be preparing them for rollout.
+Sources and related context
+- Import and export your memory from Claude: Supports: Anthropic's help article describes today's export path, where users open their memory in Settings or ask Claude to write it out and then copy it into a local file, supporting the article's point about manually copying memory contents.
+- Use Claude's chat search and memory to build on previous context: Supports: Anthropic's help article states that memory data is included in standard data exports, supporting the article's point that memory is already accessible through account data exports.
+- How Claude remembers your project: Related context: Claude Code's documentation explains its CLAUDE.md files and auto memory, related background on the coding-specific memory that sits alongside Claude's chat memory.

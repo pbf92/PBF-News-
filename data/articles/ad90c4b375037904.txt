@@ -1,0 +1,27 @@
+URL: https://www.thekeyword.co/news/chatgpt-ads-auction-highest-bid
+TITLE: ChatGPT Ads Auctions Can Go to a Lower Bid, OpenAI Says
+OUTLET: www.thekeyword.co
+
+The highest bid does not necessarily win a ChatGPT Ads auction, Asad Awan, the product and engineering lead for OpenAI Ads, told AdExchanger. A competing brand that OpenAI judges more relevant to the user, more popular with consumers or more distinctive in what it sells can take the placement with a lower bid.
+Awan described the pricing as “very similar” to a second-price auction, where the winner pays a price set by the runner-up rather than its own bid. Neither detail appears in OpenAI’s engineering post on the ad stack, published on 21 October by engineering leads Ritendra Datta and Karthik Gopalratnam, which says only that auctions handle “final ad selection and pricing.”
+User Value Comes Before the Bid
+The ad stack is run by a post-trained model OpenAI calls the orchestrator. It reads the conversation, writes queries for its commercial intent and calls tools that retrieve, score and auction ads. According to AdExchanger, it is trained to establish whether an ad gives the user value first, and only then to weigh advertiser value.
+OpenAI’s post describes the target as “the ad that balances high user value and high advertiser value,” and says “Returning no ad is an ordinary, successful outcome.” The auction then applies a minimum threshold of relevance and value, pacing, quality-adjusted ranking, pricing and final selection.
+Awan named the inputs that shape the result: the user’s intent, a preference for certain brands as it shows up in click and conversion prediction models, and whether a product adds something new for the user. Brand popularity, landing page quality and the uniqueness of the value proposition also count. His example was a well-funded brand bidding extremely high and losing to a smaller, more popular one, particularly one selling something distinctive, such as shoes for people whose feet are different sizes.
+Advertisers can set a maximum bid themselves or use OpenAI’s auto bidding with a budget and a goal, such as more clicks or more leads. For manual maximum CPC bidding, OpenAI’s ChatGPT Ads basics page recommends starting at $3 to $5 per click.
+Ads Without Purchase Intent
+Ads do not need a shopping question to appear. Gopalratnam said someone asking how to format a resume may be served an ad for a graphic design platform.
+Timing is deferred on purpose. Awan said a user “can be on many journeys at any given time,” so the system waits for a goal to become clear and does not serve a new ad at every change of topic. Where personalization settings allow access to past chats, a user who talked about hiking on a Yosemite trip could see an ad for hiking shoes days later, when they go on sale, in a conversation about revising a work email.
+For advertisers, that gap between conversation and ad makes the path to a conversion harder to read. It sits alongside OpenAI’s position, reported by Adweek, that it has no plans for prompt-level reporting, so the conversation that prompted an ad stays out of view.
+Policy Enforced by Models
+OpenAI’s user FAQ says ads are not eligible to appear near sensitive topics, including personal health, mental health and politics. Datta told AdExchanger that with “millions of requests per minute,” enforcing those rules by hand is “a nonstarter,” so OpenAI converts written policies into machine learning models.
+Those models are trained to separate a person discussing their own mental health, where no ad runs, from someone learning about mental illness in general, where an ad may be acceptable.
+What a Bigger Budget Cannot Buy
+The bidding takeaway follows from the auction design. Brand popularity, landing page quality and the distinctiveness of an offer are inputs an advertiser can improve but cannot set in Ads Manager, and a larger bid does not override them.
+Recap
+How does the ChatGPT Ads auction work?
+Asad Awan, product and engineering lead for OpenAI Ads, told AdExchanger that pricing is very similar to a second-price auction. Ads nominated by the orchestrator must pass a relevance and value threshold, then are ranked on quality-adjusted bids and priced, and the highest bid does not necessarily win.
+What decides which ad ChatGPT shows?
+The orchestrator first checks whether an ad gives the user value, then weighs advertiser value. Awan named user intent, brand preference in click and conversion predictions, brand popularity, landing page quality and how distinctive the offer is.
+What changes for advertisers bidding on ChatGPT Ads?
+A higher bid alone may not win the placement, so landing pages and the offer itself carry weight. Ads can also appear days after the conversation that prompted them, which makes the path from ad to conversion harder to read.

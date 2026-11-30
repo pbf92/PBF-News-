@@ -1,0 +1,20 @@
+URL: https://wccftech.com/elon-musk-said-he-heard-anthropic-cracked-2048-bit-rsa-encryption-but-the-upcoming-papers-leaked-title-suggests-otherwise/
+TITLE: Elon Musk Said He ‘Heard’ Anthropic Cracked 2048-Bit RSA Encryption, But The Upcoming Paper’s Leaked Title Suggests Otherwise
+OUTLET: Wccftech
+
+Rest assured, Anthropic is not about to break global digital trust or secure online communication this week. The leaked title of its upcoming paper confirms the breakthrough has nothing to do with 2048-bit RSA encryption, the standard that underpins web security and global banking.
+Despite viral speculation, Anthropic's upcoming paper doesn't threaten web security and global banking
+Rumors kept swirling over the past few days that Anthropic had cracked 2048-bit RSA encryption, with Elon Musk himself chiming in to say he "heard this from a few people."
+Thankfully, the ensuing pearl-clutching was largely unwarranted. Veteran cryptographer Nadim Kobeissi has just claimed that he "obtained a copy of the cryptanalytic result that Anthropic plans to publish this week," going on to encode the paper's title within a SHA-3 hash.
+Critically, the title "Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings" matches Kobeissi's SHA-3 hash. This confirms the paper has nothing to do with 2048-bit RSA encryption. Instead, the title points directly to lattice-based post-quantum cryptography, whereas RSA relies on prime integer factorization.
+Even so, Kobeissi describes the upcoming Anthropic paper as "very significant" and a "deeply remarkable cryptographic result" — one discovered merely by prompting Claude:
+"I've obtained a copy of the cryptanalytic result that Anthropic plans to publish this week.
+Yes, there is a result. Yes, it's very significant.
+Perhaps uncharacteristically, and as much as I would honestly like to, I won't share more until Anthropic publishes the result, which should be within the next 24 hours and definitely this week. I don't want to be rude to the authors.
+But yes, there is something behind the rumors, and I truly have no idea where the process of scientific research is heading, as, from what I can see, this deeply remarkable cryptographic result seems to have been entirely discovered by prompting Claude.
+I will say that the result does not concern RSA; I think it's okay to defuse that rumor since it was silly to begin with."
+Kobeissi also asserted in a subsequent X post that Anthropic's paper does not affect "major cryptocurrencies like Bitcoin or Ethereum as they are deployed today."
+In fact, separate analyses confirm that the title of Anthropic's upcoming paper describes a quantum algorithm. Because it requires a quantum computer to run, the method won't break encryption on today's classical hardware.
+Elsewhere, Anthropic CEO Dario Amodei just published a blog post disclosing that the AI lab is finally pacing the frontier by delaying pretraining for its next frontier-class Claude model until January 2027.
+If AI models are already sparking rumors about cracking 2048-bit RSA encryption — the backbone of the global digital economy — perhaps it is a good thing Anthropic is finally taking its commitment to pace the frontier more seriously.
+Get Wccftech in your Google feed Follow on Google

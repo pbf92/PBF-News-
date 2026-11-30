@@ -1,0 +1,28 @@
+URL: https://www.thekeyword.co/news/chatgpt-ads-prompt-level-reports
+TITLE: ChatGPT Ads Has No Plans for Prompt-Level Reporting
+OUTLET: www.thekeyword.co
+
+ChatGPT Ads has no plans to show advertisers the prompts or inferred intent behind their ads, OpenAI’s CTO of applications, Vijaye Raji, told Adweek. Asked whether prompt-level or intent-level reports would come, Raji said no. Advertisers get aggregated reports instead, which in his words say, “We showed ads for these many users and here are the conversions.”
+The answer matters because of how ChatGPT matches ads. The query that selects an ad is not one the user typed, and it is not one the advertiser chose.
+A Query No One Typed
+OpenAI described the system in an engineering post on 21 October, written by engineering leads Ritendra Datta and Karthik Gopalratnam. A post-trained model the company calls the orchestrator reads the conversation and writes one or more queries representing its commercial intent. Those queries retrieve candidate ads, which are filtered and scored before an auction sets the price and picks the winner.
+Datta told Adweek the result can be “a completely made-up query that is not in the user’s search at all.” In Adweek’s example, a user asking about boots who has talked about skiing in earlier chats could trigger a query for boots suited to someone who also loves skiing.
+That second step depends on ads personalization, which OpenAI set out when it said it wanted ads shaped by user memory. With it switched on, the orchestrator also considers nonsensitive information from a user’s past conversations. Datta declined to say how far back into chat history it looks, and OpenAI declined to say how many users have opted in.
+What Advertisers Can See
+OpenAI’s ChatGPT Ads basics page lists Ads Manager Beta reporting as impressions, clicks, spend, click-through rate, average CPC, average CPM and conversions. In a product update reported on 25 November, OpenAI added reach and frequency to Ads Manager and the Ads API. None of these metrics shows the conversation or the query behind an ad.
+OpenAI frames the limit as privacy. Its user FAQ says advertisers “only receive aggregated, non-identifying information about how their ads perform,” and that the company “may explore additional measurement insights over time while continuing to protect user privacy.”
+The advertiser’s own inputs guide matching without controlling it. OpenAI’s context hints guide says hints “are not targeting rules or delivery instructions” and cannot enforce geographic limits, schedules or exclusions. Negative Phrases, which keep ads away from narrow placements, are available only to qualifying advertisers.
+Ben Kahan, head of programmatic for North America at Brainlabs, told Adweek that on search the buyer chooses the query, while on ChatGPT a model decides the conversation and keywords act only as hints. He called it a step down in control.
+Google Reports an Approximation
+Google faces the same problem in its AI search surfaces and reports anyway. Its ad group prioritization page says that for searches on Lens, AI Mode, AI Overviews and autocomplete, “the search term shown in your reporting represents the best approximation of the user’s intent.” The term is inferred, but an advertiser can still open the report and read it.
+OpenAI publishes no equivalent. Raji said the company is investing in “a lot of measurement capabilities,” including a conversions API and pixels. Those tools track what happens after a click, not what put the ad in front of the user.
+Scale Without a Search Terms Report
+OpenAI says more than 100,000 advertisers have run ads on ChatGPT since launch. Raji also said the $1 billion annualized run rate the company reported earlier this year “was a much smaller footprint than what we have now,” without giving a new figure.
+Several advertisers Adweek has spoken with still treat ChatGPT as a test because they cannot tie its ads to business outcomes. Without the query, a buyer can see whether a campaign converted but not which conversations it reached, so bids, creative, landing pages and hints remain the only levers.
+Recap
+What has OpenAI said about prompt-level reporting for ChatGPT Ads?
+Vijaye Raji, OpenAI’s CTO of applications, told Adweek that advertisers should not expect prompt-level or intent-level reports. They receive aggregated reporting on how many users saw their ads and the conversions that followed.
+How does ChatGPT decide which ad to match to a conversation?
+A model OpenAI calls the orchestrator reads the conversation and writes its own queries representing the commercial intent. Those queries retrieve candidate ads, which are filtered, scored and sent to an auction. With ads personalization on, it can also use nonsensitive information from past chats.
+What changes for advertisers buying ChatGPT Ads?
+Advertisers can measure what a campaign delivered and what happened after a click, but not which conversations or queries triggered their ads. Context hints guide matching without controlling it, unlike Google, which still reports an approximate search term for its AI searches.
