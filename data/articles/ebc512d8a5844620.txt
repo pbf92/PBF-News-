@@ -1,0 +1,40 @@
+URL: https://aimagazine.com/news/anthropic-paces-ai-development-amid-quantum-security-shifts
+TITLE: Anthropic Paces AI Development Amid Quantum Security Shifts
+OUTLET: AI Magazine
+
+As AI systems rapidly advance in cognitive power, their ability to uncover deep structural vulnerabilities in global digital infrastructure is becoming increasingly clear.
+Following its November 2026 initial public offering, Anthropic has revealed two parallel developments that underscore the dual nature of frontier AI.
+Chiefly, these are an unreleased Claude model identifying theoretical weaknesses in post-quantum encryption standards, and the implementation of strict internal “speed limits” to govern how new models build their successors.
+Rather than treating rapid capability gains purely as a commercial race, the company is attempting to operationalise what CEO Dario Amodei calls a “Race to the Top” on safety in a blog for Anthropic: proactively delaying its own development cycles to ensure security and alignment keep pace with model intelligence.
+Uncovering theoretical risks in post-quantum cryptography
+Anthropic’s research team disclosed that an algorithm developed using unreleased Claude models has lowered the firm’s long-term confidence in two major post-quantum encryption standards.
+While the finding poses no immediate threat to existing security systems, the Cryptography Incident Review Group noted it represents an early step toward identifying practical weaknesses down the line.
+The discovery highlights a critical inflection point for enterprise cybersecurity. As AI models become adept at autonomously discovering obscure software vulnerabilities, frontier labs face mounting pressure to harden both external digital standards and their own internal infrastructure.
+We hope that our experience and rapid iteration can help to demonstrate to lawmakers how safety-based pacing might work in practice
+Anthropic has shared its draft cryptographic findings with independent researchers and US government bodies, while simultaneously turning its models inward to fortify its own stack.
+Using Claude to accelerate secure software engineering, the company has already identified and remediated more than 18,000 internal security issues and is actively replacing third-party dependencies with internally built alternatives.
+“This may sound like a lot, or like we were unusually insecure before, but this is in fact representative of what AI-driven vulnerability discovery is finding across the industry, and we are determined to rapidly use our best models to find and fix vulnerabilities,” notes Dario.
+Speed limits on recursive self-improvement
+To manage the broader risks associated with models capable of such breakthroughs, Dario has outlined a five-pillar legislative and operational framework aimed at pacing frontier AI development.
+Central to this strategy is preventing unbridled recursive self-improvement (RSI), the process whereby advanced AI models autonomously design and train their successors without adequate human oversight.
+“What we need is a principled way to draw a line somewhere between these extremes,” Dario explains regarding the spectrum of AI-assisted engineering.
+- Evaluate alignment, monitoring and security risks before training or internally deploying frontier models, and publicly disclose serious incidents
+- Mandate government or licensed third-party red-teaming, with authority to block unsafe releases
+- Grant independent government or licensed evaluators employee-like access inside frontier labs to verify safety controls
+- Enforce a 60-to-90-day waiting period before frontier models can be used to improve successor systems, keeping humans in the loop
+- Block the training or deployment of models crossing capability thresholds unless corresponding safety and security standards are met.
+“This waiting period would function as a control rod that limits the speed of the AI automation loop and prevents it from accelerating out of control.”
+While advocating for federal legislation that would mandate 60-to-90-day waiting periods across the industry, Anthropic has voluntarily instituted an experimental 14-day cooling-off period.
+For the first two weeks after training any model that advances the capability frontier, the company prohibits using that system for research aimed at improving future generations of AI.
+Commercial trade-offs and ecosystem alignment
+In addition to the 14-day RSI buffer, Anthropic delayed the pretraining of its next-generation frontier model by at least six weeks, shifting the schedule from November to January.
+The pause is designed to give engineering teams time to build highly restricted computing clusters that protect model weights and algorithmic secrets from theft.
+Executing this deliberate pacing requires the proper alignment across Anthropic’s broader cloud and enterprise ecosystem.
+Furthermore, Anthropic has begun granting embedded evaluators employee-like access to verify its internal safety practices independently, aligning with broader industry oversight frameworks supported by organisations such as OpenAI and international safety institutes.
+Ultimately, Anthropic’s leadership maintains that self-regulation alone cannot secure the AI landscape indefinitely, as commercial pressures might tempt actors to cut corners.
+“Even if Anthropic and most other frontier companies operate completely safely, all it takes is the defection of one company to put the public at risk,” Dario says.
+“The only way to ensure universal compliance is to mandate it in law.”
+Prominent partners for Anthropic
+Google supplies cloud computing to Anthropic and agreed in October 2025 to provide up to 1 million of its Tensor Processing Units (TPUs), representing more than 1GW of capacity. Google is also among seven technology companies buying shares in Anthropic’s US$26bn private placement.
+Microsoft partners with Anthropic to offer Claude through Azure and Foundry, following Anthropic's November 2025 commitment to purchase US$30bn of Azure compute. Microsoft pledged up to US$5bn in investment and is also among the seven technology companies in the US$26bn private placement.
+NVIDIA partners with Anthropic on joint design and engineering and pledged in November 2025 to invest up to US$10bn. Anthropic committed to up to 1GW of compute on NVIDIA Grace Blackwell and Vera Rubin systems, and NVIDIA is also among the seven technology companies in the US$26bn private placement.

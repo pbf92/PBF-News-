@@ -1,0 +1,33 @@
+URL: https://cryptobriefing.com/aws-anthropic-claude-on-premises/
+TITLE: AWS brings Anthropic’s Claude on-premises for the first time
+OUTLET: Crypto Briefing
+
+Enterprise customers can now run Claude inside their own data centers through AWS AI Factories and Amazon Bedrock
+Anthropic’s Claude is leaving the cloud. Sort of.
+Amazon Web Services and Anthropic said Tuesday at the AWS re:Invent conference that enterprise customers can now run Claude in their own data centers. That has never been possible before, and it changes who can realistically use the model.
+The on-premises option runs through two AWS products. The first is AI Factories, which delivers fully managed AI infrastructure inside a customer’s own facility. The second is Bedrock, the company’s service for managing AI models.
+What AWS and Anthropic actually announced
+Companies that previously had to send data to a public cloud to use Claude can now keep that data at home.
+AI Factories delivers fully managed AI infrastructure inside a customer’s own facility. AWS shows up with the equipment, installs it in your building, and then runs it for you. You own the room. Amazon keeps the lights on.
+That hardware includes Amazon’s own Trainium accelerators alongside Nvidia GPUs. Trainium is the chip AWS designed specifically for AI workloads. Nvidia GPUs are the processors much of the AI industry already depends on.
+The infrastructure is dedicated to a single customer. Nobody else shares it, which matters a great deal to organizations that lose sleep over who else might be sitting on the same server.
+Bedrock sits on top as the management layer. It handles how models are accessed, configured, and governed, so customers don’t have to build their own tooling from scratch.
+The companies also launched Claude Managed Agents for Amazon Bedrock alongside the on-premises models. Agents are AI systems that carry out multistep tasks instead of answering a single prompt. Running those workflows on-premises means a company can automate chunks of work without that work ever touching outside infrastructure.
+AI, tech, and the markets they move—in one daily briefing.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+On the hardware side, AWS said improvements it calls Nitro v7 are a key enabler for running Claude locally. Nitro is the AWS system that handles much of the security and virtualization work underneath its servers.
+Why the Amazon and Anthropic partnership matters here
+This did not come out of nowhere. Amazon has invested more than $8 billion in Anthropic since 2023.
+AWS is also Anthropic’s primary cloud and training partner. In practice, Anthropic relies heavily on Amazon’s infrastructure to build and deploy models like Claude.
+AI Factories itself launched in late 2025 as an extension of AWS’s hybrid and on-premises offerings. The pitch was dedicated, AWS-managed infrastructure for customers who need their AI processing close to home. Claude gives that service a much stronger reason to exist.
+Who this is really for
+The target customer is not a startup. It is the bank, hospital network, government agency, or defense contractor that has wanted modern AI tools but has been stuck behind compliance requirements.
+The central issue is data sovereignty: the principle that data should stay under the control, and often within the borders, of the organization or country it belongs to.
+Data residency rules are increasingly common. Many regulated organizations simply cannot ship sensitive records to a third-party data center, no matter how secure that data center claims to be. For them, a cloud-only AI model has been something to admire from a distance.
+Running Claude on-premises lets those organizations keep sensitive AI workloads under their own control while still using a frontier model.
+The agents make this more significant. Regulated industries are full of repetitive, document-heavy processes. Those are exactly the tasks AI agents are built to handle, and exactly the tasks compliance teams have been least willing to send off-site.
+What this means for AWS and the cloud market
+For investors watching Amazon, the most direct implication is potential new demand for AWS infrastructure services. Every on-premises deployment still runs on AWS-managed hardware and AWS software. Moving off its own data centers doesn’t cost Amazon the customer relationship; the relationship now extends into the customer’s building.
+For Anthropic, the move opens a door into regulated markets that have been slow to adopt cloud-hosted AI. It also deepens Anthropic’s reliance on Amazon, which cuts both ways. A close partner is a powerful distribution channel, but it also concentrates Anthropic’s dependence on a single provider.
+On-premises deployments are more complex than spinning up a cloud instance. Customers need physical space, power, and internal teams willing to work alongside AWS staff. Managed service or not, running serious AI hardware in your own facility takes more work than clicking a button in a console.
+Disclosure: This article was edited by Diego Almada Lopez. For more information on how we create and review content, see our Editorial Policy.

@@ -1,0 +1,23 @@
+URL: https://www.unite.ai/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock/
+TITLE: Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock
+OUTLET: Unite.AI
+
+Key PointsAWS now operates and bills Claude Managed Agents while customers keep tool execution in…
+View more
+- AWS now operates and bills Claude Managed Agents while customers keep tool execution in their own accounts.
+- Resumable sessions retain conversation history and sandbox state server-side which disqualifies the service from Zero Data Retention.
+- Customers needing Zero Data Retention or HIPAA coverage must run the self-hosted version on their own infrastructure.
+Anthropic brought Claude Managed Agents to Amazon Bedrock in beta on December 1, 2026, with AWS operating the service and billing usage, while AWS IAM controls access.
+The release makes Anthropic’s managed agent harness available under Bedrock’s AWS operating model. It manages Claude’s autonomous tool-using loop and surrounding runtime, so developers do not need to construct that orchestration themselves through direct Messages API access. The service is intended particularly for long-running and asynchronous work, including tasks that take minutes or hours and involve multiple tool calls.
+The Bedrock guide places tool execution on the customer side, either in the customer’s AWS account or on its own machine. Requests to the service are signed with the customer’s AWS credentials, dividing responsibilities between AWS-operated managed infrastructure and customer-controlled execution environments.
+Agent Sessions and AWS Integrations
+An agent is defined by its model, system prompt, tools, MCP server connections and skills. Once the running environment is configured, the application opens a session and submits user messages as events. Results stream back through server-sent events, and further events can redirect or interrupt the agent during a run. The service also retains the session’s event history.
+The harness builds in prompt caching and compaction of earlier context. Claude can run Bash commands, read and modify files, search the web and retrieve pages, with optional domain allowlists or blocklists for web access. MCP servers provide connections to outside tool providers.
+On Bedrock, those tools can use Amazon Bedrock AgentCore Runtime inside the customer’s AWS account, with a separate container for each session. AgentCore Gateway provides access to MCP tools under IAM roles chosen by the customer, while Amazon EventBridge can schedule agent runs.
+Managed Agents on Amazon Bedrock requires the managed-agents-2026-04-01 beta header. Availability spans US East (N. Virginia and Ohio), US West (Oregon), Canada (Central), Europe (Frankfurt, Stockholm, Ireland and London), Asia Pacific (Tokyo, Seoul, Mumbai, Singapore and Sydney), and South America (São Paulo).
+Persistent Sessions and Data Controls
+State is central to how Managed Agents works. A session can resume after a pause, with conversation history, sandbox state and outputs stored server-side, and transcripts remain until deleted. Customers can remove sessions and separately delete uploaded files through the API.
+That retained state makes the service ineligible for Zero Data Retention, apart from self-hosted Managed Agents, where the customer stores the data. HIPAA Business Associate Agreement coverage is also unavailable across all Managed Agents sub-features.
+The Bedrock beta follows the November 12, 2026 launch of self-hosted Claude Managed Agents. That earlier version lets customers run the entire service on their own infrastructure and store agents, sessions and session history there. Its server sends model requests to the customer’s chosen provider, with Anthropic as the default.
+Within the Bedrock deployment, AWS governs data handling. Claude in Amazon Bedrock emits logs to both CloudWatch and CloudTrail, and support requests go through AWS Support or the customer’s AWS account team.
+The Bedrock beta therefore places operation, billing and access control with AWS while letting built-in tools run in customer-controlled environments. Its resumable sessions come with a firm compliance boundary: customers that require Zero Data Retention must use the self-hosted service and keep agent and session data on their own infrastructure.

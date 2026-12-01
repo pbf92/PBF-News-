@@ -1,0 +1,26 @@
+URL: https://www.thekeyword.co/news/meta-gem-central-ads-model
+TITLE: Meta’s GEM Now Teaches the Models That Rank Every Ad
+OUTLET: www.thekeyword.co
+
+Meta now runs one central model, GEM, that passes what it learns to the models ranking ads across Facebook, Instagram and Reels. Meta set out the change in an engineering post on GEM on 13 October and explained it for advertisers on 28 October. Until now, each surface and optimization objective had its own independent prediction system.
+How One Model Serves Every Surface
+GEM, the Generative Ads Recommendation Model, does not rank ads itself. Meta's engineers say serving a model at this scale in real time is "prohibitively expensive" and would add latency. Instead, GEM teaches the smaller models that do the ranking, passing down what it learns and its historical memory of how people engage with ads.
+A technique called LoopFM transfers GEM's internal representations to those models. Meta says this doubles the knowledge transferred "at no additional compute cost or latency". A second system, Solaris, precomputes results so the ranking models can use the larger model's gains.
+The post for advertisers says the change covers every objective, from website conversions to app installs. It says these improvements "apply to your ads automatically", with no campaign changes needed.
+Who Gains Most
+Meta points to campaigns with little data of their own. "Campaigns with few conversions now benefit from what GEM learns about other clicks data," the advertiser post says, so deep-funnel objectives get a stronger signal than their own conversions provide.
+Meta introduced GEM in March 2025, trained on thousands of GPUs and launched on Facebook Feed and Instagram. The new generation reads twice as much of each user's engagement history through a model 2.5 times more complex than earlier versions. It adds to other ranking changes Meta has made this year, including the Adaptive Ranking Model for Instagram ads in April.
+Meta Says It Found a Scaling Law
+The engineering post's central claim is about scale. Recommendation models have not improved predictably with size the way large language models do, which Meta's engineers put down to "massive heterogeneous features and shifting distributions".
+Meta built a new architecture, Kunlun, to change that. "We observed an LLM-like scaling law at our largest pre-training scale," the engineers write. They also found that prediction quality follows a power law with the length of engagement history, and that larger models benefit more from longer histories.
+In production, GEM now reads engagement histories twice as long as before, and Meta says the system can handle 25 times longer. Total training compute grew fourfold, while training efficiency doubled to 20-25% model FLOPS utilization.
+Why the Scaling Law Matters to Meta's Spending
+A predictable scaling law turns ranking quality into a question of compute. Meta says each new generation should deliver "more intelligence per dollar of compute", and it plans to extend GEM to learn from all of its platform data, organic and ads engagement across text, images and video.
+Eric Seufert of Mobile Dev Memo examined the financial implications of scaling laws on 25 November. Every performance figure Meta has attached to GEM comes from its own measurement.
+Recap
+What has Meta changed in its ads ranking system?
+Meta now uses one central model, GEM, to pass what it learns to the models that rank ads across Facebook, Instagram and Reels. Previously, each surface and optimization objective had its own independent prediction system.
+How does GEM improve ad ranking without serving ads itself?
+Serving GEM in real time would be too expensive and slow, so Meta transfers its internal representations to smaller ranking models through a technique called LoopFM. Meta says this happens at no additional compute cost or latency.
+What does GEM change for advertisers?
+Meta says the changes apply to ads automatically, with no campaign settings to adjust. Campaigns with few conversions, including those with deep-funnel objectives, draw on what GEM learns from other click data.

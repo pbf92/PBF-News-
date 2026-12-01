@@ -1,0 +1,30 @@
+URL: https://www.thekeyword.co/news/google-ai-overviews-citations
+TITLE: Google Explains How AI Overviews Choose the Pages They Cite
+OUTLET: www.thekeyword.co
+
+Google has published documentation explaining how AI Overviews and AI Mode choose the web pages they cite. The attribution and factuality page, added to Google Search Central on 24 November, says a page can only appear as a supporting link if it is indexed, eligible for a snippet, and on a site that has not excluded itself from Search generative AI features in Search Console.
+The page arrived in the same batch as a new ranking section of the Search Central documentation. That section’s principles page states that web listings and AI Overviews “are evaluated using the same criteria. No result receives preferential treatment.” Read together, the two pages describe AI search citation as an extension of ordinary Search ranking, not a separate system with its own rules.
+Four Stages From Query to Citation
+Google says its AI search features run on “a customized Gemini model integrated directly with Google’s core web ranking, information retrieval, and quality systems.” The documentation breaks source selection into four stages.
+First, Google checks the ranked results for the query, and snippets from those pages are given to the model as the basis for an AI Overview. Second, the model may run related searches, which Google calls “query fan-out”, to find pages that cover other parts of the question.
+Third, the model writes the answer from those results and links to the pages that support each claim, a step Google calls corroboration. Fourth, a display stage decides which supporting links appear and in what form, from inline link icons to source cards and link carousels. Google says that stage balances relevance and quality signals from Search ranking with a clear layout and “a diverse set of helpful sources.”
+Checks Before an Answer Appears
+Two automated checks run before any AI response is shown. A safety and policy check stops an answer from appearing when it “could pose safety risks, violate Search policies, or lack reliable consensus.” Google names sensitive Your Money or Your Life (YMYL) topics and breaking news with limited coverage as examples.
+A second check tests the response against web results, data feeds and Google’s Knowledge Graph to see whether its claims are supported. When misattributions are found, its listed responses include limiting when answers appear and strengthening grounding weights to favour authoritative pages.
+What Publishers Are Told to Do
+Google’s advice for being cited repeats its existing guidance for Search. Pages need to be indexed and snippet-eligible, carry helpful content with important information “available in text”, and stay accurate. Google adds a specific warning against changing a page’s date “unless the content has substantially changed.”
+The eligibility clause points to the Search Console control Google opened to publishers in June, first for a subset of UK site owners, and rolled out to all sites worldwide on 31 August. Inclusion is the default. A site that switches to exclusion loses its links and grounding in AI Overviews, AI Mode and generative AI features in Discover, with Google saying content is excluded within one to two days. Google says the setting is not used as a ranking signal elsewhere in Search.
+For measurement, Google points site owners to the generative AI performance report in Search Console, which shows clicks, impressions and click-through rate from AI Overviews and AI Mode. It excludes Search Labs experiments and the Gemini app.
+Fixing a Wrong Citation
+The documentation also lists what a site owner can do when an AI answer misrepresents them. Inaccurate attribution is reported through the Feedback link under the AI response. A problem with a page’s own wording is fixed by updating the page and asking Google to recrawl it.
+Where another site is credited for a publisher’s content, Google suggests asking syndication partners to block indexing, or filing a Digital Millennium Copyright Act (DMCA) request against unauthorised copying. The nosnippet, data-nosnippet and max-snippet controls limit which text can be quoted, “including in AI features.”
+What It Changes for SEOs
+The documentation gives SEOs Google’s own written account of why a page that ranks may or may not be cited. On that account, citation runs through ordinary ranking signals, snippet eligibility and one Search Console setting, rather than through a separate optimisation layer built for AI answers.
+It also arrives as AI units take on more of the results page. Google has started tailoring AI Overviews to recent searches, and Microsoft has opened Bing’s AI Overviews to ads.
+Recap
+What has Google published about AI Overviews citations?
+On 24 November Google added an attribution and factuality page to Search Central. It explains how AI Overviews and AI Mode select and link to web pages, the checks run before an answer is shown, and what site owners can do when a citation is wrong.
+How does Google choose which pages AI Overviews cite?
+Google describes four stages: ranked results from the Search index, related searches known as query fan-out, grounding and corroboration against the pages that support each claim, and a display stage that picks which links to show using relevance and quality signals from Search ranking.
+What does the documentation change for publishers and SEOs?
+It sets out eligibility in writing. A page must be indexed and snippet-eligible, and its site must be included in Search generative AI features in Search Console, which is the default. Google points to the generative AI performance report in Search Console to track clicks and impressions.
