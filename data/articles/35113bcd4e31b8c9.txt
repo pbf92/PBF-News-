@@ -1,0 +1,76 @@
+URL: https://www.kucoin.com/blog/anthropic-claude-uncovers-a-cryptography-breakthrough-are-btc-and-eth-safe
+TITLE: Anthropic's Claude Uncovers a Cryptography Breakthrough: Are Bitcoin and Ethereum Still Safe?
+OUTLET: KuCoin
+
+Anthropic's Claude Uncovers a Cryptography Breakthrough: Are Bitcoin and Ethereum Still Safe?
+Introduction
+Anthropic's Claude AI has helped discover a new theoretical algorithm that challenges the mathematical foundations of certain post-quantum encryption systems. The finding, published on November 30, 2026, has raised questions about the long-term security of cryptographic standards designed to withstand future quantum computers. However, it does not mean that Bitcoin or Ethereum has been compromised. The research targets lattice-based cryptography, while both blockchains currently rely on elliptic-curve digital signatures to authorize transactions.
+The development has nevertheless attracted attention across the crypto industry. Coinbase Chief Security Officer Jeff Lunglhofer and Blockstream CEO Adam Back have both pushed back against claims of an immediate threat to Bitcoin. The more significant question is whether AI-assisted cryptanalysis could accelerate the discovery of weaknesses in cryptographic systems and reshape the industry's transition toward quantum-resistant security.
+Quick Answer: Does Anthropic's Cryptography Breakthrough Threaten Bitcoin and Ethereum?
+Anthropic's newly published research does not demonstrate a practical attack against Bitcoin, Ethereum, or the encryption systems currently protecting mainstream digital infrastructure. The key points are:
+- 
+What Claude discovered: A theoretical quantum algorithm that can solve certain mathematical problems underlying lattice-based cryptography more efficiently than previously known approaches under specific conditions.
+- 
+Which standards are affected: The research concerns structured lattice problems associated with ML-KEM and ML-DSA, two post-quantum cryptographic standards developed to protect against future quantum attacks.
+- 
+Why Bitcoin and Ethereum are not directly affected: Both networks currently use elliptic-curve cryptography, including ECDSA and Schnorr signatures, rather than the lattice-based systems targeted by the research.
+- 
+Coinbase's assessment: CSO Jeff Lunglhofer described the development as significant but not an emergency, emphasizing that existing quantum computers cannot execute the proposed attack at practical scales.
+- 
+Adam Back's position: The Blockstream CEO argued that Bitcoin's cryptographic foundations are not undermined by the reported findings and pointed to hash-based signatures as a potential alternative for future upgrades.
+The breakthrough is important for cryptographic research, but its theoretical implications should not be confused with an immediate vulnerability in cryptocurrency networks.
+What Did Anthropic's Claude Discover About Cryptography?
+Anthropic's research concerns lattice-based cryptography, a mathematical approach increasingly used to develop encryption systems resistant to quantum computing attacks.
+On November 30, Anthropic published four theoretical research papers whose findings were discovered using unreleased Claude models. The central result describes a quantum algorithm capable of solving certain lattice-related mathematical problems faster than previously known methods.
+The research focuses particularly on structured lattices, including module lattices, which underpin several modern post-quantum cryptographic standards. To understand its significance, it is necessary to distinguish between conventional encryption and post-quantum cryptography.
+What Is Lattice-Based Cryptography?
+Lattice-based cryptography is a family of cryptographic techniques built around mathematical problems involving high-dimensional geometric structures called lattices. A lattice can be understood as a regular arrangement of points extending across multiple dimensions. Certain computational problems involving these structures become extremely difficult as the number of dimensions increases.
+Cryptographic systems use this computational difficulty to protect information. Even if an attacker knows the underlying algorithm and public information, recovering the secret information is expected to require an impractical amount of computational resources.
+Lattice-based cryptography has attracted particular attention because many of its underlying problems are believed to remain difficult for quantum computers, making it a leading candidate for post-quantum security. Two important standards based on this approach are:
+- 
+ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism): A cryptographic standard used to establish shared secret keys over potentially insecure communication channels.
+- 
+ML-DSA (Module-Lattice-Based Digital Signature Algorithm): A digital signature standard used to verify the authenticity and integrity of digital information.
+Both were standardized by the US National Institute of Standards and Technology (NIST) in 2024.
+Why Is Claude's New Algorithm Significant?
+The main research result introduces a quantum algorithm that can theoretically solve certain problems involving structured lattices with a quasi-polynomial-time complexity. Quasi-polynomial time describes an intermediate computational complexity: it is faster than exponential-time algorithms but does not necessarily provide the practical efficiency associated with polynomial-time solutions.
+The important distinction is that the theoretical improvement becomes meaningful only under mathematical conditions and at parameter sizes far beyond those used in current cryptographic standards.
+Anthropic explicitly stated that the algorithm remains dramatically slower than existing approaches when applied to real-world key sizes. Its testing also found no extension of the method that could create a practical attack against widely deployed security systems.
+The company nevertheless acknowledged that the findings reduce its long-term confidence in structured lattices, suggesting that future research could identify additional weaknesses. The other three papers published alongside the main result strengthen Anthropic's confidence in unstructured lattices, which represent a different mathematical approach to post-quantum security.
+The complete research papers and formal proofs are available in Anthropic's lattice cryptography research repository.
+Why Are Bitcoin and Ethereum Not Directly Affected?
+Bitcoin and Ethereum are not directly affected because their current transaction-signing mechanisms rely on elliptic-curve cryptography rather than the structured lattice problems examined in Anthropic's research. This distinction is essential. A weakness in one family of cryptographic algorithms does not automatically compromise every other system that uses mathematics to secure information.
+What Cryptography Does Bitcoin Use?
+Bitcoin primarily uses two digital signature schemes:
+- 
+ECDSA (Elliptic Curve Digital Signature Algorithm): Used by traditional Bitcoin transaction types to prove that a transaction has been authorized by the holder of the corresponding private key.
+- 
+Schnorr signatures: Introduced through the Taproot upgrade, these signatures provide additional flexibility and efficiency for Bitcoin transaction authorization.
+Both rely on elliptic-curve cryptography, particularly the secp256k1 curve. Bitcoin also uses SHA-256, a cryptographic hash function, in its proof-of-work mining process and other parts of its protocol.
+These mechanisms serve different purposes. Digital signatures establish transaction authorization, while hash functions support data integrity and mining.
+Anthropic's reported algorithm targets lattice-based mathematical problems. It does not demonstrate a method for breaking Bitcoin's elliptic-curve signatures or SHA-256.
+What About Ethereum?
+Ethereum also relies on elliptic-curve digital signatures to authenticate transactions. Externally owned accounts (EOAs), which are controlled by private keys, use ECDSA based on the secp256k1 curve.
+Smart contracts and other components of Ethereum's infrastructure use additional cryptographic mechanisms, including hash functions and cryptographic proofs.
+Although Ethereum's broader cryptographic architecture differs from Bitcoin's, its primary transaction-signing mechanism is also separate from the lattice-based systems examined in Anthropic's research. Consequently, the new algorithm does not establish that Ethereum wallets, private keys, or transaction signatures can be compromised.
+However, this does not mean that either blockchain is permanently immune to quantum computing. A sufficiently powerful quantum computer could eventually threaten elliptic-curve cryptography through algorithms such as Shor's algorithm. That is a separate, longer-term security challenge.
+What Did Coinbase CSO Jeff Lunglhofer Say About the AI Cryptography Breakthrough?
+Coinbase Chief Security Officer Jeff Lunglhofer argued that the reported breakthrough should not be interpreted as an immediate security emergency.
+In a November 30 post on X, Lunglhofer described the development as interesting but emphasized that the reported quantum algorithm has no practical impact on existing blockchain deployments or currently deployed cryptographic systems. His assessment centered on three points.
+First, the research reportedly involves quantum algorithms targeting module lattices, the mathematical structures underlying NIST's ML-KEM and ML-DSA standards.
+Second, even if the theoretical result holds up under further scrutiny, exploiting it would require quantum computing capabilities far beyond those currently available.
+Third, the finding could influence the future development of post-quantum cryptography, but it does not demonstrate that existing encryption systems have been broken.
+The company stated that it had not identified a specific, actionable AI breakthrough posing an immediate practical threat to modern cryptographic systems.
+Coinbase also highlighted the importance of distinguishing theoretical advances in cryptanalysis from demonstrated attacks against deployed infrastructure.
+Its position is particularly relevant to the digital asset industry because the security of cryptocurrency custody depends heavily on the integrity of private-key management and digital signature systems.
+The company's broader recommendation is to maintain cryptographic agility: the ability to replace existing cryptographic algorithms when stronger alternatives become necessary.
+What Does Anthropic's Discovery Mean for the Future of Crypto Security?
+The most important implication is that AI could accelerate cryptographic research, including the discovery of weaknesses in mathematical assumptions that underpin digital security. This creates both opportunities and challenges for the cryptocurrency industry.
+- AI Could Accelerate Cryptographic Research
+Traditionally, identifying weaknesses in cryptographic algorithms requires substantial mathematical expertise and extensive computational research.
+Advanced AI models can potentially assist researchers by exploring mathematical approaches, generating proofs, identifying overlooked relationships, and testing theoretical attack methods.
+Anthropic's latest findings demonstrate that AI-assisted research can contribute to meaningful developments in this field. However, discovering a theoretical algorithm is only one stage of cryptanalysis. Independent verification, practical complexity analysis, and testing against real-world parameters remain essential.
+- Post-Quantum Cryptography May Need More Diversified Security Assumptions
+The development also highlights a potential limitation of relying too heavily on a narrow group of mathematical assumptions.
+ML-KEM and ML-DSA are important components of the global transition toward post-quantum security. If future research continues to identify weaknesses in structured lattice systems, standards organizations may need to evaluate additional alternatives.
+This does not mean that existing standards should immediately be abandoned. Instead, the findings reinforce the importance of maintaining multiple cryptographic appr

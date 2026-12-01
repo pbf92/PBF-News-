@@ -1,0 +1,7 @@
+URL: https://en.gamegpu.com/news/igry/moddery-nauchilis-zapuskat-gta-6-pri-60-i-120-kadrakh-v-sekundu-na-vzlomannykh-konsolyakh-sony
+TITLE: Modders have learned to run GTA 6 at 60 and 120 frames per second on hacked Sony consoles.
+OUTLET: GameGPU
+
+An open-source research project called ps5-mvfg by developer Swordpdf has appeared on GitHub. It implements frame generation technology in Grand Theft Auto 6 on jailbroken PlayStation 5 and PlayStation 5 Pro consoles. The program is distributed under the GPL-3.0 license and is available as C source code, not as a ready-to-install release. Support for various firmware versions depends on the specific console model, and some configurations are still experimental.
+The tool offers two main operating modes depending on the console's hardware. On the powerful PS5 Pro, a custom vector frame generation method increases the base frame rate from 40 FPS to 120 FPS by removing the factory frame rate cap and working in conjunction with PSSR 2 scaling. For the standard version of the PlayStation 5, a lossless generation mode increases performance from 30 FPS to 60 FPS.
+The modification includes a built-in in-game menu for fine-tuning settings, as well as tools for monitoring the current frame rate and system component temperatures. The author notes that using the tweaked frame rate generation technology may result in increased input lag and reduced fidelity of some graphical effects. Furthermore, running at an unlocked frame rate increases the console's power consumption.
