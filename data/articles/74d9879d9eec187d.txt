@@ -1,0 +1,28 @@
+URL: https://www.eurekalert.org/news-releases/1153863
+TITLE: UT Dallas team develops way to protect data in DNA of living cells
+OUTLET: EurekAlert!
+
+University of Texas at Dallas researchers have developed a method for securely storing data in the DNA of living human cells while protecting the information from unauthorized access.
+The researchers describe the technology in a paper published online Oct. 21 in Nature Communications.
+Most DNA storage approaches have relied on synthetic DNA in a tube. The UT Dallas team put data inside living human cells instead and hid it among cells carrying similar messages. The researchers estimate that these engineered cells — compressed into a volume smaller than a raindrop — can hold hundreds of megabytes and that inserting data at multiple sites in the DNA could increase their capacity to gigabytes.
+“The core questions that we wanted to answer were: Can we store information inside living cells, and can we control how a person accesses it and reads it?” said lead author Taek Kang PhD’23, a bioengineering researcher and a Eugene McDermott Graduate Fellow alum.
+“Cells have mechanisms to copy their genetic information faithfully,” Kang said. “Embedding the data in the cells’ genomes allows it to be copied along with their own genetic information as they divide.”
+To test the DNA storage system, the research team encoded 272 characters of the lyrics to The Beatles song “Let It Be” into DNA and inserted it into human kidney cells. They then kept the cells dividing through 10 rounds of growth for about a month and sequenced the data out correctly every time.
+“It’s a storage medium that is alive. It copies and repairs itself, and we expect the next step is making it editable so you can correct or replace part of the archive without rewriting all of it,” said corresponding author Dr. Leonidas Bleris, professor of bioengineering and the Texas Instruments Bioengineering Chair in the Erik Jonsson School of Engineering and Computer Science.
+The system is called DNA CODEC (Compressed Obfuscated DNA Encoding in Cells). The researchers said it is the first to combine data storage, obfuscation and controlled access inside living mammalian cells, and they have applied for a patent.
+The security comes from what the researchers hold back. Digital text is first compressed into DNA letters, and a masking sequence of the same length is built to look exactly like the data-bearing sequences. Both go into separate groups of cells, which are then pooled, so sequencing the DNA of the population returns ambiguous information at every position. The masking cells are stored apart and serve as the key: An authorized reader also sequences them, subtracts the mask and decodes what remains. Anyone without the key faces more than 10 to the power of 179 possible reconstructions of a message this short, a number with 180 digits.
+Engineered cell lines already are grown, frozen and shipped as commercial products in protein drug production, immune cell therapies and stem cell research. The researchers’ technology would enable the cells to include a record of where a line came from and how it was altered, eliminating the need to store the information in a separate file. The researchers also point to storage where conventional media are impractical, such as extreme conditions or very long timescales.
+The work builds on years of collaborative research between Bleris and Dr. Yiorgos Makris, who was a professor of electrical and computer engineering at UT Dallas for 14 years before joining the University of California, San Diego faculty last year. Their teams focused on protecting engineered cell lines and other biological products used in research, biotechnology and medicine. In 2025 they developed a novel method to embed unique genetic identifiers in engineered cell lines, eliminating identification errors and safeguarding innovations with tamper-proof genomic tags.
+“We like to think about problems at the interface of genetic engineering with computer science and electrical engineering,” Bleris said.
+In addition to Kang, Bleris and Makris, co-authors include biomedical engineering doctoral student Zikun Zhou MS’22 and Dr. Shayan Mohammed, a former postdoctoral researcher in Makris’ UT Dallas lab.
+The research was supported by the National Institutes of Health and the National Science Foundation.
+Journal
+Nature Communications
+Method of Research
+Experimental study
+Subject of Research
+Human tissue samples
+Article Title
+DNA CODEC: compressed obfuscated DNA encoding in cells for secure in vivo data storage
+Article Publication Date
+21-Oct-2026

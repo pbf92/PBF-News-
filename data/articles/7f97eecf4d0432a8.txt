@@ -1,0 +1,30 @@
+URL: https://blogs.cisco.com/ai/cisco-and-anthropic-secure-claude-cowork-with-ai-defense
+TITLE: Cisco and Anthropic secure Claude Cowork with AI Defense
+OUTLET: Cisco Blogs
+
+AI agents are no longer just for developers. With Claude Cowork, employees can give Claude a folder and a goal: sort a quarter’s invoices, build a report from spreadsheets, or organize a shared drive. Cowork plans the work, calls tools and runs commands, often without stopping to ask.
+That capability makes the security boundary matter. Cowork works with the files and tools an employee gives it access to and runs shell commands inside an isolated Linux Sandbox. Security teams need to check those requests before they run and understand what an allowed command actually does inside that workspace.
+Earlier this year we launched AI Defense Endpoint to secure coding agents on developer machines. It’s the enterprise version of our open-source DefenseClaw project and is available to customers in private beta.
+Today we’re taking that protection beyond developers with two additions to Cisco AI Defense:
+- Integration with Claude Cowork: AI Defense guardrails, policies and audit trail extend to Cowork on macOS and Windows.
+- An endpoint detection and response (EDR) integration: An AI Defense sensor runs inside Cowork’s Linux sandbox through the integration point Anthropic built for endpoint security vendors.
+Two layers of protection
+Cowork separates the agent from the work it runs. In the Claude Desktop builds we tested, the Cowork agent uses the Claude Code engine bundled with Claude Desktop on the host computer. Its tool hooks run on the host too. Shell commands execute inside the Linux virtual machine that Claude Desktop manages.
+On the host, guardrails check the request and its result. Before Cowork sends a command into the VM, its PreToolUse hook passes the submitted command text to AI Defense on the host. AI Defense evaluates the request against its rules and inspects it. A denial stops the command before it runs. The hooks also cover file and connected tool calls. When a tool returns, PostToolUse lets AI Defense inspect the returned output, including checking for secrets.
+Start in observe mode to understand Cowork’s activity, then enable blocking and add rules for commands or destinations your organization restricts.
+An allowed command can do much more than its text reveals. A script can start other programs, read files, open network connections, or leave a background process running. Tool hooks inspect the request and returned output; they do not report each operation that happens inside the VM while the command runs.
+Inside the VM, the EDR sensor observes execution. The AI Defense sensor records processes and the programs they start, file and credential access, changes involving agent configuration, and network destinations. It reports suspicious activity such as persistence or data movement to a paste or tunnel service. This gives security teams visibility into behavior that a tool request and its final output can miss.
+Fig: Cowork’s hooks check commands on the host before they enter the VM and inspect returned output. The sensor observes activity inside the VM. Both layers contribute to one audit trail.
+Built for the way companies manage endpoints
+- Managed through existing MDM. Administrators deploy, update, enable or disable the sensor through device management, using settings Claude Desktop reads. The sensor does not download or update itself.
+- Signed by Cisco and verified by Claude Desktop. Cisco signs each sensor package with a key held in its hardware protected signing service. Claude Desktop verifies the signature whenever the Cowork workspace starts.
+One audit trail across the host and workspace
+Every guardrail decision and sensor detection uses the same record format, it is labeled as Cowork and is tied to the same device. Send those records to Splunk or an OpenTelemetry backend alongside activity from coding agents to investigate a Cowork task from its tool requests through the activity inside the workspace.
+Two ways to get started
+DefenseClaw builds a Cowork plugin and guides the user through adding it in Claude Desktop under Customize > Plugins > Add > Upload plugin. The guardrails apply from the next Cowork task.
+For a managed fleet, a managedAI Defense installation delivered through Cisco Secure Client, Intune, Jamf or another MDM covers Cowork through machine policy. Administrators can add the VM sensor with a setting; users have nothing to install. Managed hooks can be locked so users cannot turn protection off.
+Securing the agents everyone uses
+Claude Cowork brings agent capabilities to everyday business work. Cisco AI Defense gives organizations a way to govern those actions and investigate their effects: guardrails where tool requests originate, a sensor where commands execute, and a shared record for security operations.
+Anthropic’s endpoint security integration makes visibility inside the workspace possible. AI Defense connects that visibility to an organization’s device management, policies and existing security tools.
+Try it with DefenseClaw Run:
+ defenseclaw setup cowork

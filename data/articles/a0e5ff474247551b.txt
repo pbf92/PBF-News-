@@ -1,0 +1,69 @@
+URL: https://tradethatswing.com/opening-range-breakout-strategy-up-400-this-year/
+TITLE: Opening Range Breakout Strategy up 400% This Year (Strict Rules, Fully Automatable)
+OUTLET: Trade That Swing
+
+A look at the Opening Range Breakout Strategy (ORB) and how its settings, criteria, and performance change over time. NQ futures are used as the example in this article. Learn how to adapt this strategy (and others) over time, rather than seeking criteria that will work in all market conditions (unlikely).
+This article was originally written on October 6, 2025. I have kept the original article and criteria intact, which were relevant when the article was written. At the bottom, I have provided updates on how the strategy criteria change over time based on the information and moves the market is giving us.
+Recently, I sat down for a discussion with Andre, the CEO of Edgeful. Our discussion covered mistakes aspiring traders often make, as well as tips on improving performance. 
+Finally, we discussed some specific strategies, mainly the Opening Range Breakout Strategy. The strategy is up 170% or 250% over the last year (at the time of recording), based on going long and short, or only long. That’s making one trade a day…and it can be fully automated.
+Edgeful has created Algos that you can load and backtest in TradingView (plots all trade levels for you), or connect to your broker to have trades placed automatically.
+Edgeful is a research platform that shows the statistics on a wide range of patterns and circumstances, such as how often gaps fill, how often the market finishes higher or lower based on the opening hour (or other amount of time), how often a stock/future/currency pair reaches its average daily range, and much more. 
+Run statistical studies on a wide range of stocks, ETFs, futures contracts, and currency pairs. 
+But let’s get back to the interesting part. A simple strategy that produced well into triple-digit gains over the last year, making only one trade a day.
+The Strategy Results
+This article was originally written on October 6, 2025. I have kept the original article and criteria intact, which were relevant when the article was written. At the bottom, I have provided updates on how the strategy criteria change over time based on the information and moves the market is giving us.
+I actually noticed a few things on the call, and found that the default settings, which produced the above results, weren’t capitalizing on the really big movement days. A small adjustment for that, and the profit jumped to 433% over the last year. That’s a $43,310 profit on a $10,000 futures account trading 1 contract of the Nasdaq E-mini (NQ). For a smaller account, consider trading MNQ (Nasdaq E-micro). 
+That’s a fantastic return for making one trade a day. It does not account for commissions or slippage. Because it is only one trade a day, commissions didn’t adjust the overall profit by much. As you know, historical results are not always indicative of future performance.
+In my own backtest, which differs slightly from the one run during the video, the strategy produced 114 trades. 74.56% were profitable. Profit factor was 2.512. The max drawdown was $2,725, or about 12% of the account balance at the time. If that drawdown occurred when trading commenced, that would be a 27.25% drawdown on a $10,000 account.
+Because of the high win rate, consecutive losses are fairly rare. There were 3 separate instances of two losses in a row over the 114 trades. No instances of three losses in a row, although it could certainly happen.
+This is for a $10,000 account, and trading 1 futures contract through the entire year. Positions were NOT scaled up as the account grew. 
+The loss per trade was capped at $1000. That is 10% of the starting account balance, but that risk would drop as the account grows. 
+That’s more risk than I usually take on per trade, but because of the high win rate, the account was never really in danger (if the largest loss occurred near the beginning, it would have been down 27.25%). The equity curve near the top shows how the strategy tends to bounce back quite quickly…or at least it did over the last year.
+To risk less, keep the same parameters with a $20,000 account. The dollar profit remains the same at $43,000, risk is halved (5% per trade at the beginning, but drops as the account gets bigger), and percentage profit is also halved to 216%. Or use a $30,000 account to further reduce percentage risk and percentage returns.
+[I actually have a position sizing method based on maximum acceptable drawdown. It doesn’t consider individual trade risk. This position sizing method may risk 3% to 5% or more of the account routinely, because even in the event of many losses in a row, the drawdown would be within my acceptable level. Only recommended for very well-tested strategies.]
+Futures contracts are inherently leveraged. So returns would be dramatically less trading an ETF, even a leveraged ETF like TQQQ (26.7% over the last year). And it is advisable to run stats on every instrument, even if they seem related, because results will be quite different if trading ES futures, for example. Different volatility levels and tendencies would mean different parameters used for the trade.
+The ORB Strategy
+The ORB Strategy buys or sells when the price has a 5-minute candle close (changing this will dramatically change results) outside the high or low of the first 15 minutes. 1 trade a day, if it triggers. Technically, the stop loss is the other side of the opening range, and the target is 50% of the opening range.
+It seems like that is a negative reward:risk! Risk the whole opening range to only make half the opening range???
+Sort of. Remember, risk is capped at $1000, which is 50 points on an NQ contract. If the opening range is bigger than that, then risk is still capped at 50 points. So in actual practice, the average winning trade is about $846, and the average losing trade is $987, which is closer to 1:1 than it first appears. The high win rate makes it profitable. And palatable for many traders since there are relatively few extended drawdowns.
+Here are screenshots of the last couple of trades the strategy took. The first was a winner, hitting the target, while the next was a loser, hitting the stop loss.
+The conditions were long only and 1 trade per day. So, if ORB is broken to the downside first, all trades for the day are ignored, even if the price breaks ORB to the upside later in the day. You can see a couple of examples of this on the chart, where there are no trades after an ORB break lower.
+The Conditions/Settings for This Test
+In the video, we tested out scenarios for taking both long and shorts, just longs, and capping opening ranges at 0.5% (if the opening range is bigger than that, there is no trade).
+In my own test, which produced higher returns of 433% over the last year, I expanded the opening range limit to 0.8%. This had a dramatic effect. It increased the number of trades and profit considerably, essentially taking advantage of higher movement days. 
+It was long only because most of the year has been moving higher. 
+When I ran the test from May 1 to October 3 (uptrend period), the profit was actually higher (450%) than for the entire last year (433%), highlighting that it seems to pay to play in alignment with the major trend, and ignore trades in the opposite direction. This is only tested on uptrends and optimal performance came from only taking longs. Don’t assume the same results from downtrends, as downtrends act differently. I need to do more research on settings for downtrends. At a glance, the results were not very good from just flipping the criteria to only take shorts in a downtrend.
+How can you determine the major trend? Watch the Weekly Market Outlook or track the market health indicators yourself.
+Here are the settings for the test. Each day of the week (all customizable) are the same as the one shown.
+And the next page of settings in the algo:
+Every instrument is different and has its own personality. Context is also important, as discussed. An overall uptrending period seems to do better with ORB longs only, for NQ. Certain days of the week also perform better than others. You can run the stats and exclude certain days if they tend to perform poorly. All these settings can be tested in Edgeful, and customized in the Edgeful Algos.
+Or, just trade the ORB strategy on your own. You can track how it performs by day of week, opening range size, which target gets hits the most…as this will change over time. Edgeful provides the data. This means the settings will change over time. These settings may no longer work at some point. It is the trader’s job to monitor what is working recently and update the strategy inputs accordingly.
+You may also be interested in the Gold Initial Balance Breakout Day Trading Strategy (fully automated as well).
+March 5, 2026 Update
+The basic strategy stays the same over time, but there may be times it is not worth deploying, or when the criteria need to be updated. We can see this by monitoring results and reviewing the price action.
+This is done every week or two so that as conditions change, they are adapted to. This was discussed in the video above.
+Here are some recent observations:
+- Shorts haven’t helped. Sticking with long only.
+- Thursdays have not worked great for longs. Avoid till they improve.
+- Ideally, a bigger max loss is used. This allows the price to chop around (which it has) while still eventually hitting the target. This requires a larger account, though. The increased win rate more than offsets the smaller R:R.
+The following stats are for a $2000 maximum loss per trade, with a $30,000 account, over the last 3 months. Position size is one contract.
+Keeping risk capped at $1000 still performed well, but only captured about half the profit of expanding the risk level.
+Other options to consider:
+- A “move to breakeven” criteria
+- Multiple targets
+July 11, 2026 Update
+A few things are noteworthy:
+- The bigger stop loss isn’t currently required. $2000 max loss is more room than required. $1500 is working better.
+- Thursdays continue to be horrible, so continue to avoid them until they improve.
+- Mondays have also not been good for quite some time. So they can be avoided as well.
+- Long only is still better than long and short.
+- ORB size was kept between 0 and 0.8%.
+As discussed earlier in the article, just because the strategy can be automated doesn’t mean it is set-and-forget-forever. Stay on top of what is working and what isn’t, because conditions do change.
+We are and have been in choppier conditions. This can be seen on the daily chart. Therefore, the equity curve tends to be pretty flat, followed by bursts higher when there are a few winning days in a row. This was discussed earlier in the article: the overall trend does tend to affect results of this day trading strategy.
+Here are the stats over the last 90 days, based on a $30,000 account trading 1 contract.
+Nov. 28, 2026 Update
+Edgeful now automates the process of finding strategy settings for what you are looking to achieve. You can input what you want from the strategy, and then it will run through millions of combinations (different SL and target sizes, long vs short, time frame, days of the week, etc.) to show ideas on how to set up the algo/strategy.
+I ran through many combinations for the last six months, and one thing stands out:
+- The optimal strategy criteria have shifted to higher reward-to-risk, and the win rate won’t be as high.
+Settings that are working have smaller stop loss sizes, such as 20%-40% of ORB, and often have targets of 50% to 100% of ORB. This shifts the strategy from capturing small, likely wins (before) to a 50%-60% win rate while capturing bigger profits when the price does run. 
+This makes sense in recent volatility. With more chaotic price moves, the money is in capturing the bigger moves. The following report (6 months) shows that the top-performing NQ Orb strategy criteria have lower win rates than before, now about 50%-60%, but the size of wins is much bigger relative to the size of losses (PF), typically about 2.4x a
