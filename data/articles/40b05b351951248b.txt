@@ -1,0 +1,62 @@
+URL: https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/labourmarketoutcomesfollowingcommunityledmusculoskeletaltreatmentengland/april2016tomarch2025
+TITLE: Labour market outcomes following community-led musculoskeletal treatment, England: April 2016 to March 2025
+OUTLET: Office for National Statistics
+
+- In the 12 months leading up to community-led treatment for musculoskeletal (MSK) problems in England, average earnings and the likelihood of employment declined while the likelihood of benefits receipt increased, indicating a decline in labour market outcomes before treatment.
+- At 12 months after treatment, the average monthly earnings among individuals receiving treatment in physiotherapy services were £141 higher than expected without treatment; the likelihood of employment was 1.2 percentage points higher, and the likelihood of benefits receipt was 0.2 percentage points lower.
+- At 12 months after treatment, the average monthly earnings among individuals receiving treatment in MSK services were £105 higher than expected without treatment; the likelihood of employment was 0.5 percentage points higher, and the likelihood of benefits receipt was 0.2 percentage points lower.
+- At 60 months after treatment, the average monthly earnings were £668 higher among individuals receiving treatment in physiotherapy services than expected without treatment; the likelihood of employment was 8.2 percentage points higher, and the likelihood of benefits receipt was 7.4 percentage points lower.
+- At 60 months after treatment, average monthly earnings were £465 higher among individuals receiving treatment in MSK services than expected without treatment; the likelihood of employment was 4.4 percentage points higher, and the likelihood of benefits receipt was 17.1 percentage points lower.
+- Earnings among people remaining in paid employment in each time period followed a similar post-treatment pattern to earnings across the whole study population (including those not in paid employment); this suggests that higher overall earnings may reflect both more people being employed, and employees working more hours or receiving higher hourly pay.
+Back to table of contents
+Labour market outcomes following community-led musculoskeletal treatment, England: April 2016 to March 2025
+Dataset | Released 1 December 2026
+Changes in employee earnings, employment and receipt of any benefit before and after community-led treatment for musculoskeletal problems. 
+Age standardisation
+Age standardisation allows outcomes to be compared over time while accounting for differences in the age distribution of the study population. Monthly outcomes were standardised to the age distribution of each treatment group at the end of the treatment period. Therefore, the age-standardised estimates represent the expected outcomes, if the population at each time point had the same age distribution as the relevant treatment group at the end of treatment.
+Interrupted time series
+A statistical approach that uses observations from before and after an event (such as treatment) to assess whether it is associated with a change in the level or trend of an outcome (such as pay, employment status or benefits receipt) over time.
+Linear regression
+A statistical method used to estimate the relationship between an outcome and one or more explanatory variables. In this analysis, linear regression was used to extrapolate trends in average earnings, and the likelihood of employment and benefits receipt before treatment. This informs the counterfactual scenario of how these outcomes might have changed if treatment had not been received.
+Physiotherapy services
+NHS services that use exercise, movement, manual therapy, and education to help people manage pain, recover from injuries or surgery, and improve mobility. Further information is available on the NHS physiotherapy services page.
+Musculoskeletal services
+NHS services that assess, diagnose, and treat MSK conditions. They can include physiotherapy, occupational therapy, and pain management, as well as further referral to other specialists or for tests. These tests, if needed, may include magnetic resonance imaging (MRI) or computed tomography (CT) scans. Further information is available on the NHS musculoskeletal services page.
+Back to table of contents
+Study data
+We created a de-identified, person-level dataset by linking NHS England's Community Services Data Set (CSDS) with:
+- the 2011 Census of England and Wales
+- death registrations data from the Office for National Statistics (ONS), covering January 2009 to December 2025
+- Pay As You Earn (PAYE) Real Time Information (RTI) records from HM Revenue and Customs (HMRC), covering April 2016 to March 2025
+- benefits data from the Department for Work and Pensions (DWP), covering April 2016 to March 2025
+The study population comprised 62,910 individuals receiving treatment in physiotherapy services and 119,618 individuals receiving treatment in musculoskeletal (MSK) services in England who:
+- were counted in the 2011 Census of England and Wales and could be linked to NHS, HMRC, and DWP records
+- had a primary reason for referral of "MSK Problems" recorded in the CSDS
+- received treatment through physiotherapy services or MSK services between 1 April 2017 and 30 November 2022
+- had an elective (non-emergency) referral with less than two years between referral and first attended appointment
+- were aged 25 to 64 years at their first attended appointment
+Where an individual had more than one qualifying referral, we selected the earliest referral. The physiotherapy and MSK treatment services were analysed separately, and individuals could appear in both treatment services.
+Earnings and employment outcomes
+PAYE RTI and benefits data were converted into monthly observations and calendarised using the methods described in our Monthly earnings and employment estimates from Pay As You Earn Real Time Information (PAYE RTI) data methodology to derive monthly employee pay (gross earnings). Where an individual had a Census ID linking to multiple PAYE records within a month, earnings were summed across all matching records. Negative monthly earnings values were recoded to zero, and monthly earnings above the 99.9th percentile were top coded at the 99.9th percentile value. Employee earnings were then deflated to 2025 prices using our Consumer Prices Index including owner occupiers' housing costs (CPIH) dataset. Individuals were classified as paid employees if their gross monthly earnings exceeded £0, and as receiving benefits if they had a qualifying benefit record in that month.
+Benefit outcome
+The benefit outcome was derived from DWP records and represented receipt of any benefit in the following categories:
+- disability benefits - including Disability Living Allowance (DLA) and Personal Independence Payment (PIP)
+- employment support benefits - including Employment Support Allowance (ESA), Incapacity Allowance, passported Incapacity Benefit, and Severe Disablement Allowance (SDA)
+- Universal Credit benefits excluding employment support benefits - including Income Support, Jobseeker's Allowance (JSA), Housing Benefit, and Universal Credit
+- Universal Credit benefits and employment support benefits - including Income Support, JSA, Housing Benefit, Universal Credit, ESA, Incapacity Allowance, passported Incapacity Benefit, and SDA
+- Carer's Allowance
+Analysis methods
+We used an interrupted time series approach to examine changes in monthly employee earnings and the likelihood of employment and benefits receipt before and after treatment through physiotherapy services and MSK services.
+The period between the first and last attended appointments was defined as the treatment period, with the month of the last appointment (defined as end of treatment) designated as Month 0. Outcomes were age-standardised to each treatment group's age distribution at Month 0 to account for changes in the population's age profile over time.
+For each outcome and treatment group, we used linear regression to extrapolate trends from the point at which the pre-treatment trajectory began to change. This turning point was identified from the observed data using statistical change-point detection techniques. Models were fitted from this point to the start of treatment and projected for up to 60 months after treatment to produce counterfactual estimates (the estimated earnings, employment and benefit trends in the absence of treatment). Monthly differences between observed and counterfactual outcomes were then calculated. Statistical uncertainty was presented using simulation-generated 95% confidence intervals.
+More information on the terminology used in this section is available in Section 3: Glossary.
+Strengths and limitations
+This study used linked administrative data covering nearly all of the population of England, to examine earnings, employment and benefits receipt before and after community-led MSK treatment, with outcomes followed for up to 60 months after treatment.
+We performed data linkage successfully for nearly all 2011 Census respondents with a high degree of accuracy, as reported in our 2011 Census linkage to DWP master key and encrypted National Insurance number (NINo) methodology.
+As this is an observational study, the findings show associations and cannot establish that MSK treatment caused changes in labour market outcomes. Counterfactual estimates were based on pre-treatment trends and may not fully represent what would have happened without treatment.
+PAYE data do not capture self-employment, so in this analysis, the self-employed are recorded as non-employees and earning £0. We did not have data on individuals' underlying health and severity of their MSK condition, and treatment outcomes may vary according to these factors.
+Not all providers of NHS community-led physiotherapy services and musculoskeletal services submit patient data to NHS England. Patients treated by these providers will not appear in the CSDS extract used in this analysis, and we do not have information on the providers that are missing. We are therefore unable to assess the extent to which our analysis is representative of all patients who received these services in England during the study period.
+Collaboration
+NHS England commissioned this analysis from the ONS to better understand the labour market impacts of community-led treatments for MSK.
+Back to table of contents
+Office for National Statistics (ONS), released 1 December 2026, ONS website, statistical bulletin, Labour market outcomes following community-led musculoskeletal treatment, England: April 2016 to March 2025

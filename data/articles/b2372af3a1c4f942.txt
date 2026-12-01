@@ -1,0 +1,17 @@
+URL: https://arxiv.org/abs/2611.38190
+TITLE: Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models
+View PDF HTML (experimental)
+            Abstract:Passage-deletion effects and interactions in retrieval-augmented generation (RAG) can differ across language-model readers, making direct transfer of evidence-use explanations unreliable. We formulate transfer as selective verification of intervention-defined claims under a limited target-response budget. For each question, four fixed passages define 16 contexts and a response surface from which we compute four deletion effects and six pairwise interactions. A coefficient-wise mixture prior borrows source-reader information while retaining a diffuse target-specific component. Sequential Monte Carlo incorporates target observations selected by a claim-directed Bayesian investigator or a recurrent proximal policy optimization (PPO) investigator. Across five model families and three multi-hop question-answering datasets, Bayesian verification attains mean noise-corrected contrast error of 0.025 at 32 target responses, versus 0.040 for target-only inference (paired difference -0.0150, Holm-adjusted p<0.001). In an independent Qwen3-235B predictor audit, Bayesian-verified explanations yield a noise-corrected Brier score of 0.078, compared with 0.100 without explanations. PPO attains error of 0.026, without a statistically supported advantage over Bayesian acquisition. Claim-level correction, negative-transfer controls, and independent reference measurements delimit the reliability of transferred explanations.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

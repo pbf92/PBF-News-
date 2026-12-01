@@ -1,0 +1,16 @@
+URL: https://cyberinsider.com/anthropic-claude-quantum-algorithm-post-quantum-cryptography/
+TITLE: Anthropic’s Claude finds theoretical quantum attack on lattice cryptography
+OUTLET: CyberInsider
+
+Anthropic has published four papers on the mathematics behind post-quantum cryptography, one of which describes a new quantum algorithm discovered by an unreleased Claude model.
+The method is theoretically faster on much larger versions of certain problems, but it does not threaten the cryptographic standards in use today.
+The announcement follows speculation that an AI lab had cracked RSA-2048. The papers concern lattice problems and offer no evidence of an RSA break. Anthropic says it shared draft results with outside cryptographers and the US government before publication. The Cryptography Incident Review Group (CIRG) says several of its members received the findings on November 16.
+Today’s standards are safe
+The research concerns two standards that the US National Institute of Standards and Technology (NIST) finalized in 2024. ML-KEM lets two systems establish a shared secret that can be used to encrypt a connection. ML-DSA provides digital signatures, which can be used to verify who signed a software update and whether it was altered. Both rely on hard math problems involving structured lattices.
+Anthropic found that a quantum computer could take advantage of that structure to solve certain lattice problems more efficiently as one mathematical parameter grows. Both standards keep that parameter fixed at 256 and reach higher security levels by adding more components of that same size. At today’s settings, CIRG says the new method would require vastly more computation than the best-known attacks, which are already out of practical reach.
+The finding gives researchers a reason to look more closely at the algebraic structure that makes these schemes efficient. The other three papers gave Anthropic and CIRG more confidence in schemes based on unstructured lattices, which use less algebraic structure. The company released the papers alongside machine-checkable proofs written by AI models so other researchers can examine the results.
+What users and organizations should do
+For users, the research gives no reason to turn off post-quantum encryption or replace keys. Cloudflare says the findings leave its deployed protections intact and that it is continuing its post-quantum rollout.
+CIRG also recommends that organizations keep migrating.
+“At present, the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires”
+The group advises organizations adopting the NIST standards to use the highest security level their applications can support. It also recommends combining algorithms that rely on different kinds of math, so one can still offer protection if the other fails, and building systems that let operators replace an algorithm quickly if later research uncovers a practical weakness.

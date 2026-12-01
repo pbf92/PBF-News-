@@ -1,0 +1,18 @@
+URL: https://arxiv.org/abs/2611.38195
+TITLE: Contingency Planning with Latent World Models under Irreversible Outcomes
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:Contingency Planning with Latent World Models under Irreversible Outcomes
+View PDF HTML (experimental)
+            Abstract:Latent world models plan in a compact latent space by predicting the outcomes of actions. However, these planners typically judge a plan by one deterministic rollout and its latent distance to the goal. When the environment is stochastic and some outcomes are irreversible, this fails. The rollout averages the possible outcomes and hides the risk, the distance ignores whether the goal is still reachable, and a fixed action sequence cannot react to new observations. To address this, we introduce Contingent Latent Planning (CoLaP). CoLaP keeps the world model frozen and trains from offline data without rewards. It samples several futures for each plan, scores them with a learned asymmetric time-to-goal that makes irreversible failures costly, and lets the plan branch on what the agent will observe. We evaluate CoLaP on nine stochastic navigation, reaching, and manipulation tasks, where it achieves the highest average success rate.
+    
+Current browse context:
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
