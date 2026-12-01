@@ -1,0 +1,17 @@
+URL: https://primexbt.com/news/anthropics-claude-assisted-paper-targets-lattice-cryptography-not-bitcoin-or-eth/
+TITLE: Anthropic’s Claude-assisted paper targets lattice cryptography, not Bitcoin or Ethereum
+OUTLET: PrimeXBT
+
+An upcoming paper produced with Anthropic's Claude targets lattice-based cryptography, a possible defense against quantum computers. Cryptocurrency researchers say it does not appear to threaten Bitcoin or Ethereum as they operate today.
+Anthropic's forthcoming AI-assisted research could expose weaknesses in security systems designed to withstand future quantum computers, but cryptocurrency researchers told CoinDesk it does not appear to threaten Bitcoin or Ethereum. The paper has not yet been publicly released, so its practical implications remain uncertain.
+The paper targets lattice-based systems, not RSA
+The anticipated findings concern lattice-based cryptography, which underpins several security standards being adopted to protect digital communications against quantum attacks. Nadim Kobeissi, director at Symbolic Software, said he obtained an advance copy of the paper, set for publication this week.
+Kobeissi said the findings appeared to have been discovered through prompts to Claude. However, he said they do not concern RSA, nor do they affect blockchains like Bitcoin or Ethereum.
+Bitcoin and Ethereum rely on different math
+Bitcoin and Ethereum rely on elliptic-curve digital signatures to authorize transactions, rather than the lattice-based systems reportedly involved in Anthropic's research. Rob Hamilton, a Bitcoin Core contributor and CEO of custody firm AnchorWatch, said the paper has zero impact on Bitcoin because it focuses on hash-based signatures.
+Bitcoin developers have been exploring hash-based digital signature schemes as a possible future defense against quantum computers. These signatures rely on the security of cryptographic hash functions, which Bitcoin already uses in mining for its proof of work.
+Where the risk actually sits
+Dev Ojha, a Zcash cryptographer and founder of Valar Group, said the reported research raises questions about whether 128-bit lattice-based systems provide sufficient protection over the long term. Higher-security versions can use 192-bit or 256-bit settings for an additional safety margin, he pointed out.
+Ojha also said existing elliptic-curve systems would be vulnerable to sufficiently powerful quantum computers before lattice-based systems. As he told CoinDesk: "The elliptic curves will break first."
+Source: CoinDesk
+Trading involves risk.

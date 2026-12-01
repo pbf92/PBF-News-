@@ -1,0 +1,21 @@
+URL: https://www.insurancebusinessmag.com/ca/news/breaking-news/anthropic-reportedly-breaks-heavy-duty-encryption-standard-raising-new-questions-for-cyber-insurers-599359.aspx
+TITLE: Anthropic reportedly breaks heavy duty encryption standard, raising new questions for cyber insurers
+OUTLET: Insurance Business
+
+Anthropic is preparing to announce that it has found a way to break ML-KEM, a widely used encryption standard built to withstand future quantum computers, the Guardian reported on Monday.
+The company hasn't published the result or commented. Cryptographer Nadim Kobeissi said on X that he had seen a copy and called it "very significant." He added that it appeared to have been found entirely by prompting Claude, Anthropic's AI model.
+The attack is reportedly a quantum algorithm, so it needs a quantum computer far more powerful than any built so far, but as we explain below - the risk is real, and it's relevant right now. The Guardian also reported that the method may be hard to put into practice even once one does. RSA, the older and more common form of encryption, is not affected.
+ML-KEM, formerly known as CRYSTALS-Kyber, is the post-quantum key-exchange standard that NIST finalized as FIPS 203 in August 2024. It was built to take over from methods such as RSA, which a large enough quantum computer could break, and NIST has encouraged organizations to adopt it.
+According to the Guardian, ML-KEM is now used by cloud providers, VPN services and messaging apps, among them Signal, Amazon and the National Security Agency. If the result holds up, those users would have to find another way to secure their data, at considerable time and cost.
+Separately, Germany's cybersecurity agency, the BSI, is reportedly looking into unverified claims that RSA-2048 has been broken. That inquiry is not connected to Anthropic's work.
+Read next: US Treasury sounds alarm on Anthropic AI as experts warn Mythos could accelerate cyber threats
+For cyber underwriters, the most direct concern is what security researchers call "harvest now, decrypt later," in which attackers steal encrypted data today and store it until they can read it. A theft in 2026 could become a known breach years later, raising questions about retroactive dates and continuity of cover.
+Moving to ML-KEM has been the main defense against that risk. At InsuranceFest in July, WTW's Garrett Droege urged brokers to start preparing clients for post-quantum cryptography using NIST's guidance. If ML-KEM is weakened, insureds that followed that advice could need a second migration, and underwriters may need to rewrite the encryption questions on cyber applications.
+In October, the Government Accountability Office said federal agencies needed to do more to prepare for the quantum threat to encryption.
+If Kobeissi is right, a readily available commercial AI model has found a weakness in a standard that cryptographers vetted for years. Scott Aaronson, a theoretical computer scientist, told the Guardian he expects more such findings, and that if a classical attack on RSA exists, AI is likely to be what finds it. An attack of that kind would run on ordinary computers and would not have to wait for quantum hardware.
+Read next: How Anthropic's Mythos is fueling cyber risk aggregation fears
+The report arrived just a few hours after chief executive Dario Amodei said Anthropic had delayed pretraining its next model by at least six weeks, to January, to improve security around its model weights and the model's alignment. In the same essay, he said Anthropic had found and fixed more than 18,000 security issues in its own systems using AI-driven vulnerability discovery.
+Both disclosures involve AI finding security weaknesses at scale, the capability that has concerned cyber insurers since Anthropic's Mythos model emerged in April.
+Brokers may want to ask cyber clients at renewal:
+Anthropic had not published its findings at the time of writing, and NIST had not commented publicly.
+Read next: Anthropic's IPO filing admits a worst-case AI disaster could be too big for insurers to cover
