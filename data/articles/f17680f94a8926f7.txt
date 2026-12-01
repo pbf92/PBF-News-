@@ -1,0 +1,26 @@
+URL: https://tech.yahoo.com/ai/claude/articles/anthropic-lattice-papers-not-threaten-203500353.html
+TITLE: Anthropic’s lattice papers do not threaten Bitcoin, cryptographer says
+OUTLET: Yahoo Tech
+
+Anthropic released four research papers on lattice cryptography late on Monday, and the attack at their center does not reach Bitcoin (BTC) or Ethereum (ETH). Both networks sign transactions with elliptic-curve cryptography, not lattices, and a cryptographer who had read the result in advance said on Monday he does not believe it affects either coin "as they are deployed today".
+The stakes were a weekend of rumors that an AI lab had broken the encryption behind wallets and banks. The papers show something narrower: a theoretical quantum attack on the math behind two new post-quantum standards, ML-KEM and ML-DSA, at key sizes far beyond anything in use. Bitcoin traded at $60,495 at 20:30 UTC on Tuesday, up 4.4% over 24 hours; ETH was at $1,685, up 4.0%.
+In plain English
+- Anthropic published a quantum attack on lattice math, the basis of the new "post-quantum" encryption standards.
+- Bitcoin and Ethereum keys use elliptic curves, not lattices, so this attack does not apply to them.
+- Even against the standards it targets, an independent panel of 21 cryptographers calls the attack's cost "galactic".
+Put simply: your coins are protected by different math from the math this paper attacks.
+What Anthropic actually published
+The four papers went up on GitHub with a Lean 4 formalization of their results. Anthropic says the results "were discovered by an internal research Claude model" and that AI models wrote the formal proofs. The lead paper is titled "Galactic quasi-polynomial quantum algorithms for integral and module lattices".
+"The results do not have practical, real-world consequences for today's security systems," Anthropic wrote on X. The lab said it tested whether the method could be extended into a practical threat to widely deployed schemes, "it could not", and that it still regards ML-KEM and ML-DSA as "two of the strongest public key algorithms available".
+The lab did concede a cost: the results "lower our long-term confidence in structured lattices", the family both standards rely on. The other three papers, it said, raise confidence in unstructured lattices.
+Why the outside panel calls it "galactic"
+Anthropic shared the results on November 16 with members of the Cryptography Incident Review Group (CIRG), a panel of 21 cryptographers from Stanford, MIT, IBM Research, EPFL and other institutions. Its first statement, dated November 30, says the new algorithm needs "vastly more computation than the best previously known attacks" on ML-KEM and ML-DSA, attacks that were already "far beyond practical reach".
+To give a sense of scale, the panel estimates that even 21000 quantum operations would fall far short of the attack's cost on the smallest parameter sets. The result matters on paper: if the standards were scaled up in one particular way, their quantum security would grow more slowly than believed. ML-KEM and ML-DSA scale the other way, the panel notes. Anthropic reported no improvement in classical, non-quantum attacks on mainstream lattice systems.
+The panel still expects the attack to improve, and it calls the key open question whether that will ever cut the cost of breaking real systems. Its advice is to keep moving to post-quantum cryptography, pick the highest security level an application allows, and combine schemes with different math.
+Where this leaves Bitcoin and Ethereum
+The scare started on Sunday, when Anthropic engineer Steve Weis posted a bare link to the newly launched CIRG site. On Monday morning, before the papers were out, applied cryptographer Nadim Kobeissi said he had obtained a copy, that the result was "very significant", and that it "does not concern RSA".
+Bitcoin's signatures (ECDSA and, since Taproot, Schnorr) and Ethereum's account keys run on the secp256k1 elliptic curve. The long-running quantum worry for both is a different one: a large, error-corrected quantum computer running Shor's algorithm, which no one has built. Monday's papers do not change that timeline.
+Where they could matter later is in the migration away from elliptic curves, because most planned replacements are lattice-based. Algorand's roadmap, for one, relies on Falcon, a lattice signature scheme. CIRG's advice to use hybrids and agile designs is aimed squarely at projects like that.
+New to this? Our guide to what Bitcoin is explains how public-key cryptography keeps your coins yours.
+The next step belongs to outside researchers: the papers and proofs are public now, and CIRG labels its statement an initial assessment, so expect follow-up work testing whether the attack can be pushed toward practical key sizes.
+Read original story Anthropic's lattice papers do not threaten Bitcoin, cryptographer says by Rommert Beld at 99bitcoins.com

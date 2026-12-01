@@ -1,0 +1,28 @@
+URL: https://247wallst.com/investing/2026/12/01/anthropic-says-unreleased-claude-models-found-a-theoretical-attack-on-post-quantum-encryption/
+TITLE: Anthropic Says Unreleased Claude Models Found a Theoretical Attack on Post-Quantum Encryption
+OUTLET: 24/7 Wall St.
+
+Anthropic Says Unreleased Claude Models Found a Theoretical Attack on Post-Quantum Encryption
+This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them.
+After the U.S. market closed on November 30, 2026, Anthropic (NASDAQ:ANT) published four theoretical papers on lattice cryptography. Lattices are the math under ML-KEM and ML-DSA, two U.S. government-approved standards built to resist future quantum computers.
+Anthropic says unreleased Claude models found the results. Its public repository says they “were discovered by an internal research Claude model” and that AI models wrote the formal proofs that came with them. The company has not named the model.
+The stock had already moved before any of this was public. Shares closed at $106.45, up 15.86%, or $14.57. That was the highest close since the November 19 Nasdaq debut, and the stock then traded at $104.44 after hours at 7:59 p.m. ET, down 1.89%.
+Nobody knows yet what drove the regular-session gain. If you hold ANT, you own a company that has just shown it can produce verified new mathematics, and you own it after a 28.6% rise from the $82.79 close on November 25.
+Anthropic’s debut lines up with the pattern we keep seeing in the biggest tech winners before anyone agrees on the story, the traits we cataloged in a free playbook here: The Next Nvidia Playbook.
+What Anthropic’s Lattice Papers Actually Prove
+The main paper, “Galactic quasi-polynomial quantum algorithms for integral and module lattices,” describes a quantum algorithm that solves certain module-lattice problems in quasi-polynomial time. Those problems include versions of Module-LWE, the problem ML-KEM relies on.
+An exponential-time attack needs many times more work every time the key gets longer, and that is the protection good encryption counts on. Quasi-polynomial time grows much more slowly in theory. But the result is asymptotic, which means it describes what happens as keys grow without limit, so its fixed overhead can outweigh any gain at the key sizes actually in use.
+The repository calls the method “not practical for the parameter sets of ML-KEM and ML-DSA” and says the formalization machine-checks 132 main theorem statements and 190 intermediate ones. Anthropic says the results “do not have practical, real-world consequences for today’s security systems.” It also shared drafts with outside cryptographers and the U.S. government before publishing.
+Why Cryptographers Still Say Keep Migrating
+The Cryptography Incident Review Group is a panel of 21 researchers. In a statement on November 30, it said the attack needs “vastly more computation than the best previously known attacks” and wrote: “We recommend continuing the transition to post-quantum cryptography.”
+Anthropic does admit the work will “lower our long-term confidence in structured lattices,” although its three other papers raise its confidence in unstructured ones.
+That adds weight to the panel’s call for hybrid schemes and for systems that can switch algorithms quickly. Bitcoin (CRYPTO:BTC) and Ethereum (CRYPTO:ETH) use different math to authorize transactions, and researchers saw no immediate threat to either.
+How Discovery Becomes a Product
+An AI that finds new mathematics and formally checks it gives Anthropic a research product it can sell to labs and governments. Briefing cryptographers and Washington before publishing also wins trust from the security-focused buyers who sign the largest contracts.
+OpenAI appears to be taking a different approach. Its research chief, Mark Chen, reportedly told researchers to stop using the company’s AI on math that could threaten cryptography and warned that a breakthrough could “melt the internet.” That account has not been independently confirmed.
+What the Rally Leaves ANT Shareholders to Weigh
+At $106.45, ANT carries meaningful valuation risk. The math is impressive, but it brings in no revenue, and the stock is already 28.3% above its $83.00 IPO price before its first earnings report as a public company.
+Newly listed stocks tend to be volatile. The 10.98% gain on November 27 and the November 30 jump had no identified cause. The $115.10 intraday high on debut day shows how far early buyers pushed the price.
+IBM (NYSE:IBM | IBM Price Prediction) has more direct exposure to the shift to post-quantum encryption. Its researchers helped design the lattice algorithms behind ML-KEM and ML-DSA, and the review group’s advice to keep migrating supports demand for its services. The stock closed at $245.24, down 14.93% for the year to date.
+If ANT closes below $97.17, its previous high close, before its first earnings report, the momentum argument no longer holds.
+Contact [email protected] for any questions or corrections.

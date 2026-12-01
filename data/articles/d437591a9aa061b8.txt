@@ -1,0 +1,26 @@
+URL: https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found
+TITLE: Can AI break post-quantum encryption? Here’s what Anthropic found
+OUTLET: Malwarebytes
+
+In this article
+- Anthropic’s Claude found a theoretical attack on the math behind two post-quantum standards
+- The attack is impractical, and experts say the rollout should continue
+- The real risk is that attackers will harvest data now and decrypt in the future
+- Keep your apps updated and watch for fake security alerts
+Anthropic’s AI found a theoretical way to attack some of the math behind post-quantum encryption. No reason to panic, though.
+Anthropic published papers revealing that an unreleased Claude model had found a new way to attack the mathematics behind two post-quantum encryption standards designed to withstand future quantum computers. ML-KEM helps to create encryption keys and ML-DSA is used for digital signatures.
+While it sounds alarming, the short version is that your banking, messaging and passwords are not at risk today. The longer version says something about where AI and cryptography are heading.
+According to the BBC, Anthropic says the method could not be extended into a practical threat. It also found no improvement in attacks using conventional computers against mainstream lattice-based systems, and no better quantum attack on unstructured lattices. Its other research actually raises confidence in unstructured lattices.
+Lattice cryptography hides a secret inside a huge grid of points. The grid has thousands of dimensions, so finding the secret from the grid is believed to be extremely hard, even for quantum computers. Anthropic’s AI found a quantum method that, on paper, exploits the structure that makes module lattices efficient. At the sizes used in current systems, though, it’s far slower than known attacks, so it has no practical effect today. The Cryptography Incident Review Group (CIRG) described the amount of computing power it would need as “galactic.”
+Structured lattices underpin both standards. Anthropic says the findings lower its long-term confidence in structured lattices and are “a limited signal” that weaknesses could be found later.
+Anthropic shared its results with the US government and the CIRG before publication. CIRG said the attack “falls far short of compromising” the current standards from the US National Institute of Standards and Technology (NIST). It added that it is “reasonable to expect that the attack will be improved in the near future.”
+CIRG urged organizations to keep moving to post-quantum standards. Delaying the transition would prolong reliance on existing systems. A future quantum computer could break those systems with far fewer resources than the new attack would require.
+The real long-term risk is “harvest now, decrypt later.” Attackers can store encrypted traffic today in the hope of decrypting it once powerful enough quantum computers are available. Post-quantum standards like ML-KEM help protect against that, which is why experts say the migration should continue.
+How to stay safe
+There is not a lot you can do right now as a result of this research. But a few everyday precautions still apply:
+- Keep your operating system, browser, and apps updated. Some browsers and services are already rolling out post-quantum protection, so updates matter.
+- Ignore “your encryption is broken” messages. Expect scammers to exploit the headlines to push fake alerts or bogus “quantum-safe” products. Real encryption changes never need you to click a link or pay.
+- Stick to the basics that stop most real attacks. Use strong, unique passwords or passkeys, turn on multi-factor authentication where available, and be cautious with unsolicited messages.
+This is a theoretical result with no practical effect today. It does show, once again, that AI can help researchers find mathematical weaknesses, which should push defenders to move faster, not slower.
+Browse like no one’s watching.
+Malwarebytes Privacy VPN encrypts your connection and never logs what you do, so the next story you read doesn’t have to feel personal. Try it free →

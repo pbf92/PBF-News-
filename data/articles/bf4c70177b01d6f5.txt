@@ -1,0 +1,17 @@
+URL: https://www.neoteo.com/en/anthropic-brings-claude-projects-beta-to-team-and-enterprise
+TITLE: Claude Projects for Team and Enterprise access
+OUTLET: NeoTeo
+
+Anthropic announced Claude Projects in public beta for Team and Enterprise on November 30, 2026. For eligible Team organizations, default rollout is scheduled to begin December 9; Enterprise organizations need an authorized administrator to enable it during the beta. Anthropic’s release notes and organization setup guide describe the announcement and access rules.
+Projects centers on a coordinator conversation that can send related tasks to parallel threads and gather their results, according to Anthropic’s announcement. For broader context on changes to major AI assistants, see our earlier look at GPTs, Gemini Gems, and Claude Projects.
+Who can access Claude Projects on Team and Enterprise?
+The activation path and eligible seats differ by plan. Anthropic says every Team seat works with Projects; Enterprise access covers Premium, Standard, and usage-based seats other than Lite.
+Anthropic lists some organizations as ineligible, including those using HIPAA, zero data retention, customer-managed encryption keys, certain custom data-retention settings, or a third-party provider such as Amazon Bedrock.
+What must administrators configure?
+Anthropic’s setup documentation lists three organization settings to enable in order: Cloud sessions, Chat and Cowork unified, then Project coordinator. Claude Projects documentation also specifies six capabilities required for Enterprise custom roles: Chat; Code execution and file creation; Chat and Cowork unified; Projects; Claude Code; and Claude Code cloud sessions.
+Threads that run on a user’s own computer have a separate requirement: Remote Control must be enabled in Organization settings > Claude Code. Anthropic says Remote Control is off by default on Team and Enterprise.
+How Projects affect usage and day-to-day work
+Each running thread is a full session. The coordinator conversation and threads watching a pull request also use plan resources, so running several threads can reach plan limits sooner than a single chat. Threads or project conversations that hit a limit wait and, by default, continue when the limit resets, according to Anthropic’s technical documentation.
+Treat each running thread as a full session when deciding how much work to run in one Project.
+Projects are private to the person who creates them rather than shared with other organization members. Anthropic also says data exports do not yet include the new version of Projects. Usage is billed according to whether a project was created as Cowork from Chat or Claude Code from Code; Anthropic says prices do not change on either plan.
+If an administrator turns off Project coordinator, members can still read, pause, archive, and delete projects, but they cannot send messages or start threads. Scheduled cloud tasks skip runs, while threads already running are not interrupted by the change.
