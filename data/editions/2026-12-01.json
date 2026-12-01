@@ -1,0 +1,762 @@
+{
+ "date": "2026-12-01",
+ "type": "weekday",
+ "read_minutes": 6,
+ "note": "Google News and PPC Land feeds failed to fetch; desks used saved articles from the other approved sources.",
+ "before_open": [
+  {
+   "time": "7:00 AM",
+   "what": "JOLTS job openings, October (BLS, 10:00 AM ET)",
+   "detail": "Consensus 7.49m vs 7.52m prior (Investing.com via Gotrade)",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "time": "Today, time not confirmed",
+   "what": "ISM manufacturing index, November",
+   "detail": "Consensus 55.2 vs 55.5 prior (via Gotrade)",
+   "url": "https://www.heygotrade.com/en/news/jensen-huang-testimony-and-marvell-earnings-tonight/"
+  },
+  {
+   "time": "Today",
+   "what": "Jensen Huang closed-door House questioning on China chip exports",
+   "detail": "Senate Banking public hearing Thursday 3 Dec",
+   "url": "https://www.heygotrade.com/en/news/jensen-huang-testimony-and-marvell-earnings-tonight/"
+  },
+  {
+   "time": "After close (call 1:30 PM PT)",
+   "what": "Marvell earnings; Okta, CrowdStrike, MongoDB also report",
+   "detail": "Marvell guide: revenue $3.15bn +/-5%, non-GAAP EPS $1.10 +/-$0.05",
+   "url": "https://www.heygotrade.com/en/news/jensen-huang-testimony-and-marvell-earnings-tonight/"
+  },
+  {
+   "time": "Overnight",
+   "what": "Oil higher on Hormuz shipping incidents; US yields up; Asian tech off highs",
+   "detail": "S&P futures +0.3%, Nasdaq 100 futures +0.1% at 08:11 GMT",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-101803668.html"
+  }
+ ],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "Jason Wilcox leaves Man United as director of football with immediate effect",
+   "why": "The recruitment chief is gone mid-crisis, with the club 19th and January business looming. Pochettino has been pushing for more say in signings, so the structure he ends up with matters.",
+   "points": [
+    "Wilcox left on 1 Dec after two and a half years; The Athletic's David Ornstein broke it and the Guardian and MEN report it.",
+    "United are 19th, have won one of 12 league games and lost 4-0 to Brentford on Saturday; fans chanted against Wilcox and CEO Omar Berrada.",
+    "He oversaw a £155m summer on Tielemans, Santos and Baleba; Lisandro Martinez publicly criticised recruitment after the October Atletico defeat.",
+    "Reported candidates for the technical director role (Matteo Moretto, via Dongqiudi): Jordi Cruijff, Michael Emenalo, or a promotion for Matt Hargreaves. Unconfirmed."
+   ],
+   "next": "Newcastle v Man United, Wednesday 2 Dec; any successor or structure announcement from the club.",
+   "confidence": "reported",
+   "impact": "high",
+   "thread": {
+    "id": "wilcox-exit",
+    "name": "Wilcox exit and recruitment overhaul",
+    "status": "new",
+    "day": 1
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/dec/01/jason-wilcox-leaves-manchester-united-director-of-football-criticism"
+    },
+    {
+     "name": "Manchester Evening News",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/jason-wilcox-sensationally-leaves-manchester-34991189"
+    },
+    {
+     "name": "Yahoo Sports (citing The Athletic)",
+     "url": "https://sports.yahoo.com/soccer/articles/jason-wilcox-leaves-man-united-121800188.html"
+    }
+   ],
+   "desk": "united"
+  },
+  {
+   "headline": "Futures edge up after Nasdaq's 1.5% rebound as Huang faces Congress and Marvell reports",
+   "why": "November ended with a third straight monthly S&P loss, so today's Huang session and Marvell results test whether the AI-led bounce holds ahead of a Fed decision where a quarter-point hike is priced.",
+   "points": [
+    "Monday close: Nasdaq Composite +1.45%, S&P 500 +0.65%, Dow +0.1%; at 08:11 GMT Nasdaq 100 futures +0.1%, S&P futures +0.3%.",
+    "November: S&P 500 -3.1% (third monthly loss), Nasdaq -3.8% (CNBC via Gotrade).",
+    "Huang has a closed-door House session today; lawmakers are probing whether Nvidia chips reached China via Megaspeed, which denies wrongdoing; Senate Banking hearing 3 Dec.",
+    "Anthropic shares jumped about 16% Monday; Marvell reports after the close, guiding revenue of $3.15bn plus or minus 5%."
+   ],
+   "next": "Marvell after the close today; payrolls 4 Dec; FOMC decision 9 Dec.",
+   "confidence": "reported",
+   "region": "US",
+   "impact": "high",
+   "thread": {
+    "id": "ai-selloff-nov",
+    "name": "AI sell-off and market correction",
+    "status": "changed",
+    "day": 11
+   },
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-101803668.html"
+    },
+    {
+     "name": "Gotrade",
+     "url": "https://www.heygotrade.com/en/news/jensen-huang-testimony-and-marvell-earnings-tonight/"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/d846ba18-485e-4845-82c7-48c972e7539a"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "Anthropic delays next Claude model's pretraining by at least six weeks, to January 2027",
+   "why": "A frontier lab is voluntarily slowing its own roadmap and asking OpenAI and Google to follow, which sets up the regulation debate and affects when the next Claude lands. It is Anthropic's own account, with no incident cited.",
+   "points": [
+    "Amodei announced on 30 Nov in the essay 'We Must Pace the Frontier, Part 2'; pretraining moves from November to January, and may slip further if safety work falls short.",
+    "Over 100 staff moved to alignment, security and safeguards; Anthropic says it fixed more than 18,000 internal security issues and set up restricted compute clusters to protect weights.",
+    "New 14-day wait after training a frontier model before using it to build successors; Amodei wants a legal 60-90 day wait industry-wide.",
+    "He backs five legislative principles, including mandatory risk assessments, independent audits and embedded evaluators; no flagship name or date confirmed."
+   ],
+   "next": "January 2027 review of whether the safety work meets Anthropic's internal bar; reaction from OpenAI and Google not yet seen.",
+   "confidence": "reported",
+   "impact": "high",
+   "thread": {
+    "id": "anthropic-pacing-delay",
+    "name": "Anthropic model delay and pacing proposal",
+    "status": "new",
+    "day": 1
+   },
+   "sources": [
+    {
+     "name": "The Mac Observer",
+     "url": "https://www.macobserver.com/news/anthropic-delays-next-claude-model-urges-openai-and-google-to-follow/"
+    },
+    {
+     "name": "Android Authority",
+     "url": "https://www.androidauthority.com/anthropic-claude-model-delay-six-weeks-3741590/"
+    }
+   ],
+   "desk": "ai"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "United expect to be active in January; left-sided centre-back is the priority",
+     "why": "The January defender search now has more detail, but the director of football's exit and a tight budget make execution uncertain.",
+     "points": [
+      "BBC reports United privately admit they got summer recruitment wrong and expect to be active in January.",
+      "Targets or options mentioned: Barcelona's Alejandro Balde (left-back), Fulham's Calvin Bassey (Fulham hope to extend his deal); Arsenal's Lewis-Skelly was judged too expensive at £70m.",
+      "Lisandro Martinez and Joshua Zirkzee are the likeliest senior exits; Bruno Fernandes interest not ruled out despite United triggering his one-year option.",
+      "ESPN lists Espanyol's Roberto Fernandez as a striker option (sources; not read in full)."
+     ],
+     "next": "January window opens; Pochettino's say in recruitment and the Wilcox replacement come first.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "united-january-defender",
+      "name": "January defender search",
+      "status": "changed",
+      "day": 9
+     },
+     "sources": [
+      {
+       "name": "BBC Sport",
+       "url": "https://www.bbc.com/sport/football/articles/cjdx1rxgrkl0o"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/football/2026/dec/01/jason-wilcox-leaves-manchester-united-director-of-football-criticism"
+      }
+     ],
+     "desk": "united"
+    }
+   ],
+   "note": "Lead story: see top."
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Senate Democrats vote today on whether Schumer keeps the leadership against Van Hollen",
+     "why": "The secret-ballot result sets who leads the incoming 56-seat Democratic Senate majority and the party's line on Trump's agenda. Senators alone decide; outside polling does not.",
+     "points": [
+      "Chuck Schumer faces Chris Van Hollen in a contested caucus vote on 1 December, reported as the first contested leadership vote in decades.",
+      "Kalshi's market priced Schumer at about 95% to win ahead of the vote (a betting market, not a poll).",
+      "Democrats gained nine Senate seats in the November midterms, per The Independent."
+     ],
+     "next": "Result expected after the caucus vote today, 1 Dec.",
+     "confidence": "reported",
+     "region": "US",
+     "impact": "high",
+     "thread": {
+      "id": "senate-leadership",
+      "name": "Schumer leadership challenge",
+      "status": "changed",
+      "day": 19
+     },
+     "sources": [
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/politics/2026/12/01/schumer-van-hollen-face-off-today-senate-majority-leader/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Gallup: US satisfaction falls to 18% as Republican satisfaction drops 16 points to 39%",
+     "why": "Falling satisfaction among Trump's own side after the midterm losses frames the politics around prices and the Iran war, and adds to the November approval slide.",
+     "points": [
+      "Gallup, fieldwork 4-19 Nov, 1,002 adults: overall US satisfaction 18% (margin of error not given in the report).",
+      "Republican satisfaction 39%, down from 55% in October, the lowest of Trump's second term.",
+      "Democrats viewed favourably by 47% against 32% for Republicans.",
+      "59% say rising prices have made it harder to maintain their standard of living."
+     ],
+     "next": "Next Gallup monthly reading in December; Fed decision 9 Dec is the price-pressure test.",
+     "confidence": "reported",
+     "region": "US",
+     "impact": "medium",
+     "thread": {
+      "id": "trump-approval-nov",
+      "name": "Trump approval",
+      "status": "changed",
+      "day": 7
+     },
+     "sources": [
+      {
+       "name": "The Independent",
+       "url": "https://www.independent.co.uk/news/world/americas/us-politics/united-states-satisfaction-gallup-poll-b3094470.html"
+      },
+      {
+       "name": "The Independent (bulletin)",
+       "url": "https://www.independent.co.uk/bulletin/news/gallup-poll-trump-republican-midterms-b3094579.html"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Netanyahu backed off striking Iran after failing to win US support, officials say",
+     "why": "It suggests Washington is restraining Israel on Iran, which matters for the Gulf oil and shipping risk premium and for Israel's coalition talks.",
+     "points": [
+      "AP, citing officials, reports Netanyahu stood down from a planned strike on Iran.",
+      "The reported reason is that he could not secure US backing.",
+      "Reuters separately reports Israel's Eisenkot spoke with Trump as coalition talks gain steam."
+     ],
+     "next": "Watch Israeli coalition talks and any US-Iran escalation this week.",
+     "confidence": "reported",
+     "region": "Global",
+     "impact": "high",
+     "thread": {
+      "id": "gulf-tension",
+      "name": "Gulf tension: Iran, Bahrain, US",
+      "status": "changed",
+      "day": 15
+     },
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/israel-iran-us-netanyahu-trump-strike-war-28df857a8d51388d7fc00c06fbdd1bd7"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Oil rises over $1 as Hormuz shipping attacks offset supply-glut fears",
+     "why": "Renewed Hormuz incidents keep an energy risk premium in play going into a week when markets already price a Fed hike.",
+     "points": [
+      "Brent was reported up about 1.7% to $91.96 (trade-press figure, not checked against an exchange).",
+      "Yahoo Finance says oil advanced on renewed security incidents around the Strait of Hormuz.",
+      "Saudi output cuts are cited alongside Hormuz risk by trade outlets."
+     ],
+     "next": "Further shipping incidents; Fed decision 9 Dec.",
+     "confidence": "reported",
+     "region": "Global",
+     "impact": "high",
+     "thread": {
+      "id": "hormuz",
+      "name": "Strait of Hormuz attacks",
+      "status": "changed",
+      "day": 30
+     },
+     "sources": [
+      {
+       "name": "RTE",
+       "url": "https://www.rte.ie/news/business/2026/1201/1601248-oil-prices/"
+      },
+      {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-101803668.html"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Kim Jong Un makes first state visit to China; Xi pledges closer economic ties",
+     "why": "A visible Beijing-Pyongyang reset shifts the Korean peninsula and sanctions picture just as US policy on Iran and Russia is already stretched.",
+     "points": [
+      "Kim arrived in Beijing on 1 Dec for his first state visit to China in 15 years in power.",
+      "Xi gave a lavish welcome and pledged closer economic ties, per AP.",
+      "AP's headline link points to nuclear issues; no deal terms are reported in what I saw."
+     ],
+     "next": "Outcomes of the talks and any joint statement this week.",
+     "confidence": "confirmed",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "kim-china-visit",
+      "name": "Kim state visit to China",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/china/north-korean-leader-kim-makes-first-state-visit-china-after-15-years-power-2026-12-01/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "YouGov: Labour 25%, Conservatives 23%, Reform 22% in tight three-way race",
+     "why": "Labour has recovered since June while Reform has fallen back, leaving the three largest parties within the margin of error.",
+     "points": [
+      "YouGov for The Times and Sky News, 29-30 Nov, 2,255 GB adults, online.",
+      "Lab 25% (no change), Con 23% (+1), Reform 22% (=), LD 11% (-1), Green 10% (=).",
+      "Month average vs the month before the June Makerfield by-election: Labour +7, Con +4, Green -4, Reform -3, LD -2.",
+      "YouGov says all three main-party moves are within the margin of error."
+     ],
+     "next": "Next YouGov weekly voting-intention poll.",
+     "confidence": "official data",
+     "region": "UK",
+     "impact": "medium",
+     "thread": {
+      "id": "uk-polling-dec",
+      "name": "UK voting intention",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "YouGov",
+       "url": "https://yougov.com/en-gb/articles/56097-voting-intention-29-30-november-2026-lab-25-con-22-ref-22-ld-12-grn-10"
+      }
+     ],
+     "desk": "world"
+    }
+   ],
+   "note": "Markets: futures and today's Huang/Marvell catalysts, see top."
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "stories": [],
+   "note": "No official post from any watchlist firm in the brief. Headlines were aggregator tip-offs only (CMC Markets UK ISA fees, a TradingView indicator, a Trade That Swing ORB strategy post), none relevant. A search found only third-party rule-change trackers, so nothing is confirmed. Unconfirmed: no firm rule changes found."
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "stories": [],
+   "note": "Brief headlines were generic TradingView market-news feed items (earnings, ETFs, crypto) with no platform, Pine Script, Quantower or AI-trading news. The live script-vendor thread was checked by search and showed no new development since 30 Nov."
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Anthropic publishes Claude-found quantum attack on lattice crypto; no practical threat today",
+     "why": "Resolves yesterday's secondhand claims: the papers are out, and outside reviewers say the method is theoretical. It still dents long-term confidence in the structured lattices behind NIST's ML-KEM and ML-DSA.",
+     "points": [
+      "Unreleased Claude models produced an algorithm for a 14-year-old underlying maths problem; four papers went on GitHub on 30 Nov, per Anthropic (company claim).",
+      "Works only on a large quantum computer that does not exist, and is 'galactic': slower than known methods at real-world key sizes. Anthropic says it tried to make it practical and could not.",
+      "Drafts shared with the US government and a 21-researcher review group (CIRG) in mid-November; CIRG advises continuing the move to the standards, with hybrid designs.",
+      "OpenAI's Mark Chen reportedly told staff not to use models on lattice problems; Bitcoin and Zcash moved on the news, per CoinDesk."
+     ],
+     "next": "Further outside cryptographer review of the four papers; no date set.",
+     "confidence": "claim",
+     "impact": "medium",
+     "thread": {
+      "id": "claude-cryptography-result",
+      "name": "Claude cryptography result",
+      "status": "changed",
+      "day": 2
+     },
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/01/anthropics-claude-finds-theoretical-way-to-crack-complex-data-encryption"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+      },
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/"
+      }
+     ],
+     "desk": "ai"
+    }
+   ],
+   "note": "Lead story: see top."
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Shopify merchants hit $18.1B over BFCM, up 24%; AI-channel orders up 6.6x",
+     "why": "Strong peak-weekend read for DTC, and the clearest hard figure yet that AI shopping channels are converting. Peak volume alone will not settle the Q4 view.",
+     "points": [
+      "$18.1B global sales, up 24% (25% constant currency), 94M+ shoppers; peak $6.8M per minute at 12:01 EST on Black Friday (Shopify release).",
+      "Shop Pay sales up 44%, used on 46% of orders; average cart $118.11; cross-border 17% of orders.",
+      "Orders from AI channels up 6.6x and AI-driven storefront traffic up 5.8x; new-buyer orders from AI channels at nearly 2x the rate of other online channels.",
+      "Wider market: US online Black Friday $13.1B, up 11%; Adobe expects Cyber Monday at $15.1B and AI-referred traffic converting 68% better year on year."
+     ],
+     "next": "Adobe's final Cyber Monday figure (forecast $15.1B); Shopify Q4 results in early 2027, date not yet confirmed.",
+     "confidence": "claim",
+     "impact": "medium",
+     "thread": {
+      "id": "shopify-q3-miss",
+      "name": "Shopify Q3 miss",
+      "status": "changed",
+      "day": 5
+     },
+     "sources": [
+      {
+       "name": "Stock Titan (Shopify release)",
+       "url": "https://www.stocktitan.net/news/SHOP/entrepreneurship-in-action-shopify-merchants-power-18-1-billion-in-u3vx5zg2iy4c.html"
+      },
+      {
+       "name": "ExchangeWire",
+       "url": "https://www.exchangewire.com/blog/2026/12/01/digest-us-black-friday-online-sales-hit-record-13-1bn-ad-net-zero-finds-sustainability-delivers-commercial-gains/"
+      }
+     ],
+     "desk": "business"
+    },
+    {
+     "headline": "Meta's Muse sends ~70% of AI agent traffic into Cyber Week; Amazon-Muse talks reported",
+     "why": "Agent traffic is now real enough to plan around, but it is mostly research, not buying. Whether Amazon opens to Muse decides how much of that reaches checkout.",
+     "points": [
+      "HUMAN Security (via Adweek) says Muse is about 70% of agent traffic on its protected sites, and projects Cyber Week agent traffic at 150x last year's.",
+      "About 81% of agent requests are discovery and research; checkout pages took 1.9% in October, though checkout volume grew 117% month on month. Counts are requests, not purchases.",
+      "Google-infrastructure agents send under 5% of traffic but nearly 20% of checkout requests.",
+      "ExchangeWire reports Meta and Amazon negotiating an end to Amazon's block on Muse; unconfirmed by either company."
+     ],
+     "next": "Any Meta-Amazon agreement; post-Cyber Week conversion data.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "meta-muse-commerce",
+      "name": "Meta Muse commerce",
+      "status": "changed",
+      "day": 13
+     },
+     "sources": [
+      {
+       "name": "The Keyword",
+       "url": "https://www.thekeyword.co/news/muse-agent-traffic-cyber-week"
+      },
+      {
+       "name": "ExchangeWire",
+       "url": "https://www.exchangewire.com/blog/2026/12/01/digest-us-black-friday-online-sales-hit-record-13-1bn-ad-net-zero-finds-sustainability-delivers-commercial-gains/"
+      }
+     ],
+     "desk": "business"
+    },
+    {
+     "headline": "ChatGPT Ads auctions can be won by a lower bid, OpenAI ads lead says",
+     "why": "If you test ChatGPT as a paid channel, relevance and brand strength can beat budget, which favours smaller distinctive brands.",
+     "points": [
+      "OpenAI Ads lead Asad Awan told AdExchanger pricing is 'very similar' to a second-price auction; a more relevant or popular brand can win with a lower bid.",
+      "Ads can appear without shopping intent; returning no ad is described as a normal outcome.",
+      "Manual max-CPC guidance: start at $3 to $5 per click; auto bidding with a budget and goal is also offered.",
+      "Separate report: OpenAI has no plans for prompt-level reporting."
+     ],
+     "next": "No date; watch for OpenAI ad reporting changes.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "chatgpt-ads-agents",
+      "name": "ChatGPT Ads and agents",
+      "status": "changed",
+      "day": 4
+     },
+     "sources": [
+      {
+       "name": "The Keyword",
+       "url": "https://www.thekeyword.co/news/chatgpt-ads-auction-highest-bid"
+      }
+     ],
+     "desk": "business"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "High Court quashes convictions of two campaigners over silent protest at Bournemouth abortion clinic",
+     "why": "A live UK test of how buffer-zone orders apply to silent prayer and offers of conversation. The account is from Premier Christian News and the campaigners' own statements; the opposing view is not in the saved text.",
+     "points": [
+      "Livia Tossici-Bolt and Adam Smith-Connor were convicted of breaching a public spaces protection order at a Bournemouth clinic.",
+      "Smith-Connor was ordered to pay £9,000 in prosecution costs (2024); Tossici-Bolt £20,000 in court costs.",
+      "A High Court judge quashed both convictions on Monday 30 November 2026.",
+      "Tossici-Bolt called for all UK buffer-zone legislation to be repealed; that is her demand, not a ruling."
+     ],
+     "next": "Full judgment text and any response from the council or clinic-access campaigners; no date given.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "bournemouth-buffer-zone-convictions",
+      "name": "Bournemouth buffer-zone convictions quashed",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/convictions-for-silent-protests-outside-abortion-clinic-overturned"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "Iranian court upholds four-year sentence for Christian convert Kourosh Karamati",
+     "why": "Global Christianity persecution case showing Iranian courts using 'deviant' religious activity charges against converts. Sourced to a Christian news agency via Premier, so treat as reported.",
+     "points": [
+      "Karamati, 44, lost his appeal against a 22 July conviction for 'deviant promotional and educational activities contrary to the sacred law of Islam'.",
+      "He was arrested in June last year when his home was raided; holy books and Christian symbols were reportedly seized.",
+      "Sentence is four years in prison plus five years and one day deprivation of social rights.",
+      "Source is Mohabat News, a Christian Iranian agency, relayed by Premier."
+     ],
+     "next": "No date given; watch for confirmation from rights groups.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "iran-karamati-appeal",
+      "name": "Iranian convert Karamati sentence",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/iranian-christian-convert-convicted-to-four-years-prison-local-media-report"
+      }
+     ],
+     "desk": "faith"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Cochrane review: turmeric gives little real pain relief for knee osteoarthritis",
+     "why": "Tests a hugely popular supplement against placebo and NSAIDs. The effect is statistically present but below the threshold patients would notice, and some trials looked untrustworthy.",
+     "points": [
+      "Nine RCTs, 1,245 people with knee OA (mean age 52-62, two-thirds women); none longer than three months.",
+      "Pain fell 0.72 points more than placebo on a 10-point scale (95% CI 0.06-1.39), under the 1.5-point clinically important threshold.",
+      "Not shown to beat NSAIDs or paracetamol; certainty of efficacy evidence low, safety evidence very low.",
+      "Lead author Ivan Shirinsky advises against routinely recommending it; the review also flagged trial-trustworthiness concerns."
+     ],
+     "next": "No date; Cochrane Database of Systematic Reviews publication is out now.",
+     "confidence": "confirmed",
+     "grade": "A",
+     "study": "Cochrane systematic review of 9 RCTs, n=1,245 adults with knee osteoarthritis; limits: short trials (4 weeks to 3 months), varied formulations, low-certainty evidence",
+     "impact": "medium",
+     "thread": {
+      "id": "turmeric-knee-oa-cochrane",
+      "name": "Turmeric for knee osteoarthritis (Cochrane)",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Medical Republic",
+       "url": "https://www.medicalrepublic.com.au/turmeric-falls-short-on-osteoarthritis-pain/131367"
+      },
+      {
+       "name": "Science Daily",
+       "url": "http://www.sciencedaily.com/releases/2026/11/261129014715.htm"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "Cochrane: not enough evidence that medical cannabis helps insomnia",
+     "why": "Relevant to the sleep interest: the review finds no clear benefit, but says that is absence of reliable evidence, not proof it fails.",
+     "points": [
+      "Nine studies, 537 adults aged 18-76 with insomnia; eight versus placebo, one versus amitriptyline.",
+      "Little to no clinically meaningful improvement in sleep quality or daytime functioning.",
+      "Studies were small and inconsistent, with little long-term data.",
+      "Researcher Lucia Varela: this does not mean cannabis is ineffective, only that reliable conclusions cannot be drawn."
+     ],
+     "next": "No date; needs larger, longer trials.",
+     "confidence": "confirmed",
+     "grade": "A",
+     "study": "Cochrane systematic review of 9 trials, n=537 adults with insomnia; limits: small studies, inconsistent results, little long-term safety data",
+     "impact": "low",
+     "thread": {
+      "id": "cannabis-insomnia-cochrane",
+      "name": "Medical cannabis and insomnia (Cochrane)",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "ConsumerAffairs",
+       "url": "https://www.consumeraffairs.com/news/medical-cannabis-may-not-improve-insomnia-review-finds-113026.html"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "GTA VI soundtrack is first game album at No. 1; Circana says it took 40%+ of console playtime",
+     "why": "More evidence the launch is dominating the market, which squeezes other December releases on PlayStation and Xbox.",
+     "points": [
+      "GTA 6: The Album debuted at No. 1 on the Billboard 200 dated 5 Dec with 165,000 equivalent units through 26 Nov; it is the first video game album to top the chart.",
+      "Circana's Player Engagement Tracker (Mat Piscatella): GTA VI took more than 40% of PS5 playtime in the US and Xbox Series playtime worldwide in the week ending 21 Nov; no other game exceeded 7%. The exact share was not published.",
+      "Take-Two guides fiscal 2027 net bookings of $8bn-$8.2bn; Oppenheimer and Piper Sandler raised targets (TradingView AI summary)."
+     ],
+     "next": "The Game Awards 2026 voting is open, with GTA VI nominated for Players' Voice; PlayStation Blog GOTY voting also open.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "gta6-launch",
+      "name": "GTA VI launch",
+      "status": "changed",
+      "day": 37
+     },
+     "sources": [
+      {
+       "name": "eGamers.io",
+       "url": "https://egamers.io/gta-6-soundtrack-becomes-the-first-video-game-album-to-hit-number-one-on-the-billboard-200/"
+      },
+      {
+       "name": "shattered.io (citing Circana)",
+       "url": "https://shattered.io/gta-6-over-40-percent-ps5-xbox-series-playtime-circana-dec-1/"
+      },
+      {
+       "name": "TradingView",
+       "url": "https://www.tradingview.com/news/tradingview:a71b4d3e5052a:0-key-facts-ttwo-fy27-bookings-8b-8-2b-gta-vi-3-79b-targets-rise/"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ],
+   "note": "Patch 1.003.000 and PS5 refunds were covered yesterday; see Watching."
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Biocomputers: labs now rent computers built from 200,000 living human neurons",
+     "why": "A genuinely new idea outside your usual lanes: commercial neuron hardware is letting ordinary labs test low-energy alternatives to AI chips. Early and speculative.",
+     "points": [
+      "Cortical Labs (Melbourne) sells the CL1, with over 200,000 neurons, for about US$38,000.",
+      "Roughly 40 users own or remotely rent one; the company says 4,000 more are on a waitlist.",
+      "Researchers are testing reservoir computing, where only the outer layer is trained, as a lower-energy route.",
+      "Nature says AI-scale energy savings are still a way off."
+     ],
+     "next": "No date; watch for peer-reviewed benchmarks from CL1 users.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "neuron-biocomputers",
+      "name": "Neuron-based biocomputers",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Nature News",
+       "url": "https://www.nature.com/articles/d41586-026-03514-0"
+      }
+     ],
+     "desk": "expand"
+    }
+   ]
+  }
+ ],
+ "watching": [
+  {
+   "thread": "pochettino-era",
+   "line": "Winless in his first three games after the 4-0 Brentford defeat; Newcastle away on Wed 2 Dec, Maguire suspended."
+  },
+  {
+   "thread": "fed-december",
+   "line": "Markets price a quarter-point hike on 9 Dec; November payrolls Fri 4 Dec, consensus about 90,000, unemployment about 4.1%."
+  },
+  {
+   "thread": "gta6-ps5-crashes",
+   "line": "Patch notes for 1.003.000 do not name the PS5 CE-108255-1 crash; a new first-person exploit surfaced within a day (IGN)."
+  },
+  {
+   "thread": "ukraine-talks",
+   "line": "Russian strikes killed four in Kyiv; Russia proposed a local ceasefire from 5 Dec to repair the Zaporizhzhia power line (Reuters)."
+  },
+  {
+   "thread": "tradingview-script-vendor-rules",
+   "line": "No change since 30 Nov: paid-script exclusivity dropped, seat limits for off-platform sellers from 1 Feb 2027."
+  }
+ ],
+ "close_threads": [],
+ "expand": {
+  "headline": "Biocomputers: labs now rent computers built from 200,000 living human neurons",
+  "why": "A genuinely new idea outside your usual lanes: commercial neuron hardware is letting ordinary labs test low-energy alternatives to AI chips. Early and speculative.",
+  "points": [
+   "Cortical Labs (Melbourne) sells the CL1, with over 200,000 neurons, for about US$38,000.",
+   "Roughly 40 users own or remotely rent one; the company says 4,000 more are on a waitlist.",
+   "Researchers are testing reservoir computing, where only the outer layer is trained, as a lower-energy route.",
+   "Nature says AI-scale energy savings are still a way off."
+  ],
+  "next": "No date; watch for peer-reviewed benchmarks from CL1 users.",
+  "confidence": "reported",
+  "impact": "low",
+  "thread": {
+   "id": "neuron-biocomputers",
+   "name": "Neuron-based biocomputers",
+   "status": "new"
+  },
+  "sources": [
+   {
+    "name": "Nature News",
+    "url": "https://www.nature.com/articles/d41586-026-03514-0"
+   }
+  ],
+  "desk": "expand"
+ },
+ "generated_at": "2026-12-01T13:28:02Z",
+ "updates": [],
+ "status": {
+  "story": 8,
+  "quiet": 2,
+  "failed": 0
+ }
+}
