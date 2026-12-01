@@ -1,0 +1,20 @@
+URL: https://cryptoslate.com/anthropics-claude-beat-expert-written-code-on-86-of-100-scientific-research-problems/
+TITLE: Anthropic’s Claude beat expert-written code on 86 of 100 scientific research problems
+OUTLET: CryptoSlate
+
+Quick Take
+- Claude Opus 5.5 beat expert references on 86 tasks, and GPT-6.1 Sol did so on 81 of the same 100 tasks.
+- Agents could test changes for up to 12 hours before a grader compared their final code on unseen data.
+- The exam covered work with automatically scored outputs, leaving physical experiments and human judgment outside its scope.
+Anthropic’s Claude Opus 5.5 beat the task-specific expert solution on 86 of 100 scientific coding problems in the Research Entrance Exam, a benchmark described in a Nov. 25 preprint.
+Meanwhile, OpenAI’s GPT-6.1 Sol won 81 tasks. The grader compared each agent’s final code with the expert solution on the same unseen test cases.
+The Research Entrance Exam tested four AI agents on problems drawn from active research across five scientific areas. Domain experts reviewed all 100 tasks, and each agent started with a working program and had up to 12 hours to revise or replace it.
+A checker let the agent run its code on development data and see whether each revision improved the score.
+The benchmark kept a separate set of test cases out of that feedback loop. Once a run ended, the grader used those unseen cases to score the starter program, the agent’s final code and the expert solution.
+Each task had one expert reference, and an agent earned a win only when its final score was higher.
+On the benchmark’s scale, zero represents the starter program and 100 the task’s upper bound. Claude beat the expert reference by more than five points on 72 tasks, while GPT-6.1 Sol did so on 69.
+The other two agents, GLM-5.3 and Grok 4.7, scored above the expert reference on 67 and 61 tasks, respectively.
+How Claude and ChatGPT improved the code
+The authors used a language model to classify which of the two leading agents’ final solutions was stronger on each task, and found that 51 tailored a standard method to the problem and 45 combined existing methods.
+One task asked programs to rank the evidence that a series of measurements changed at a specified point, and the expert solution used boosted trees built on 78 features. GPT-6.1 Sol used patterns in the spacing of repeated values to build new features, with its final code outscoring the expert solution on the held-out cases.
+Each agent ran once per task in one software setup and under one time budget, so measuring how reliably an agent produces the same gains would require repeated runs. The exam covers work a program can score, with research requiring physical experiments, new data collection or human judgment outside its scope.

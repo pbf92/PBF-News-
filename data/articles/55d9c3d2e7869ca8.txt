@@ -1,0 +1,14 @@
+URL: https://digg.com/ai/urml8sx8
+TITLE: Anthropic reports a theoretical cryptography speedup—with a giant key-size catch
+OUTLET: Digg
+
+Anthropic released four theoretical lattice-cryptography papers on November 30, 2026, saying it used unreleased Claude models to discover the results. One describes a quantum algorithm relevant to some of the mathematical problems behind two post-quantum standards. The company says the research has no practical consequences for today’s security systems. SourceSource
+The standards are ML-KEM and ML-DSA, part of the effort to protect information against quantum-computer attacks. Anthropic says its algorithm can, in theory, solve some of their underlying mathematical problems asymptotically faster than previously known methods. The advantage concerns how the computation scales as the problems grow. Source
+Faster in theory, dramatically slower in practice
+The speed advantage appears only at very large key sizes—much larger than those used in reality, according to Anthropic. At real-world sizes, the company says the method is “dramatically slower than the methods that already exist.” The attack also requires a quantum computer; this is not Claude opening encrypted messages on an ordinary laptop. Source
+Anthropic says it tested whether the method could be extended into a practical threat to widely deployed security schemes and found that it could not. Source
+The first paper’s published title is Galactic quasi-polynomial quantum algorithms for integral and module lattices. Its repository explicitly says the algorithms aren’t practical for ML-KEM and ML-DSA’s parameter sets. The paper has brought its own warning label. Source
+Why it still matters
+Anthropic says the findings lower its long-term confidence in structured lattices, the mathematical foundation on which both standards rely. It calls the result a “limited signal” that weaknesses could be found in the future. The other three papers, it says, raise its overall confidence in unstructured lattices. Source
+The release also includes a Lean 4 formalization of the results, which the repository says was written by AI models. That provides mathematical statements and proofs for checking, but the README lists differences between the formalized material and the printed papers. It also cautions that readers must judge whether the statements say what the papers say. Source
+Anthropic still describes ML-KEM and ML-DSA as two of the strongest public-key algorithms available. Its recommendation is to continue the post-quantum transition, using hybrid setups and systems whose cryptographic methods can be replaced quickly if flaws emerge. Keep moving, in other words—but don’t weld the cryptography in place. Source
