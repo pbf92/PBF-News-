@@ -1,0 +1,12 @@
+URL: https://www.neoteo.com/en/aws-and-anthropic-reportedly-plan-claude-in-customer-data-centers
+TITLE: Claude on-premises on AWS: reported data-center plan
+OUTLET: NeoTeo
+
+A TechCrunch report republished by Yahoo Tech said AWS and Anthropic announced at AWS re:Invent on December 1, 2026, that enterprise customers would be able to run Claude in their own data centers through AWS AI Factories and Amazon Bedrock.
+What AWS AI Factories means for a customer data center
+AWS describes AI Factories as dedicated, fully managed AI infrastructure deployed in a customer’s data center. The customer provides the space and power; AWS deploys and operates the infrastructure, according to AWS’s description of AI Factories.
+That arrangement puts infrastructure at the customer’s site while leaving its operation to AWS. It is the general AI Factories model, rather than a description of a Claude-specific configuration.
+In AWS’s general AI Factories model, a customer supplies the site and power while AWS operates the infrastructure.
+The report also attributed a security claim to Amazon: Nitro v7 would isolate prompts, outputs, and uploaded files from both AWS and Anthropic in the announced deployment.
+Claude Managed Agents is a separate service
+AWS separately announced Claude Managed Agents for Amazon Bedrock in preview on December 1, 2026. That is a distinct agent service: AWS’s announcement says its agents run within AWS, with their tools and code in customers’ AWS accounts. Those details describe Managed Agents, not the reported AI Factories deployment.
