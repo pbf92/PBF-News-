@@ -1,0 +1,17 @@
+URL: https://mezha.net/eng/news/mezha-48e73841b742e24868596ea2_aws_to_bring/
+TITLE: AWS to bring Anthropic’s Claude to customer data centers for the first time
+OUTLET: Mezha.net
+
+AWS to bring Anthropic’s Claude to customer data centers for the first time
+Photo source: Samuel Boivin/NurPhoto / Getty Images
+Enterprises will be able to run Claude on-premises through AWS AI Factories and Bedrock, using infrastructure in their own data centers.
+Amazon Web Services and Anthropic announced Tuesday at the AWS re:Invent conference that enterprise customers will be able to run Claude in their own data centers for the first time.
+This is reported by TechCrunch.
+The offering will be available through AWS AI Factories and Bedrock, its AI management service. AI Factories, previously called a private cloud, provides a fully managed AWS AI system and supporting infrastructure in a customer’s data center. It includes AWS Trainium chips and/or Nvidia GPUs, as well as networking, storage, databases and other AWS services that customers would otherwise run in the cloud. Customers provide the power and data center space; Amazon provides and manages the rest. The setup gives organizations working in the most secure and sensitive areas access to AWS cloud services without sharing physical infrastructure.
+AWS and Anthropic also announced Claude Managed Agents for Amazon Bedrock, which lets enterprises run agents powered by Claude within their own AWS infrastructure.
+The systems use a new version of Amazon’s Nitro hardware, Nitro v7, which isolates workloads so the model provider and AWS cannot access an enterprise’s data, including prompts, outputs and uploaded files. That means neither Amazon nor Anthropic can collect what is often called “context exhaust” for their own use, such as training models or developing competing products. Amazon says Nitro v7 is one reason Anthropic agreed to make Claude available on-premises for the first time.
+Anthropic may also benefit as enterprises increasingly adopt open-weight models that they can run on their own hardware without relying on a proprietary AI lab. Making Claude available through AI Factories places the closed, proprietary model in data centers where it otherwise could not run, including those of some of the largest and most regulated organizations.
+Other news you may find interesting:
+- Amazon cloud leader Matt Garman explains how huge AI investments, Bedrock, and custom chips will reshape AWS infrastructure, affect staffing, and influence the future reliability of online services.
+- Donald Trump will attend a White House summit on science and AI, where officials plan to announce more than $1 billion in commitments from technology companies, along with federal research funding and computing initiatives.
+- Anthropic is reportedly negotiating to acquire Nvidia-backed Decart AI in a potential $6 billion deal that could expand Claude’s infrastructure and processing capacity.
