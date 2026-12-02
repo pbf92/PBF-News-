@@ -1,0 +1,14 @@
+URL: https://www.geekwire.com/2026/aws-brings-claude-on-premises-racing-microsoft-and-google-for-customers-that-cant-use-the-cloud/
+TITLE: AWS brings Claude on-premises, racing Microsoft and Google for customers that can't use the cloud
+OUTLET: GeekWire
+
+LAS VEGAS — Amazon Web Services will run Anthropic’s Claude AI models inside customers’ own data centers, catering to banks, government agencies and other organizations that are required to keep certain data on site.
+Under the arrangement, announced Wednesday morning at AWS re:Invent, AWS will run the models in AWS AI Factories, dedicated systems that it installs and operates inside a customer’s facility. The customer provides the space and power, and prompts and responses stay on site.
+It’s part of a broader push by the big cloud providers to bring the latest AI models to organizations that have stayed off the public cloud for their most sensitive work. Google and Microsoft have been courting the same customers: Google made its Gemini models available inside customers’ data centers in August 2025, and Microsoft began letting some customers run large AI models on their own premises earlier this year.
+AWS says it’s the first time Claude has been available to run in customers’ own data centers. Amazon is one of Anthropic’s largest investors, but Google and Microsoft have also invested in the AI company, and all three sell Claude through their clouds.
+In an interview this week, Dave Treadwell, AWS senior vice president of Compute and Machine Learning Services, said the on-premises option reflects a tension he hears from customers.
+“They want more AI. They want all the AI,” said Treadwell, a longtime Microsoft executive before joining Amazon in 2016. At the same time, he said, “They want security. They want privacy.”
+Treadwell said neither Amazon nor its partners can see customers’ prompts, and the data stays under the customer’s “full physical control.” Running the models on site can also cut latency when the hardware sits physically closer to the people using it, he said.
+Turkish bank Akbank and Brazilian legal-tech company Forlex are among the first customers, and Brazilian oil giant Petrobras is evaluating the option, according to the companies. The available models include Claude Opus, Sonnet and Haiku, plus Fable in some regions.
+Customers can also use Anthropic’s Claude Code and its chat app on the same systems.
+AWS and Anthropic also released a preview of Claude Managed Agents for Amazon Bedrock, an AWS-run service for long-running AI agents. The agents’ tools and code run inside the customer’s own AWS account. There’s no extra charge for the service; customers pay for the Claude models and AWS resources their agents use. It’s available in 14 AWS regions.

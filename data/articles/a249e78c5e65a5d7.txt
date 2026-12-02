@@ -1,0 +1,44 @@
+URL: https://beinsure.com/news/aws-anthropic-bring-claude-ai-models-to-on-premises-data-centers/
+TITLE: AWS and Anthropic bring Claude AI models to on-premises data centers
+OUTLET: Beinsure
+
+Amazon Web Services (AWS) and Anthropic have expanded their partnership to deliver Claude AI models directly within customers’ data centers and introduce Claude Managed Agents for Amazon Bedrock.
+AWS AI Factories now provides on-premises access to Claude through Amazon Bedrock, allowing customers to run model inference within their own data centers for the first time. The companies are also introducing a fully managed agent service operated by AWS.
+Running advanced AI models requires computing, database, storage, security and management infrastructure. Building these capabilities independently can involve years of capital investment, specialized technical expertise and access to dedicated AI computing capacity, which remains constrained by rising demand.
+- AWS AI Factories enables Claude inference inside customers’ own data centers through Amazon Bedrock.
+- Dedicated AI infrastructure supports regulated industries and organizations subject to strict data sovereignty requirements.
+- Claude Managed Agents for Amazon Bedrock enables enterprises to deploy autonomous AI agents on AWS-managed infrastructure.
+Some enterprises already have sufficient data center space and power but require external expertise to deploy and operate AI infrastructure. Government agencies, businesses in highly regulated industries and organizations operating under strict data sovereignty laws also need to retain certain categories of data on-premises.
+The expanded partnership addresses these requirements through AWS-managed infrastructure and existing enterprise security controls, allowing customers to deploy Claude for sensitive workloads.
+AWS AI Factories delivers production-scale AI infrastructure
+AWS AI Factories provides dedicated, fully managed infrastructure incorporating AWS Trainium accelerators, NVIDIA GPUs, high-speed, low-latency networking, high-performance storage, databases and other AWS services.
+Developers can access Claude through the same Amazon Bedrock APIs and capabilities available in AWS cloud environments, maintaining compatibility with their existing development tools.
+Customers supply physical data center space and power, with AWS responsible for infrastructure deployment and ongoing operations. The facilities operate under the same security and operational standards as AWS Regions, backed by service level agreements.
+Each AWS AI Factory provides computing capacity exclusively to an individual customer or a designated community of trusted organizations. Potential users include government agencies participating in national sovereign AI programs, research institutions and commercial partners operating within regulated industries.
+Production workloads run on-premises with predictable latency and throughput comparable to AWS Regions. Customers can expand computing capacity as AI adoption increases, accommodating additional workloads and models.
+All inference processing, including prompts and model-generated completions, takes place on infrastructure and accelerators located inside the customer’s data center and security perimeter.
+AWS Nitro v7 provides Zero Operator Access for AWS Trainium and NVIDIA GPUs, strengthening the security architecture of AWS AI Factories.
+Amazon Bedrock applies Zero Operator Access during inference, enforcing restrictions designed to prevent AWS operators, model providers and other parties from accessing customer data.
+Neither AWS nor third-party model providers use customer data for model training. These controls allow organizations to deploy Claude for applications subject to on-premises data processing requirements.
+Claude AI models and enterprise applications
+Anthropic’s Claude models support advanced reasoning, agentic workflows, software development and enterprise AI applications.
+Customers can access Claude Opus, Claude Sonnet, Claude Haiku and Claude Fable through Amazon Bedrock within AWS AI Factories. The deployment architecture also supports existing Anthropic products, including Claude Code for software development, Claude Cowork for knowledge-intensive work and Claude’s conversational interface for everyday tasks.
+Organizations can configure each application to access Claude through Amazon Bedrock, keeping model inference within their own AWS AI Factories.
+AI adoption in regulated industries and sovereign infrastructure
+Financial services, legal technology and energy companies are exploring AWS AI Factories to extend Claude’s use across business operations subject to regulatory, confidentiality and data residency requirements.
+Akbank, one of Türkiye’s largest private banks and part of Sabancı Group, provides retail, commercial, corporate and digital banking services.
+At Akbank, we see significant potential for Claude running on AWS in our data centers to create value across our business by helping our teams resolve customer requests faster and better manage risk. Like other banks in Türkiye, Akbank operates under strict local regulations on where its systems and data must reside.
+Gökhan Gökçay, executive vice president at Akbank
+“We see AWS AI Factories as an important opportunity to build the sovereign infrastructure we need in Türkiye to help shape the future of AI-powered banking in our region,” said Gökhan Gökçay.
+Forlex, a Brazilian legal technology company, develops AI-powered legal workflow, document and practice management software. Professional confidentiality obligations and data protection regulations create restrictions on how Brazilian law firms process and store sensitive client information.
+“Law firms in Brazil face strict professional confidentiality obligations and data protection rules, so many need sensitive client data to stay within their own data centers. At Forlex, we build AI for the legal sector, where our customers’ most confidential information has to stay under strict control,” said Daniel Bichuetti, co-CEO and CTO at Forlex.
+Petrobras, Brazil’s state-controlled energy company and one of Latin America’s largest energy businesses, is evaluating the infrastructure for AI and high-performance computing (HPC) applications. Its operations cover oil and gas production and the energy transition.
+Claude Managed Agents for Amazon Bedrock
+AWS and Anthropic are extending their partnership into agentic AI infrastructure, responding to enterprise demand for AI agents capable of executing complex, long-running, multi-step tasks across business operations.
+Claude Managed Agents for Amazon Bedrock delivers Anthropic’s agent harness as a fully managed service operating on AWS infrastructure.
+Enterprise customers can access Claude Managed Agents through an AWS-operated service for the first time, with agent input and output data retained within AWS. Access is governed by customers’ existing AWS identities and permissions.
+Developers define agents capable of planning tasks, writing and executing code, calling external tools and completing extended workflows. Memory stores allow Claude to retain information acquired during previous sessions and apply it to subsequent tasks. The service combines Anthropic’s agent harness, specifically optimized for Claude models, with AWS infrastructure security and access controls.
+Enterprise AI agent security and data governance
+Amazon Bedrock manages agent execution and stores memory and session histories. The tools agents use and the code they execute remain within the customer’s AWS account.
+Customer data is not shared with Anthropic, and AWS operators cannot access agent session data. Enterprises determine which resources and information individual agents can access through AWS Identity and Access Management (IAM).
+This architecture supports the deployment of Claude across sensitive enterprise applications, including long-running operational processes and complex tasks with demanding security requirements. Development teams can use existing Amazon Bedrock capabilities to build and deploy agents without independently operating Anthropic’s agent infrastructure.
