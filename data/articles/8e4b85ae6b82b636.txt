@@ -1,0 +1,19 @@
+URL: https://www.meritalk.com/articles/ai-agents-could-become-agencies-most-dangerous-insider-threat-experts-warn/
+TITLE: AI Agents Could Become Agencies’ ‘Most Dangerous Insider Threat,’ Experts Warn
+OUTLET: MeriTalk
+
+Federal agencies risk introducing a new class of insider threats into government networks unless they extend zero trust security principles to artificial intelligence (AI) agents, industry cybersecurity leaders warned on Dec. 2 at GDIT’s Emerge: Zero Trust event in Arlington, Va.
+“You’re potentially deploying the most dangerous insider threat you’re ever going to face,” said Gary Barlet, public sector chief technology officer (CTO) at Illumio.
+Barlet cautioned that organizations are rushing to deploy AI agents without fully considering what sensitive data and external systems those agents can access. He urged agencies to address security concerns “before you deploy them, not after you deploy them.”
+Nitin Pillai, CTO at Appgate, explained that the shift from large language models to autonomous agents introduces additional cybersecurity risks by removing humans from certain decision-making processes.
+Pillai described agents as “fully autonomous decision-making systems” that could be manipulated through prompt injection attacks to steal sensitive data or disrupt IT operations.
+John Sahlin, vice president of cyber pursuit and solutions at GDIT, drew parallels between AI agents and operational technology systems, noting that both operate autonomously at machine speed and challenge identity management, visibility, and system availability.
+Pillai identified three security gaps in current AI agent deployments: a lack of individual agent identities, limited visibility into agent activity, and an inability to quickly disable compromised agents.
+Rather than letting agents inherit user credentials, Pillai said organizations should assign each agent its “own specific governed identity,” maintain an audit trail of its activities, and continuously evaluate the risk of each request.
+Barlet emphasized that agencies should enforce access restrictions at the network level, explicitly authorize connections to specific data sources, and block others by default.
+“Don’t rely on the instructions you’ve given AI to provide the guardrails,” Barlet said.
+Sahlin advocated for what he called “zero persistent anything,” under which agents receive temporary, conditional permissions to complete specific tasks rather than maintaining standing access privileges.
+The speed at which AI agents operate also requires agencies to rethink incident response. Traditional approaches that rely on security operations center personnel to investigate alerts and manually intervene may not be fast enough to prevent data theft or operational disruptions, Pillai said.
+Appgate is developing an automated kill switch that would identify deviations from an agent’s normal behavior and quarantine potentially compromised agents, Pillai said.
+For mission-critical systems, however, organizations could retain human oversight to prevent false positives from triggering unnecessary shutdowns.
+Sahlin stressed that human judgment remains essential to evaluating the context surrounding AI activity. He also pointed to existing guidance from the Cybersecurity and Infrastructure Security Agency as a resource for organizations developing and deploying AI technologies.

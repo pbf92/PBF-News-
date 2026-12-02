@@ -1,0 +1,61 @@
+URL: https://ppc.land/amazon-warns-ads-agent-users-that-familiar-metrics-may-show-higher-numbers/
+TITLE: Amazon warns Ads Agent users that familiar metrics may show higher numbers
+OUTLET: PPC Land
+
+Amazon Ads has changed who its main unified reporting guide tells to double-check their numbers. In two sentences of the Understand unified reporting page in the Amazon Ads Support Center, the name DVA+, the display, video and audio campaign type Amazon introduced in September in place of the Amazon DSP name, has given way to Amazon Ads Agent, the name Amazon now uses for its whole advertising platform. The page's opening definition now says a single unified report can cover campaigns across several accounts and ad products, including sponsored ads and Amazon Ads Agent. Further down, a warning that familiar metric names may now return higher numbers is addressed to Ads Agent users. In the version of the page dated November 25, 2026, both sentences named DVA+. The revised wording was in place by December 2, 2026.
+In Short
+Amazon's help page for its combined reporting tool now names Amazon Ads Agent instead of DVA+, both where it describes what a single report can hold and where it warns that well-known metric names may show bigger numbers than before. That warning matters to anyone at a brand or agency whose dashboards, spreadsheets or data feeds pull Amazon ad figures by name, because a column called Purchases in the new reports counts more than the column of the same name in the old DVA+ reports. The old report pages close on January 31, 2027, so every advertiser still using them will meet the renamed metrics, whichever product name the warning carries.
+What changed on the page
+The edit is small, and it touches the two places on the page where a reader learns who the guide is for.
+The capability in the first sentence is not new. When Amazon opened unified reporting in beta on November 11, 2025, advertisers could filter and combine data across ad products, accounts and countries. Cross-account reporting then grew in steps. On April 2, 2026, Amazon added cross-account reach and frequency reporting, which counts each person once even when campaigns sit in different accounts. And when the system reached general availability on June 8, 2026, Amazon described a single report spanning multiple manager or advertiser accounts, multiple ad products and multiple countries. What moved is the label attached to it.
+Nor is the Ads Agent name new to the page. In the November 25 version, the one in which the guide moved its shutdown date for the old report pages to January 31, 2027, DVA+ appeared more than a dozen times, while Amazon Ads Agent appeared once, in a list of required actions: "Review Amazon Ads Agent integrations, as some metrics now use broader standardized definitions and may return different values than before." Further down, a note made almost the same point under the other name: "For DVA+ integrations, some metrics now represent broader definitions and may return different values from before." The same warning sat on the same page twice, addressed to two products. The page gives no reason for the latest edit.
+A platform listed beside its own product
+Amazon Ads Agent has changed meaning more than once. It began as an assistant: Amazon introduced Ads Agent on November 11, 2025, a day after it merged sponsored ads and Amazon DSP into a single Campaign Manager in beta. At unBoxed on September 29, 2026, the name moved from the assistant to the whole platform, and the Amazon DSP product name was replaced by DVA. Amazon's own product page for Ads Agent describes the name as covering a single buying surface that brings together the ads console and Amazon DSP. The conversational agent the platform is named after is still reaching advertisers through a rolling closed beta, according to the same page.
+Read against that history, the new opening sentence pairs a product with the platform that contains it. Sponsored ads, the paid placements in Amazon's shopping results, are part of Amazon Ads Agent in Amazon's own description. DVA+ was a campaign type that sat beside them; Ads Agent is the console both now live in.
+The second sentence raises a different question. Who counts as an Ads Agent user? One reading covers every advertiser who logs in to the console, since the console carries the name. Another covers only advertisers using the conversational agent or software built on it, which would echo the page's existing line about "Amazon Ads Agent integrations." The two readings point to very different groups of advertisers, and the November 25 version of the page did not define the term.
+Why a familiar name can return a bigger number
+A mapping, in the page's sense, is the link between a metric name an advertiser's report, spreadsheet or dashboard expects and the field it actually receives. The page asks advertisers to "Update metric mappings to reflect unified reporting names and definitions," because some old names now point at broader numbers.
+The clearest case is in former DVA+ reporting, where Amazon dropped the "Total" prefix:
+So a DVA+ column that used to read Purchases, and counted only the products a campaign promoted, now has a namesake that also counts halo products: items Amazon judges "highly relevant" under each campaign's expansion rules, a category that also absorbs what older reports called "Brand Halo" and "Other SKU." "Detail page views now includes promoted and halo conversions, while Detail page views (promoted) captures promoted only," the page states. To keep the old meaning, it points to Purchases (promoted), ROAS (promoted) and Purchases (new to brand, promoted) in place of Purchases, ROAS and Purchases (new to brand).
+Sponsored Products is handled differently. The page ties its base metrics to the existing campaign defaults: a 7-day lookback window for sellers and 14 days for vendors, so ROAS corresponds to roas7d or roas14d and Sales to 7 Day Total Sales or 14 Day Total Sales. On the page's own evidence, then, the metrics that can return a bigger number under an old name are former DVA+ metrics. Timing is a separate change. All conversions are now reported on the date of the ad interaction, which the page calls "traffic date," rather than the date of purchase, and it notes that this can show "higher conversion volumes earlier in the campaign flight for DVA+ and legacy Sponsored Brands campaigns." Moving the warning from DVA+ users to Ads Agent users therefore detaches it, at least in wording, from the product whose numbers the page shows changing.
+How the page describes reports across accounts
+The page sets out where unified reporting sits and what to expect when one report spans several accounts and products. According to the guide:
+- Unified reporting is under Reporting in the left-hand navigation of the advertising console, where a report can be built from scratch or started from a pre-built template.
+- Only accounts the user is allowed to see appear. "If you can't see expected accounts in unified reporting, verify you have access permissions on the manager or advertiser account," the page states; the route is the account administrator or Amazon Ads support. A manager account is the umbrella account that agencies and larger advertisers use to reach several advertiser accounts from one login.
+- Products share one report by leaving gaps. When a dimension does not apply to an ad product, its value appears as null, which the page calls "expected behavior" that "allows different ad products to share the same report."
+- Other empty fields have three causes, according to the page: dimensions that do not apply, history that is not available for the selected data, and metrics hidden because of the user's access permissions.
+- Size is capped. "Reports greater than 25 GB will also timeout due to data volume," the page states, suggesting a shorter date range, fewer than 50 advertisers or fewer dimensions.
+- History depends on the time unit: up to 24 months of daily or weekly data and up to six years of monthly or yearly data. A separate Amazon page caps a single daily report at 120 days of that 24-month history.
+For an agency that combines many client accounts in one report, fewer than 50 advertisers is the figure Amazon offers when a report times out, and an empty cell can mean any of three things.
+The calendar behind the warning
+The renaming lands while advertisers are moving off the old report pages. Amazon's migration page set December 17, 2026 as the date the old sponsored ads and Display, Video, and Audio campaign report pages become read-only, and January 31, 2027 as the day they close, with any saved reports and historical data left on them permanently deleted. By PPC Land's count, 15 days separate December 2 from the read-only date, and 60 days separate December 2 from the shutdown.
+Every scheduled report moved across in that window arrives under the unified names. Not every field travels with it: by PPC Land's count, 85 of the 156 dimensions in unified reporting apply to Sponsored Products, and many of the rest belong to DVA+ alone. For agencies that feed former DVA+ data into their own dashboards, a column that kept its name but changed its contents is the kind of error that passes unnoticed until a client asks why purchases jumped.
+What remains unsaid is short. The page does not explain why DVA+ gave way to Amazon Ads Agent in these two sentences, which advertisers it counts as Ads Agent users, or whether the conversational agent reports metrics under the unified definitions when it answers questions.
+Key facts
+- Source: Amazon Ads Support Center, "Understand unified reporting"
+- Change: two sentences name Amazon Ads Agent where they named DVA+: the definition of what a unified report covers, and the instruction to review metric mappings
+- Revised wording in place by: December 2, 2026
+- Previous version: marked "Updated on Nov 25, 2026"
+- Earlier wording: "DVA+ users in particular should review their mappings, as familiar metric names may now return higher numbers."
+- Required action listed on the page: "Update metric mappings to reflect unified reporting names and definitions."
+- Renamed DVA+ metrics: Total purchases became Purchases; Purchases became Purchases (promoted); Purchases (BH) became Purchases (halo)
+- Sponsored Products lookback for base metrics: 7 days (sellers), 14 days (vendors)
+- Report limits: reports over 25 GB time out; the page suggests fewer than 50 advertisers per report
+- Data history: up to 24 months daily or weekly, up to 6 years monthly or yearly
+- Cross-account reporting: in the beta from November 11, 2025; at general availability on June 8, 2026; reach and frequency across accounts from April 2, 2026
+- Old report pages: read-only from December 17, 2026; shut, with remaining data deleted, on January 31, 2027 (migration page, November 12, 2026)
+Timeline
+- November 10, 2025 - Amazon merges sponsored ads and Amazon DSP into one Campaign Manager in beta
+- November 11, 2025 - Amazon introduces Ads Agent as an AI assistant
+- November 11, 2025 - Unified reporting opens in beta, combining data across ad products, accounts and countries
+- April 2, 2026 - Cross-account reach and frequency reporting arrives in unified reporting
+- June 8, 2026 - Unified reporting reaches general availability, with one report across multiple manager or advertiser accounts
+- September 29, 2026 - Amazon renames its platform Amazon Ads Agent and replaces the Amazon DSP name with DVA
+- November 12, 2026 - Amazon's migration page sets December 17 read-only and January 31, 2027 shutdown dates for the old report pages
+- November 17, 2026 - Amazon caps daily unified reports at 120 days of history
+- November 25, 2026 - "Understand unified reporting" moves its shutdown date to January 31, 2027; that version names DVA+ in its definition and in the mappings warning
+- December 2, 2026 - Revised wording names Amazon Ads Agent in both sentences
+- December 17, 2026 - Old report pages become read-only
+- January 31, 2027 - Old sponsored ads and DVA+ report pages close; remaining reports and data deleted
+Related PPC Land coverage
+- Amazon's reporting guide catches up with its
