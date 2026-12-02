@@ -1,0 +1,18 @@
+URL: https://arxiv.org/abs/2611.20185
+TITLE: RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning
+OUTLET: arXiv cs.AI
+
+Computer Science > Robotics
+Title:RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning
+View PDF HTML (experimental)
+            Abstract:We present RoboKit, a high-performance, general-purpose toolkit for parallel differentiable optimization in robotics tasks, from inverse kinematics to simulation-based MPC. Its design follows three principles. (i) Performance and flexibility: it implements GPU-parallel optimizers from first-order to sampling-based methods, together with composable cost terms for different tasks. With well-tuned engineering, it outperforms existing baselines with 2-60$\times$ speedups. (ii) Geometry, rendering and physics: it goes beyond kinematics to geometry, rendering and simulation, and accelerates them with hybrid and coarse-to-fine representations. For example, with hybrid geometry it optimizes 4096 grasps in 2.97 s. (iii) Integration with learning: with GPU-parallel simulation and differentiable cost terms, it supports policy distillation and reinforcement learning. The distilled policies run up to 240$\times$ faster than optimization at comparable accuracy.
+    
+Current browse context:
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

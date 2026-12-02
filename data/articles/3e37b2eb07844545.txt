@@ -1,0 +1,25 @@
+URL: https://cryptobriefing.com/anthropic-faster-attacks-lattice-encryption/
+TITLE: Anthropic finds faster quantum attacks on lattice encryption, but only at galactic sizes
+OUTLET: Crypto Briefing
+
+Unreleased Claude models produced new algorithms against the math behind NIST's post-quantum standards, though reviewers say deployed systems are safe
+Anthropic says its unreleased internal Claude models found faster quantum attacks on the math behind ML-KEM and ML-DSA, the post-quantum cryptography standards NIST has endorsed for key encapsulation and digital signatures.
+The catch is a large one. The speedup only applies to keys so enormous that no real system would ever use them, which is why outside reviewers called the result “galactic.”
+What Anthropic actually found
+On November 30, 2026, Anthropic released four theoretical papers on lattice cryptography. The main paper is titled “Galactic quasi-polynomial quantum algorithms for integral and module lattices.”
+Anthropic’s models found quantum algorithms that give a quasi-polynomial time improvement over existing methods for certain module-lattice problems. In practice, it only applies when module lattices exceed 2^10400 dimensions.
+The scope is narrow in other ways too. According to the findings, there are no improvements in classical attacks, so nothing changes for ordinary computers. The work also does nothing against unstructured lattices.
+The reviewers weigh in
+Anthropic shared drafts of the papers on November 16, 2026, two weeks before the public release. An independent group of 21 cryptographers from the Cryptography Incident Review Group (CIRG) examined the results during those two weeks.
+The news moving money, markets, and the world—before your day starts.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+They split their verdict into two parts. The theoretical advances look promising, they said, but the algorithms are far too slow to use in any real setting.
+How slow? The CIRG assessment estimated that attacking even the weakest standardized variants, ML-KEM-512 and ML-DSA-44, would take more than 2^1000 quantum operations.
+Anthropic and the reviewers jointly confirmed that the results pose no immediate threat to deployed systems. Anthropic itself found no significant implications for practical attacks.
+Both sides made the same recommendation: efforts to migrate to post-quantum cryptography should continue as planned.
+Why cryptographers are still paying attention
+Then there is the source. The algorithms came from unreleased internal Claude models, not from a human team working through proofs. That makes this one of the more concrete cases of an AI system producing original work in a highly technical area of mathematics.
+What this means for post-quantum migration and crypto
+ML-KEM and ML-DSA are at the center of the global move toward encryption meant to survive future quantum computers. This result does not change that roadmap. The reviewers’ numbers put a practical attack so far out of reach that the standards remain sound choices for now.
+For crypto investors and builders, the short-term takeaway is reassuring. Projects that use, or plan to adopt, these NIST standards have no new reason to change course. The joint guidance to keep migrating argues for moving ahead now instead of waiting for a perfect algorithm that may never arrive.
+Disclosure: This article was edited by John Chen. For more information on how we create and review content, see our Editorial Policy.

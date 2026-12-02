@@ -1,0 +1,22 @@
+URL: https://thenextweb.com/news/claude-on-premises-aws-ai-factories
+TITLE: AWS will run Anthropic’s Claude on-premises in customers’ data centres
+OUTLET: The Next Web
+
+AWS will run Anthropic’s Claude models on hardware it installs in customers’ own data centres, Amazon said on Wednesday at its re:Invent conference in Las Vegas. It is the first time Claude has been available on-premises, according to Amazon’s announcement.
+The offering runs through AWS AI Factories. AWS deploys and operates dedicated AI infrastructure inside a customer’s data centre, including its own Trainium chips and Nvidia GPUs. The customer supplies the space and the power.
+That hardware processes prompts and responses inside the customer’s security perimeter, Amazon said. Customers reach Claude through the same Amazon Bedrock APIs they use in the cloud. The models on offer include Claude Opus, Sonnet, Haiku and Fable.
+Teams can also set up Claude Code and Claude Cowork to use the models in their own AI Factory, Amazon said.
+Security and data
+AWS meets the security requirements set by Anthropic, according to Amazon. The hardware runs on AWS Nitro v7, which Amazon says provides zero operator access on Trainium chips and Nvidia GPUs. During inference, Bedrock’s restrictions are designed to keep anyone, AWS operators and model providers included, away from customer data. Neither AWS nor Anthropic trains models on that data, Amazon said.
+Three weeks ago, Anthropic let companies host its agent service themselves. Every request still went to Claude in the cloud, though. With AI Factories, the model itself sits on site.
+Amazon, which agreed in April to invest up to $25bn more in Anthropic, named three companies looking at the offering. They are Turkish bank Akbank, Brazilian legal software firm Forlex and Brazil’s state-controlled energy company Petrobras. Amazon described all three as looking to bring Claude on-premises.
+“Like other banks in Türkiye, Akbank operates under strict local regulations on where its systems and data must reside,” Gökhan Gökçay, executive vice president at Akbank, said in Amazon’s announcement.
+Claude’s agents, run by AWS
+The two companies also launched Claude Managed Agents for Amazon Bedrock. Managed Agents is Anthropic’s service for AI agents that plan, write and run code, and call tools over long tasks.
+On Bedrock, AWS operates the service and bills for it, and access runs through AWS’s identity and access controls (IAM), Anthropic said in its release notes. Bedrock runs the agent and stores its memory and session history. Its tools and the code it runs stay in the customer’s AWS account. Anthropic does not get the customer’s data, Amazon said.
+Amazon calls it a preview, and Anthropic lists it as a beta. It is the first time companies can use Managed Agents as a service operated by AWS, Amazon said. OpenAI’s agents got a similar Bedrock service in September.
+The federal question
+Running Claude on site could help US agencies that have to keep sensitive records out of cloud AI tools, David DiMolfetta reported for Nextgov/FCW. Agencies can already use certain Claude models for sensitive, unclassified work through AWS GovCloud.
+The announcement names no federal customer and no government security approval, Nextgov noted, so how soon agencies could use it is unclear. Anthropic already gives US government buyers a 40% Claude discount under an October deal with the GSA.
+Get the TNW newsletter
+Get the most important tech news in your inbox each week.
