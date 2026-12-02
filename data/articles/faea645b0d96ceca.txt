@@ -1,0 +1,22 @@
+URL: https://tech.yahoo.com/ai/claude/articles/anthropic-cryptography-breakthrough-turns-more-170054846.html
+TITLE: Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life
+OUTLET: Yahoo Tech
+
+After days of speculation that Anthropic had figured out how to break some of the world's strongest encryption algorithms, the AI company released four research papers on Tuesday with a considerably less alarming finding: Today's encryption standards are still safe.
+"The results do not have practical, real-world consequences for today's security systems," Anthropic said on X, adding that its attempts to turn the discovery into a practical threat had failed.
+The research focuses on lattice cryptography, which protects information using mathematical problems involving multidimensional grids of points. These problems underpin ML-KEM and ML-DSA, two standards the U.S. government adopted in 2024 to protect digital communications and signatures against future quantum computers.
+You can now act on the news you read: Go long or short Anthropic with perpetual futures, all from your Decrypt Money Account.
+Anthropic's unreleased Claude models found a quantum algorithm that theoretically solves certain problems behind those standards faster than previously known methods, but only at impractically large parameter sizes. At the sizes people actually use, Claude's method is considerably worse than the attacks cryptographers already know about.
+The independent Cryptography Incident Review Group described the computational requirements as "galactic." Even 21000 quantum operations would fall well short of what's needed to attack the weakest standardized configurations using Anthropic's method.
+For perspective, the observable universe contains an estimated 10808 atoms. That number has roughly 221 fewer digits.
+The research has no direct implications for the signature algorithms currently securing Bitcoin or Ethereum, either. Applied cryptographer Nadim Kobeissi, who reviewed the findings ahead of publication, emphasized this.
+In order to help defuse economic uncertainty, which I think is a responsible thing to do, I will further disclose that I do not believe that this result affects major cryptocurrencies like Bitcoin or Ethereum as they are deployed today.
+— Nadim Kobeissi (@kaepora) November 30, 2026
+We've been here before
+In July, Anthropic announced improvements to attacks against cryptographic algorithms using Claude Mythos Preview. Among its accomplishments was accelerating an attack against the Advanced Encryption Standard (AES), which protects everything from financial transactions to personal files, by between 200 and 800 times.
+The version Claude attacked, though, performed only seven of the ten rounds of mathematical operations that the actual AES-128 standard uses. Researchers deliberately study these weakened versions to understand encryption better, and Anthropic's own research acknowledged that full-strength AES remained secure.
+Then, in September, Anthropic announced that Claude had discovered an enzyme system resembling the biological machinery behind CRISPR gene editing. The discovery involved approximately 950 AI agents working in parallel and consuming 210 million tokens over 21 hours.
+Even Anthropic CEO Dario Amodei acknowledged at the time that the system's exact function, potential usefulness and scientific significance were unclear. Shares of several gene-editing companies nevertheless fell following the announcement.
+There's legitimate academic value in finding mathematical weaknesses before they become exploitable, and Anthropic arguably deserves credit for publishing its findings. Its latest research reduces confidence in the long-term security of structured lattices, although its three other papers actually strengthen the theoretical case for their unstructured counterparts.
+For organizations already spending money upgrading their security infrastructure to resist quantum computers, the independent cryptographers reviewing Anthropic's work have a fairly straightforward recommendation: Continue with the migration, diversify the mathematical foundations of their encryption systems and, where practical, adopt the highest available security settings under the existing standards.
+But that's what experts already are doing.

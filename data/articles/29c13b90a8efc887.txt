@@ -1,0 +1,35 @@
+URL: https://bitcoinfoundation.org/news/companies/anthropic-releases-four-cryptography-papers-says-no-practical-threat/
+TITLE: Anthropic Releases Four Cryptography Papers, Says No Practical Threat
+OUTLET: Bitcoin Foundation
+
+Anthropic published four cryptography research papers on December 1, and the headline finding comes with a shrug. A Claude-assisted discovery sharpens a theoretical quantum attack, the company said, but changes nothing for the security systems people use today. Days of speculation about whether Anthropic cryptography research had cracked widely used encryption ended there.
+The company released the findings alongside its own verdict that current systems face no practical threat. Its efforts to turn the discovery into a working attack came up empty.
+Anthropic Cryptography Research: Four Papers Point in Different Directions for Lattice Security
+Unreleased Claude models found a quantum algorithm that, in theory, solves certain structured-lattice problems faster than any known method. The catch is scale. The edge appears only at extremely large mathematical parameter sizes, and at the sizes real systems use, the method does considerably worse than existing attacks.
+Related: Scott Aaronson Flags Unverified OpenAI, Anthropic Factoring Rumors
+Still, Anthropic said the result shakes its long-term confidence in structured lattices. The three companion papers go the other way: they examine unstructured lattices and strengthen the theoretical case for them.
+Even 2^1000 Quantum Operations Would Fall Short
+The independent Cryptography Incident Review Group called the computational requirements “galactic.” Per Decrypt’s account of the assessment, even 2^1000 quantum operations would be insufficient to attack the weakest standardized configurations with Anthropic’s method.
+Applied cryptographer Nadim Kobeissi, who reviewed the findings before publication, said he doesn’t believe the result touches Bitcoin or Ethereum as deployed today.
+In order to help defuse economic uncertainty, which I think is a responsible thing to do, I will further disclose that I do not believe that this result affects major cryptocurrencies like Bitcoin or Ethereum as they are deployed today.
+— Nadim Kobeissi (@kaepora) November 30, 2026
+Ledger CTO Charles Guillemet agreed that the work hasn’t broken RSA, elliptic-curve cryptography, Bitcoin or AES. He does see a reason to look at alternatives to structured lattices, among them hash-based signatures and unstructured-lattice systems.
+Two Standards Adopted in 2024 Remain Migration Priorities
+The research targets the mathematical problems behind two post-quantum standards the U.S. government adopted in 2024: ML-KEM for key exchanges and ML-DSA for digital signatures. Anthropic still ranks those standards among the strongest public-key algorithms available, even with its shakier long-term outlook.
+Nobody is telling organizations to slow down. Anthropic and outside reviewers want post-quantum migration to continue, with stronger security settings and systems flexible enough to run on different cryptographic foundations or swap out an algorithm when needed.
+The alternatives aren’t free. Guillemet pointed to larger signatures, slower operations and heavier computational demands. He also raised a longer-term worry: data harvested now could be decrypted decades from now.
+July’s 200–800-Times AES Improvement Had a Narrow Scope
+Anthropic made a similar splash in July, when it said Claude Mythos Preview sped up an attack on AES by 200–800 times. That work hit a deliberately weakened version built for research, and the company acknowledged that full-strength AES stayed secure.
+December’s result involves a different mathematical problem, but the lesson carries over. A big research gain can still fall well short of breaking security as deployed.
+FAQ
+Which two post-quantum standards are implicated by the structured-lattice research?
+They are ML-KEM and ML-DSA. ML-KEM covers key exchanges, while ML-DSA covers digital signatures; both rely on structured-lattice problems examined in the research.
+Who independently reviewed Anthropic’s findings before publication?
+The Cryptography Incident Review Group examined findings Anthropic privately shared with outside researchers and the U.S. government. Applied cryptographer Nadim Kobeissi also reviewed the work ahead of publication.
+What security measures do reviewers recommend for organizations migrating to post-quantum cryptography?
+Alongside continuing migration, the recommendations include hybrid cryptographic systems and, where practical, the highest available security settings under existing standards. Reviewers also favor diversifying mathematical foundations and preserving the ability to replace vulnerable algorithms.
+What did the three companion papers conclude about unstructured lattices?
+They strengthened the theoretical case for unstructured lattices. Their conclusions contrast with the main paper’s reduction in confidence about the long-term security of structured lattices.
+How many AES rounds did Anthropic’s July attack target compared with full AES-128?
+The July attack targeted seven rounds, compared with ten in full AES-128. Researchers deliberately study reduced-round versions to investigate weaknesses without demonstrating an attack on the complete standard.
+This article is for information only and is not financial advice.

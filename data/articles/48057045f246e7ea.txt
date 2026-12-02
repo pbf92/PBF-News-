@@ -1,0 +1,39 @@
+URL: https://www.tekedia.com/anthropic-uses-claude-to-find-weaknesses-in-post-quantum-cryptography/
+TITLE: Anthropic Uses Claude to Find Weaknesses in Post-Quantum Cryptography
+OUTLET: Tekedia
+
+Anthropic has used unreleased versions of its Claude artificial intelligence models to identify theoretical weaknesses in post-quantum cryptography, raising new questions about the security of encryption systems being developed to withstand future quantum computers.
+The AI company said Monday that the findings do not pose an immediate threat to existing computer systems. It shared its research with external cryptographers and the US government before publishing four theoretical papers and supporting proofs for independent assessment.
+The research points to a growing intersection between artificial intelligence and cybersecurity: advanced AI models can help researchers examine complex mathematical systems and identify potential weaknesses that may otherwise take considerable time to discover. However, identifying a theoretical vulnerability is not the same as demonstrating a practical attack capable of breaking encryption.
+Register for the next Tekedia Mini-MBA.
+Register for Tekedia AI in Business Masterclass.
+Join Tekedia Capital Syndicate and co-invest in great global startups.
+Ben Mudie, field chief technology officer for Asia-Pacific and Japan at cybersecurity company Tenable, said the method identified by Anthropic remains too computationally expensive to threaten two post-quantum cryptographic standards at their current security settings.
+The Cryptography Incident Review Group (CIRG), an independent group of cryptographers that reviewed Anthropic’s four papers, also advised against delaying the transition to post-quantum security.
+“We recommend continuing the transition to post-quantum cryptography,” the group said.
+It warned that postponing the transition would prolong reliance on existing cryptographic systems that could be broken with significantly fewer quantum computing resources than the new method requires.
+The findings therefore present a warning about the need for continued cryptographic research rather than evidence that current post-quantum standards have been compromised.
+Modern cryptography relies heavily on mathematical problems that conventional computers find extremely difficult to solve. Encryption systems use these problems to protect communications, financial transactions, digital identities and sensitive information.
+Quantum computers could eventually change that security equation by solving certain mathematical problems much more efficiently than traditional machines. This has resulted in a long-term challenge for widely used encryption systems, prompting governments and technology companies to develop post-quantum alternatives.
+David Galindo, co-founder and chief technology officer of Valory and a former associate professor of computer security, said sufficiently powerful quantum computers do not exist today.
+Estimates of when they could become available vary considerably. Some experts believe they could emerge within five to 10 years, while others put the timeframe at 20 to 30 years, if such machines materialise at all.
+The two standards examined in Anthropic’s research are the Module-Lattice-Based Key-Encapsulation Mechanism, known as ML-KEM, and the Module-Lattice-Based Digital Signature Algorithm, or ML-DSA.
+Both are designed to resist attacks from quantum computers. ML-KEM, for example, can help protect encrypted communications against so-called “Harvest Now, Decrypt Later” attacks. In such operations, attackers collect encrypted information today and store it until future technological advances allow them to decrypt it.
+Tianyi Jiang, chief executive of data management and protection software company AvePoint, said Anthropic’s research demonstrates that the mathematical foundations of these standards are not necessarily “bulletproof.”
+However, the practical significance of the findings remains limited by the computational resources required to execute the proposed method. The research does not establish that attackers can currently use it to defeat the standards.
+Mudie said AI can help identify software vulnerabilities that attackers may exploit using existing computers, while sufficiently advanced quantum computers could eventually break some older cryptographic systems and expose information collected years earlier.
+Jiang sees a potentially more serious risk when the technologies are combined. He compared quantum computing to brute force and AI to “surgical precision,” arguing that AI could help attackers identify shortcuts in security systems before quantum computers become powerful enough to execute large-scale attacks.
+That possibility makes Anthropic’s findings relevant beyond the immediate security of ML-KEM and ML-DSA. AI could become an important tool for both defenders examining cryptographic weaknesses and attackers searching for exploitable flaws.
+Rising AI-assisted Hacking Adds to Cybersecurity Concerns
+The cryptography research comes as cybersecurity companies report a rise in hacking activity involving AI tools.
+A Reuters survey of 16 cybersecurity incident-response, technology and insurance firms found that many reported increases of between 30% and 100% in breaches during October compared with the same period a year earlier or other periods in 2026.
+Wiz, the Google-owned cloud security company, said in a November 23 blog post that it had observed rapid growth in successful agentic attacks over the preceding three weeks. The company also reported a threefold increase in requests to investigate possible breaches.
+The attacks followed what Wiz described as a “Black October,” during which at least nine AI developer platforms disclosed security incidents. Cloud deployment platform Zeabur cited hacks in August and October as reasons for its planned shutdown, which begins Tuesday.
+In a separate blog post, Wiz said agentic AI attacks had enabled threat actors to compromise victims more quickly and efficiently.
+The developments illustrate a separate but related cybersecurity challenge. AI agents can carry out sequences of actions with limited human intervention, potentially allowing attackers to automate reconnaissance, identify weaknesses and execute parts of an intrusion more efficiently.
+Nevertheless, the growing use of AI in hacking should not be confused with the ability to defeat modern cryptographic algorithms through brute-force computation.
+Mudie said there is no public evidence that AI can accelerate a brute-force search of the SHA-256 cryptographic hash function, even when combined with quantum computing.
+SHA-256 generates a fixed-size digital fingerprint of data and is used in integrity checks and systems such as Bitcoin. Its security depends partly on the enormous computational effort required to find an input matching a known hash.
+Mudie estimated that a conventional computer checking one trillion guesses per second would take approximately (10^{57}) years to find a file matching a known SHA-256 fingerprint through brute-force searching.
+A quantum computer performing one trillion search steps per second could reduce that estimate to roughly (10^{19}) years. Even that would remain about 800 million times the age of the universe.
+The comparison shows why the discovery of theoretical weaknesses does not automatically translate into an immediate ability to break encryption.

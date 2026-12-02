@@ -1,0 +1,74 @@
+URL: https://ppc.land/google-ad-manager-reports-will-show-the-empty-seconds-in-video-ad-breaks/
+TITLE: Google Ad Manager reports will show the empty seconds in video ad breaks
+OUTLET: PPC Land
+
+Google Ad Manager will begin reporting on video ad breaks by the second rather than only by the slot. According to Google's Ad Manager release notes dated November 30, 2026, reporting "will include pod duration metrics and dimensions for instream video optimized pods" from December 2026, broken down into requested, served and unfilled duration.
+In Short
+Google Ad Manager will add new report fields in December 2026 that show how many seconds of each video ad break were asked for, how many were filled with ads and how many were left empty. The change applies to publishers selling instream video through Ad Manager's optimized pods, the feature that fills a whole commercial break with one request. It gives broadcasters and streaming publishers a direct measure of the airtime they leave unsold, something counting ads alone does not show.
+What the release note says
+The entry sits in the "Report and optimize" section of the November 30 release block, under the title "Gain visibility into ad pod duration performance." It is short enough to quote in full.
+"In December 2026, Google Ad Manager reporting will include pod duration metrics and dimensions for instream video optimized pods," the note says. "This enhancement will provide a more granular view of how ad pods perform based on requested, served, and unfilled duration." It closes with a recommendation from Google: "Use these new fields to analyze viewer behavior and optimize your ad pod settings." A link points to Google's help page on configuring ad pods.
+That is the whole announcement. It names three dimensions of duration but does not publish the names of the new metrics or dimensions, a specific day in December, or whether the fields will reach the Ad Manager API at the same time as the reporting interface.
+Why seconds matter in an ad break
+An ad pod is a group of video ads that play back to back in a single break, the streaming equivalent of a television commercial break. Publishers usually define a break by how long it may run, for example 120 seconds, rather than by how many ads it holds. A 120-second break can be filled by four 30-second spots, eight 15-second spots, or any mix in between.
+Counting ads alone can hide how much of that time goes unsold. A break that serves three 15-second ads into a 120-second window has served three ads but left 75 seconds empty. Index Exchange made the same argument in September 2025, when it promoted duration-based metrics for streaming TV, computing fill and bid rates on seconds delivered against seconds available. In its worked example, one demand partner looked stronger on a count basis (25% fill against 20%) while the other looked stronger on a duration basis (40% against 25%).
+Ad Manager's new fields follow that logic for the pods it serves. Requested duration describes the time the player asked to fill, served duration the time actually filled with ads, and unfilled duration the difference.
+How optimized pods fill a break
+The linked help page, "Optimized pods", describes the serving logic the new reports will measure. According to that page, the process works as follows:
+- One request per break. "Prior to optimized pods, serving multiple ads into an ad break required a request for each position in the break, which increases latency." Optimized pods return "Multiple ads (full pod) per request".
+- Duration limits apply to the whole pod. Optimized pods support "Max and exact duration for the pod", while "standard pods are limited to duration decisioning for single ads only."
+- Exact-length breaks must add up. "For exact duration pods, where the pod minimum duration (the [pmnd] parameter) is equal to the pod maximum duration (the [pmxd] parameter), the sum of all ad durations must equal the value set in the parameters."
+- Length comes from the ad file's description. "The ad duration must be less than or equal to the max duration of the pod." Selection "is based on creative duration, when available", and "This duration is based on the duration found in the VAST, not the media file duration." VAST is the industry format that tells a video player what ad to play and how long it runs.
+- No repeats. "The same line item cannot serve multiple times in an optimized ad pod."
+- Programmatic demand can fill gaps. "Ad Exchange can replace multiple ads and any unfilled time in a pod." Google adds that "Multiple ads may still be returned and fill unfilled time, but that occurs in the auction," and that "Currently, Google Ads can only fill once per optimized pod."
+- Fallback ads. A feature Google calls ad buffet supplies fallback ads for a pod. "The maximum number of ad buffet ads defaults to 3, but you can increase the value to allow up to 9." According to the page, "Ad buffet ads cannot exceed the max duration of the original ads in the pod."
+The help page also places "Preferred Deals in Ad Manager" in the backfill category and says "Ad Exchange backfill for pods is available via the IMA SDK and the Programmatic Access Library (PAL)."
+The differences between the two pod types, as the help page sets them out:
+The December reporting applies only to the left-hand column. The release note does not mention standard pods.
+Forecasts and reports for the same break
+Optimized pods already have their own forecasting section on the help page, which reports two figures, "Reserved" and "Forecasted." According to the page, "Forecasting within the ad rules section itself is not supported, but optimized pods requests via video ad rules are supported." The new duration fields describe delivery in the unit publishers use when they design a break: time. Taken together, a publisher would be able to set what it expects to fill against how many seconds were in fact requested, served and left empty.
+A busy year for ad breaks
+The reporting change extends a run of pod-related updates in Ad Manager. The November 16 release block introduced ad podding for mobile app inventory, which PPC Land covered on November 28 along with the begin-to-render switch. That feature groups several ads into one placement in apps, whereas the December reporting concerns instream video.
+Elsewhere in the market, the case for selling breaks as a whole has been made with numbers. In March, A+E Global Media said grouping the slots in each break into one request cut inbound ad server requests by 84% through Index Exchange, alongside a 39% rise in impressions. IAB Tech Lab opened a comment period on a live event ad guide that closed on November 23, 2026, and InTheGame's chief executive argued through IAB Tech Lab that six CTV ad formats could shorten streaming ad breaks.
+Viewer research has long favoured shorter breaks. A FreeWheel and MediaScience study of more than 700 viewers found ad breaks of two minutes or less were the most preferred, and YouTube said in 2024 that fewer, longer ad breaks on connected TVs gave viewers 50% longer sessions before the next break.
+Why it matters
+Google Ad Manager is used by many of the publishers that sell video ad breaks. PPC Land's survey of the CTV market in November 2025 described it as the largest and most widely used ad server globally. Duration metrics give its video customers a direct, reported measure of empty airtime.
+The data also reaches into sales. An unfilled second in a 30-minute programme is inventory that was planned, requested and not sold, and publishers price breaks by time. Google's own wording ties the new fields to "viewer behavior" and to pod settings such as maximum length and ad count, which are the levers that decide how long audiences sit through a break.
+What the note leaves open
+Google has not named the new metrics or dimensions, set a day in December, said whether historical data will be backfilled, or confirmed API support. The note covers "instream video optimized pods" only, so standard pods appear to be excluded, and it does not say whether delivery through Google's server-side ad insertion is covered in the same way as client-side requests through the IMA SDK.
+Key facts
+- Source: Google Ad Manager, "What's new in Google Ad Manager", block "Release notes for November 30, 2026", section "Report and optimize", entry "Gain visibility into ad pod duration performance", support.google.com/admanager/answer/179039
+- Timing: "In December 2026", no specific day
+- Scope: "instream video optimized pods"
+- New fields: pod duration metrics and dimensions based on "requested, served, and unfilled duration"
+- Help page: "Optimized pods", support.google.com/admanager/answer/11475449, undated
+- Exact-duration parameters: pmnd (pod minimum duration) and pmxd (pod maximum duration)
+- Ad buffet fallback ads: default 3, maximum 9
+- Duration source: the duration in the VAST response, not the media file
+Timeline
+- January 11, 2024 - FreeWheel and MediaScience find breaks of two minutes or less most preferred by viewers
+- August 2024 - YouTube expands fewer, longer ad breaks on connected TVs
+- September 12, 2025 - Index Exchange promotes duration-based metrics for streaming TV
+- November 5, 2025 - PPC Land surveys seven video ad servers in the CTV market
+- March 24, 2026 - A+E Global Media reports 84% fewer ad server requests from pod-level auctions
+- October 28, 2026 - IAB Tech Lab opens comments on its live event ad guide
+- November 1, 2026 - InTheGame's chief executive argues six CTV formats can shorten ad breaks
+- November 16, 2026 - Ad Manager launches ad podding for mobile app inventory
+- November 23, 2026 - IAB Tech Lab comment period on the live event ad guide closes
+- November 30, 2026 - Ad Manager release notes announce pod duration reporting
+- December 2026 - Pod duration metrics and dimensions scheduled to appear in Ad Manager reporting
+Related PPC Land coverage
+- Google Ad Manager drops ads that never load from counts on February 17 - Covers the November 16 release block, including ad podding for mobile app inventory.
+- Index Exchange advances duration-based metrics for streaming TV measurement - The case for measuring fill and bids in seconds rather than slots.
+- A+E Global Media cuts ad server load 84% with Index Exchange pod-level auctions - Results from selling each commercial break through a single request.
+- IAB Tech Lab gives ad tech until November 23 to review live event ad guide - Industry guidance on ad breaks in live streams.
+- InTheGame CEO says 6 CTV ad formats can shorten streaming ad breaks - An argument for formats that sit outside the traditional break.
+- FreeWheel and MediaScience reveals How to Optimize Ad Pods for Optimal Viewer Experience - Viewer research on break length and ad count.
+- YouTube expands fewer, longer ad breaks on CTVs for better viewing - YouTube's move to group more ads into fewer breaks on TV screens.
+- Seven video ad servers compete for dominance in 2025 CTV marketplace - Where Google Ad Manager sits among video ad servers.
+Summary
+Who: Google Ad Manager and the publishers, broadcasters and streaming services that sell instream video through its optimized pods.
+What: New pod duration metrics and dimensions in Ad Manager reporting, measuring each ad break by requested, served and unfilled duration.
+When: Announced in release notes dated November 30, 2026, for availability in December 2026. No specific day has been given.
+Where: Ad Manager reporting, for instream video inventory using optimized pods.
+Why: Ad breaks are planned and sold in seconds, but delivery has mostly been described in ad counts. Google says the fields give "a more granular view of how ad pods perform", and they show directly how much break time goes unfilled.
