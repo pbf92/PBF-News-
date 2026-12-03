@@ -1,0 +1,26 @@
+URL: https://siliconangle.com/2026/12/03/data-normalization-shapes-elastic-s-agentic-soc-analysts-awsreinvent/
+TITLE: Data normalization shapes Elastic's agentic SOC for analysts
+OUTLET: SiliconANGLE
+
+Elastic develops armor for analysts as AI speeds up attackers
+Artificial intelligence now lets attackers weaponize a known vulnerability and spread it worldwide at a pace once reserved for nation-states. Security teams are answering with AI agents of their own, but those agents depend on data normalization, context and trust before anyone lets them act.
+The industry debate centers on how far that automation should go, with some predicting a fully automated “dark” security operations center. Elastic N.V. introduced AlertZero, a team of specialized AI agents for security operations, in October, and the company’s view is that the agents should extend analysts rather than replace them, according to Mike Nichols (pictured), general manager of security at Elastic.
+“I think the answer to adversarial AI is defensive AI,” Nichols said. “If the adversaries still have their cubicle farms of people plus AI attacking you, how can you expect to combat that just with machines on your side? So there is a need to kind of build that Iron Man suit around our analysts where they become, 10x, 100x more productive.”
+Nichols spoke with theCUBE Research’s John Furrier and Rebecca Knight at AWS re:Invent, during an exclusive broadcast on theCUBE, SiliconANGLE Media’s livestreaming studio. They discussed data normalization, how AI agents can triage alerts and why model choice matters for trust. (* Disclosure below.)
+Data normalization and context shape the agentic SOC
+The speed is new even when the vulnerabilities are not. Attackers adopted AI earlier than defenders because they had no governance, compliance or privacy rules to slow them down, and record-breaking Patch Tuesday months no longer make headlines, Nichols noted. He pointed to a recent PHP exploit as an example.
+“That wasn’t novel. What was novel about it was the pace of developing it to exploitation and the pace at which you could spread that attack across the world,” Nichols said.
+Elastic’s response starts with the alert queue. AlertZero, now in technical preview as part of Elastic Security 9.6, treats alerts as just another stream of log data and applies an automated triage layer on top. Drawing on frameworks such as MITRE ATT&CK, the agents can link steps like defense evasion and exfiltration to a known adversary, raise the priority and launch an investigation. That investigation only works if the agent can reach data wherever it sits, Nichols explained.
+“Your data’s not gonna live in one box. It hasn’t for a long time. So does your agent have knowledge of where to go? Can it go look at your random S3 buckets and pull data from there?” Nichols said.
+Data normalization is the next hurdle. Two products can label the same username field in different ways, and an analyst who searches without knowing that can miss evidence, according to Nichols. Agents also need shared memory of the customer’s environment, since a general-purpose model knows nothing of local systems. Trust is the final hurdle, so Elastic has published its agentic harness, lets customers pick their models and released a reference architecture with Nvidia Corp. for running Nemotron models on-premises, including air-gapped sites.
+“I think the LLMs are sort of the next generation of vendor lock-in. It used to be data … but now many companies kind of lock you into their models,” Nichols said.
+Here’s the complete video interview, part of SiliconANGLE’s and theCUBE’s coverage of AWS re:Invent:
+(* Disclosure: TheCUBE is a paid media partner for AWS re:Invent. Sponsors of theCUBE’s event coverage do not have editorial control over content on theCUBE or SiliconANGLE.)
+Photo: SiliconANGLE
+A message from John Furrier, co-founder of SiliconANGLE:
+Support our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network, where technology leaders connect, share intelligence and create opportunities.
+- 15M+ viewers of theCUBE videos, powering conversations across AI, cloud, cybersecurity and more
+- 11.4k+ theCUBE alumni — Connect with more than 11,400 tech and business leaders shaping the future through a unique trusted-based network
+Are you an AWS customer? Support SiliconANGLE financially by buying your AWS services from our Marketplace portal page and links: https://siliconangle.com/aws-marketplace/
+About SiliconANGLE Media
+Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals. Our new proprietary theCUBE AI Video Cloud is breaking ground in audience interaction, leveraging theCUBEai.com neural network to help technology companies make data-driven decisions and stay at the forefront of industry conversations.
