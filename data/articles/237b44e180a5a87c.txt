@@ -1,0 +1,39 @@
+URL: https://datacentremagazine.com/news/aws-anthropic-partner-for-claude-in-customer-data-centres
+TITLE: AWS & Anthropic Partner for Claude in Customer Data Centres
+OUTLET: Data Centre Magazine
+
+AWS is bringing Anthropic's Claude AI models into customers' own data centres for the first time, addressing demand from governments and regulated industries that require sensitive workloads to remain on-premises under strict data sovereignty controls.
+The deployment comes through AWS AI Factories, dedicated infrastructure that AWS installs and manages inside customer facilities.
+Customers provide the physical space and power whilst AWS handles operations to the same standards used in its cloud regions, backed by service level agreements.
+Paul Smith, Chief Commercial Officer at Anthropic, says: "This is something our customers have been asking for some time, in terms of how they can take Claude and run it in their own data centre - particularly for workloads that are the most sensitive.
+his is something our customers have been asking for some time.
+"For example, a government agency that has very strict sovereign requirements for the data and the use needing to be within the agency's control.
+"Our customers have been asking for this, and now with AI factories we can actually say yes and we can deliver this for them.
+"It's the customer's data centre, and then AWS managing the models that run inside, so the customer gets the best of both worlds."
+The expanded collaboration between AWS and Anthropic introduces both on-premises Claude deployment and a new managed agents service for Amazon Bedrock, giving enterprises options for running frontier AI models on infrastructure they control.
+Dedicated infrastructure components
+- AI accelerators including AWS Trainium and NVIDIA GPUs
+- High-speed, low-latency networking infrastructure
+- High-performance storage and database systems
+- Broad set of AWS services for AI operations
+- Amazon Bedrock APIs for consistent development tools
+- Dedicated capacity for individual customers or trusted communities
+Each factory provides production-scale compute with predictable latency and throughput matching AWS Region performance.
+Capacity can scale over time to support additional workloads and models as organisational adoption grows.
+Security architecture
+The factories' infrastructure is built on a security foundation provided by AWS Nitro v7, which delivers Zero Operator Access for the AI accelerators inside, including both AWS Trainium chips and NVIDIA GPUs.
+Amazon Bedrock supports Zero Operator Access during inference, meaning model providers cannot access customer content.
+Inference processing, including prompts and completions, occurs entirely on AI infrastructure within customers' data centres and security perimeters. Neither AWS nor model providers use customer content for training models.
+Ian Buck, Vice President and General Manager of Hyperscale and HPC at NVIDIA, says: "Large-scale AI requires a full-stack approach – from advanced GPUs and networking to software and services that optimise every layer of the data centre.
+"Together with AWS, we're delivering all of this directly into customers' environments.
+"By combining NVIDIA's latest Grace Blackwell and Vera Rubin architectures with AWS's secure, high-performance infrastructure and AI software stack, AWS AI Factories allow organisations to stand up powerful AI capabilities in a fraction of the time and focus entirely on innovation instead of integration."
+Models and managed agents
+Customers can access multiple Claude models through Amazon Bedrock in AWS AI Factories, including Claude Opus, Claude Sonnet, Claude Haiku and Claude Fable.
+Teams can use Anthropic products including Claude Code for software development, Claude Cowork for knowledge work and the chat experience for everyday tasks.
+AWS AI Factories allow organisations to stand up powerful AI capabilities in a fraction of the time.
+AWS and Anthropic are introducing Claude Managed Agents for Amazon Bedrock, delivering Anthropic's agent harness as a fully managed service.
+Developers define agents whilst Claude plans, writes and runs code, calls tools and works through long-running, multi-step tasks.
+AWS operators cannot access session data and customers control agent permissions through AWS Identity and Access Management, with agent tools and executed code staying within customer AWS accounts.
+Key technology partners
+- The graphics processing and AI computing company provides its Grace Blackwell and Vera Rubin architectures for AWS AI Factories. NVIDIA's AI computing forms the foundation for accelerated infrastructure alongside AWS Trainium chips. The company's hyperscale and high-performance computing division oversees deployments with cloud providers and enterprise data centres globally for AI workloads requiring advanced GPU capabilities and optimised networking for large-scale operations.
+- AWS is building an AI Factory in HUMAIN's new AI Zone, representing an early customer deployment of the infrastructure model. HUMAIN selected AWS for its experience building infrastructure at scale and enterprise-grade reliability. The partnership focuses on global market expansion and creating an ecosystem for AI development, deployment and scaling across international markets through dedicated on-premises infrastructure.

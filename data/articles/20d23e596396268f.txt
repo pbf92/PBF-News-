@@ -1,0 +1,25 @@
+URL: https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/
+TITLE: Anthropic Says Its A.I. Found a Theoretical Way to Crack Certain Advanced Encryption Systems. Here's What to Know
+OUTLET: Smithsonian Magazine
+
+Last week, as many people feasted on Thanksgiving dinner, rumors swirled that Anthropic’s artificial intelligence had cracked a widely used encryption algorithm that protects much of the internet. On November 30, those speculations were put to rest when the company announced that its technology found a theoretical weakness in certain advanced encryption systems that are not currently widespread.
+According to Anthropic, unreleased Claude models have discovered an algorithm that can bypass two lattice-based systems meant for a future world that relies on quantum computers. The breakthrough currently poses no threat to security systems. What’s more, the A.I. company’s quantum code-breaking algorithm would need to run on an extremely powerful quantum computer—which doesn’t exist.
+Need to know: Quantum computers
+Classical computers—the kind you’re probably using right now—process information using zeroes and ones. Quantum computers do it based on zeros, ones and a superposition representing those numbers and all the positions in between. They rely on a branch of physics called quantum mechanics.
+Here’s what to know about Anthropic’s announcement and what it means.
+What is an encryption algorithm?
+An encryption algorithm is a mathematical formula that turns data and information, or “plaintext,” into unreadable “ciphertext.” Computers need a key—a string of numbers—to convert it back into text that humans can read.
+“Secure cryptography is built on hard mathematical problems,” explains Daniele Micciancio, a computer scientist at the University of California, San Diego, to Cade Metz at the New York Times. “You can potentially find a solution to these problems, but not without taking a very long amount of time.”
+Encryption is everywhere online: It’s used to protect email messages, credit card numbers, web browsing activity and more. When you’re on a browser with “https” in the URL, for example, that means your information is being encrypted as it moves between the browser and the website’s server. That prevents the site from broadcasting readable information to anyone sniffing around on the network for sensitive data.
+What did Claude discover?
+Anthropic says that unreleased versions of Claude found an attack algorithm that can break two encryption systems called ML-KEM and ML-DSA. These are lattice-based encryption systems, a form of cryptography introduced in the 1990s that protects data by arranging numbers in a grid of points, or lattice, in multidimensional space.
+However, these are considered “post-quantum” encryption standards, meaning they are being tested for security in a future world that regularly uses quantum computers. Such devices are still in the early research stage. It’s unclear when they might become mainstream, if ever.
+How worried should we be?
+Not very. Beyond the targeted encryption systems being meant for a post-quantum era, the code-breaking algorithm itself needs a powerful quantum computer to run.
+“Anthropic’s attack algorithm requires vastly more computation than the best previously known attacks. Those earlier attacks are already far beyond practical reach, and the scale of the new attack is galactic,” writes the newly formed Cryptography Incident Review Group (CIRG), which includes Micciancio, in a statement. Anthropic privately shared its results with the independent body of researchers in mid-November, before the public release.
+According to CIRG’s conservative estimates, a quantum computer would need to execute at least 2¹⁰⁰⁰ operations to run the algorithm. For context, that’s several times the number of atoms in the observable universe.
+That means that, for now, the algorithm lives “in theoryland,” says Yael Kalai, an MIT cryptography researcher and CIRG member, to Davide Castelvecchi at Nature. “Nothing in the world we live in has changed at all.”
+Still, the event suggests that as A.I. models become more advanced, they could weaken or crack widely used cryptography methods. “It is reasonable to expect that the attack will be improved in the near future,” according to CIRG.
+Could A.I. actually make encryption safer?
+Some experts think so, especially now that A.I. is helping to solve some of the most challenging math problems. Models can help researchers find vulnerabilities in existing encryption systems and establish whether they are intrinsically secure.
+“Then you have a mathematical proof that no A.I. or no alien civilization can actually break it,” says Henry Yuen, a theoretical computer scientist at Columbia University, to Celina Zhao at Science. “That would be amazing.”

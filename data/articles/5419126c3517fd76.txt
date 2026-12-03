@@ -1,0 +1,69 @@
+URL: https://ppc.land/amazons-ad-invoice-puts-creator-commissions-on-the-sponsored-ads-line/
+TITLE: Amazon's ad invoice puts creator commissions on the Sponsored Ads line
+OUTLET: PPC Land
+
+Amazon has changed how its advertising invoice guide describes the commissions brands pay to creators. The help page View and understand your invoice, which carries an update date of December 2, 2026, now states that Creator Connections commissions appear on the invoice under the campaign title, in the same line as "Sponsored Ads", rather than as a separate ad group.
+In Short
+Amazon changed its invoice help page on December 2, 2026 to say that the commissions brands pay creators through Creator Connections show up under the campaign's name, on the same line as "Sponsored Ads". This matters to anyone who checks Amazon ad bills against the ads console, because the same page says these commissions never appear in the console's campaign cost column. In practice, the invoice can show more than the console does, and the per-campaign commission figures live in a separate Creator Connections reporting portal.
+What the page now says
+The change sits in a table near the bottom of the page, under the heading "Invoice adjustments". The row labelled "Creator commissions" reads in full: "If you use Creator Connections, creator commissions appear on your invoice under the campaign title, in the same line as 'Sponsored Ads.' Commission charges won't appear in the campaign manager cost column. To view campaign-level commission data, go to the Creator Connections reporting portal."
+The earlier version of the page described these commissions as a separate ad group on the invoice. That description is gone. Under the December 2 text, the commission charge carries the campaign's title, with "Sponsored Ads" written on the same line.
+The invoice page now uses the same words as Amazon's own Creator Connections help page, which carries the same December 2, 2026 update date. Its billing section reads: "You're invoiced through the advertising console tied to your Brand Store account. Charges appear on your invoice under the campaign title, in the same line as 'Sponsored Ads.'" Amazon's undated Creator Connections Brand Guide describes the line the same way.
+The Creator Connections page also sets out when a commission reaches the invoice: "You're billed for commission on qualifying sales on your next invoice, and timing depends on your billing settings. For example, if you're invoiced monthly and have a qualifying sale on March 15, you'll see that charge on your April invoice. If you're invoiced based on a billing threshold, the charge appears on your next invoice, as long as it's been at least 7 days since the qualifying sale." According to the same page, "There are no base fees or daily fees," and a brand whose budget is not fully used is invoiced only for qualifying sales, "even if the total is less than the $5,000 minimum budget."
+Creator Connections is the brand-facing side of the Amazon Influencer Program: brands offer creators a bonus commission, on top of Amazon's standard rates, for sales that come from creators' content. Amazon's own Creator Connections help page now calls these Affiliate+ campaigns, with the brand setting the commission rate, the dates and a maximum budget. It is an affiliate arrangement, but the brand pays for it through Amazon's advertising billing.
+A charge listed among the credits
+The row's location is odd. The "Invoice adjustments" section opens with this sentence: "Credits or debits to your account are shown on your invoices as adjustments. We apply credits automatically to your advertising invoice before charging your payment method." Three of the four rows in the table are credits or debits tied to how ads were delivered. Creator commissions are the only entry that is a charge for a separate service.
+According to the page, "You'll find any adjustments in the Total adjustments section in the summary section at the bottom of the invoice." It does not say whether creator commissions, which sit on a campaign line, are also counted in that total.
+Why the console and the invoice drift apart
+Two rows in the table pull in opposite directions. Promotional credits lower the invoice but are not taken off the campaign manager cost column, so the console shows more spend than was billed. Creator commissions raise the invoice but are not added to the cost column, so the console shows less than was billed. A brand using both in the same billing period can see the gap move both ways at once. That reading is PPC Land's, drawn from the two rows; Amazon does not spell it out.
+The practical effect lands on reporting. Any measure built from console cost data, such as TACoS, which divides advertising spend by total sales, leaves the commissions out unless someone adds them back from the invoice or the reporting portal. On the invoice itself, the line reads "Sponsored Ads". An accounts team that sorts lines by that label, rather than by campaign title, would book creator commissions as Sponsored Ads media cost. The page says the CSV version of each invoice is meant to be imported into "your ERP, accounting software, or internal systems for reconciliation", which is exactly where that labelling question surfaces.
+Amazon now has at least three ways of charging brands for creator work, and they are not labelled alike. Since August 10, 2026, Sponsored Products ads have been able to run as creator placements under standard Sponsored Products billing, paid per click. Creator Connections commissions are paid on sales and, per the new text, appear on a "Sponsored Ads" line. Amazon's separate brand guide for Sponsored Content Requests, a flat-fee creator product, says those fees appear on the Sponsored Brands invoice under the campaign title and are billed 48 hours after the creator delivers the final content.
+How the page describes invoices
+According to Amazon, the invoices sit in three steps:
+- In the left menu, click Administration.
+- Under Billing and Payment, select Billing.
+- On the Billing page, scroll down to Invoices under the Documents section.
+From the Invoices table, the page describes these options:
+- Click an invoice number to see a preview.
+- Click Download next to an invoice to get a PDF. "Invoices must be downloaded individually. Batch download isn't available."
+- Click Download CSV next to an invoice for structured invoice data.
+- Click Download summary for "a CSV of invoices issued in the last 90 days".
+- Select an invoice to export it "as a CSV, credit memo, or payment complement".
+The invoice date is set by one of two events, according to the page: "When you reach your credit limit or the second day of the month." That rule produces overlapping invoices. The page gives an example: with a $500 credit limit and $1,000 spent in one day, an advertiser receives two invoices of $500 each.
+The page adds that check payments "can take 3 to 5 days to be applied" and wire payments "are typically applied within 24 hours".
+For a manager account with consolidated invoicing turned on, the Invoices table shows "All accounts" in the Advertiser column and "Multiple campaigns" in the Campaign column. The consolidated PDF lists a single total plus subtotals per advertiser covering "advertiser name, account ID, media cost, fees, tax, and total". An Excel breakdown adds campaign IDs, audience fees, platform fees, media cost and taxes. Invoices are consolidated only for accounts that use the same currency and are billed from the same Amazon entity.
+A note at the top of the page covers Brazil: "Starting in 2026, new taxes (IBS at 0.1% and CBS at 0.9%) will appear on your invoices for informational purposes only. These new taxes will not be charged to you during 2026."
+A year of billing changes at Amazon Ads
+The invoice page is one of several billing documents Amazon has reworked. In December 2024, Amazon opened a global billing centre where sponsored ads and Amazon DSP advertisers could see invoices from every country on one page. On April 14, 2026, it pushed back a change to advertiser payments to August 1, 2026 for a small group of advertisers, who had to choose between deductions from their seller balance and Pay by Invoice, with invoices issued at month-end and due 30 days later. And from November 24, 2026, Amazon's account guide says new advertiser accounts receive two invoices, one for sponsored ads and one for other campaigns.
+More advertisers paying by invoice means more people reading invoice lines closely. A creator commission that carries a "Sponsored Ads" label lands on the sponsored ads side of that split.
+The page leaves several questions open. It does not say when invoices started showing commissions this way, whether invoices already issued changed, how commissions appear on a consolidated invoice whose Campaign column reads "Multiple campaigns", or where the Creator Connections reporting portal sits.
+Key facts
+- Source: "View and understand your invoice", Amazon Ads Support Center, help ID GDWV9R4RA7FCHSTE, https://advertising.amazon.com/help/GDWV9R4RA7FCHSTE
+- Page date: "Updated on Dec 2, 2026"
+- Section changed: "Invoice adjustments", row "Creator commissions"
+- New wording: "creator commissions appear on your invoice under the campaign title, in the same line as 'Sponsored Ads.'"
+- Previous description: commissions shown as a separate ad group
+- Cost column: "Commission charges won't appear in the campaign manager cost column."
+- Campaign-level data: Creator Connections reporting portal
+- Programme: Creator Connections; campaigns called Affiliate+ on Amazon's "Understand Amazon Creator Connections" help page (help ID GPARAL6JVGFEJKG2, updated December 2, 2026)
+- Commission billing timing: next invoice; with monthly invoicing a March 15 sale appears on the April invoice; with threshold billing, the next invoice once at least 7 days have passed since the sale
+- Fees: no base or daily fees; unused budget not invoiced, even below the $5,000 minimum budget
+- Invoice date rule: credit limit reached or the second day of the month
+- Brazil: IBS at 0.1% and CBS at 0.9% shown on 2026 invoices, not charged in 2026
+Timeline
+- October 2, 2020: Amazon introduces the manager account with consolidated billing actions
+- December 16, 2024: Amazon opens a global billing centre for sponsored ads and Amazon DSP
+- April 14, 2026: Amazon defers its advertiser payment change to August 1, 2026
+- August 4, 2026: Amazon tells advertisers Sponsored Products creator placements start August 10 under standard billing
+- November 24, 2026: Amazon's account guide says new advertiser accounts get separate sponsored ads invoices
+- December 2, 2026: Amazon updates "View and understand your invoice": creator commissions now appear under the campaign title, in the same line as "Sponsored Ads"
+Related PPC Land coverage
+- New Amazon ad accounts get two invoices, one just for sponsored ads - Amazon's November 24, 2026 account guide splits billing into a sponsored ads invoice and one for other campaigns.
+- Amazon Ads delays advertiser payment overhaul to August after pushback - The April 2026 deferral of the move to balance deductions or month-end invoices.
+- Amazon launches centralized billing system for sponsored ads and DSP - The December 2024 global billing centre covering invoices across countries.
+- Amazon Sponsored Products campaigns gain creator placements on August 10 - Creator placements billed per click under standard Sponsored Products terms.
+- Amazon tagging on YouTube pays creators two months after commissions lock - How the creator side of Amazon commissions is locked and paid out.
+- Amazon rolls out Manager Account enabling advertisers to share accounts - The 2020 launch of the account type behind consolidated invoicing.
+Summary
+Who: Amazon Ads, and brands that pay creators through Creator Connections, along with the finance and agency teams that reconcile their Amazon advertising invoices.
+What: Amazon's "View and understand your invoice" help page now says creator commissions appear under the campaign title, in the same line as "Sponsored Ads", instead of as a separate ad group, and that they do not ap
