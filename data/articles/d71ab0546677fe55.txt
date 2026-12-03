@@ -1,0 +1,38 @@
+URL: https://wisevoter.com/world/2026/12/02/apple-removes-19-fake-meta-ads-manager-apps
+TITLE: Apple Removes 19 Fake Meta Ads Manager Apps
+OUTLET: Wisevoter
+
+Apple Removes 19 Fake Meta Ads Manager Apps
+Researcher Hussein Saleh documented apps that impersonated Meta's business tool before Apple pulled them from the App Store.
+Updated on Dec. 2, 2026 in Cybersecurity by Wisevoter Tech Desk
+Live Poll
+Do you trust app stores to keep fake apps away from your data?
+Apple removed 19 apps that impersonated Meta's Ads Manager from the App Store one day after security researcher Hussein Saleh published an investigation documenting them. The apps appeared on the store between November 18 and November 30, 2026.
+Why it matters
+The apps presented as legitimate business tools during App Review and activated impersonation features only after approval, a bait-and-switch technique that can slip past standard screening. Saleh had reported a similar technique to Apple in July 2025, and Apple's Product Security team closed that report in August.
+The apps loaded Facebook's legitimate login page inside an in-app browser, and reportedly captured authentication cookies even when two-factor authentication was enabled. The extraction does not specify the number of affected accounts or the exact scope of the captured data.
+The players
+Apple
+Apple is the technology company that operates the App Store, the official marketplace for iOS apps, and it controls the App Review process that approves or rejects submitted software.
+Meta
+Meta is the parent company of Facebook, Instagram and WhatsApp, and its Ads Manager is the business tool that advertisers use to run campaigns across its platforms.
+Hussein Saleh
+Hussein Saleh is a security researcher who first reported the bait-and-switch technique to Apple in 2025 and later published the investigation documenting the 19 fake apps.
+The details
+The apps appeared to be legitimate business management tools during App Review, then activated impersonation features after approval through hidden functionality that could be remotely switched on. Saleh's investigation found that the apps loaded Facebook's real login page within an in-app browser to capture authentication cookies.
+Timeline
+- July 2025: Saleh first reported the bait-and-switch technique to Apple.
+- August 2025: Apple's Product Security team closed Saleh's report.
+- October 2025: Apple updated its App Review Guidelines to address bait-and-switch apps.
+- November 18-30, 2026: The 19 fake apps were available on the App Store.
+- December 1, 2026: Saleh tested the app and documented its hidden functionality.
+Tech Race
+The episode shows Apple's October 2025 guideline update against bait-and-switch apps being tested by the same technique a year later, underscoring how platform review rules and app-store fraud keep pulling in opposite directions. It places Apple's review process under renewed scrutiny in the broader contest over how marketplace operators police impersonation.
+Users who searched for Meta's advertising tools may have been directed to impersonating apps that captured login cookies, so checking that a downloaded app is published by Meta before signing in is a practical precaution. The extraction does not confirm whether any affected users need to reset credentials, so readers should follow any official guidance from Apple or Meta.
+The takeaway
+Bait-and-switch apps can pass review by behaving legitimately until approval, so verifying a developer's identity before trusting a business tool matters even on official app stores. Keeping two-factor authentication enabled and signing in only through an app's verified publisher reduces exposure to this kind of credential capture.
+Further reading
+For more on how app-store impersonation and account-security threats are tracked, see Cybersecurity coverage on Wisevoter.
+Source note: This article includes information reported by 9to5Mac.
+Live Poll
+Do you trust app stores to keep fake apps away from your data?

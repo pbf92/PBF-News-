@@ -1,0 +1,20 @@
+URL: https://aiweekly.co/alerts/anthropic-agentic-code-review-finds-11-of-21-logic-bugs-blind
+TITLE: Anthropic: Agentic Code Review Finds 11 of 21 Logic Bugs Blind
+OUTLET: AI Weekly
+
+TL;DR
+- Claude found 11 of 21 historical logic bugs with no hints; fuzzing and symbolic execution found zero on the same benchmark.
+- Model capability scaled sharply: Claude Sonnet 4.5 found one bug blind; Claude Mythos 5.2 found 15, signaling a steep improvement curve.
+- The method produced real CVEs: CVE-2026-43783 in macOS DesktopServicesHelper and CVE-2026-11835 in Caliptra's firmware-swap window.
+Anthropic's Frontier Red Team put four LLM-based approaches against a benchmark of 21 historical logic bugs, the kind where software contradicts its implicit operational rules, and the plainest setup won: an agent that reads code and writes a review caught 11 of them blind, with no hints.
+The benchmark pulled from SQLite (9 bugs), zstd (3), brotli (1), and image-png (8), all disclosed between 2016 and 2026. In the 'informed' setting, where the model was pointed at the vulnerable area, agentic code review found 20 of 21 and informal correctness proofs hit all 21. Without hints, agentic review still led with 11 and informal proofs at 8, while LLM-guided fuzzing and LLM-driven symbolic execution turned up 0 each.
+The paper reports that 'simpler techniques—such as using LLMs to perform agentic code reviews—achieved the best results.' The same workflow then surfaced live zero-days in Caliptra, macOS, the Rust compiler, and eBPF: CVE-2026-11835 in Caliptra, an open-source silicon root of trust IP, where firmware was read once to verify it and again to install it, leaving a window to swap in unverified code; CVE-2026-43783 in macOS, which let any local user take ownership of system files outside System Integrity Protection and open a root shell; a type-safety violation in the Rust compiler enabling use-after-free in memory-safe code; and CVE-2026-98041 in the eBPF verifier.
+The authors, Marius Fleischer, Alex Matrosov, Nicholas Carlini, and Milad Nasr, frame the takeaway as methodological: 'LLMs can form and test hypotheses grounded in code behavior, semantics, and developer intent.' Anthropic's recommendation to defenders is to try agentic code review and informal correctness proofs against their own codebases before reaching for specialized tooling. It slots into a steady run of Anthropic cybersecurity output in our tracker this quarter.
+What others are reporting
+- Names specific CVE numbers, kernel commit hashes, and GitHub issue numbers, framing the findings as security disclosures with real patch timelines rather than research artifacts. Agentic review found 11 of 21 logic bugs blind while fuzzing and symbolic execution found none.
+- Explicitly names benchmark limits (4 projects, 21 bugs, behavioral grading assumptions) and links findings to CPython discoveries and Project Zero fuzzer comparisons for practitioner context. The best way to find logic bugs with an LLM is also the simplest one: give a coding agent the source code and let it review.
+- Emphasizes that memory safety hardware and mitigations do not eliminate logic vulnerabilities, positioning the 11-to-0 rediscovery gap as a direct argument for LLM-driven review over traditional tooling. Logic bugs violate implicit program invariants without crashing software, forcing defenders to rely on slow human audits.
+- Frames the research within earlier Claude security work including firmware discovery and AWS Project C2, treating this as a trend line rather than an isolated result, with actionable adoption steps. Claude beat complex pipelines on a historical benchmark and found real, now-patched flaws in macOS, Linux and a chip security project.
+Originally reported by anthropic.com
+Read the original article →
+Original headline: Anthropic Research Shows Claude-Driven Agentic Code Review Finds Real Logic Bugs in Caliptra, macOS, Rust Compiler, and eBPF

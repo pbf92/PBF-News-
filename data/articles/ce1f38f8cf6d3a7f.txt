@@ -1,0 +1,22 @@
+URL: https://finance.yahoo.com/news/aws-expands-collaboration-anthropic-deliver-100738047.html
+TITLE: AWS expands collaboration with Anthropic to deliver on-premises AI
+OUTLET: Yahoo Finance
+
+Amazon Web Services (AWS) and Anthropic have broadened their partnership to make Claude AI models available on-premises through AWS AI Factories and Amazon Bedrock.
+This marks the first time these models can be deployed inside customers' own data centres.
+The companies announced the move to help organisations expand their use of advanced AI while addressing requirements for security, data sovereignty, and operational control.
+AWS AI Factories now supply dedicated, fully managed infrastructure, including accelerators such as AWS Trainium and Nvidia graphics processing units (GPUs), directly in customers' data centres.
+Using Amazon Bedrock, inference tasks are processed within the organisation's own security perimeter, with AWS responsible for operating and maintaining the infrastructure according to its established security standards.
+Customers provide the physical space and power needed for deployment.
+Organisations in regulated industries or the public sector often face strict rules about data localisation.
+The availability of Claude models inside on-premises AWS AI Factories is designed for these settings.
+According to AWS, public sector agencies, regulated industry partners, and other organisations that require controlled environments are now able to use Claude models for their most sensitive workloads. These organisations can run advanced AI within infrastructures they already trust.
+Available Claude models include Claude Opus, Claude Haiku, Claude Sonnet, and Claude Fable, all accessible via Amazon Bedrock in AWS AI Factories.
+Teams can continue using familiar Anthropic products, such as Claude Code for software development and Claude Cowork for knowledge work, now configurable to operate through Amazon Bedrock with inference completed on local infrastructure.
+AWS and Anthropic are also introducing Claude Managed Agents for Amazon Bedrock, now in preview.
+This offering enables customers to define agents for long-running or multi-step operational tasks, with input and output data kept within AWS and access managed by existing AWS identity and permission systems.
+The companies stated that, for the first time, enterprises are able to use Claude Managed Agents as a service operated by AWS.
+Customers remain in control of agent access using AWS Identity and Access Management, and data is not shared with Anthropic.
+Among the organisations exploring Claude on-premises via AWS AI Factories are Forlex, Akbank, and Petrobras, according to AWS.
+The expanded offerings seek to provide production-scale AI capabilities to companies with specific requirements for security, privacy, and compliance.
+"AWS expands collaboration with Anthropic to deliver on-premises AI" was originally created and published by Verdict, a GlobalData owned brand.

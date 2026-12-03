@@ -1,0 +1,13 @@
+URL: https://www.neoteo.com/en/aws-and-anthropic-announce-claude-in-aws-ai-factories
+TITLE: Claude in AWS AI Factories: How On-Site Inference Works
+OUTLET: NeoTeo
+
+On December 2, 2026, AWS and Anthropic announced that customers could run Claude through Amazon Bedrock in AWS AI Factories deployed in customer data centers. Anthropic says inference runs on that on-site infrastructure, with prompts and outputs staying there. AWS’s announcement and Anthropic’s explanation describe the arrangement.
+Where Claude inference runs
+Claude inference runs on AWS AI Factory infrastructure inside the customer’s data center, according to Anthropic. AWS deploys and operates the factory; customers provide the data-center space and power, and Anthropic also lists cooling as a customer responsibility. Anthropic says AWS and each customer jointly agree on operators’ nationality and security clearance.
+AWS says AWS Nitro System protections provide Zero Operator Access for AWS Trainium and NVIDIA GPUs, and that Bedrock supports Zero Operator Access during inference. Those are AWS’s descriptions of its controls, alongside Anthropic’s account of where prompts and outputs remain. AWS describes the controls here.
+When mapping where work happens, separate model inference from agent activity: the two offerings put different parts of the workload in different places.
+Which Claude models are named
+Anthropic names Claude Opus, Claude Sonnet, and Claude Haiku for AWS AI Factories. It says Claude Fable availability varies by geography; AWS also says model availability varies by geography, and Anthropic limits service access to approved geographies. Anthropic’s model and access details describe those conditions.
+How Claude Managed Agents differs
+Claude Managed Agents for Amazon Bedrock is a separate service from Claude inference in AWS AI Factories. AWS describes Managed Agents as a preview: Bedrock runs the agent and stores its memory and session history, while the agent’s tools and code run in the customer’s AWS account. Amazon’s announcement describes this arrangement.
