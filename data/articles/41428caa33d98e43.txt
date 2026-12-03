@@ -1,0 +1,17 @@
+URL: https://arxiv.org/abs/2612.02743
+TITLE: HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas
+View PDF HTML (experimental)
+            Abstract:Future fusion systems depend on complementary diagnostics, yet missing measurements can disrupt plasma-state inference. Reconstructing absent waveforms does not establish whether the physical information needed to interpret plasma dynamics is preserved. Here we introduce HELIOS, a self-supervised flow-matching generative model that learns a joint representation of multi-modal DIII-D measurements. Instead of learning fixed diagnostic-to-diagnostic mappings, one model conditionally reconstructs any-to-any diagnostic families from the measurements that remain available. Comparisons with a masked autoencoder highlight how the generative formulation affects within- and cross-diagnostic recoverability. HELIOS also preserves global temperature profile structure and inter-channel turbulent fluctuation relationships that local interpolation can distort. Independently trained models maintain information relevant to edge-localized-mode onset, confinement-state recognition and spatially resolved turbulence inference when supplied with HELIOS-completed measurements. These findings confirm downstream physical-information preservation, rather than waveform similarity alone, as a criterion for generative diagnostic completion and provide a reusable interface between incomplete measurements and specialized plasma models.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

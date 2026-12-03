@@ -1,0 +1,29 @@
+URL: https://superpowerdaily.com/posts/anthropic-retires-the-claude-science-app-with-access-ending-as-its-replacement-rolls-out
+TITLE: Anthropic retires the Claude Science app, with access ending as its replacement rolls out
+OUTLET: Superpower Daily
+
+Anthropic retires the Claude Science app, with access ending as its replacement rolls out
+Existing work will stay on users’ computers or servers, but moving it into Claude requires a manual upload—and some settings and records will not transfer.
+Loading page…
+Listen to this story
+Anthropic’s standalone Claude Science app is being phased out while its replacement remains in beta and rolls out to paid Claude plans. Existing Pro, Max, Ultra and Team users lose installed-app access on December 16, 2026; Enterprise users have until January 8, 2027. Because work is stored locally and transfer is user-initiated, some users may lose access to the app before the replacement reaches their account or organization, so they should plan a migration or export.
+Migration copies selected projects into Claude but leaves originals in place; later work in the old app will not sync to the copied projects.
+Chats, files, instructions and project memory can transfer, but credentials, connector sign-ins and files over 30 MB do not.
+The replacement runs code in the cloud by default; users can connect remote compute or run code locally through the Claude desktop app.
+Anthropic is ending access to the standalone Claude Science app as it moves the science assistant into Claude. Existing users face fixed shutdown dates even if the replacement has not reached their account or organization, creating a possible gap in access.
+Downloads have already stopped, including reinstalls and installation on another computer. Anthropic’s migration FAQ says the replacement remains in beta and is still rolling out to Pro, Max, Ultra, Team and Enterprise subscribers. Those paid plans are required to use Claude Science in Claude.
+Existing users on these plans can use the app where it is already installed until this date.
+Existing Enterprise users have a later deadline for using the installed app.
+The app stores work on the computer or server where it runs, not in the user’s Claude account. Anthropic therefore cannot move it automatically. Users select what to add; the process uploads a copy to Claude and leaves the originals in place.
+Migration remains possible after app access ends and does not require the app itself. But later work in the old app will not automatically join projects already copied to Claude. Preserve the local .claude-science folder; on Windows, uninstalling with --purge permanently deletes the work.
+Selected projects bring chats, saved files, project instructions and project memory. Chats that cannot transfer as conversations become text files. Project memory will guide new chats, not the migrated conversations. Users can also choose to bring personal memories, custom skills and Specialists, which become individually switchable plugins.
+Connector sign-ins, custom connectors, cloud-storage connections and app permissions need setting up again where supported. Saved credentials, package-mirror settings and SSH settings do not transfer and are not available in Claude yet. Remote compute can instead connect over HTTPS.
+Older file versions, files over 30 MB and files resembling credentials stay behind, along with some intermediate tool and agent records. Most executed code arrives as separate project files rather than inside chats. The transfer’s final screen identifies skipped skills, Specialists and large files, with a full report available to download.
+Anthropic says the integrated version retains data analysis, scientific-database searches, literature review, remote compute and reproducible figures. Code runs in the cloud by default. Data held in memory may clear sooner during idle chats, requiring code to run again, though files are not deleted.
+Users can connect their own remote compute or run code locally through the Claude desktop app. Local execution keeps data loaded longer, but code can download Python packages without reaching other websites. Steps needing R or conda still run in the cloud.
+For Team and Enterprise, enabling the old app does not enable its replacement. Administrators must set up Claude Science in Claude once available and may need to permit members to add old work. Unsupported data or compliance configurations can prevent those uploads.
+Anyone unable to migrate should download needed files and export chats before losing app access. Chat exports are JSON files and do not include attachments; those files need separate downloads.
+Loading discussion...
+Join the conversation
+Explain whether a fixed shutdown date is fair during a staggered rollout.
+Be the first to share a perspective or an experience.
