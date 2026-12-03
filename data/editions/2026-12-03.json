@@ -1,0 +1,622 @@
+{
+ "date": "2026-12-03",
+ "type": "weekday",
+ "read_minutes": 5,
+ "note": "World and markets items rest on Reuters/AP headlines and secondary market write-ups without full saved text, so they are marked reported. Fed calendar page gave no event list.",
+ "before_open": [
+  {
+   "time": "5:30 AM",
+   "what": "US weekly jobless claims (Labor Department)",
+   "detail": "Prior advance figure 189,000 (week ending 21 Nov), per Stock Titan; consensus not seen",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
+  },
+  {
+   "time": "7:00 AM",
+   "what": "Census factory orders: manufacturers' shipments, inventories and orders, October",
+   "detail": "Consensus not seen",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
+  },
+  {
+   "time": "Overnight",
+   "what": "Futures lower: Nasdaq-100 about -0.2%, S&P 500 -0.4%, Dow -0.6% at 3:52 am ET; QQQ -1.1% by 6:38 am ET",
+   "detail": "Salesforce down on weak guidance; bitcoin and crypto stocks sharply lower after NSA post-quantum warning; 10-year yield above 5%",
+   "url": "https://uk.finance.yahoo.com/news/us-futures-retreat-investors-await-102155466.html"
+  },
+  {
+   "time": "Today",
+   "what": "Nvidia CEO Huang testifies at Senate Banking (time not confirmed)",
+   "detail": "Export controls and China; Nvidia down 35% from its high (Nasdaq)",
+   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+  },
+  {
+   "time": "After close",
+   "what": "SentinelOne, Veeva, Docusign, Samsara report",
+   "detail": "",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
+  },
+  {
+   "time": "Fri 5:30 AM",
+   "what": "BLS Employment Situation, November (Fri 4 Dec)",
+   "detail": "Preview expects about 90,000 jobs; prior unemployment 4.1%",
+   "url": "https://www.bls.gov/schedule/"
+  }
+ ],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "Pochettino loses third straight: Newcastle 2-1 leaves United 19th, one point off bottom",
+   "why": "Ten goals conceded and one scored in three games makes this the second-worst start by a manager in Premier League history, and the squad cannot be changed until January.",
+   "points": [
+    "Newcastle 2, United 1 on 2 Dec; earlier defeats were 4-0 and 4-0, an aggregate of 10-1 (Opta).",
+    "Only Roy Hodgson at Crystal Palace in 2017 (0-10) began worse; Palace finished 11th that season.",
+    "United have 8 points from 13 games and would have been bottom had Palace not conceded twice in injury time against Chelsea.",
+    "Pochettino urged patience and said January must be 'very clinical' with signings who can perform immediately."
+   ],
+   "next": "Home to Coventry, Saturday 5 December.",
+   "confidence": "confirmed",
+   "impact": "high",
+   "thread": {
+    "id": "pochettino-era",
+    "name": "Pochettino era begins",
+    "status": "changed",
+    "day": 21
+   },
+   "sources": [
+    {
+     "name": "Diario AS (quoting Opta)",
+     "url": "https://en.as.com/soccer/the-only-premier-league-manager-worse-than-mauricio-pochettino-after-three-games-f202612-n/"
+    },
+    {
+     "name": "Sports Illustrated",
+     "url": "https://www.si.com/soccer/mauricio-pochettino-explains-what-man-utd-need-january-transfer-window"
+    },
+    {
+     "name": "Manchester United",
+     "url": "https://www.manutd.com/en/news/report-newcastle-2-united-1-dec-2026"
+    }
+   ],
+   "desk": "united"
+  },
+  {
+   "headline": "Nvidia's Huang faces first public Senate hearing as top lawyer's testimony is questioned",
+   "why": "Export-control scrutiny of Nvidia is the live driver of the AI-led equity rebound and could lead to tighter chip rules; bipartisan criticism raises that odds.",
+   "points": [
+    "Huang testifies publicly before the Senate Banking Committee today (3 Dec) on export controls and China (Reuters).",
+    "AP and Reuters report Nvidia's general counsel gave testimony to House lawmakers that Rep. Brian Mast says contradicts Huang's earlier statements.",
+    "Reuters also reports a lawmaker saying Nvidia agreed to keep key tech outside the US to win China's Mellanox approval.",
+    "Deutsche Bank analysts (via Yahoo Finance) say the bipartisan criticism adds to speculation Congress could pass new chip export limits."
+   ],
+   "next": "Senate Banking hearing today, 3 Dec; further committee action unscheduled.",
+   "confidence": "reported",
+   "region": "US",
+   "impact": "high",
+   "thread": {
+    "id": "ai-selloff-nov",
+    "name": "AI selloff and rebound",
+    "status": "changed",
+    "day": 13
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/china/key-takeaways-nvidias-testimony-congress-2026-12-03/"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-decline-ahead-102222838.html"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "Crypto stocks slide as NSA post-quantum warning hits bitcoin; Nasdaq futures lower",
+   "why": "Crypto-linked equities and bitcoin are the sharpest movers pre-market, on top of Nvidia hearing risk and a hike-priced Fed.",
+   "points": [
+    "NSA urged organisations on 2 Dec to accelerate post-quantum cryptography; CISA/NSA said recent AI advances do not pose an immediate, widespread threat.",
+    "Pre-market (8:01 am ET): iShares Bitcoin Trust -13.97%, Strategy -18.13%, Coinbase -14.37%; Cloudflare +11.52% (Stock Titan).",
+    "QQQ -1.12%, SPY -1.21% pre-market; Salesforce about -9% on weak guidance, C3 AI -18.69% (Stock Titan).",
+    "US 10-year yield above 5% and dollar firmer (Yahoo Finance)."
+   ],
+   "next": "Huang Senate hearing today; jobs report Fri 4 Dec 5:30 AM PT; FOMC 8-9 Dec.",
+   "confidence": "reported",
+   "impact": "high",
+   "thread": {
+    "id": "ai-selloff-nov",
+    "name": "AI selloff and rebound",
+    "status": "changed",
+    "day": 13
+   },
+   "sources": [
+    {
+     "name": "Stock Titan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-decline-ahead-102222838.html"
+    }
+   ],
+   "desk": "world"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "quiet",
+   "note": "Lead story: see top. Pro Ref/Yoro panel item dropped as largely a repeat of yesterday.",
+   "stories": []
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Russian strike on Kyiv mall kills four; Germany summons envoy after drone incident near its embassy",
+     "why": "Escalation near a NATO member's embassy adds to US-Europe friction over Ukraine policy and the European risk backdrop.",
+     "points": [
+      "Reuters: a Russian strike on a Kyiv shopping mall killed four on 3 Dec after days of deadly attacks.",
+      "Germany summoned Russia's ambassador over a 'provocative' attack near its Kyiv embassy (Reuters).",
+      "German defence minister says the incident has potential for escalation (Reuters).",
+      "AP reported 14 killed in Kyiv and Kharkiv attacks; Reuters on 2 Dec reported the German embassy was damaged."
+     ],
+     "next": "Watch Berlin's response and NATO discussions this week.",
+     "confidence": "reported",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "ukraine-talks",
+      "name": "Ukraine talks and escalation",
+      "status": "changed",
+      "day": 23
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/europe/russian-strike-kyiv-shopping-mall-kills-four-after-days-deadly-attacks-2026-12-03/"
+      },
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/russia-ukraine-war-kharkiv-attack-5f9fcd99992f6305a0a"
+      }
+     ],
+     "desk": "world"
+    }
+   ]
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "note": "No watchlist rule change found. Topstep's 3 Dec payout explainer is marketing and restates existing XFA payout terms (caps for Combines bought from 28 Apr 2026; doubled caps a limited-time offer). Non-watchlist: Kraken Prop sweepstakes 2-15 Dec, CMC Funded $1M live account. Unconfirmed: none from tip-off sources that touch the watchlist.",
+   "stories": []
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "note": "Brief headlines were stock-market noise with no TradingView, Pine or Quantower product news; one search on the paid-script vendor thread found nothing newer than the existing coverage.",
+   "stories": []
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "AWS will run Claude inside customers' own data centres for the first time",
+     "why": "Regulated buyers that could not send prompts to a cloud can now use Claude behind their own perimeter through the same Bedrock APIs. It also widens Anthropic's enterprise reach beyond cloud-only deployments.",
+     "points": [
+      "Announced at AWS re:Invent on Wed 2 Dec via AWS AI Factories: AWS installs and operates Trainium and Nvidia hardware on the customer's site.",
+      "Models listed include Claude Opus, Sonnet, Haiku and Fable; Claude Code and Cowork can be pointed at the on-site models.",
+      "Amazon says Nitro v7 gives zero operator access, and neither AWS nor Anthropic trains on customer data (company claims).",
+      "Akbank, Forlex and Petrobras are named as looking at it; Claude Managed Agents for Bedrock launched alongside, in preview/beta."
+     ],
+     "next": "No dated catalyst; watch for named production customers and any US government security approval (none announced).",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "aws-claude-on-prem",
+      "name": "Claude on-premises via AWS AI Factories",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/claude-on-premises-aws-ai-factories"
+      },
+      {
+       "name": "Data Center Dynamics",
+       "url": "https://www.datacenterdynamics.com/en/news/aws-and-anthropic-team-up-to-bring-claude-to-aws-on-prem-ai-offering/"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "Anthropic study of 2,000 Claude users: how deliberately you use AI matters more than how much",
+     "why": "A company-run, observational study, so it shows correlation only. Still a useful framing for using AI tools deliberately rather than by habit.",
+     "points": [
+      "Around 2,000 paid Claude users, with a follow-up of around 600 six months later.",
+      "More intentional use correlated with higher wellbeing: self-knowledge r=0.36, relationships 0.29, capabilities 0.21, life satisfaction 0.17.",
+      "Anthropic says participants' life satisfaction was comparable to the general public's.",
+      "Self-reported measures; the correlations for capabilities and life satisfaction were less robust under response-style bias checks."
+     ],
+     "next": "No dated catalyst; independent replication would be the real test.",
+     "confidence": "claim",
+     "impact": "low",
+     "thread": {
+      "id": "anthropic-wellbeing-study",
+      "name": "Anthropic wellbeing study",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Anthropic",
+       "url": "https://www.anthropic.com/research/wellbeing-ai-use"
+      }
+     ],
+     "desk": "ai"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "story",
+   "note": "PPC Land source failed to fetch; stories below confirmed from saved articles. Trade Desk Open Measurement dropped (ran yesterday).",
+   "stories": [
+    {
+     "headline": "EU preliminarily finds Meta in breach of DSA over scam ads on Facebook and Instagram",
+     "why": "Scam-ad enforcement could force Meta to tighten advertiser verification and review, which may mean more friction and rejections for legitimate advertisers, at least in the EU.",
+     "points": [
+      "European Commission said on Thu 3 Dec that its probe found 'millions' of deceptive ads and that Meta failed to properly assess and mitigate the risk.",
+      "It wants easier reporting of scam ads and effective proactive and reactive detection; an official called Meta's current measures 'easily circumventable'.",
+      "Possible fine of up to 6% of worldwide annual turnover if confirmed; this is a preliminary finding only.",
+      "Meta 'firmly' rejects it, citing 159 million scam ads removed in the past year, 92% before being reported."
+     ],
+     "next": "Meta can now respond to the findings; no decision date given.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "meta-dsa-scam-ads",
+      "name": "EU DSA case on Meta scam ads",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "France 24 (AFP)",
+       "url": "https://www.france24.com/en/live-news/20261203-eu-says-meta-failing-to-protect-facebook-instagram-users-from-scam-ads"
+      },
+      {
+       "name": "The Straits Times",
+       "url": "https://www.straitstimes.com/world/europe/meta-faces-fines-as-eu-accuses-it-of-failing-to-protect-facebook-instagram-users-from-scam-ads"
+      }
+     ],
+     "desk": "business"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Pope Leo calls West Bank church attacks 'racist' and 'anti-Christian'",
+     "why": "The pope rarely uses the word racism and rarely makes appeals at his weekly audience, so this raises the West Bank church arsons from a regional story to a Vatican one. It bears on the shrinking Christian presence in the Holy Land.",
+     "points": [
+      "At the end of his Wednesday (2 Dec) audience Leo cited places of worship subjected to 'desecration and to racist and anti-Christian attacks' and appealed for religious freedom for Christians and all Palestinians.",
+      "Reported attacks this week: the main door of the Melkite Greek Catholic church in Taybeh set alight, a priest's car burned, and an attempt to torch a monastery founded around 330 AD.",
+      "The Israeli military condemned the assault and said it was seeking those responsible."
+     ],
+     "next": "Whether arrests follow in Taybeh; no date announced.",
+     "confidence": "reported",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "west-bank-church-arsons",
+      "name": "West Bank church arsons",
+      "status": "changed",
+      "day": 2
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/pope-leo-decries-racist-attacks-on-palestinian-churches"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "ACNA Archbishop Steve Wood found guilty on one count of violating ordination vows",
+     "why": "A church court has ruled against the sitting head of a major conservative Anglican body, a significant moment for global Anglicanism. The sentence is still to come, so the consequences are open.",
+     "points": [
+      "Reported 2 Dec by Religion News Service, MinistryWatch and Anglican Ink: the trial court found Wood guilty on one count.",
+      "Headlines indicate the sentence has not yet been decided.",
+      "Detail of the count and any penalty was not confirmed from article text this run."
+     ],
+     "next": "Sentencing by the church court; date not confirmed.",
+     "confidence": "reported",
+     "region": "US",
+     "impact": "medium",
+     "thread": {
+      "id": "acna-wood-verdict",
+      "name": "ACNA Archbishop Wood verdict",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Religion News Service",
+       "url": "https://religionnews.com/2026/12/02/acna-archbishop-steve-wood-found-guilty-of-violating-ordination-vows/"
+      },
+      {
+       "name": "Anglican Ink",
+       "url": "https://anglican.ink/2026/12/02/acna-archbishop-steve-wood-guilty-one-count/"
+      }
+     ],
+     "desk": "faith"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Supervised exercise cut atrial fibrillation burden 45% in Norwegian RCT (BMJ)",
+     "why": "A direct test of exercise as AF treatment, using continuous heart-rhythm monitoring rather than self-report. Supports exercise being offered alongside drugs and ablation.",
+     "points": [
+      "295 people with non-permanent AF who were under-active: 147 exercise, 148 usual care, for 12 months.",
+      "Time in AF was 3.9% vs 7.1%, a 45% relative reduction.",
+      "Fitness was higher and AF-related admissions and rhythm-control procedures were lower in the exercise group.",
+      "No difference in AF-related quality of life."
+     ],
+     "next": "Guideline and referral uptake; no date.",
+     "confidence": "confirmed",
+     "grade": "B",
+     "study": "Single open-label RCT, n=295, mean age 64, 70% men, AF patients; unblinded, one year, may not generalise to other systems or groups.",
+     "impact": "medium",
+     "thread": {
+      "id": "af-exercise-bmj",
+      "name": "Exercise for atrial fibrillation",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "News-Medical (BMJ press release)",
+       "url": "https://www.news-medical.net/news/20261202/Structured-exercise-reduces-atrial-fibrillation-burden-by-4525-in-trial.aspx"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "25-year COURAGE follow-up: stents added no survival edge in stable heart disease",
+     "why": "Long-run data that opening a stable blockage relieves symptoms but may not prevent heart attacks or death. Useful context before elective procedures.",
+     "points": [
+      "JAMA, presented at AHA 2026: 959 original COURAGE participants linked to health records, median follow-up 15 years, up to 25.",
+      "No significant difference in death or heart attack between PCI plus medical therapy and medical therapy alone.",
+      "Estimated cumulative incidence at 25 years: 93.3% vs 91%.",
+      "Does not apply to emergency or heart-attack care."
+     ],
+     "next": "Guideline commentary; no date.",
+     "confidence": "confirmed",
+     "grade": "B",
+     "study": "Post hoc observational follow-up of an RCT, n=959 US veterans with stable CAD; higher-risk subset, not re-randomised.",
+     "impact": "medium",
+     "thread": {
+      "id": "courage-25yr-pci",
+      "name": "COURAGE 25-year follow-up",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Medical Dialogues",
+       "url": "https://medicaldialogues.in/cardiology-ctvs/news/25-year-followup-study-challenges-angioplasty-benefits-finds-no-long-term-survival-advantage-in-stable-cad-jama-184443"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "Weightlifting beats other exercise slightly for depression in 80-trial JAMA meta-analysis",
+     "why": "Adds resistance training to the exercise-for-depression thread; useful if you lift and want mood evidence. The edge over cardio is small.",
+     "points": [
+      "JAMA Network Open, November 2026: 80 RCTs, over 6,100 participants.",
+      "Moderate reduction in depressive symptoms versus inactive controls.",
+      "Small but significant advantage over other exercise such as aerobic, larger where a mental health condition existed.",
+      "Outcomes were self-reported; mechanisms (IGF-1, BDNF) remain theory."
+     ],
+     "next": "No fixed catalyst.",
+     "confidence": "reported",
+     "grade": "A",
+     "study": "Meta-analysis of 80 RCTs, about 6,100 adults; self-reported outcomes, trial heterogeneity; seen via a GQ write-up, not the paper.",
+     "impact": "low",
+     "thread": {
+      "id": "exercise-depression-cochrane",
+      "name": "Exercise for depression",
+      "status": "changed",
+      "day": 11
+     },
+     "sources": [
+      {
+       "name": "GQ",
+       "url": "https://www.gq.com/story/weightlifting-for-depression-study"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Sensor Tower: other games' players fell 38% on PlayStation after GTA 6 launch",
+     "why": "GTA 6 is pulling engagement from the rest of the market, which matters for Warzone, EA FC and live-service games competing for time.",
+     "points": [
+      "Comparison of 8-18 Nov against 19-29 Nov: other games' daily players down 38% on PlayStation and 25% on Xbox.",
+      "Call of Duty fell 56% on PlayStation and 48% on Xbox; Battlefield 6 fell 57% and 49%.",
+      "GTA 6 averaged 27.6m daily players on PlayStation and 7.9m on Xbox, above Fortnite (6.9m and 2.9m).",
+      "Circana: best-selling physical game of 2026 in the US after one week, biggest physical launch since Zelda: Tears of the Kingdom."
+     ],
+     "next": "No fixed date; later Sensor Tower and Circana monthly data.",
+     "confidence": "claim",
+     "impact": "high",
+     "thread": {
+      "id": "gta6-launch",
+      "name": "GTA VI launch",
+      "status": "changed",
+      "day": 39
+     },
+     "sources": [
+      {
+       "name": "GamesIndustry.biz",
+       "url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch"
+      }
+     ],
+     "desk": "gaming"
+    },
+    {
+     "headline": "Report: Rockstar spent $11m-$16m licensing GTA 6 radio music",
+     "why": "Shows the scale of the launch budget and how a game soundtrack is now driving streams for older songs.",
+     "points": [
+      "The Ankler reports flat fees for 800+ licensed songs, from $6,875 up to $20,000 per track depending on album sales.",
+      "Seat Unique estimates about 5.94m extra daily Spotify streams for featured artists.",
+      "Carly Rae Jepsen's 'Run Away With Me' reportedly up nearly 1,100% in streams after a mission feature."
+     ],
+     "next": "No scheduled catalyst; Rockstar has not commented.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "gta6-launch",
+      "name": "GTA VI launch",
+      "status": "changed",
+      "day": 39
+     },
+     "sources": [
+      {
+       "name": "NME (citing The Ankler)",
+       "url": "https://www.nme.com/news/gaming-news/grand-theft-auto-6-soundtrack-radio-price-cost-license-rockstar-3977654"
+      },
+      {
+       "name": "IGN",
+       "url": "https://www.ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Mathematicians disprove the 'EFX' fair-division conjecture after a decade of effort",
+     "why": "A fairness idea a decade of researchers expected to always hold, from splitting an estate to drafting players, turns out to fail in some settings. A clean example of a long-open problem resolved by counterexample.",
+     "points": [
+      "EFX (envy-freeness up to any one item) was proposed in 2016 as the best fairness standard for indivisible goods.",
+      "A team in Germany built settings where no EFX division exists, a result one researcher called 'kind of a shock'.",
+      "Researchers now ask how broad those settings are; some expect most real-world cases to remain EFX-solvable, unproven.",
+      "Quanta opens with the Abraham and Lot, and Solomon, fair-division stories."
+     ],
+     "next": "Follow-up work on how widespread failures are; no date.",
+     "confidence": "confirmed",
+     "impact": "low",
+     "thread": {
+      "id": "efx-fair-division",
+      "name": "EFX fair division counterexample",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Quanta Magazine",
+       "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"
+      }
+     ],
+     "desk": "expand"
+    }
+   ]
+  }
+ ],
+ "watching": [
+  {
+   "thread": "wilcox-exit",
+   "line": "TNT Sports and Sky report Berrada is under scrutiny after Wilcox's exit and who runs recruitment is unresolved; MEN's 'sack decision' piece is unconfirmed (tip-off source only)."
+  },
+  {
+   "thread": "fernandes-contract",
+   "line": "MEN reports Fernandes will face no FA charge over the Madley touchline row and is free for Coventry (single tip-off source); contract talks no change."
+  },
+  {
+   "thread": "fed-december",
+   "line": "FOMC meets 8-9 Dec with a hike widely expected; Friday's jobs report is the last major input."
+  },
+  {
+   "thread": "hormuz",
+   "line": "Iran threatened on 2 Dec to hit regional energy infrastructure if its own is attacked; Gulf ship attacks near record (Reuters)."
+  },
+  {
+   "thread": "anthropic-ipo",
+   "line": "24/7 Wall St. (2 Dec) has ANT at about $109.92, up 34% in a week from $81.91, low since listing $73.85, high $115.10; CME plans ANT stock futures from 21 Dec."
+  }
+ ],
+ "close_threads": [],
+ "expand": {
+  "headline": "Mathematicians disprove the 'EFX' fair-division conjecture after a decade of effort",
+  "why": "A fairness idea a decade of researchers expected to always hold, from splitting an estate to drafting players, turns out to fail in some settings. A clean example of a long-open problem resolved by counterexample.",
+  "points": [
+   "EFX (envy-freeness up to any one item) was proposed in 2016 as the best fairness standard for indivisible goods.",
+   "A team in Germany built settings where no EFX division exists, a result one researcher called 'kind of a shock'.",
+   "Researchers now ask how broad those settings are; some expect most real-world cases to remain EFX-solvable, unproven.",
+   "Quanta opens with the Abraham and Lot, and Solomon, fair-division stories."
+  ],
+  "next": "Follow-up work on how widespread failures are; no date.",
+  "confidence": "confirmed",
+  "impact": "low",
+  "thread": {
+   "id": "efx-fair-division",
+   "name": "EFX fair division counterexample",
+   "status": "new"
+  },
+  "sources": [
+   {
+    "name": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"
+   }
+  ],
+  "desk": "expand"
+ },
+ "generated_at": "2026-12-03T13:29:18Z",
+ "updates": [],
+ "status": {
+  "story": 7,
+  "quiet": 3,
+  "failed": 0
+ }
+}
