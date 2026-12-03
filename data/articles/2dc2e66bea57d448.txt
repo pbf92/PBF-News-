@@ -1,0 +1,42 @@
+URL: https://www.orcarouter.ai/blog/minimax-m4-vs-claude-opus-5-5
+TITLE: MiniMax M4 vs Claude Opus 5.5: Price and Benchmarks
+OUTLET: OrcaRouter
+
+Take a month of an agent that reads two million tokens and writes two hundred thousand, and put it on both cards. Claude Opus 5.5, at $4.00 input and $20.00 output per million, bills about $12.00 for that workload. MiniMax M4, at $0.80 and $3.10, bills $2.22. Nothing in that arithmetic is subtle, and it is the reason this comparison exists at all — but it is also the least interesting part of it, because a five-fold price difference between two models only matters if the cheaper one finishes the job.
+The two models were released seven weeks apart and aimed at the same buyer. Claude Opus 5.5 shipped on 22 September 2026, positioned against Anthropic's own Opus 5 as a model that performs at the level of Claude Fable 5.1 for 40% less to run. MiniMax M4 shipped on 3 December 2026 as a 2.74-trillion-parameter mixture of experts with 66 billion active parameters and a million-token window. Both are agentic-first, both are multimodal, and both are being sold on the same promise: fewer tokens per solved task.
+The arithmetic before the benchmarks
+• Input — MiniMax M4 $0.80 per million tokens vs Claude Opus 5.5 $4.00. Five times cheaper.
+• Output — $3.10 vs $20.00 per million. Six and a half times cheaper.
+• Cache reads — $0.05 vs $0.20 per million. Four times cheaper.
+• Cache writes — MiniMax does not publish a separate write rate; Anthropic charges $5.00 per million.
+• Context — 1,000,000 tokens for both, which is the one line on the card where nobody is giving anything up.
+• Speed tier — Opus 5.5 offers a fast mode at $8.00 input and $40.00 output for up to 2.5x throughput. M4 has no equivalent; you get one speed at one price.
+The cache asymmetry is the part teams miss. Anthropic's cache read is 5% of its input price; MiniMax's is 6.25% of its. Both discount hard for a stable prefix, and both make an agent that re-reads the same repository dramatically cheaper than the per-token card suggests. Run the same two-million-token workload with a 90% cache hit rate and the gap widens slightly in M4's favour: $5.16 against $0.87.
+The one row you can honestly compare
+Benchmark tables from two labs rarely measure the same thing, and this pair is a clear case. Anthropic reports Terminal-Bench 4.0; MiniMax reports Terminal Bench 4.1. Anthropic reports FrontierCode v1.1; MiniMax reports FrontierCode-AA 2.0. Those are different harness versions with different task sets, and subtracting one from the other produces a number with no meaning attached to it.
+What survives the version problem is narrower than either vendor's launch post suggests:
+• OSWorld 2.1 — Claude Opus 5.5 scores 81.8 in partial-completion mode on Anthropic's disclosure; MiniMax M4 reports 80.0 on the same version. This is the closest thing to a clean head-to-head in either release, and it says computer-use performance is roughly level, not five-fold apart.
+• Everything else — separate harnesses, separate versions, separate reporting conditions. M4's Terminal Bench 4.1 score of 56.6 and Opus 5.5's Terminal-Bench 4.0 score of 66.4 are both vendor-reported and both unaudited, and they should be read as two claims rather than one comparison.
+There is a second problem with M4's table specifically: it is one day old and nothing outside MiniMax has reproduced any of it. Artificial Analysis has no score for M4, no third-party coding harness has published a run, and the only cost-per-task figures in circulation come from the vendor's own material.
+Where Opus 5.5 is simply ahead
+Some of the gap is not in dispute, because it appears in MiniMax's own comparison table rather than Anthropic's.
+• Long-horizon coding — MiniMax's launch material shows SWE-Marathon v1.2 at 44.0 for M4 against 73.3 for Claude Fable 5.2, a different Anthropic model that is itself below Opus 5.5 on most agentic coding rows. Multi-hour autonomous coding is the workload M4 is least suited to, on its own numbers.
+• Merge-quality code — Opus 5.5's 54.4% on FrontierCode v1.1 and 57.8% on CursorBench 4.0 measure whether generated code is mergeable, not merely correct. M4 publishes no equivalent score on either harness.
+• Knowledge work with tools — 67.7% on Humanity's Last Exam with tools and 1,846 Elo on GDPval-AA v2.1 are Opus 5.5 figures; M4 has no published HLE result and reports GDPx v1.0 at 5.3, a different benchmark with a different scale.
+• Production maturity — Opus 5.5 has been shipping for ten weeks across AWS, Google Cloud and Azure, with a published behavioural audit and a documented containment-boundary result. M4 has been generally available for one day.
+If your work is "one hard pull request, correctly scoped, merged without a second pass," the cheap model is not the obvious choice and the vendor's own table says so.
+Where M4 is the better engineering choice
+The case for M4 is not that it is nearly as good. It is that most production traffic never needed the best model in the first place, and the price difference is large enough to restructure what you can afford to run.
+• Classification, extraction and routing layers — tasks with a right answer and a short output. At $3.10 per million output tokens against $20.00, running ten candidate passes and voting becomes cheaper than one Opus pass.
+• Long-context triage — a million-token window at $0.80 input means you can afford to hand over the whole repository or the whole ticket history rather than engineering a retrieval path around it.
+• Bulk agent fan-out — subagents that summarise, search and report are output-light and input-heavy, which is exactly the shape M4's pricing rewards.
+• Multilingual and multimodal intake — native image, video and audio input at a fifth of Opus 5.5's input rate changes the economics of parsing screenshots and recordings at scale.
+• Cost-ceiling work — when a customer has budgeted cents per request rather than dollars, M4 makes an agent product viable at a price point where Opus 5.5 does not.
+The failure mode to avoid is treating this as a substitution. The teams that get value from a pair like this run both: the cheap model on the wide, high-volume layer, and the expensive one on the narrow path where a bad merge costs more than the tokens.
+Switching costs, and what a default looks like
+Moving between them is mechanically easy on one side and awkward on the other. Both speak an OpenAI-compatible interface, and MiniMax additionally serves an Anthropic-compatible Messages endpoint, so an existing Anthropic SDK client can point at api.minimax.io/anthropic and change the model string. The prompt format carries over; the behaviour does not, because M4's thinking is always on and defaults to maximum depth.
+That default is a migration trap. A request that was cheap on Opus 5.5 at low effort becomes expensive on M4 if every call runs at effort: max, and the fix is a per-call decision rather than a global switch. Budget a week of measuring tokens per task before you conclude anything about relative cost.
+Claude Opus 5.5 is on OrcaRouter at Anthropic's list price, passed through with no markup, on the same key as everything else in the catalogue. MiniMax M4 is not there yet — it is callable on MiniMax's own API today — so a team running both this month is running one key and one direct integration. That is worth knowing before you design a failover chain around a pair that is not yet routable together.
+A defensible default for the next quarter: M4 on fan-out, extraction and long-context triage; Opus 5.5 on the merge path and anything where a wrong answer has a customer attached. Then re-evaluate when an independent harness scores M4, because that is the first moment the comparison stops being two vendors talking about themselves.
+Compared in this article1
+Detected from this article · Benchmarks: Artificial Analysis · updated daily
