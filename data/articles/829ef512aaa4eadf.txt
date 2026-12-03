@@ -1,0 +1,17 @@
+URL: https://arxiv.org/abs/2612.02704
+TITLE: Detecting Abliteration as a Projection of the Base Weights
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:Detecting Abliteration as a Projection of the Base Weights
+View PDF HTML (experimental)
+            Abstract:Abliteration is a cheap and common way to remove refusal behavior from open-weight language models. Since it removes parts of the weight matrix by projection, the difference in base and abliterated weights is a projection of the base weights. Thus, we propose a statistic that detects abliteration by measuring how far this difference is from a projection of the base weights. Evaluated on 72 labeled public derivatives of five base models, it separates all 14 abliterations from all 58 other models, given the base model's weights. The statistic is computed per matrix, so it applies to edits that use a different direction in each layer. On controlled edits of real weights, it also remains effective when several directions are removed, and it detects an abliteration followed by fine-tuning unless the added change is more than about three times the size of the edit.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

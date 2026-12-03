@@ -1,0 +1,40 @@
+URL: https://aimagazine.com/news/anthropic-aws-running-claude-on-aws-ai-factories
+TITLE: Anthropic & AWS: Running Claude on AWS AI Factories
+OUTLET: AI Magazine
+
+AWS and Anthropic have announced an expanded collaboration to broaden how enterprises deploy Claude across AWS environments.
+Through AWS AI Factories, Claude models are now available on-premises via Amazon Bedrock, allowing model inference to run directly inside customers' own data centres for the first time.
+Alongside the hardware rollout, the two firms are introducing Claude Managed Agents for Amazon Bedrock, enabling customers to build and run agents on a fully AWS-operated service.
+AWS also announced a parallel on-premises rollout with Anthropic's rival lab OpenAI, allowing enterprises to run both frontier labs’ models inside their own data centres via Amazon Bedrock.
+Our customers have been asking for this and now with AI Factories we can actually say yes, and we can deliver this for them
+Anthropic and AWS
+Under the AI Factories model, customers provide the physical data centre space and power, while AWS deploys and manages dedicated infrastructure equipped with AWS Trainium accelerators and NVIDIA GPUs.
+Because Claude is delivered through existing Amazon Bedrock APIs, enterprise teams can run production workloads locally with predictable latency and scale capacity over time without rebuilding their tooling.
+“Our customers have been asking for this and now with AI Factories we can actually say yes, and we can deliver this for them,” Paul Smith, Chief Commercial Officer at Anthropic, said while speaking to Bloomberg at AWS re:Invent.
+“It’s the customer's data centre and then AWS manages the infrastructure – the chips inside of that data centre. Us, deploying Fable, Opus, Sonnet, Haiku models – so that the customer can get the best of both worlds. It runs inside their infrastructure with all the governance and trust that AWS provides around it.”
+He added it was the first time customers could get Claude Frontier Intelligence on-premises.
+To meet strict compliance and sovereignty mandates, the architecture is reinforced by AWS Nitro v7, which enforces Zero Operator Access across both Trainium and NVIDIA hardware. All inference – including prompts and completions – remains inside the customer's physical security perimeter, meaning neither AWS operators nor Anthropic can access customer content or use it for model training.
+- Developers build with Claude models through AWS’s own service
+- Developers can access the full Claude Platform, operated by Anthropic
+- Companies can give employees Chat, Claude Cowork, and Claude Code in a single seat, with enterprise admin controls
+- Employees work in the Claude desktop app, including Chat, Claude Cowork, and Claude Code, with requests running through Amazon Bedrock in the company’s own AWS account
+- Customer data is not shared with Anthropic, AWS operators can't access session data, and customers control what each agent can access through AWS Identity and Access Management.
+AWS has been with us since the very start.
+AWS AI factories
+Through AWS AI Factories, organisations can deploy Claude Opus, Claude Sonnet, Claude Haiku, and Claude Fable on-premises, as well as connect Anthropic tools including Claude Code for software development and Claude Cowork for knowledge work.
+Meanwhile, Claude Managed Agents for Amazon Bedrock – now available in preview – pairs Anthropic’s agent harness with AWS Identity and Access Management (IAM), keeping session memory on Bedrock while executing tools and code inside the customer's own AWS account.
+Early organisations exploring on-premises Claude deployments through AWS AI Factories span highly regulated industries, including Turkish private lender Akbank, Brazilian legal software firm Forlex and state-controlled energy giant Petrobras.
+The announcement builds on a long-standing partnership between the two companies. Paul added to Bloomberg: “AWS has been with us since the very start. We’ve had this partnership since 2023; we’ve been building together since then. We have more than 100,000 joint customers using Claude on Bedrock.”
+OpenAI and AWS
+The announcement follows an expanded partnership between competing AI lab OpenAI and AWS, which was also announced at re:Invent.
+OpenAI CEO Sam Altman joined AWS CEO Matt Garman onstage to unveil GPT-6 Cyber on Amazon Bedrock, US$25m in cloud credits and a joint FDE initiative.
+AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centres.
+With the launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory and data sovereignty requirements.
+Key partners of AWS:
+Beyond its obvious partnership with froniter labs, AWS is expanding its AI ecosystem through partnerships with technology providers, data platforms and other industry specialists.
+- HP: Partnering with AWS to bring hybrid AI capabilities to selected HP AI PCs from 2027, combining cloud-based processing with on-device computing.
+- DocuSign: Integrating digital signature capabilities into AI-powered legal workflows, enabling teams to draft, review and route contracts for signatures.
+- FactSet: Providing access to financial data and insights to support business research and analysis.
+- Morningstar: Supporting financial services workflows through specialised data and information.
+- Benchling: Connecting life sciences teams with research data and specialised scientific workflows.
+- Thomson Reuters: Providing access to professional information and industry-specific resources for business and legal applications.
