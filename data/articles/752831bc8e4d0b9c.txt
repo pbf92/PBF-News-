@@ -1,0 +1,28 @@
+URL: https://siliconangle.com/2026/12/03/data-analytics-shifts-duckdb-ai-agents-pick-tools-awsreinvent/
+TITLE: Data analytics shifts to DuckDB as AI agents pick the tools
+OUTLET: SiliconANGLE
+
+Data analytics shifts to DuckDB as AI agents pick the tools
+Data analytics is losing one of its oldest assumptions: that working with data at scale means sending queries to a remote cluster. As agents write more of the code and pick more of the tools, the engines they reach for are reshaping how cloud providers build their analytics services.
+Amazon Web Services Inc. has made its position clear. The cloud giant agreed to buy DuckLabs B.V., the Amsterdam company behind the open-source DuckDB database, in August. It is now rebuilding parts of its analytics portfolio around the in-process engine. The rules engineers build around are changing at a pace not seen before, according to Andy Warfield (pictured, left), vice president and distinguished engineer at AWS.
+“It’s always been an API endpoint. It’s always been a cluster that you stand up and you send stuff over to,” Warfield said. “Suddenly, this community has been realizing for a few years that actually you can just take that engine and put it inside your app. It’s not just a matter of moving that thing — it changes what you can do.”
+Warfield and Hannes Mühleisen (right), co-creator of DuckDB and vice president and distinguished engineer at AWS, spoke with theCUBE Research’s John Furrier and Rebecca Knight at AWS re:Invent, during an exclusive broadcast on theCUBE, SiliconANGLE Media’s livestreaming studio. They discussed why AI agents gravitate toward DuckDB and how AWS is folding the engine into its services. (* Disclosure below.)
+Agents become the new data analytics decision-maker
+DuckDB speaks SQL and runs inside an application, turning an ordinary laptop into a data-crunching machine. The project has grown exponentially for five straight years, but who picks it has also changed considerably, according to Mühleisen.
+“What has really shifted is that our customer is no longer a person,” Mühleisen said. “It used to be that the decision maker for a tool was the CEO on the golf course with the salesperson from big corp. Then it became the developers.”
+Beyond developers, AI agents are also reshaping the work of data analysts, taking on routine technical tasks while analysts guide the process, Warfield explained.
+“Folks that work with data are finding the same thing — that a data analyst, some percentage of their job … was knowing how to wire connectivity, write SQL, understand schemas, stuff like that,” Warfield said. “It was a really undifferentiated bit of work.”
+AWS is now pushing DuckDB deeper into its stack with a preview of Amazon Athena powered by DuckDB, paired with DuckDB Scales, an extension that spreads queries across multiple servers. Users typically start by pointing DuckDB at a CSV file before it becomes a pipeline component, and Athena takes that a step further, Mühleisen explained.
+“If DuckDB runs on the Athena servers, you don’t directly interact with the thing — you’re not sitting in front of it,” Mühleisen said. “There’s a whole service between you and them.”
+Customers who already rely on DuckDB have largely cheered the deal, and AWS wants to avoid adding friction, Warfield noted. The company plans to release DuckDB Scales as open source in 2027, part of an effort to strengthen the community rather than fence it in, Mühleisen added.
+“DuckDB is going to stay open source under the same license,” Mühleisen said. “It is governed by the nonprofit DuckDB Foundation, and we are indeed, as Andy has said, if anything, we’re going faster now given the recent developments.”
+Here’s the complete video interview, part of SiliconANGLE’s and theCUBE’s coverage of AWS re:Invent:
+(* Disclosure: TheCUBE is a paid media partner for the AWS re:Invent 2026 event. Sponsors of theCUBE’s event coverage do not have editorial control over content on theCUBE or SiliconANGLE.)
+Photo: SiliconANGLE
+A message from John Furrier, co-founder of SiliconANGLE:
+Support our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network, where technology leaders connect, share intelligence and create opportunities.
+- 15M+ viewers of theCUBE videos, powering conversations across AI, cloud, cybersecurity and more
+- 11.4k+ theCUBE alumni — Connect with more than 11,400 tech and business leaders shaping the future through a unique trusted-based network
+Are you an AWS customer? Support SiliconANGLE financially by buying your AWS services from our Marketplace portal page and links: https://siliconangle.com/aws-marketplace/
+About SiliconANGLE Media
+Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals. Our new proprietary theCUBE AI Video Cloud is breaking ground in audience interaction, leveraging theCUBEai.com neural network to help technology companies make data-driven decisions and stay at the forefront of industry conversations.
