@@ -1,0 +1,20 @@
+URL: https://gigazine.net/gsc_news/en/20261203-app-store-fake/
+TITLE: It has been discovered that fake apps that passed Apple's review process were appearing higher in App Store advertisements than official apps.
+OUTLET: GIGAZINE
+
+It has been discovered that fake apps that passed Apple's review process were appearing higher in App Store advertisements than official apps.
+It has been revealed that 19 fake apps disguised as Meta's advertising management app, 'Meta Ads Manager,' passed the review process on Apple's App Store. Furthermore, it has been discovered that two of these 19 fake apps were able to rank higher than the official app by utilizing Apple's advertising services.
+Fake Apps Bypass Apple App Review, Then Rank First as Apple Ads | Hussein Saleh
+Apple pre-screens apps before distributing them on the App Store to protect users from malicious apps. However, security researcher Hussein Saleh investigated App Stores in 10 countries and found that between November 18th and November 30th, 2026, 19 apps were released that impersonated 'Meta Ads Manager,' the official app for managing Facebook and Instagram ads.
+When Saleh searched for 'ads manager' on the App Store on November 30, the top search result was an advertisement for a fake app called 'AdCampaign Analytics,' while Meta's official app was displayed one position below it.
+The following day, December 1st, another fake app called 'Ads Manager Marketing Suit' was also reportedly appearing as an ad at the top of the search results.
+The fake app had features such as quotation and inventory management, and was listed on the App Store as a typical business application. However, when actually launched, the Meta logo appeared, and users were prompted to log in with Facebook.
+Saleh explained that the reason these fake apps passed Apple's review was because 'the app's behavior differed between the time of review and after distribution.' Since the behavior changed without any app updates, it seems Apple did not conduct a re-review.
+The images below are screenshots taken by Mr. Saleh when he tested the behavior of one of the fake apps, 'Ads Manager Offer Lap.' When airplane mode is enabled, the business app screen is displayed as shown on the left, but when airplane mode is disabled and the internet is connected, it switches to a login screen disguised as Meta Ads Manager, as shown on the right.
+The login page displayed by the fake app is the genuine Facebook login page, but the fake app is designed to obtain 'session cookies,' which are information used to maintain the login state, meaning that even if a user has two-factor authentication enabled, their account could still be compromised.
+Saleh reportedly discovered a similar fake app in 2025. The 2025 fake app initially functioned as a normal notepad app after download, but the next day, without any app updates, it displayed a login screen disguised as the official Meta app.
+In a 2025 investigation, Saleh tried logging into a fake app using a verification account and found that within 2-4 hours he lost access to advertising accounts and other things, and posts he didn't make were also made.
+Saleh reported the issue to Apple in July 2025, and Apple removed the reported fake app. However, in November 2026, a similar fake app with the same mechanism reappeared on the App Store, even utilizing Apple's advertising services.
+Apple removed all 19 fake apps from the App Store on December 2, 2026, the day after Saleh published his findings. Saleh points out that simply removing individual fake apps does not lead to a fundamental solution, and that there are problems with the review system itself.
+As of the time of writing, Apple has not commented on the issue.
+Related Posts:

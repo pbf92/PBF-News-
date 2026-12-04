@@ -1,0 +1,37 @@
+URL: https://www.eurekalert.org/news-releases/1153831
+TITLE: AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial
+OUTLET: EurekAlert!
+
+An AI tool developed by researchers at the University of Cambridge correctly identified every case of kidney cancer from CT scans taken during a kidney cancer screening trial, opening up the potential to make kidney cancer screening practical on a large scale.
+Kidney cancer is often curable if found early, but most small tumours cause no symptoms. It is estimated that almost nine in 10 early-stage kidney cancers are asymptomatic. There is currently no reliable blood or urine test that can be used for widespread screening, making early detection difficult.
+Kidney tumours are often detected incidentally during imaging tests for unrelated health issues. When doctors are investigating a suspected kidney cancer, they use ‘contrast-enhanced computed tomography (CT)’, which involves injecting a contrast agent into the bloodstream before a scan. This makes the tumour stand out more clearly, but is more expensive and takes longer than ‘non-contrast CT’ (where no dye is used).
+In research published today in Nature Health, a team led by scientists at the Early Cancer Institute, University of Cambridge, developed and trained RAdiological Domain-Adaptive Recognition (RADAR), an AI tool, to identify kidney cancers from non-contrast CT scans.
+Training the AI tool
+The team trained the AI using 1,300 paired contrast-enhanced and non-contrast CT scans. This approach works in a similar way to how you might train someone to spot a camouflaged animal by showing them paired images, one where the animal is obvious and one where it blends into the background.
+This approach helped the AI recognise tumours that are harder to see on scans performed without contrast dye. Presented with a new scan, the AI analyses kidney regions and assigns a probability that a suspicious lesion represents a tumour.
+Once the AI tool had been trained, the team applied it to scans from the Yorkshire Kidney Screening Trial, a real-world study involving almost 4,000 people. The Trial had been assessing whether scans used to screen for lung cancer might also be extended to screen for kidney cancer, as people at high risk of lung cancer are often at increased risk of kidney cancer.
+Among these 4,000 participants, 13 had had kidney cancers confirmed. Screening had identified a further 5 benign kidney tumours and a further 8 lesions that required assessment, but were not all cancers.
+AI correctly identifies confirmed kidney cancers
+When the AI tool looked at the participants’ scans, it correctly identified all 13 confirmed kidney cancers. In addition, it identified the 5 benign tumours and 4 of the 8 lesions requiring follow up. The 4 missed lesions were all 18mm or smaller. It did this while operating at a high-accuracy level, meaning it would provide fewer false alarms.
+One of the most striking observations was that the AI flagged a 2.3 cm kidney mass that had been missed during the original trial, though it had subsequently been found and the patient was undergoing clinical follow-up.
+Dr Zeyu Gao from the Early Cancer Institute at the University of Cambridge said: “Most early kidney cancers are silent, which makes them hard to catch at an early stage, but our approach shows that AI may help find them before it’s too late.
+“We need more validation before this technology could be used routinely, but it shows great promise. We will also be exploring whether this same approach could be extended to other types of cancer, too.”
+Dr Mireia Crispin-Ortuzar, also from the from the Early Cancer Institute, added: “Kidney cancer lacks a screening test equivalent to mammography or bowel screening. Our work is one of the strongest demonstrations so far that AI-assisted CT screening could help enable population screening for kidney cancer. It could make it feasible to look for kidney cancers opportunistically when people are already having scans for other reasons.”
+Potential for future screening programmes
+To explore how the technology might work in a future screening programme, the researchers used computer simulations to compare two hypothetical screening pathways based on low-dose CT scans: one in which every screening scan is reviewed by radiologists and one in which only scans flagged as suspicious by the AI tool are sent to radiologists for further assessment. They estimated that this latter approach could decrease screening costs by around 44%.
+In addition, because the AI-enabled approach led to fewer additional imaging investigations being performed unnecessarily, the team estimated that participants’ exposure to radiation from further scans would be reduced by around 29%.
+Professor Grant Stewart, Co-Director of the Cancer Research UK Cambridge Centre at the University of Cambridge and a consultant urologist at Addenbrooke’s Hospital, said: “Screening will only ever be feasible if it can not only identify cancers accurately, but is also cost effective. Our models show that using the AI as a triage tool allows doctors to focus on those scans where there’s a suspected cancer, freeing them up to focus on more complex cases and reducing costs.”
+The Yorkshire Kidney Screening Trial was funded by Yorkshire Cancer Research. The AI research was supported by Cancer Research UK, the International Alliance for Cancer Early Detection, The Mark Foundation for Cancer Research and the National Institute of Health and Care Research (NIHR) Cambridge Biomedical Research Centre.
+The University of Cambridge and Addenbrooke's Charity are fundraising for Cambridge Cancer Research Hospital, which will include the Early Cancer Institute Research Clinic, where detecting cancer at its earliest stages will be a key goal. Set to be built on the Cambridge Biomedical Campus, the hospital will bring together clinical excellence from Addenbrooke’s Hospital and world-leading researchers at the University of Cambridge. The research that takes place there promises to change the lives of cancer patients across the UK and beyond. Find out more here.
+Reference
+McGough, WC, et al. Deep learning for kidney cancer screening using non-contrast computed tomography. Nature Health; 4 Dec 2026; DOI: 10.1038/s44360-026-00223-w
+Journal
+Nature Health
+Method of Research
+Imaging analysis
+Subject of Research
+People
+Article Title
+Deep learning for kidney cancer screening using non-contrast computed tomography
+Article Publication Date
+4-Dec-2026

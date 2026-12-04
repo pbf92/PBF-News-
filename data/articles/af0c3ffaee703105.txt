@@ -1,0 +1,11 @@
+URL: https://www.thelec.net/news/articleView.html?idxno=16163
+TITLE: Anthropic Claude Now Available in Enterprise Data Centers
+OUTLET: THE ELEC, Korea Electronics Industry Media
+
+Anthropic's AI model Claude is now available for deployment in enterprise environments through Amazon Web Services (AWS) AI Factories and Amazon Bedrock.
+At the AWS re:Invent conference in Las Vegas, AWS and Anthropic announced that enterprise customers can now run Claude in their own data centers. The offering is based on AWS AI Factories, an on-premises service from AWS.
+AWS AI Factories is a fully managed service under which AWS builds and operates dedicated AI infrastructure within enterprise environments. Customers can access AWS AI technologies and managed services in an environment resembling a private cloud region while meeting data sovereignty and security requirements without transferring sensitive information, prompts, training data or outputs to external clouds.
+AWS and Anthropic also announced Claude managed agents for Amazon Bedrock. The service enables enterprises to run Claude-based agents within their own AWS infrastructure.
+The approach eliminates the need for enterprises to access the external internet or public clouds to use frontier AI models. Because the service is delivered through standardized technologies such as Amazon Bedrock and AWS Nitro v7 on AWS-managed enterprise infrastructure, customers are relieved of the burden of fine-tuning models or managing deployment environments themselves, as they would with open-weight models.
+Anthropic said AWS Nitro v7 was a key enabler of its on-premises Claude offering. AWS Nitro v7 isolates workloads to prevent model providers or AWS from accessing enterprise data, including prompts, outputs and uploaded files. Neither AWS nor Anthropic can collect so-called context exhaust and use it to train new models or develop competing products.
+Anthropic's move is also expected to help it compete with increasingly capable open-weight models. It enables the company to reach enterprises that adopt open-weight models for on-premises deployment due to security concerns, particularly large organizations in government, defense and aviation that face stringent regulatory compliance requirements.
