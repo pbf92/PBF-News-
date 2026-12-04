@@ -776,7 +776,44 @@
   "desk": "expand"
  },
  "generated_at": "2026-12-04T13:29:19Z",
- "updates": [],
+ "updates": [
+  {
+   "desk": "markets",
+   "headline": "US payrolls unexpectedly fall 6,000 in November; unemployment dips to 4.0%",
+   "why": "A negative jobs print against a positive consensus, days before the 8-9 Dec FOMC, pulled yields down and reopens the rate-path debate. The morning edition went to press before the release.",
+   "points": [
+    "BLS: nonfarm payrolls -6,000 in November versus roughly +86-90k expected; October was +144k, and revisions took 78,000 off September and October combined.",
+    "Unemployment fell to 4.0% from 4.1% as the labour force shrank; average hourly earnings +0.2% m/m, 3.0% y/y.",
+    "10-year Treasury yield fell about 9bp to around 5.01%.",
+    "Separately, Nasdaq 100 fell 1.8% as Nvidia dropped 7.7% on a report (not confirmed by the company) that it will miss its 10-Q filing deadline."
+   ],
+   "next": "FOMC decision 8-9 Dec; whether Nvidia files its 10-Q or issues a statement.",
+   "confidence": "official data",
+   "region": "US",
+   "impact": "high",
+   "thread": {
+    "id": "us-jobs-fed-dec",
+    "name": "US jobs and December Fed meeting",
+    "status": "new",
+    "day": 1
+   },
+   "sources": [
+    {
+     "name": "Stock Titan (BLS Employment Situation summary)",
+     "url": "https://www.stocktitan.net/articles/november-2026-jobs-report"
+    },
+    {
+     "name": "Benzinga via TradingView",
+     "url": "https://www.tradingview.com/news/benzinga:bdd0e8a2d094b:0-nvidia-slides-7-7-on-filing-delay-report-health-care-rallies-stock-market-today/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/fed-seen-sticking-rate-hike-next-week-2026-12-04/"
+    }
+   ],
+   "time": "12:12 PM"
+  }
+ ],
  "status": {
   "story": 7,
   "quiet": 3,
