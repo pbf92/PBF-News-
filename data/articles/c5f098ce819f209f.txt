@@ -1,0 +1,20 @@
+URL: https://cryptonews.net/news/security/33852629/
+TITLE: Anthropic and OpenAI systems exposed to Chinese state hackers, FT reports
+OUTLET: Cryptonews.net
+
+The research describes those queries as aimed at high-level capabilities for distillation.
+The Alibaba-linked operators reportedly weren’t the only ones doing this. Chinese labs including DeepSeek and Moonshot generated over 16 million additional exchanges with Claude, using about 24,000 fraudulent accounts in related campaigns.
+Added together, that comes to roughly 49,000 fake accounts and more than 44.8 million interactions.
+The fraudulent accounts matter for a simple reason. AI companies restrict who can use their most capable models and how, and access from China is limited. Large networks of fake accounts are one way past those controls.
+From copying to espionage
+A state-sponsored group identified as GTG-1002 used Anthropic’s Claude Code tool to automate cyber-espionage. The campaign targeted approximately 30 organizations in sectors including technology and finance. Some breaches were reported as successful in September 2025.
+Claude Code is designed to help developers write and run software. The same features that speed up a programmer’s workday can speed up an intrusion.
+The findings have prompted warnings from both Anthropic and OpenAI. US officials have also held discussions about the cybersecurity improvements needed in response.
+Anthropic wants Washington to act
+Anthropic has not handled this as a purely internal security matter. The company has publicly urged US policymakers to close loopholes that allow Chinese access to advanced chips.
+It has also called for penalties against labs that take part in distillation attacks. That is an unusual request: an AI developer asking for sanctions on specific competitors’ behavior instead of only patching its own defenses.
+The logic is fairly direct. If a rival can rebuild much of a frontier model’s skill set by querying it at scale, then export controls on hardware cover only half the problem. Chips are the factory. Model outputs can be a shortcut around building one.
+What this means for AI labs and policymakers
+For AI companies, the immediate stakes are commercial. Frontier models cost enormous sums to train. If competitors can extract meaningful capability through tens of millions of queries, the value of that investment leaks out through the API, one prompt at a time.
+For policymakers, the harder question is enforcement. Sanctioning labs for distillation requires attributing fake-account networks to specific organizations with enough confidence to act. There is also the question of who is responsible. Governments administer hardware export rules. Private companies control model access through their own terms of service. Distillation sits in the gap between the two, which is why Anthropic is asking Washington to step in.
+The GTG-1002 campaign makes the problem sharper. Distillation threatens competitive advantage. Automated espionage against technology and finance organizations threatens the targets directly, and it shows that AI agents can multiply what a state-backed team can do.
