@@ -1,0 +1,29 @@
+URL: https://superpowerdaily.com/posts/anthropic-adds-file-transfers-between-claude-and-connected-apps-in-beta
+TITLE: Anthropic adds file transfers between Claude and connected apps in beta
+OUTLET: Superpower Daily
+
+Anthropic adds file transfers between Claude and connected apps in beta
+The rollout covers Claude apps and Claude Code, but only supported directory connections qualify. Business administrators can enable uploads and downloads separately.
+Loading page…
+Listen to this story
+The beta makes Claude’s supported connectors a two-way file workflow, but availability depends on both the plan and whether an app developer has implemented file support. Team and Enterprise admins must enable sending, saving or both; Free access is planned later. Transfers pass through Anthropic’s servers, and deleting a Claude chat will not remove a file already delivered to another app, so users and organizations need to account for separate retention and privacy rules.
+File transfers work across Claude web, desktop, mobile and Claude Code, but not with custom connectors, user-added MCP servers or Incognito chats.
+Local Claude Code can send eight files of up to 500 MB each; chat and web sessions can send 10 files totaling 500 MB.
+Claude Code downloads land in connector-downloads under ~/.claude/projects and are deleted after 30 days by default.
+Anthropic is rolling out beta file transfers that let Claude send files to connected apps and save files those apps provide. Users can ask Claude to upload a presentation it created to cloud storage or retrieve a contract for review, according to the company’s help page.
+Access is arriving gradually on Pro, Max and Ultra plans, with Free to follow. Team and Enterprise organizations start with sending and saving disabled; owners can switch on either capability or both. The feature spans Claude’s web, desktop and mobile apps, plus Claude Code.
+An app must appear in Claude’s connectors directory, and its developer must have added file support. Custom connectors and user-added Model Context Protocol servers—the connections users configure themselves—do not qualify.
+To send something, users attach a file or identify one Claude made, then specify its destination in the connected app. Retrieving a file works in the other direction: ask Claude for the document and identify where it is stored.
+File transfers do not work in Incognito chats, scheduled tasks or Claude Code sessions started through Remote Control. Claude Code users must sign in with a Claude account; API keys and access through a cloud provider are not supported.
+The destination depends on where Claude is running. A file saved in chat becomes available for Claude to open and for the user to open or download. Local Claude Code downloads instead need another step before they become part of a project.
+Upload limits also differ by interface, while downloads share one ceiling:
+Connected apps can impose smaller limits or restrict file types. Claude sends files, not folders, and an attached photo may be transferred as a smaller copy.
+Claude asks before the first upload to each app, even in Auto mode or when its tool is set to Always allow. Later uploads may proceed without another prompt, depending on permissions. Downloads follow the permission set for the connector tool.
+Claude Code also refuses most files with credential-like names, such as .env or .pem, unless users attach them themselves. Files outside working folders trigger an extra approval request unless permissions are bypassed. Anthropic warns that files retrieved from apps can contain text intended to mislead Claude.
+Under Anthropic’s file-handling rules, transfers pass through its servers, which retain a temporary encrypted copy of sent files. Some images and videos may also be copied for safety scanning. Those scanning copies typically disappear within two weeks, but may remain longer for safety or legal reasons.
+Some organizations cannot enable transfers at all, including those using HIPAA settings, zero data retention, customer-managed encryption keys or a default workspace that keeps data outside the US. Enterprise compliance feeds usually record sent files, but may not record saved files.
+Deleting a Claude conversation does not delete a file already delivered to a connected app. That app handles the file under its own terms, privacy policy or organizational agreement.
+Loading discussion...
+Join the conversation
+Explain when repeat approval would help or become an unnecessary interruption.
+Be the first to share a perspective or an experience.
