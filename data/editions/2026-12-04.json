@@ -1,0 +1,785 @@
+{
+ "date": "2026-12-04",
+ "type": "weekday",
+ "read_minutes": 7,
+ "note": "World and markets items rest on Reuters/AP headlines without saved article text, so most are marked reported. Payrolls were due at 5:30 AM PT, just after this went to press; the 8-9 Dec FOMC date is from news reports, not the Fed calendar page.",
+ "before_open": [
+  {
+   "time": "5:30 AM",
+   "what": "BLS Employment Situation, November",
+   "detail": "Consensus about +86k jobs, unemployment 4.1%, average hourly earnings +0.3% m/m (Dow Jones poll via CNBC); AP expects about 90k. Jobless claims were 181k yesterday, lowest since 1969.",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "time": "Today",
+   "what": "Trump at TSMC Arizona expansion groundbreaking",
+   "detail": "Time not stated in sources.",
+   "url": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/"
+  },
+  {
+   "time": "Overnight",
+   "what": "Nasdaq 100 futures about -1.9% on WSJ report OpenAI trails Q4 revenue targets; Kospi -5%",
+   "detail": "Arm and CoreWeave down about 8%; bitcoin near $50-52k.",
+   "url": "https://mlq.ai/news/nasdaq-futures-drop-nearly-2-as-openai-report-hits-chip-stocks/"
+  },
+  {
+   "time": "6:30 AM",
+   "what": "US cash equity open (RTH)",
+   "detail": "",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"
+  }
+ ],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "Nasdaq futures down about 2% on report OpenAI trails revenue targets; bitcoin nears $50k",
+   "why": "The AI-led selloff returns just before payrolls, putting pressure on Nasdaq longs into the 6:30 AM PT open.",
+   "points": [
+    "WSJ reports OpenAI is trailing its internal Q4 revenue targets (via Reuters/CNBC).",
+    "Nasdaq 100 futures -1.9%, S&P futures -0.7%, Dow -0.1% at 5:42 a.m. ET; QQQ -1.58% by 8:01 a.m. ET (MLQ.ai, Stock Titan).",
+    "Arm -8.4%, CoreWeave -8.1% at 8:01 a.m. ET; Kospi closed down 5%.",
+    "Anthropic, due to join the Nasdaq 100 this month, was -3.6% pre-market (MLQ.ai).",
+    "Bitcoin slid towards $50,000, a two-year low, on fears AI could break encryption; crypto-linked stocks fell 3-5% pre-market (Reuters, AP)."
+   ],
+   "next": "Nonfarm payrolls 5:30 AM PT today; FOMC 8-9 Dec.",
+   "confidence": "reported",
+   "region": "US",
+   "impact": "high",
+   "thread": {
+    "id": "ai-selloff-nov",
+    "name": "AI selloff",
+    "status": "changed",
+    "day": 14
+   },
+   "sources": [
+    {
+     "name": "MLQ.ai (cites CNBC, Investing.com)",
+     "url": "https://mlq.ai/news/nasdaq-futures-drop-nearly-2-as-openai-report-hits-chip-stocks/"
+    },
+    {
+     "name": "Stock Titan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-2026-12-04/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/legal/government/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets-2026-12-04/"
+    },
+    {
+     "name": "AP News",
+     "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "United 19th ahead of Coventry: Pochettino seeks defensive fix as fan protest is planned",
+   "why": "Three straight league defeats under Pochettino, with the squad locked until January, make Saturday's Coventry game a key relegation-fight test. Rumours of dressing-room friction add to the pressure.",
+   "points": [
+    "United lost at Newcastle on Wednesday (Harvey Barnes scored twice); they are 19th, four points behind Ipswich in 17th, with eight points from 13 games, their second-worst 13-game tally after 1930-31 (beIN Sports).",
+    "Pochettino has lost all three league games in charge, 10 goals conceded and one scored; BBC says United have conceded 27 in nine games and kept one clean sheet this season.",
+    "Fans are planning a protest before Saturday's home game with Coventry; United are winless in five home league games. Even a win would leave them in the bottom three (BBC, SI).",
+    "Baleba (hamstring), Ugarte and Sesko are out; Rashford is a doubt. Reported only: Andrey Santos is unhappy at being left out (Yahoo, citing Stretford Paddock)."
+   ],
+   "next": "Pochettino press conference Friday 4 Dec lunchtime; Coventry v United at Old Trafford Saturday 5 Dec, then RB Leipzig at home in the Champions League.",
+   "confidence": "confirmed",
+   "impact": "high",
+   "thread": {
+    "id": "pochettino-era",
+    "name": "Pochettino era begins",
+    "status": "changed",
+    "day": 22
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/sport/football/articles/cv8e05nxdnn5o"
+    },
+    {
+     "name": "Sports Illustrated",
+     "url": "https://www.si.com/soccer/man-utd-predicted-lineup-vs-coventry-12-5-26"
+    },
+    {
+     "name": "beIN SPORTS",
+     "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/man-utd-legend-beckham-urges-patience-with-pochettino-2026-12-04"
+    },
+    {
+     "name": "Yahoo Sports (Santos item, reported)",
+     "url": "https://sports.yahoo.com/soccer/articles/mauricio-pochettino-facing-man-utd-085224857.html"
+    }
+   ],
+   "desk": "united"
+  },
+  {
+   "headline": "Anthropic (ANT) on track to join the Nasdaq-100 on 21 December via Fast Entry",
+   "why": "Index funds will have to buy ANT, a fresh demand source for a stock that has swung from below its IPO price to a record high within two weeks. It also sharpens ANT as the live gauge of AI sentiment.",
+   "points": [
+    "Nasdaq said ANT joins before the open on 21 December under its Fast Entry rules; the full change list is due after the close on 11 December",
+    "Over 200 products with more than $800bn in assets track the index; JPMorgan estimated more than $12bn of passive demand, other estimates are nearer $6bn at a roughly 0.8% weight",
+    "ANT hit an all-time intraday high of about $123.20 on 3 December, against an $83 offer price and a $73.85 low on 25 November",
+    "TeraWulf is reportedly seeking about $5bn of bonds for Anthropic's leased Kentucky site, structured around Anthropic earning an investment-grade rating (FT via MLQ)"
+   ],
+   "next": "Nasdaq publishes the full reconstitution list after the close on 11 December; ANT enters the index before the open on 21 December.",
+   "confidence": "reported",
+   "impact": "high",
+   "thread": {
+    "id": "anthropic-ipo",
+    "name": "Anthropic IPO",
+    "status": "changed",
+    "day": 20
+   },
+   "sources": [
+    {
+     "name": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/"
+    },
+    {
+     "name": "PRESS Insider",
+     "url": "https://pressinsider.com/technology/anthropic-nasdaq-100-passive-fund-buying/"
+    },
+    {
+     "name": "Dawan Africa",
+     "url": "https://www.dawan.africa/news/anthropic-set-to-join-nasdaq-100-weeks-after-record-breaking-ipo"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/news/invezz:0a2d2adb5094b:0-anthropic-stock-hits-fresh-all-time-high-what-s-driving-thursday-s-rally/"
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/terawulf-reportedly-seeks-5-billion-for-anthropics-kentucky-site/"
+    }
+   ],
+   "desk": "ai"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "quiet",
+   "note": "Lead story: see top.",
+   "stories": []
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Russia summons UK and French ambassadors over disputed Burnham-Macron call transcript",
+     "why": "A row over a transcript Moscow's critics call fake is now hardening the Kremlin's refusal to talk to Europeans, adding to US-Europe friction over Ukraine policy.",
+     "points": [
+      "Russia summoned the UK and French ambassadors on 3 Dec over an alleged call between Andy Burnham and Emmanuel Macron (Reuters).",
+      "On 4 Dec the Kremlin said it is hard to imagine negotiating with Europeans as the dispute escalates (Reuters).",
+      "Separately, France says allies will discuss targeting fuel supplies to Russia, and Russia is expanding military sites near Finland (Reuters)."
+     ],
+     "next": "No dated catalyst in the sources; watch for any UK or French response to the summons.",
+     "confidence": "reported",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "ukraine-talks",
+      "name": "Ukraine talks",
+      "status": "changed",
+      "day": 24
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/europe/russia-trades-barbs-diplomatic-summons-with-uk-france-over-alleged-call-2026-12-04/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/russia-summons-uk-french-ambassadors-over-alleged-burnham-macron-call-2026-12-03/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Five staff killed in incident at Russian nuclear arms research centre",
+     "why": "A fatal accident at a nuclear weapons facility adds to an already tense Russia-Europe picture; Russian officials say there is no risk.",
+     "points": [
+      "Russia's emergencies ministry says five people died in a serious incident at the Sarov nuclear research centre (Reuters).",
+      "The centre said there is no risk; the nature of the incident was not specified (Reuters).",
+      "Reuters published an explainer on what the Sarov facility does."
+     ],
+     "next": "Further Russian official statements on cause; no date set.",
+     "confidence": "reported",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "sarov-incident",
+      "name": "Sarov nuclear centre incident",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/"
+      },
+      {
+       "name": "Reuters explainer",
+       "url": "https://www.reuters.com/world/what-is-russias-sarov-nuclear-arms-research-centre-where-five-staff-were-killed-2026-12-04/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "US warns Britain against extending the BBC TV licence to streaming users",
+     "why": "A US government objection to UK media funding policy puts a transatlantic trade and regulatory angle on the BBC charter debate.",
+     "points": [
+      "Reuters reports the US has warned the UK not to extend the licence fee to streaming users (4 Dec).",
+      "Only the Reuters headline was available this morning; detail of the US objection is unconfirmed here."
+     ],
+     "next": "UK government response; no date given.",
+     "confidence": "reported",
+     "region": "UK",
+     "impact": "low",
+     "thread": {
+      "id": "bbc-licence-us",
+      "name": "US warning on BBC licence",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/business/media-telecom/us-warns-britain-not-extend-bbc-tv-licence-streaming-users-2026-12-04/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Woolworths says data of 14 million Australian customers exposed in cyber breach",
+     "why": "One of Australia's largest retail databases is exposed, which raises privacy-regulation and fraud risk for a large share of the population.",
+     "points": [
+      "Woolworths says the incident exposed a database of 14 million member records (Reuters, 4 Dec)."
+     ],
+     "next": "Woolworths and regulator updates on what data was taken; no date set.",
+     "confidence": "reported",
+     "region": "AU",
+     "impact": "medium",
+     "thread": {
+      "id": "woolworths-breach",
+      "name": "Woolworths data breach",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/woolworths-says-cyber-incident-exposed-database-14-million-member-records-2026-12-04/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Nvidia chief grilled by senators from both parties; Trump to visit TSMC Arizona expansion",
+     "why": "Bipartisan scrutiny of Nvidia's China ties lands as the White House promotes AI-linked jobs, and has fed volatility in chip stocks.",
+     "points": [
+      "Jensen Huang faced questions on 3 Dec over his affair with an alleged Chinese spy and on chip smuggling (Reuters, AP).",
+      "Reuters reports ridicule and rebuke from both parties; Senator Warren called Trump's Nvidia stock ownership a 'huge corruption scandal'.",
+      "Trump breaks ground on TSMC's Arizona expansion today (Reuters)."
+     ],
+     "next": "Trump at TSMC Arizona, 4 Dec.",
+     "confidence": "reported",
+     "region": "US",
+     "impact": "medium",
+     "thread": {
+      "id": "nvidia-hearing",
+      "name": "Nvidia Senate scrutiny",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
+      },
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/"
+      }
+     ],
+     "desk": "world"
+    }
+   ]
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "note": "No watchlist-firm headlines or official announcements in the brief; one search found no confirmed rule changes. Unconfirmed (tip-off sources only, not futures-prop specific): France's AMF bringing crypto perpetual futures under retail CFD rules (Finance Magnates).",
+   "stories": []
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "note": "Fresh headlines were general market and analyst items with no TradingView, Pine Script, Quantower or AI-trading news; search found no new development on the paid-script vendor rules thread.",
+   "stories": []
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Gemini API adds mid-conversation instruction and tool changes without breaking the cache",
+     "why": "Long-running agents can change rules or tools mid-session without paying to reprocess the whole history. It is a practical cost and latency fix for anyone building agents on Gemini.",
+     "points": [
+      "Preview in the Interactions API: send a system_input step at any turn, carrying the same authority as the top-level system instruction",
+      "Earlier turns stay cached; previously, rewriting the system prompt or tools invalidated the cache",
+      "Google says it replaces the workaround of putting new rules in user messages, which carry less weight and can be imitated by users"
+     ],
+     "next": "Preview only; no general-availability date given.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "gemini-mid-conversation",
+      "name": "Gemini API mid-conversation instructions",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Google AI blog",
+       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "Anthropic research: LLM agents found undisclosed logic bugs in macOS, Linux eBPF and Rust",
+     "why": "A company-run test of how well agents find bugs that break implicit rules, not crashes. Relevant to anyone using AI code review, and consistent with the cyber push around Mythos.",
+     "points": [
+      "Four LLM techniques tested; agentic code review found the most bugs when given source code only",
+      "Benchmark of 21 known bugs (2016-2026) from SQLite, image-png, zstd and Brotli, using Claude Mythos 5",
+      "Separate round surfaced previously undisclosed bugs in Caliptra, macOS, the Linux eBPF verifier and the Rust compiler",
+      "Results and grading are Anthropic's own; bug counts per method were not checked here"
+     ],
+     "next": "No date; watch for vendor disclosures and fixes for the named projects.",
+     "confidence": "claim",
+     "impact": "medium",
+     "thread": {
+      "id": "kpmg-mythos",
+      "name": "KPMG Claude Mythos cyber",
+      "status": "changed",
+      "day": 9
+     },
+     "sources": [
+      {
+       "name": "Help Net Security",
+       "url": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "Claim: a third of Claude usage is Anthropic's own, costing about $5bn a year",
+     "why": "If true, a large share of Anthropic's compute goes to building the next models rather than serving customers, so the margin story depends on those models paying off. It is a third-hand estimate, not a company figure.",
+     "points": [
+      "Dwarkesh Patel cited a letter from Leopold Aschenbrenner's Situational Awareness fund on the 2 December podcast: roughly a third, up from under 10% in H1 2026",
+      "Fund estimate: about $420m a month of internal compute versus $961m serving outside customers",
+      "Operating margin is reported as just below zero; consensus revenue is $54.7bn for 2026 and $131bn for 2027 (per TIKR)"
+     ],
+     "next": "No scheduled catalyst; Anthropic has not confirmed the figures.",
+     "confidence": "claim",
+     "impact": "low",
+     "thread": {
+      "id": "anthropic-ipo",
+      "name": "Anthropic IPO",
+      "status": "changed",
+      "day": 20
+     },
+     "sources": [
+      {
+       "name": "TIKR.com",
+       "url": "https://www.tikr.com/blog/a-third-of-all-claude-usage-is-anthropics-own-internal-usage-per-dwarkesh-patel-but-theres-a-price?ref=yahoofinance&tlnk=yf-261204-w53cfxqv&.tsrc=rss"
+      }
+     ],
+     "desk": "ai"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "WARC: Meta performance-ad CPMs rising while awareness pricing holds flat",
+     "why": "If you buy lower- and mid-funnel on Meta, cost inflation is landing on your campaign type first, and fastest in North America. Awareness buying looks cheaper by comparison.",
+     "points": [
+      "WARC Media's Global Ad Trends: The Price of Performance uses ECI Media Management CPM benchmarks",
+      "Meta CPMs for lower- and mid-funnel campaigns are increasing while awareness pricing is stable; Meta costs are rising fastest in North America",
+      "In the US and India social CPMs are rising faster than TV; in most of Europe and Canada TV is rising faster",
+      "Datasets disagree: Gupta Media's tracker had Facebook CPMs at -15% year on year in Q1, +12% in Q2 and +40% in Q3, while Meta's own price per ad rose 12%, 12% and 14%"
+     ],
+     "next": "No date; compare your own Q4 CPMs against the Q3 swings before setting January budgets.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "meta-ad-cost-inflation",
+      "name": "Meta ad cost inflation",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "MediaNews4U",
+       "url": "https://www.medianews4u.com/meta-ad-costs-rise-unevenly-across-markets-as-performance-campaigns-face-greater-inflation-warc-media/"
+      },
+      {
+       "name": "Marketing Report",
+       "url": "https://marketingreport.one/news/media-inflation-hits-performance-advertisers.html"
+      }
+     ],
+     "desk": "business"
+    },
+    {
+     "headline": "ChatGPT Ads can now take conversion events via Salesforce Data 360",
+     "why": "Measurement is the main gap for testing ChatGPT as a paid channel, and online and offline conversions can now be fed back in. Audience-building from customer data is still to come.",
+     "points": [
+      "Online and offline conversion events can be sent to ChatGPT Ads through Salesforce Data 360; announced 4 December",
+      "Audience segments from existing customer data are not yet available",
+      "ChatGPT Ads is reported at a $1bn annualised run rate in under 200 days, on more than 1.2bn weekly users (company figures)",
+      "Earlier steps: HubSpot and Shopify integrations in September, attribution partners such as AppsFlyer and Adjust in October"
+     ],
+     "next": "Audience-building from customer data, no date given.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "chatgpt-ads-agents",
+      "name": "ChatGPT Ads business agents and measurement",
+      "status": "changed",
+      "day": 7
+     },
+     "sources": [
+      {
+       "name": "Wisevoter",
+       "url": "https://wisevoter.com/world/2026/12/04/openai-chatgpt-ads-conversion-data-salesforce"
+      }
+     ],
+     "desk": "business"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Ethiopian Orthodox villages in Oromia hit by new massacres; 50,000 displaced",
+     "why": "A live global-Christianity persecution story: attacks on an Orthodox farming community are driving mass displacement, with churches now used as shelters. Blame is the government's account, not independently verified here.",
+     "points": [
+      "Armed groups surrounded homes at night over at least two days in October and set them ablaze; an estimated 60 Orthodox residents were reported dead.",
+      "Ethiopian and regional governments blamed the Oromo Liberation Army and arrested dozens; another assault last month reportedly killed 35.",
+      "The Kenya Red Cross says renewed attacks have displaced at least 50,000 people and warns of worsening shortages of food, water and health care.",
+      "Evangelical groups in Addis Ababa are sending food, clothing and medicine to churches in the region."
+     ],
+     "next": "No dated catalyst; watch for further attacks or Red Cross updates.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "ethiopia-oromia-attacks",
+      "name": "Ethiopia Oromia attacks on Orthodox Christians",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Christianity Today",
+       "url": "https://www.christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement/"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "Bishop of Sheffield says he has terminal cancer and will hand over duties",
+     "why": "A senior Church of England diocesan bishop is stepping back, so the Sheffield diocese faces a leadership transition during 2027. Reported from the bishop's own letter.",
+     "points": [
+      "Rt Rev Pete Wilcox, 65, bishop since 2017, wrote that cancer found during surgery on Tuesday allows no surgical or therapeutic treatment.",
+      "He expects palliative care at home for 'some months' and says he should prepare for his transition 'at some point in 2027'.",
+      "He plans to sign a Deed of Delegation passing diocesan responsibilities to the Bishop of Doncaster, Leah Vasey-Saunders, in coming weeks or months.",
+      "He will also resign other roles, including chairing the Orgreave Inquiry."
+     ],
+     "next": "Deed of Delegation expected in the next few weeks or months; no fixed date.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "sheffield-bishop-cancer",
+      "name": "Bishop of Sheffield terminal diagnosis",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/bishop-of-sheffield-diagnosed-with-terminal-cancer"
+      }
+     ],
+     "desk": "faith"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Cochrane: vaginal lasers do no better than sham for menopause symptoms",
+     "why": "Lasers and radiofrequency devices are widely sold privately for genitourinary menopause symptoms, but the best pooled evidence shows no clinically important gain over sham. Vaginal oestrogen remains the standard treatment.",
+     "points": [
+      "28 RCTs, 1,306 women with genitourinary syndrome of menopause, typically followed 3-6 months.",
+      "Versus sham, lasers probably make little or no difference to dryness, painful sex, irritation or urinary symptoms; satisfaction was probably higher, perhaps from expectation or unblinding.",
+      "Evidence against topical oestrogen and lubricants is too uncertain to conclude; side effects were mild but trials were not designed to detect rare or long-term harms.",
+      "Review authors note devices face lower regulatory evidence standards than drugs."
+     ],
+     "next": "No dated catalyst; authors call for future reviews to include non-randomised studies and case reports on harms.",
+     "confidence": "confirmed",
+     "grade": "A",
+     "study": "Cochrane systematic review of 28 RCTs, 1,306 postmenopausal women or women on hormone-blocking therapy; short follow-up (3-6 months) and weak on rare or long-term harms.",
+     "impact": "medium",
+     "thread": {
+      "id": "vaginal-laser-cochrane",
+      "name": "Vaginal lasers for menopause (Cochrane)",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "News-Medical",
+       "url": "https://www.news-medical.net/news/20261203/Energy-based-vaginal-devices-fail-to-show-meaningful-menopausal-symptom-relief.aspx"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "BMJ trial: Achilles tendon injections no better than sham at 12 months",
+     "why": "If you or someone you train with has stubborn Achilles pain, injections do not beat a sham procedure long term; the exercise programme everyone received is the part with support.",
+     "points": [
+      "192 adults (mean age 49, 55% male) with mid-portion Achilles tendinopathy, randomised to sham (64), high-volume injection (63) or high-volume injection with corticosteroid (65).",
+      "No meaningful difference in pain or disability at 12 months; corticosteroid gave some short-term relief that did not last.",
+      "All groups followed the same exercise programme and advice; up to 44% of patients fail to recover with exercise-based rehab alone."
+     ],
+     "next": "No dated catalyst.",
+     "confidence": "confirmed",
+     "grade": "B",
+     "study": "Single sham-controlled RCT published in The BMJ, n=192 adults recruited via one Melbourne radiology clinic, 12-month follow-up; single-centre and modest size.",
+     "impact": "low",
+     "thread": {
+      "id": "achilles-injection-bmj",
+      "name": "Achilles injections vs sham (BMJ)",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Science Daily (BMJ Group release)",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "JAMA survey: young adults using AI chatbots for mental health report more depression",
+     "why": "Chatbots are becoming a first stop for mental health support among young adults, but this survey cannot say whether they help or whether distressed people simply use them more.",
+     "points": [
+      "1,500 US adults aged 18-24; 34.1% had ever used a chatbot for mental health support and 27% in the past 30 days.",
+      "Past-month use was linked to greater odds of clinically significant depression and anxiety symptoms.",
+      "Use was associated with seeking informal help from friends or family, but not with seeing mental health professionals.",
+      "The study did not assess what the conversations contained."
+     ],
+     "next": "No dated catalyst; longitudinal data needed to test direction of effect.",
+     "confidence": "reported",
+     "grade": "C",
+     "study": "Cross-sectional survey in JAMA, n=1,500 US adults aged 18-24; association only, cannot show cause or direction. Seen via a secondary summary (Wisevoter), not the paper.",
+     "impact": "medium",
+     "thread": {
+      "id": "ai-chatbot-mental-health-jama",
+      "name": "AI chatbots and young adult mental health",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Wisevoter",
+       "url": "https://wisevoter.com/world/us/2026/12/04/ai-chatbot-mental-health-support-depression-anxiety-young-adults"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Take-Two's own takedown notices refer to a 'commercial release' of GTA VI on PC",
+     "why": "It is the nearest thing to a PC confirmation so far, though no date has been announced. The leak-based ports are being wiped from GitHub.",
+     "points": [
+      "Take-Two's DMCA notices say leaked Xbox and PS5 builds were recompiled into a PC build 'prior to Take-Two's commercial release' (quoted by PC Gamer).",
+      "Notices on 1 Dec hit 11 repositories and about 7,800 repos including VIctory; a further wave covered roughly 3,000 more (TechPowerUp).",
+      "Total is close to 14,000 repositories taken down in under two weeks; GTA VI is still only on PS5 and Xbox Series X|S.",
+      "Rockstar and Take-Two have not announced a PC version or date."
+     ],
+     "next": "No date announced; watch for further DMCA waves and any Take-Two statement.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "gta6-cyberleek-leak",
+      "name": "Cyberleek GTA VI leak",
+      "status": "changed",
+      "day": 12
+     },
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+      },
+      {
+       "name": "TechPowerUp",
+       "url": "https://www.techpowerup.com/355468/victory-falls-in-take-twos-latest-dmca-wave-against-gta-6-pc-ports-total-nears-14-000"
+      }
+     ],
+     "desk": "gaming"
+    },
+    {
+     "headline": "Analyst estimates GTA VI revenue above $5bn, 76% from PS5",
+     "why": "If right, it shows how heavily PlayStation benefited from the launch. It is an outside estimate, not a company figure.",
+     "points": [
+      "Alinea Analytics' Rhys Elliott put revenue past $5bn on 3 Dec, with 76.3% from PS5; Rockstar and Take-Two have given no figure.",
+      "Sony has said over 39 million players have started the game on PS5.",
+      "Elliott also says Call of Duty daily players fell 42% after launch (analyst claim).",
+      "Xbox's share has reportedly shrunk week by week since the November launch."
+     ],
+     "next": "Take-Two's next earnings report would be the first official figures; no date was in the sources.",
+     "confidence": "claim",
+     "impact": "medium",
+     "thread": {
+      "id": "gta6-launch",
+      "name": "GTA VI launch",
+      "status": "changed",
+      "day": 40
+     },
+     "sources": [
+      {
+       "name": "The Loadout",
+       "url": "https://theloadout.com/gta-6-passes-5-billion-in-revenue-with-76-coming-from-ps5"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Aeon: what a seizure's 'vanishing self' says about the shape of the mind",
+     "why": "A first-person essay that uses Thomas Metzinger's work to argue altered states are data about how the self is built, not just deviations from a healthy baseline. A thoughtful way into philosophy of mind that links to your interest in faith and consciousness.",
+     "points": [
+      "The author describes a seizure aura at 18 in which the sense of self and inner chatter fell away, leaving 'sheer, shining awareness of the present'.",
+      "Metzinger, a German philosopher in the analytic tradition and a near 50-year meditator, argues science that relies only on objective measurement is incomplete and that first-person reports count.",
+      "He holds that altered states reveal the fine structure of the self, rather than being mere errors to be explained away.",
+      "This is an essay of interpretation and personal testimony, not experimental evidence."
+     ],
+     "next": "None; a 22-minute read or listen on Aeon.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "aeon-altered-states-self",
+      "name": "Altered states and the self (Aeon, Metzinger)",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Aeon",
+       "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
+      }
+     ],
+     "desk": "expand"
+    }
+   ]
+  }
+ ],
+ "watching": [
+  {
+   "thread": "fed-december",
+   "line": "Payrolls out at 5:30 AM PT today (consensus about +86k, 4.1% unemployment); FOMC meets 8-9 Dec with a hike expected."
+  },
+  {
+   "thread": "wilcox-exit",
+   "line": "Who runs recruitment after Wilcox's exit is still unresolved; talk of a 'double appointment' is unconfirmed (MEN only)."
+  },
+  {
+   "thread": "meta-dsa-scam-ads",
+   "line": "EU's preliminary DSA finding on Meta scam ads stands; no fine until a final decision, and Meta rejects it."
+  },
+  {
+   "thread": "acna-wood-verdict",
+   "line": "Archbishop Wood has 30 days to appeal; otherwise the College of Bishops sentences him in January."
+  },
+  {
+   "thread": "hormuz",
+   "line": "Oil extended its decline on rising US inventories despite Middle East disruption (Reuters, 4 Dec)."
+  }
+ ],
+ "close_threads": [],
+ "expand": {
+  "headline": "Aeon: what a seizure's 'vanishing self' says about the shape of the mind",
+  "why": "A first-person essay that uses Thomas Metzinger's work to argue altered states are data about how the self is built, not just deviations from a healthy baseline. A thoughtful way into philosophy of mind that links to your interest in faith and consciousness.",
+  "points": [
+   "The author describes a seizure aura at 18 in which the sense of self and inner chatter fell away, leaving 'sheer, shining awareness of the present'.",
+   "Metzinger, a German philosopher in the analytic tradition and a near 50-year meditator, argues science that relies only on objective measurement is incomplete and that first-person reports count.",
+   "He holds that altered states reveal the fine structure of the self, rather than being mere errors to be explained away.",
+   "This is an essay of interpretation and personal testimony, not experimental evidence."
+  ],
+  "next": "None; a 22-minute read or listen on Aeon.",
+  "confidence": "reported",
+  "impact": "low",
+  "thread": {
+   "id": "aeon-altered-states-self",
+   "name": "Altered states and the self (Aeon, Metzinger)",
+   "status": "new"
+  },
+  "sources": [
+   {
+    "name": "Aeon",
+    "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
+   }
+  ],
+  "desk": "expand"
+ },
+ "generated_at": "2026-12-04T13:29:19Z",
+ "updates": [],
+ "status": {
+  "story": 7,
+  "quiet": 3,
+  "failed": 0
+ }
+}
