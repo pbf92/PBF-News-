@@ -1,0 +1,32 @@
+URL: https://bitcoinfoundation.org/news/companies/ai-found-encryption-flaws-push-openai-and-anthropic-toward-early-2027-migration/
+TITLE: OpenAI and Anthropic Cryptography Flaws Spur 2027 Shift
+OUTLET: Bitcoin Foundation
+
+OpenAI and Anthropic cryptography findings moved their post-quantum cryptography transition to the first half of 2027 after AI tests exposed flaws in encryption algorithms, The Defiant reported on December 5. The labs say NIST’s post-quantum standards remain secure.
+The findings are pushing technology providers and national security systems to accelerate their own migration timelines. Bitcoin developers have made post-quantum signatures their top priority, with draft proposals targeted for January 2027.
+OpenAI and Anthropic Cryptography Findings Involve Algorithms Currently in Use
+The private disclosures did not compromise RSA-2048, according to Financial Times reporting citing two people familiar with the findings. UK National Cyber Security Centre Chief Technical Officer Ollie Whitehouse called the discovery valid and said it involved “other algorithms currently in use.” He added that it posed “no immediate threat.”
+Read More: Anthropic Releases Four Cryptography Papers, Says No Practical Threat
+These disclosures are separate from Anthropic’s published theoretical research involving quantum computers far beyond today’s hardware. The concern is that AI could break existing cryptography sooner than expected.
+Technology Providers Move Up Migration Deadlines
+Cloudflare advanced its deadline for making all products quantum-resistant from 2029 to 2027. Google security executive Heather Adkins said her company had championed the transition since 2015 and accelerated its timeline to 2029.
+Apple, Amazon, Microsoft, Google, Cloudflare and Oracle were briefed on the findings. Technology companies are pressing the government for more details.
+Bitcoin Developers Prioritize January Proposals
+Bitcoin protects spending with ECDSA and Schnorr signatures over the secp256k1 curve, not RSA. That makes the Bitcoin development response a distinct part of the wider migration effort.
+A group of Bitcoin Core and protocol developers has made post-quantum signatures its top priority and plans to draft proposals by the end of January 2027. That milestone concerns proposed changes, not an approved upgrade or activation date.
+National Security Systems Face Immediate Action
+The NSA and two other agencies said on December 2 that the advances did not present an immediate and widespread threat. A separate NSA notice called the discoveries a “significant threat” and directed national security systems to transition immediately.
+The agency warned that adversaries are already collecting encrypted information for later decryption. Firmware-verification systems pose another problem: difficult upgrades could leave organizations facing costly hardware replacements if they wait until an attack becomes practical.
+The NSA also asked the labs to pause cryptography research, per New York Times reporting relayed by Bitcoin Magazine. It sought to restrict further work to small teams coordinating closely with the agency; the parties had not publicly addressed that account at publication.
+FAQ
+Which signature systems does Bitcoin use instead of RSA-2048?
+Bitcoin uses ECDSA and Schnorr signatures on the secp256k1 curve. Those signatures establish authority to spend coins without revealing private keys.
+When do the Bitcoin Core and protocol developers cited in the report plan to draft post-quantum proposals?
+The group is targeting the end of January 2027 for drafts. Its stated priority is post-quantum signatures; the deadline is for proposals rather than deployment.
+How did Cloudflare change its deadline for making all products quantum-resistant?
+Cloudflare moved its target from 2029 to 2027. The commitment covers all its products and accompanies its Project Quantum Leap initiative.
+Why can firmware-verification systems be difficult to upgrade?
+The NSA singled out firmware verification as a system where cryptographic upgrades can be particularly difficult. Waiting until an attack is practical could force organizations to replace hardware at significant cost.
+Which technology companies were briefed on the cryptography findings?
+The companies included Apple, Amazon, Microsoft, Google, Cloudflare and Oracle. Technology providers have been seeking additional details from the government after the briefings.
+This article is for information only and is not financial advice.
