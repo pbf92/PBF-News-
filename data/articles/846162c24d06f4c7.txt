@@ -1,0 +1,23 @@
+URL: https://interestingengineering.com/ai-robotics/openai-p-bqp-unverified-claim-bitcoin-quantum-security
+TITLE: Unverified OpenAI P=BQP shocker: Normal computers could crack Bitcoin’s quantum security
+OUTLET: Interesting Engineering
+
+An unverified claim about a possible mathematical breakthrough at OpenAI has raised questions about the future of digital security. Martin Shkreli alleges the company shared a proof linking classical computing to quantum computing with US intelligence agencies.
+The claim has attracted attention from technology figures, including Elon Musk, who endorsed a technical assessment of its implications. Researchers have yet to see a published proof or independently verified evidence.
+At the center of the controversy lies P=BQP, a theoretical equality that could change how scientists understand computing. If proven, it would suggest ordinary computers could efficiently solve problems traditionally associated with quantum machines. The consequences could reach far beyond computing laboratories.
+Shkreli reportedly cited unnamed sources while sharing information from Godel Terminal, a data platform he co-founded. He described the supposed algorithm as “galactic,” suggesting its computational requirements might prevent practical use.
+What P=BQP actually means
+In computer science, P represents problems that conventional computers can solve efficiently. BQP describes problems that quantum computers can solve efficiently with high probability.
+Scientists have not established that these two complexity classes are equal. A proof of P=BQP would show that classical computers can match quantum machines across this category of problems. One major concern involves digital encryption. Quantum computers already have theoretical algorithms capable of threatening widely used security systems.
+Shor’s algorithm, for example, can factor large numbers and solve discrete logarithm problems efficiently on sufficiently powerful quantum computers. These capabilities threaten RSA encryption and elliptic-curve cryptography.
+Bitcoin uses elliptic-curve cryptography through its secp256k1 algorithm. If classical computers gained the computational abilities described by P=BQP, Bitcoin’s cryptographic security could face serious challenges.
+Shkreli separately claimed that P-256 has a practical break. The elliptic curve protects digital authentication systems, including passkeys and Apple’s Secure Enclave technology. P-256 and Bitcoin’s secp256k1 are different curves. A vulnerability affecting one does not automatically establish an attack against the other.
+Post-quantum encryption still stands
+The prospect of P=BQP weakening encryption has prompted technical pushback. One assessment circulating online argues that such a discovery would not undermine every cryptographic system.
+The proposed equality would threaten encryption based on factoring and discrete logarithms. Several post-quantum approaches rely on entirely different mathematical assumptions. These include Learning With Errors (LWE), hash-based cryptography and certain lattice-based systems. P=BQP would not automatically invalidate these methods.
+There is another important distinction. Quantum computing involves more than solving problems with straightforward yes-or-no answers. Some quantum tasks require machines to generate samples from extremely complex probability distributions. Random circuit sampling and BosonSampling fall into this category.
+Such tasks could remain difficult for classical computers even if P=BQP holds. The proposed equality would not necessarily eliminate every advantage of quantum hardware.
+Bitcoin’s quantum security question
+Bitcoin developers have already begun discussing potential defenses against future quantum attacks. Replacing existing cryptographic standards would require careful coordination across its decentralized network.
+A previous BeInCrypto report estimated that 6.04 million BTC sit in wallets with exposed public keys. These holdings could face risks from sufficiently advanced cryptographic attacks. Shkreli’s claims have also fueled speculation about when a quantum threat could emerge. Prediction markets have reportedly reflected growing interest in a potential Bitcoin attack by 2027.
+Neither OpenAI nor US intelligence agencies have confirmed the alleged disclosure. OpenAI also did not respond to the Financial Times’ request for comment.

@@ -1,0 +1,19 @@
+URL: https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem
+TITLE: Claude cracks decades-old math problem with new Hilbert space proof
+OUTLET: Interesting Engineering
+
+A research model developed by Anthropic has produced a mathematical construction that could overturn a decades-old problem in functional analysis, showing that a bounded linear operator on an infinite-dimensional Hilbert space can have no non-trivial closed invariant subspaces.
+The paper constructs an operator on the Hilbert space ℓ² whose only closed invariant subspaces are the zero subspace and the entire space. The work is attributed to Claude Anthropic, with the paper stating that an internal Claude research model produced the proof on November 14, 2026. Anthropic researchers subsequently read the argument and worked with Claude to improve its presentation.
+The invariant subspace problem asks whether every bounded linear operator on a separable, infinite-dimensional complex Hilbert space must have at least one closed invariant subspace other than zero and the entire space. Such a subspace remains within itself when the operator acts on its elements.
+The problem has remained open for Hilbert spaces, despite several decades of mathematical research. Earlier counterexamples by mathematicians Per Enflo and Charles Read established that operators without non-trivial invariant subspaces could exist on certain Banach spaces. However, extending that result to Hilbert spaces has proved considerably more difficult.
+Building a new operator
+To establish the result, the researchers constructed a bounded linear operator through a sequence of increasingly large finite-dimensional spaces. Each space contains a nilpotent operator, a type of linear transformation that eventually maps every vector to zero after repeated applications.
+The construction builds each successive space as an orthogonal sum of multiple copies of the preceding one. The operators are then connected through carefully controlled, small perturbations, allowing the researchers to construct a limiting operator on ℓ².
+The resulting operator has a norm no greater than one. The proof establishes that assuming a non-trivial closed invariant subspace exists leads to a contradiction.
+The researchers use three main steps, described as Fibers, Splitting and Limit, to demonstrate that no such subspace can exist. The construction allows polynomials in the final operator to act almost independently across different copies of the finite-dimensional spaces, while maintaining the small perturbations needed for the limiting process.
+Proof receives formal checks
+The mathematical argument has also been formalized using Lean 4, a proof assistant that allows mathematical statements and their proofs to be expressed and checked by a computer.
+According to the paper, the formalization follows the construction step by step, including its lemmas, inductive process and final contradiction. The development contains no unproven placeholders, declares no additional axioms and was accepted by Lean’s kernel, as well as two external checkers of Lean kernel exports.
+However, formal verification of the submitted proof does not by itself establish independent mathematical acceptance of the result. The work is presented as a research preprint, and its central claim will require scrutiny by specialists.
+The paper also acknowledges earlier work by OpenAI on the related hyperinvariant subspace problem. That result addressed a different mathematical question involving subspaces preserved by every operator commuting with a given operator.
+The authors also reference two 2023 preprints by Enflo and Neville that claimed positive solutions to the Hilbert space invariant subspace problem, reaching the opposite conclusion. The new construction therefore adds another major claim to a problem that has attracted competing proposed solutions.

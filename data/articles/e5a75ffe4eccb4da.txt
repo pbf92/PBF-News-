@@ -1,0 +1,37 @@
+URL: https://www.makeuseof.com/how-to-play-gta-6-on-ps5-at-60fps/
+TITLE: How to play GTA 6 on PS5 at 60FPS
+OUTLET: MakeUseOf
+
+I recently got a used PS5 specifically to play GTA 6, and my only complaint is that it's locked to 30FPS, which doesn't do justice to the game's depth and jaw-dropping visuals.
+Now, I'm not waiting a year for the PC release (as traditional Rockstar releases go) and letting $80 go to waste just because I'm unsatisfied with the framerate. Instead, I've managed to run GTA 6 at 60FPS on my PS5 using a workaround that streams the console’s output to a gaming PC.
+Gather the right hardware
+The capture card and GPU decide how far this goes
+You can run GTA 6 at 60FPS on PC with any console, whether it's the PlayStation 5, PlayStation 5 Pro, or the Xbox Series X|S. You'll also need a PC with a discrete GPU that has at least 8GB of VRAM, ideally an RTX 3060 or an RX 6700XT. Though the requirements state an 8GB card, Veyra runs just fine on my low-end RX 5600XT 6GB.
+This setup hooks the console's output to the PC via either a capture card or streaming (e.g., PlayStation Remote Play). For the capture card, you'll need one that supports 4K and HDR passthrough to your monitor.
+All of this is done through an open-source video enhancement tool called Veyra. It applies features from upscalers like DLSS or FSR to the video output in real time.
+Setting up the PS5
+Settings that make the capture work
+Before streaming GTA 6 to your PC, make sure you adjust a few settings on your console. Here are some checklists to look at before getting started.
+- Enable video output for 4K and HDR under Settings → Screen and Video.
+- Turn off VRR for a stable 30FPS output (a steady FPS is needed because VRR-enabled output has uneven frame timing and can interfere with frame-gen)
+- For streaming, enable Remote Play for PS5. You can find the setting under Settings → System → Remote Play, then toggle it.
+- Disable HDCP under Settings → Systems → HDCP, since this setting can interfere with the output sent over a capture card.
+For Xbox Series X|S, the settings might look different, but the underlying concept is the same: optimize the console's output so there are no issues when streaming it to a PC.
+Installing Veyra and connecting the console
+Applying the video enhancements to push the game to 60FPS
+To install Veyra, head over to the official GitHub repository and select the version that matches your GPU.
+Once inside Veyra, the configuration can look overwhelming since there are settings for more than just applying DLSS/FSR features. Here's what you'll need to do:
+- Open Veyra.
+- Choose the streaming method and, in this case, the capture card. A new screen will appear then.
+- Select the appropriate capture device.
+- Set the capture signal frame rate to 60FPS and the resolution to 4K (the maximum the PS5 can output).
+After you connect and start, your PS5 stream will appear on the screen. From there, you can enhance the stream quality from the tab on the left side.
+- Under the Quality tab, you can leave all the options as is, since GTA 6 already runs at 4K. However, you will need to upscale the output if you're streaming the game via PlayStation Remote Play, since it's locked to 1080p. Other than that, the only thing worth tweaking is NR Layer 1 (Noise Reduction). You can try it yourself and decide whether it's worth enabling.
+- For the Frame Gen tab, choose optical flow, then set the multiplier to 2X. You can go higher than that, but that increases input latency and the chances of ghosting. Toggle Frame pacing repairing and Strict frame generation pacing for a more stable 60FPS experience.
+- In Display, you can select the sync method. Selecting V-Sync can fix tearing. You can also fix the aspect ratio from there if it looks off and adjust certain HDR settings if your display supports them.
+Using a capture card is recommended to run GTA 6 at 60FPS, since that produces less latency from the output being routed via the console to the PC than streaming the game to the PC over your network.
+How GTA 6 plays after the upgrade
+I'm used to playing games at 60FPS or higher, and playing GTA 6 at 30FPS on the PS5 felt awful. I know the game is extremely demanding, and current-gen consoles are a limiting factor in achieving a higher framerate, but even so, the PS5 can't even maintain 30FPS.
+However, using frame gen to improve performance to 60FPS felt surreal, almost as if I were playing the game on a PC. Even though using a capture card adds minor input latency, I could barely feel it in-game.
+However, in my testing, I've noticed the game can dip to around 20–25 FPS in open-world areas or during fights, which ruins the console-only gameplay for me. This carries over to Veyra as well, since the source frames aren't enough for frame-gen to provide a stable 60FPS experience.
+Using a frame-gen multiplier higher than 2x wouldn't work well due to input latency, ghosting, and the fact that you'd need an Nvidia GPU (RTX 40/50-Series), since AMD's frame-gen doesn't go beyond 2x.
