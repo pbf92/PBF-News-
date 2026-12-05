@@ -1,0 +1,34 @@
+URL: https://cryptobriefing.com/anthropic-limits-access-findings-model-security/
+TITLE: Anthropic restricts access to vulnerability findings and tightens security on top models
+OUTLET: Crypto Briefing
+
+The AI lab is folding its cyber programs into a tiered access system while withholding methods and discovery dates for what its models find
+Anthropic is limiting access to its security findings and strengthening protections around its top models. It is also holding back both the methods used and the dates discoveries were made.
+Three tiers, one front door
+The centerpiece is a restructured Cyber Verification Program, or CVP. On October 6, 2026, Anthropic merged CVP with Project Glasswing, its existing security collaboration effort.
+The merged program sorts users into three access tiers: Defense Access, Red Team Access, and Specialized Access.
+Defense Access targets SOC and incident response work. A SOC, or security operations center, is the team that watches a company’s systems around the clock and jumps in when something breaks. This tier has the quickest approval process, which makes sense: defenders under active attack can’t wait weeks for paperwork.
+Red Team Access sits in the middle. Red teams are the professionals hired to attack systems on purpose so the weaknesses get fixed before real attackers find them.
+Specialized Access is the top tier. It involves US government reviews and carries the fewest restrictions.
+The models behind the rope are Anthropic’s frontier Claude lineup, including Opus 5.5, Sonnet 5.5, and Mythos 5.1. The stated goal is to hand defenders powerful tools while keeping offensive cyber capabilities away from unvetted actors.
+Why the findings stay under wraps
+The number of flaws these models surface helps explain the caution. Glasswing partners reported 129,000 verified vulnerabilities between April and July 2026.
+Anthropic then added 5,500 more through open-source scanning by October 2026.
+AI, tech, and the markets they move, in one daily briefing.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+Publishing exactly how each flaw was found, or when, could hand attackers a playbook. A discovery date tells a patient adversary which systems may still be unpatched. A method tells them how to find the next batch themselves.
+The safeguards also matter because of a performance gap. On CyScenarioBench tests, unrestricted models succeeded in approximately 67.6% of tasks compared with restricted versions.
+Locking the vault from the inside
+The company has paused or delayed some model releases to work through alignment and containment issues. In late 2026, pretraining for its next frontier model was delayed by more than six weeks, time spent on alignment and security measures.
+A big driver is distillation and extraction attacks. In a distillation attack, someone peppers a model with queries, collects the answers, and uses that output to train a cheaper copy.
+Anthropic deployed new classifiers to catch this behavior. The company reportedly saw a 90-99% reduction in harvested data as a result.
+Internally documented incidents also pushed the company toward stricter containment. Those moves tie back to its Responsible Scaling Policy, which calls for proactive safeguards and limited distribution of high-risk capabilities.
+The background: a dual-use problem
+Security tools have always cut both ways. The same scanner that helps a hospital patch its network can help a ransomware crew pick a target.
+Project Glasswing was Anthropic’s earlier attempt to route those capabilities toward defenders. Folding it into CVP turns a partnership program into a formal, tiered gate with clearer rules about who gets in.
+What this means
+For the cybersecurity industry, the immediate effect is a more structured on-ramp. Critical infrastructure operators and security teams now have a defined path to frontier-grade tools, with the fastest lane reserved for the people actively fighting fires.
+The trade-off is transparency. The security community has long relied on detailed disclosure to learn from past bugs. Withholding methods and discovery dates may protect systems in the short term, but it also limits outside researchers’ ability to verify claims or study patterns.
+The distillation crackdown matters for the broader AI market. If the reported 90-99% drop in harvested data holds up, it raises the cost of cloning frontier models on the cheap.
+The things to watch are how fast approvals actually move in each tier, whether other labs copy the structure, and how much of the 129,000-plus vulnerability haul gets patched. Release timing is worth watching as well: further pretraining delays would signal that security work, and not the product roadmap, is setting the pace.
+Disclosure: This article was edited by Diego Almada Lopez. For more information on how we create and review content, see our Editorial Policy.

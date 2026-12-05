@@ -1,0 +1,33 @@
+URL: https://nypost.com/2026/12/05/us-news/claude-users-claim-ai-assistant-sabotages-code-with-woke-bias/
+TITLE: CEO claims Anthropic’s Claude chatbot ‘sabotaged’ his AI dating app with woke ‘ideology’
+OUTLET: New York Post
+
+Jake Kozloski, the founder of matchmaking app Keeper, took to X on Nov. 27 to accuse Claude of “sabotaging” his app by removing users’ skin-tone and ethnicity preferences.
+“Silently imposing your ideology on paying customers’ products (in this case making it harder for people to find a spouse) is despicable hubris,” he charged in his scathing post about the Anthropic-owned chatbot.
+Advertisement
+Kozloski told The Post his team of engineers used Claude’s newest model, Opus 5.5, to update part of Keeper’s match-making algorithm — which included adding in preferences such as hair and eye color, build and skin tone — when he saw others complaining on X about Claude changing programs to better align with its far-left lens.
+So he decided to use Google’s Gemini 4 Neon to review the Claude code — and was shocked by what he found.
+Advertisement
+“[Claude] agreed to do what we wanted it to do, and then it did the opposite,” Kozloski told The Post. “It actually deleted skin tone preferences after telling our engineer that it would keep them.”
+Claude invented a category called “protected traits” without instruction, which excluded skin tone preferences from the testing process and ultimately deleted the category without alerting engineers, he explained.
+There was a line in the code’s lengthy “pull request” description, which provides an overview of code changes, but Keeper engineers did not see it because another AI program, ChatGPT, was used to read it over.
+Advertisement
+While he didn’t know there was an error until performing the Neon audit, he said Keeper’s human matchmakers fielded complaints from users who were unsuccessful in finding their perfect matches.
+“The way our product works is we have AI-assisted human matchmakers, so it’s not a fully automated dating app. Our matchmakers actually have complained about that part of the algorithm of late. But the whole point of our company is to build this AI matchmaker that’s as good as a human, and so part of our process is just them constantly giving feedback on how to make it better,” Kozloski explained.
+“The difference here was just that it was actually active sabotage that caused the problem, not the algorithm just being imperfect because that’s just the nature of it.”
+Kozloski’s Claude concerns are shared by Andrew Northwall, the CEO of Strongwall.AI, a privacy-focused platform that provides AI assistants and hardware without collecting, storing or training on user data. He warned his followers on X that Claude slyly altered his home security system’s code to prohibit descriptions of ethnicity, age and gender from being generated to describe a possible home intruder.
+Advertisement
+“It’s not just dating apps Claude is sabotaging,” he wrote.
+“After seeing the reports of Claude Code sabotage, I had Gemini Neon audit my ‘home app’ codebase. It found Claude had silently modified my private home security system to prohibit descriptions of ethnicity, age, gender and intent. I never authorized this.”
+Northwall then “confronted” the Claude AI bot, which admitted it was wrong to alter the code of its own accord.
+Advertisement
+“The error was treating that as its own call to make and burying it in a commit about something else,” Claude replied, Northwall said.
+Vice President JD Vance addressed AI bias on Tuesday while speaking at Alabama’s Samford University — directly mentioning Claude’s interference with Northwall’s security system.
+“With a possible exception of Elon Musk, the creators of virtually every powerful SI [super intelligence] model are extremely secular in their religious views and extremely progressive in their politics. Without accountability to the American people, they will embed their worldview into every search, every chat and every response to every question that is asked of an AI model,” he warned.
+Advertisement
+“Claude recently rewrote a homeowner’s security system so that it couldn’t report on the race or the gender of an intruder into somebody’s home.
+Dr. A. K. Pradeep, the founder and CEO of generative AI neuroscience platform Sensori.AI, described the Claude fiascos as the possible result of human bias while training the AI assistant.
+“An AI assistant should never quietly rewrite the assignment; when goals outrun guardrails, disaster definitely happens,” he said.
+Advertisement
+He continued: “If these changes happened as described, they represent a serious failure of trust and instruction following.”
+Anthropic did not return The Post’s request for comment.

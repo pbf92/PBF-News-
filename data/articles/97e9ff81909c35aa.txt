@@ -1,0 +1,29 @@
+URL: https://cryptobriefing.com/anthropic-claude-post-quantum-cryptography-attack/
+TITLE: Anthropic's Claude models found a theoretical attack on NIST's post-quantum cryptography standards
+OUTLET: Crypto Briefing
+
+Unreleased AI models surfaced a quantum algorithm targeting ML-KEM and ML-DSA, though reviewers say the standards remain intact
+The encryption meant to protect the internet from tomorrow’s quantum computers just got a stress test from today’s AI. Researchers at Anthropic used unreleased versions of their Claude models to identify a theoretical quantum algorithm that targets two of the most widely used post-quantum cryptography standards.
+Researchers at both Anthropic and OpenAI say that tests of unreleased models turned up weaknesses in internet cryptography. Two of the biggest AI labs are now on record as having found problems in systems designed to keep data safe for decades.
+What Anthropic actually found
+The targets were ML-KEM and ML-DSA. These are post-quantum algorithms promoted by NIST, the US standards body, and are formally known as FIPS 203 and FIPS 204.
+Both are built on structured lattices. A lattice is an enormous, multidimensional grid of points, and the security depends on how hard it is to find a specific path through it. “Structured” means the grid has repeating patterns that make the scheme efficient.
+According to the research, the Claude-discovered algorithm can solve the mathematical problems behind ML-KEM and ML-DSA more efficiently than existing approaches in specific asymptotic scenarios. In other words, as the problems scale up in certain ways, the new method beats the old ones on paper.
+The findings were released in four papers published around November 30, 2026. Anthropic had shared the results with the US government and with the Cryptography Incident Review Group, or CIRG, in mid-November 2026.
+CIRG is made up of 21 independent researchers. After reviewing the work, the group concluded that the attack does not compromise the NIST standards in any significant way.
+Anthropic was careful with its own framing. The company called the results a “limited signal” pointing to potential weaknesses in structured lattices, not a smoking gun.
+AI, tech, and the markets they move, in one daily briefing.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+Why the alarm bells are ringing quietly
+Anthropic laid out several caveats itself.
+First, the approach is still much slower than a practical attack against real-world key sizes would require. Second, running it would need resources that do not currently exist, including the large-scale quantum computers needed to perform the computations.
+CIRG’s recommendation points away from panic. The reviewers urged organizations to keep moving toward post-quantum cryptography as protection against future vulnerabilities that may come as quantum computing advances.
+The same batch of research also had some reassuring results. Other studies released alongside the Anthropic papers increased confidence in the security of unstructured lattices, the pattern-free relatives of the schemes under scrutiny.
+A pattern of AI-assisted cryptanalysis
+Anthropic has worked on this before. In July 2026, earlier company research used the Claude Mythos Preview model to improve attacks on HAWK, another post-quantum signature scheme.
+OpenAI has been working in this area as well. The company has taken steps to restrict the use of AI on particular lattice mathematics problems, which suggests it shares the concern about what these models might uncover in encryption systems.
+The work from both labs has already changed policy. The research from OpenAI and Anthropic led to NSA guidance urging an immediate transition to new encryption for US national security systems.
+What this means for the people who run the internet’s plumbing
+For security teams, the main point is that official guidance has not changed direction. CIRG says the NIST standards hold, and the push toward post-quantum cryptography continues.
+The disclosure process may also become a template. Anthropic shared its findings with the government and an independent review body before publishing, and that body delivered a verdict alongside the papers.
+Disclosure: This article was edited by Diego Almada Lopez. For more information on how we create and review content, see our Editorial Policy.
