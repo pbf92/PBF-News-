@@ -1,0 +1,64 @@
+URL: https://ppc.land/in-stream-video/
+TITLE: In-stream video
+OUTLET: PPC Land
+
+What in-stream video is
+In-stream video is advertising that runs inside the same player as the video a person has chosen to watch, in a break before, during or after that content. Amazon Ads defines in-stream ads as "video advertisements that play within video players before, during, or after streaming content." The ad takes over the player, so the viewer sits through it, skips it where allowed, or leaves. The format borrows the logic of the television commercial: attention is already on the screen and the sound is usually on.
+The category exists to separate that environment from cheaper placements that look similar, such as a muted sidebar player. In-stream is typically priced above them, and a dispute over what qualifies has shaped standards and trading relationships since 2023.
+How an in-stream ad reaches the screen
+The mechanics start with the publisher's player, which marks points in the content where ads can run. Those ad breaks can be described in VMAP, the Video Multiple Ad Playlist specification published by the IAB in 2012, which tells the player where breaks sit and how many slots each holds. Breaks are named pre-roll, mid-roll and post-roll by position.
+When a break approaches, the player or a server asks a supply-side platform (SSP) for ads, and the SSP sends a bid request under OpenRTB, the real-time bidding protocol maintained by IAB Tech Lab. Several fields in the video object describe the slot:
+- plcmt set to 1 declares the impression as in-stream. IAB Tech Lab's definition, as reproduced in Index Exchange's documentation, requires that the ad play before, during or after content "with sound on by default, or the user has given clear intent to watch the video."
+- startdelay gives the position: 0 for pre-roll, -1 for a generic mid-roll, -2 for post-roll, or a positive number of seconds for a specific mid-roll point.
+- skip and skipmin say whether the player supports skipping and after how long.
+- playbackmethod records whether the video started on click, on page load with sound, muted, or on entering the viewport.
+The winning demand-side platform (DSP) returns a response pointing to a VAST document. VAST, the Video Ad Serving Template, is the XML format that tells the player which media file to play, which tracking addresses to call at the start, quartiles and completion, and, since VAST 3.0 in 2012, at what point a skip button may appear through the skipoffset attribute.
+In client-side ad insertion, the player fetches the ad itself, which simplifies tracking but exposes the break to ad blockers. In server-side ad insertion (SSAI), the server stitches the ad into the content stream before it reaches the device, so ad and programme play as one stream. Most connected TV (CTV) inventory runs this way, and it is why OpenRTB treats virtually all streaming TV supply as in-stream.
+In a worked example, a free streaming app requests a two-slot pre-roll pod of up to 60 seconds, with plcmt 1, startdelay 0, maxduration 30 and skip 0. Two DSPs win a 30-second slot each, and the server stitches both spots in front of the episode. Tracking fires at 25%, 50%, 75% and 100% of each spot, which is how completion rates are counted.
+Common formats and settings
+Platforms package the same mechanics differently. On YouTube, skippable in-stream ads play "before, during, or after other videos on YouTube and websites and apps on Google video partners", according to Google Ads Help, and the viewer can skip after 5 seconds. Under cost-per-view (CPV) bidding, Google charges when a viewer watches 30 seconds, or the whole ad if it is shorter, or interacts with it. Google accepts any length but recommends 15 to 20 seconds for awareness goals. Non-skippable in-stream and six-second bumper ads are bought on impressions instead.
+On CTV, Amazon describes its streaming TV ads as "full-screen, non-skippable video ads", typically 15 or 30 seconds long. Meta runs in-stream ads inside eligible creators' Facebook videos, a programme it folded into a single Facebook Content Monetization scheme in October 2024, according to the company.
+Who operates it
+On the sell side, publishers decide where breaks fall, how long they run and how often they appear, a choice that sets ad load. Their SSPs declare the placement signals, and since the in-stream label lifts the price, the incentive to apply it generously sits with the seller.
+On the buy side, advertisers and agencies target in-stream through DSPs or through platforms' own tools such as Google Ads and Display & Video 360. Amazon added in-stream and out-stream position targeting to Amazon DSP, now DVA+, on December 19, 2024, replacing its earlier video ad format targeting, according to Amazon's launch notice.
+Origins and evolution
+Short ads before web clips circulated in the early 2000s, but the format scaled only after the IAB published VAST 1.0 in 2008. YouTube launched TrueView on December 1, 2010, introducing the skip-after-five-seconds model and billing only for ads that were watched.
+VAST 3.0 and VMAP followed in 2012, adding skip controls and ad-pod scheduling. OpenRTB 2.0, released in January 2012, introduced the startdelay field that distinguishes pre-roll from mid-roll in automated auctions. OpenRTB 2.5, released in December 2016, added a placement attribute whose value 1 meant in-stream, alongside in-banner, in-article, in-feed and interstitial. It said nothing about sound or intent, so a muted autoplay player could declare itself in-stream.
+The gap became a public problem in June 2023, when Adalytics reported that much of the spend on YouTube's skippable in-stream format had run on Google video partner sites and apps where the ads did not meet Google's own description of the product. Google disputed the findings. The same year, Google renamed "in-stream ads" as "skippable ads" in Display & Video 360 awareness and consideration campaigns, "to more accurately describe the ad format", according to MediaPost's account of the change.
+IAB Tech Lab had already updated its definitions in March 2023, introducing the plcmt field with four values: in-stream, accompanying content, interstitial and no-content standalone. Google required plcmt in Ad Exchange bid requests from April 1, 2024, when its revised video publisher policies took effect. On February 4, 2025, IAB Tech Lab clarified the placement definitions, setting concurrent conditions for in-stream around default sound, user intent and player layout.
+Why it matters for marketers
+The label is a price signal. Buyers pay more for in-stream because they expect sound and a viewer who chose the content; where that fails, completion and attention metrics overstate what was bought. PPC Land's explainer on online video sets out how plcmt, startdelay and playbackmethod combine to describe web inventory, and its explainer on completion rate shows why a figure for a clip someone clicked cannot be compared with one for a player that starts on scroll.
+In-stream also covers very different viewing situations. A non-skippable 30-second spot on a living-room television and a five-second skippable pre-roll on a phone carry the same broad label. A warning covered by PPC Land held that CTV's 98% completion rate is automatic rather than earned, because non-skippable streams leave viewers little alternative.
+Limitations and disputes
+The central weakness is self-declaration. A DSP sees what the bid request claims. It does not independently confirm that sound was on or that a person chose to watch. Enforcement has therefore come through blocks and audits. On June 17, 2024, The Trade Desk restricted access to Yahoo's open marketplace video inventory for some advertisers, arguing that accompanying content had been labelled as in-stream. Jounce Media reported in January 2025 that six of the top 10 DSPs had not yet adopted the new plcmt specification, according to AdExchanger, and estimated accompanying content at about 30% of online video supply.
+The sound-on test raises its own objection. Browsers mute autoplay by default, so a strict reading pushes almost all open-web autoplay out of in-stream. Publishers relying on such players argue the definition favours streaming platforms; buyers counter that a muted player was never what they paid for.
+How it differs from similar terms
+Out-stream video plays outside a content player, inside an article, a feed or a banner slot, with no editorial video behind it. Accompanying content is the OpenRTB category for a player that runs alongside other content, usually muted and set to start when scrolled into view; it is often confused with in-stream because an ad may still precede a short clip. Pre-roll, explained in PPC Land's pre-roll explainer, is a position within in-stream, not a synonym for it.
+Recent developments
+The industry is trying to move beyond the in-stream label. On July 9, 2026, the IAB released its Redefining Media Types standard for public comment, classifying video by viewing experience and adding eight impression-level attributes, including whether an ad can be skipped and whether completion is required. The IAB published the final version on September 28, 2026, and IAB Tech Lab plans to encode it in OpenRTB and AdCOM.
+Platforms are adjusting the format too. On November 15, 2026, PPC Land reported that YouTube appeared to be replacing the "Skip" label with "Next" on some ads, based on a single screenshot; Google had not announced the change, and its help page still described a skip after 5 seconds. Amazon, meanwhile, extended VAST 4 support to third-party supply in 34 markets in September 2026 and in November exposed a video placement type field in unified reporting that separates in-stream from accompanying content, interstitial and out-stream, as PPC Land's analysis of Amazon's 156 report dimensions recorded.
+Timeline
+- Early 2000s - Short video ads begin running before web video clips.
+- 2008 - IAB publishes VAST 1.0, a common template for serving video ads to players.
+- December 1, 2010 - YouTube launches TrueView, with skippable in-stream ads and payment only for watched ads.
+- January 2012 - OpenRTB 2.0 introduces startdelay, separating pre-roll, mid-roll and post-roll in auctions.
+- 2012 - VAST 3.0 adds skipoffset; IAB publishes VMAP 1.0 for ad-break scheduling.
+- December 2016 - OpenRTB 2.5 adds a video placement attribute in which value 1 means in-stream.
+- March 2023 - IAB Tech Lab introduces plcmt, tying in-stream to sound and viewer intent.
+- June 2023 - Adalytics reports skippable in-stream spend reaching Google video partner inventory that did not meet Google's standards; Google disputes it.
+- 2023 - Google renames "in-stream ads" as "skippable ads" in Display & Video 360 awareness and consideration campaigns.
+- April 1, 2024 - Google requires plcmt in Ad Exchange bid requests; revised video publisher policies take effect.
+- June 17, 2024 - The Trade Desk restricts some Yahoo open marketplace video over in-stream labelling.
+- October 2024 - Meta consolidates Facebook in-stream ads into its Content Monetization programme.
+- December 19, 2024 - Amazon DSP adds in-stream and out-stream position targeting.
+- February 4, 2025 - IAB Tech Lab clarifies the in-stream definition.
+- July 9, 2026 - IAB releases Redefining Media Types for public comment.
+- September 28, 2026 - IAB publishes the final video classification standard.
+- November 2026 - Amazon reports video placement type in unified reporting; YouTube is seen testing a "Next" label on skip buttons.
+Related PPC Land coverage
+- Explaining pre-roll - How pre-roll requests are built and how the position evolved within in-stream video.
+- Explaining online video (OLV) - How plcmt, startdelay and playbackmethod describe open-web video inventory.
+- SSAI - How server-side ad insertion stitches in-stream ads into content streams.
+- Ad load - The volume of advertising publishers place in their content and breaks.
+- Completion rate - What video completion figures measure and why they vary by environment.
+- IAB Tech La
