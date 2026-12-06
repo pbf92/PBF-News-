@@ -1,0 +1,22 @@
+URL: https://www.tradingview.com/script/lagZgHT2-2007-2027-FOMC-NFP-CPI-PPI-OPEX-News-Highlighter/
+TITLE: 2007 - 2027 FOMC / NFP / CPI / PPI / OPEX / News Highlighter — Indicator by Stokrotka
+OUTLET: TradingView
+
+2007 - 2027 FOMC / NFP / CPI / PPI / OPEX / News Highlighter
+Hello,
+This script highlights all major Tier 1 Economic News Releases starting in 2007 through all confirmed 2027 dates.  
+This includes FOMC interest rate decisions, minutes, CPI, PPI, NFP (non-farm payroll), OPEX, triple / quadruple witchings, Jackson Hole keynote speeches, and more. 
+You can also switch on earnings however the ones from years back aren't always confirmed / the dates might be off on those, so those are off by default. 
+The script includes some other selected events such as a few IPOs, changes to the index on SPY or the Nasdaq, etc.
+This script works on the daily chart and then on lower timeframes too, so let's say you can load a double window chart, one on the daily chart to show you when the news hit, and the second one on a smaller timeframe with the "sync time" toggle on for a more granular view of the candles. The highlight works to show you the time the news hit, so let's say the PCI hits 8:30 am EST so that should be shown at that exact time on smaller timeframes. Or say FOMC hits at 14:00 EST for interest rate decisions and it will mark that at that time on your chart. 
+What's verified:
+CPI, NFP and PPI for 2007 to 2020 were checked month by month against BLS's own schedule pages, including the October 2013 shutdown reschedules. The 2007 page is BLS's plan published in December 2006, so a rare real-versus-planned difference in 2007 is possible.
+PCE starts in 2020, and only the 2020 dates were checked against BEA's schedule. The exception is the July-data release on 8/28/2020, which I couldn't see in what I found. PCE before 2020 is not in the script. 
+What's not verified:
+The pre-2020 earnings, IPOs and events may be off by a day or more. To keep that list honest I limited the earnings to AAPL, MSFT, AMZN, GOOGL, NVDA and META (from 2012). JPM, WMT, TGT, COST, TSLA, AVGO, NFLX and ORCL still start in 2020.
+The pre-2020 events are market-wide shocks, such as Lehman, the flash crash and Brexit, with the date set to the day the market reacted. They are not index changes.
+Thanks :)))
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.

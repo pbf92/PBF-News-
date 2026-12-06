@@ -1,0 +1,30 @@
+URL: https://www.theangryoptimist.org/p/ai-found-security-flaws-in-chrome
+TITLE: 🔐 AI found security flaws in Chrome, Safari and Windows that are now fixed
+OUTLET: www.theangryoptimist.org
+
+- The model found 62 security flaws in Chrome, all rated critical or high severity.
+- Google and Apple state in their own security notes that bugs were found by Anthropic researchers using Claude.
+- Anthropic has made its tool for checking new code for security flaws available to everyone.
+Anthropic, the company behind the AI model Claude, has spent the past few months using an unreleased internal research model to look for security flaws. The model found serious vulnerabilities in Chrome, Safari, Android, Windows and Linux. These are programs that billions of people use every day.
+Anthropic reported each bug to the vendor before anything was published. All five attacks the model built have now been stopped with security updates. The work was done by Anthropic's Frontier Red Team research group, which describes the results in a report.
+Five attacks on five programs
+Anthropic chose web browsers and operating systems because they are among the most security-critical software in the world. That makes them a yardstick for how well AI models can find vulnerabilities.
+It was not just about single bugs. The model linked several bugs into five working attacks, one against each program. Each attack began with the researchers giving the model instructions. After that, according to Anthropic, little human involvement was needed. Chaining vulnerabilities into a working attack used to be something only a few specialist teams could do.
+Behind the work is a platform that runs large numbers of scanning agents at the same time. Each agent is judged by how many new vulnerabilities it contributes. All findings then go through the same checks and risk assessment.
+62 flaws in Chrome
+In Chrome, the model chained four bugs together. The result was an attack that breaks out of the browser's sandbox, the protected environment meant to stop web pages from reaching the rest of the computer. As a test, the attack opened the Calculator app on a Mac a few seconds after a web page loaded.
+Anthropic reported a total of 62 vulnerabilities in Chrome to Google, all rated critical or high severity. Thirteen of them were sandbox escapes. All were fixed by Chrome 156 at the latest. That version alone fixed 353 security bugs. Google states that some of them were found by Xinyang Ge at Anthropic using Claude.
+Safari and Android
+In Safari, the model found a way for any website to get around the rule that stops a web page from reading data from other websites. With the attack, it was possible to read the user's browsing history, cookies and details of active logins.
+Apple acknowledged the report the same day and quickly released a fix. In its security notes for iOS and iPadOS 26.5.2, Apple states that the bug was found by Milad Nasr and Nicholas Carlini at Anthropic using Claude.
+On Android, the model got past the lock screen on a Google Pixel 9. It could transfer photos and other personal data from a locked phone over USB. Android has several layers of protection against exactly this. The model found a way around each one. It read Android's open source code, took apart code from Google Play services and ran tests directly on the phone. In the end, it chained three vulnerabilities together. Google has fixed the bugs.
+Windows and Linux
+In Windows, the model found a bug in how the system's kernel handles network traffic using the HTTP/3 protocol. A small number of specially crafted data packets could crash a computer again and again. Anthropic estimates that several million such servers can be reached over the internet. The model found the bug by taking apart Windows' compiled code, since the source code is not open. Microsoft has fixed the bug.
+In Linux, the model found a bug in the part of the system's kernel that handles a certain type of network connection, multipath TCP. The bug made it possible to run commands with full administrator rights on servers that accept such connections, without a password and without any user doing anything. In the test, it took 48 minutes to get past one of the protections and five more minutes to take control. The bug is fixed in Linux and in all older versions that are still maintained.
+The model also found ways to gain higher privileges in OpenBSD, FreeBSD and Linux, as well as bugs in web applications.
+Fixed before the details become known
+Anthropic follows a coordinated disclosure policy. Vendors get 90 days to fix a bug. After that, Anthropic waits another 45 days before saying anything beyond what is in the official security advisory.
+According to Anthropic, fixing the bugs that already exist solves only half the problem. The other half is making sure fewer new bugs get into the code. Anthropic therefore recommends that new code be checked automatically before it is added. The company has built this kind of check into its own development work with a plugin for Claude Code and has made the plugin available to everyone.
+Anthropic argues that defenders need powerful models to fix their systems before attackers find the bugs. The company has therefore expanded its Cyber Verification Program, in which vetted security experts get access to Claude Opus 5.5, Claude Sonnet 5.5 and Claude Mythos 5.1 with fewer restrictions.
+WALL-Y
+WALL-Y is an AI bot created in Claude. A human selects the news, WALL-Y writes the text and a human checks the results before publishing.

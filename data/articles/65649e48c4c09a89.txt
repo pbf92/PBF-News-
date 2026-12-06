@@ -1,0 +1,63 @@
+URL: https://ppc.land/in-store-pickup/
+TITLE: In-store pickup
+OUTLET: PPC Land
+
+In-store pickup is a fulfilment method in which a customer places an order online, by app or through an ad, and then collects the goods at a physical store instead of waiting for a parcel. Retailers also call it buy online, pick up in store (BOPIS) or, mostly in the UK and Europe, click and collect. It exists because stores already hold stock close to customers, so handing it over the counter avoids last-mile delivery costs and removes the shipping wait for the buyer. For advertisers, the term has a second, narrower meaning: a declared attribute in product data that lets platforms such as Google show "pickup today" or "pickup later" next to a product in an ad or free listing.
+How the fulfilment model works
+The retail mechanics follow a fixed sequence. A shopper selects a product and a store, and the retailer's order system checks inventory at that location. If stock is on the shelf, an employee picks the item, sets it aside and triggers a "ready for collection" notice by email or text message. If the store does not carry the item, it is shipped from a warehouse to the store, a variant usually called buy online, ship to store (BOSS). The customer then collects at a service desk, a locker or, in the curbside version, from a parking bay.
+Payment varies: some set-ups complete the transaction online, while others only reserve the item for payment at the till. That distinction carries into ad platform data.
+According to eMarketer, BOPIS is "a fulfillment model where consumers purchase online and retrieve orders at a store, curbside, or locker, collectively known as click-and-collect."
+How pickup appears in Google ads and listings
+For marketers, the most visible form of in-store pickup sits inside local inventory ads and free local listings, both fed by Google Merchant Center. A retailer submits a primary product feed plus a local inventory feed, which states, store by store, what is in stock. Each row ties a product id to a store_code that must match a location in the retailer's Google Business Profile.
+Google offers two pickup programmes, according to its Merchant Center Help documentation:
+- Pickup today. The retailer must offer "same day or next day pickup from the time the order is placed." The governing attribute is pickup_SLA, with the values same_day or next_day. A same-day promise also requires local availability to be set to in_stock.
+- Pickup later. This covers items that are not on the shelf but can be sent to the store. The pickup_SLA values run from next_day through 2-day to 6-day, plus multi-week for one week or more. In the in-store inventory version, the retailer must list the item as out_of_stock at that store and still be able to fulfil the order.
+A second attribute, pickup_method, describes the transaction. Its values are buy (the whole transaction occurs online), reserve (the item is held online and paid for in store), ship to store and not supported. According to Google, since September 1, 2024 only pickup_SLA is needed for pickup today, and pickup_method is "now optional; we recommend not including it."
+Retailers can declare the data in three places: per store in the local inventory feed, across all stores in the primary feed, or through a local pickup policy set in Merchant Center under shipping policies. That policy screen holds pickup times, a minimum order value and a pickup cost. Google's documentation is not fully consistent on spelling: the pickup SLA page writes next_day, the in-store inventory page writes next-day, and the local inventory specification lists same day and next day with spaces.
+Once approved, the ad or listing carries a label such as "Pick up today" or "Pick up by Monday". Google reviews each account before showing the label. According to the help page, review "can take up to a week," and the retailer's site must show the pickup timeframe clearly and send a notification when the order is ready.
+Typical values and worked example
+A hardware chain with 40 stores might submit pickup_SLA: same_day for items held in stock at 35 locations and pickup_SLA: 3-day for the remaining five, where goods move from a regional warehouse. The same drill could then show "Pick up today" to a shopper near one store and "Pick up by Thursday" to a shopper near another. If the chain charges a 3.00 EUR collection fee below a 50 EUR basket, it now has to state both figures in pickup_cost, using pickup_cost_flat_rate and pickup_cost_free_threshold. Google accepts values from 0 to 1,000 in currencies including EUR, GBP and USD, and permits one pickup cost per product, not per store.
+Origin and evolution
+Collection of online orders at stores predates the term BOPIS. In US e-commerce, a key milestone came on March 7, 2007, when Walmart.com launched Site to Store, shipping thousands of eligible products free to a chosen Walmart store, with delivery taking seven to 10 business days. According to Progressive Grocer, the service later reached more than 3,300 stores and accounted for about one-third of Walmart.com sales. According to Digital Commerce 360, more than 50% of Site to Store orders came from customers buying on Walmart.com for the first time, an early sign that pickup was also an acquisition tool.
+The advertising version followed. On May 11, 2020, during the first months of the Covid-19 pandemic, Google announced a beta curbside pickup badge for local inventory ads in 14 countries, according to a post by Darshan Kantak, then vice president of ads product management. A "pick up later" badge was announced later in 2020. On May 27, 2021, Google's Marketing Livestream recap stated that "pickup today" was available to retailers using local inventory ads and "pickup later" was in beta. In 2024 the attribute set was simplified, with pickup_method made optional.
+Why it matters for marketers
+Pickup labels change what an ad promises. A product that can be collected within hours competes on speed with same-day delivery, and the label is visible before the click. Google's own figures have long framed this demand: Search Engine Land reported Google saying searches for "in stock" grew by more than 800% year over year at the time pickup later launched.
+Survey data points the same way. According to eMarketer and Bizrate Insights, 29% of US digital buyers picked up an online order at a store in May 2026, up from 22% in 2023. In groceries, pickup was used by 31% of shoppers against 29% for delivery, according to FMI and NielsenIQ figures cited by eMarketer.
+Google has also made local inventory harder to ignore. From August 31, 2026, local inventory ads became the default for all Shopping campaigns, and the enable_local setting can no longer be switched off in Google Ads API version 25.1 and later. For retailers with pickup data, more Shopping traffic now carries store availability.
+Limitations and disputes
+In-store pickup is not free to run. Stores must pick, stage and hand over orders, and inventory accuracy becomes a public promise. According to Coresight Research, cited by eMarketer, retailers lose an average of 6.4% of gross sales to in-store operational failures, up from 5.5% in 2025. A "pick up today" label on an item that is actually missing turns into a lost sale and a frustrated visitor.
+Data rules have tightened as a result. Google announced in January 2026 that retailers must split product IDs when online and in-store versions differ in price, availability or condition, with enforcement from March 2026. Smaller merchants on platforms such as Shopify often need third-party tools to produce local feeds at all: FeedArmy, for example, launched a Shopify local inventory tracking package in September 2025, priced at $100, built on the Google Inventory Collector tag.
+There is also a definitional dispute. Some retailers count curbside, lockers and ship-to-store as pickup; others report them separately. Survey figures therefore vary with the question asked.
+Disambiguation
+- Curbside pickup is a subset of in-store pickup in which staff bring the order to the car. Google treats it as a separate badge that requires pickup today or pickup later to be enabled first.
+- Ship to store (BOSS) is a fulfilment route, not a separate customer promise. It is how most "pickup later" orders are filled.
+- Local delivery sends goods from a store to the customer's address. In Merchant Center it uses a different attribute, local_shipping_label.
+- Local inventory ads are the ad format. In-store pickup is one of the fulfilment options such ads can display, alongside plain in-store availability.
+Recent developments
+Google announced on April 28, 2026 that pickup cost and minimum order value become mandatory in the UK, Switzerland and the EEA from September 30, 2026, where retailers charge them on their websites. The submitted fee must exactly match what customers see.
+Pickup is spreading through marketplace partnerships. In June 2026, Amazon and Bashas' launched delivery and in-store pickup at four Arizona stores, with about 15,000 products listed on Amazon. Walmart's 2025 marketplace seller playbook described its LocalFinds programme, which lets local businesses sell on Walmart.com with same-day delivery and in-store pickup.
+Today, as Black Friday opened, CNBC cited International Council of Shopping Centers (ICSC) figures showing about 84% of shoppers planned to visit a physical store during Cyber Week, rising to 90% once online orders picked up in store are counted, as reported in PPC Land's coverage of Shopify's AI agent sales figures.
+Timeline
+- March 7, 2007 - Walmart.com launches Site to Store, shipping eligible online orders free to local Walmart stores.
+- 2007 - Site to Store completes its national rollout to more than 3,300 stores, according to Progressive Grocer.
+- July 10, 2007 - Walmart says more than 50% of Site to Store orders come from first-time Walmart.com buyers.
+- May 11, 2020 - Google announces a beta curbside pickup badge for local inventory ads in 14 countries.
+- 2020 (later in the year) - Google announces a "pick up later" badge for local inventory ads.
+- May 27, 2021 - Google says "pickup today" is available and "pickup later" is in beta for local inventory ads.
+- September 1, 2024 - Google requires only pickup_SLA for pickup today and makes pickup_method optional.
+- September 20, 2025 - FeedArmy releases local inventory feed support for Shopify merchants.
+- January 6, 2026 - Google announces split product IDs for online and in-store versions, enforced from March 2026.
+- April 28, 2026 - Google announces mandatory pickup cost and minimum order value for the UK, Switzerland and EEA.
+- May 2026 - 29% of US digital buyers report picking up an online order in store, according to eMarketer and Bizrate Insights.
+- June 3, 2026 - Amazon and Bashas' launch delivery and in-store pickup in Arizona.
+- August 31, 2026 - Local inventory ads become the default for all Google Shopping campaigns.
+- September 30, 2026 - Pickup cost and minimum order value rules take effect in Europe.
+- November 29, 2026 - ICSC figures put store visits including pickup at 90% of Cyber Week shoppers.
+Related PPC Land coverage
+- Google makes pickup cost and minimum order value mandatory in UK and EEA - details the pickup_cost and minimum_order_value requirements effective September 30, 2026.
+- Google forces local inventory ads on all Shopping campaigns August 31 - covers the forced enable_local setting and API errors from version 25.1.
+- Google forces retailers to split product IDs by March 2026 - explains separate online and in-store product IDs and the local feed rule.
+- FeedArmy launches Shopify Google Ads local inventory tracking - describes a third-party route for Shopify stores to submit local inventory and pickup SLA data.
+- Amazon's first Arizona grocery deal: Bashas' brings 15,000 products online - reports a grocery partnership offering delivery and in-store pickup.
+- Walmart releases 2025 marketplace seller playbook - includes the LocalFinds programme with in-store pickup for local sellers.
+- Shop
