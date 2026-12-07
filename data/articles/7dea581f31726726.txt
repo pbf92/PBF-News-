@@ -1,0 +1,19 @@
+URL: https://cryptobriefing.com/anthropic-auto-model-router-claude-enterprise/
+TITLE: Anthropic tests Auto model router for Claude Enterprise in private beta
+OUTLET: Crypto Briefing
+
+The feature picks between Opus, Sonnet, and Haiku based on the first message of a chat
+Anthropic is testing a feature that takes one decision away from Claude users: which model to use.
+The new Auto router, now in a private beta for select Claude Enterprise organizations, picks between Opus, Sonnet, and Haiku by itself. Enterprise users have long had to choose a model for every chat, and Anthropic wants to make that choice automatic.
+How the router works
+Auto reads the opening message of a new chat and sends the conversation to one of three models: Opus 5.5, Sonnet 5.5, or Haiku 5.5. It looks only at that first message, not the whole thread.
+The split follows task complexity. Opus handles complex, high-stakes work. Sonnet handles standard professional jobs like writing and finance. Haiku handles simple, lightweight requests.
+Admins decide whether to turn the feature on. Once it is on, Auto is the default for new chats, though users can still switch models mid-conversation.
+AI, tech, and the markets they move, in one daily briefing.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+Routing costs nothing extra. Auto also overrides certain role-based restrictions, so active users get access to all three models.
+Other products, including Fable 5.2 and Claude Code, are not affected. The beta applies to Claude chats as of December 7, 2026.
+What it means for enterprise budgets
+The financial effect is described as roughly neutral overall, with nearly all testing organizations reporting a cost-neutral impact. There is a caveat: spending can shift depending on how an organization used each model before.
+A company that used Opus for almost everything might pay less if Auto sends simpler work to Haiku. A team that mostly used lighter models could pay more once Opus handles more of its chats.
+Disclosure: This article was edited by Diego Almada Lopez. For more information on how we create and review content, see our Editorial Policy.
