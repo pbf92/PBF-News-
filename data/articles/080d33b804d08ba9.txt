@@ -1,0 +1,47 @@
+URL: https://id.tradingview.com/script/DWUhGu9N-Prop-Breach-Lines/
+TITLE: Prop Breach Lines — Indikator oleh KeelCharts
+OUTLET: TradingView
+
+Prop Breach Lines
+Prop Breach Lines shows the prices at which the position you hold on this chart would take your prop account to its daily and maximum loss limits, plus a warning line before them. It counts lots with your broker's units per lot and converts profit and loss into your account currency, so it works for forex, CFD and metals accounts as well as futures.
+What it does
+- Draws three lines: Warning (dotted, at the share of a limit you choose), Daily limit (dashed) and Max limit (solid). A line the price has crossed is marked "(passed)".
+- Shows a panel: estimated equity, when your numbers are from, each floor with the room left and share used, the limit reached first, the value of a 1.0 price move, the status and the time to the next reset.
+- Status: OK, WARNING, LIMIT REACHED, CHECK NUMBERS, UPDATE NUMBERS, UPDATE NUMBERS · LIMIT REACHED, or CHECK INPUTS. CHECK NUMBERS (amber, lines still drawn) flags balances or equity that don't fit the limits. UPDATE NUMBERS means a daily reset has passed since your last update; it hides the daily and warning lines and turns a trailing max line gray. CHECK INPUTS draws no lines, and the panel note says what to fix.
+How it works
+Equity = balance now + open P&L of this position + open P&L on other symbols (as typed) - open costs. The position is valued with the spread and safety buffer against it.
+Daily floor = daily reference (balance, equity or the higher of the two at the reset) - daily limit.
+Max floor = starting balance - max limit (static), or peak - max limit (trailing), never above the "Trailing floor stops at" level when that is on.
+Peak = the highest of the typed peak, starting balance, balance now and balance at the reset. Intraday trailing adds the equity at the reset, current equity and this position's best price on each bar since "Numbers last updated", rescanned on every recalculation.
+The higher floor is reached first. While the numbers are out of date, only the max floor still counts (UPDATE NUMBERS · LIMIT REACHED and the alerts).
+Breach price = entry + (floor - equity without this position) / (direction x size x units per lot x point value x rate), then moved toward the price by the buffer.
+Buffer = the largest of: automatic (10 ticks on forex; 2 ticks on futures, stocks and funds; otherwise 0.015% of the entry, rounded up to a tick), your ticks, your price amount.
+How to use it
+1. Add the script to the chart of the symbol you hold, and pick that symbol in "Position symbol". Another symbol shows CHECK INPUTS. On futures, pick the contract month you hold, not a continuous symbol such as ES1!.
+2. Copy the starting balance, balance now, and balance and equity at today's reset from your firm's dashboard. Set "Numbers last updated" to the time you copied them, in the chart's time zone; the "Numbers from" row shows that time in the reset time zone.
+3. Enter your firm's loss rules and reset. For trailing, enter the peak your firm trails. Turn on "Trailing floor stops at" only if your firm's rules name a level. On an account that starts at 0, use a starting balance of 0, fixed amounts and your real peak.
+4. Enter the direction, entry and size. Auto picks the unit on forex, futures, stocks and funds. On CFDs, metals, indices and crypto, choose Lots with your broker's units per lot (100 if a gold lot is 100 ounces), or Units. Contracts only on futures. On silver, oil, crypto and exotic pairs, the automatic buffer can be below your spread: enter your spread in ticks or as a price. Set Direction to None when you hold nothing here.
+5. With intraday trailing, the chart's history must reach back to "Numbers last updated", or the status is CHECK INPUTS.
+6. If "1.0 price move =" matches your platform, and "Equity now (est.)" is your platform's equity minus the buffer, your inputs are probably right. The lines are still estimates.
+Defaults: daily loss 5.0% of starting balance, measured from the balance at reset; max loss 10.0% of starting balance, static; warning at 80%; reset 17:00 America/New_York.
+Alerts
+- "Any alert() function call": messages when the warning level or a loss-limit price is reached (with the limit prices and the time of your numbers) and when a daily reset passes.
+- "Warning level reached" and "Loss limit price reached": fixed messages.
+An alert keeps the numbers it was created with, so delete it and create it again after each update.
+What's different
+Breach-price lines are not new: public scripts draw them for futures or in US dollars. This script also handles the lot sizes and currency conversion above, in 8 account currencies. The code is original.
+Limitations
+- TradingView scripts can't read your account: the lines are only as good as the numbers you type.
+- With end-of-day trailing, today's closed profit raises the floor early. From this effect the panel shows less room than the firm, not more.
+- Slippage and gaps can carry the price through a line.
+- TradingView's contract data and daily currency rate can differ from your broker's.
+- The panel updates on new prices or settings changes. On a closed market or delayed data, a reset can pass before the panel shows it.
+- Some firm rules, such as consistency rules, are not modeled. It never places, changes or closes orders.
+The chart in this publication uses example inputs, not real account data.
+Disclaimer
+This script is for information and education. Trading involves substantial risk of loss. This tool is not financial advice and does not provide trade signals. It does not guarantee profits or a passed prop-firm evaluation.
+This script is independent. It is not affiliated with, endorsed by or sponsored by any prop firm or broker. Always check your firm's current rules.
+Pernyataan Penyangkalan
+Informasi dan publikasi ini tidak dimaksudkan, dan bukan merupakan, saran atau rekomendasi keuangan, investasi, trading, atau jenis lainnya yang diberikan atau didukung oleh TradingView. Baca selengkapnya di Ketentuan Penggunaan.
+Pernyataan Penyangkalan
+Informasi dan publikasi ini tidak dimaksudkan, dan bukan merupakan, saran atau rekomendasi keuangan, investasi, trading, atau jenis lainnya yang diberikan atau didukung oleh TradingView. Baca selengkapnya di Ketentuan Penggunaan.

@@ -1,0 +1,69 @@
+URL: https://ppc.land/xbox-says-apple-or-google-logins-make-sign-up-twice-as-fast/
+TITLE: Xbox says Apple or Google logins make sign-up twice as fast
+OUTLET: PPC Land
+
+Xbox today started letting adults open a new account by signing in with an Apple or Google account they already have, instead of building a login from scratch. In a post on Xbox Wire titled "Faster, Simpler Ways to Sign In with XBOX", Scott Van Vliet, Xbox's chief technology officer, wrote: "Starting this week, creating an account with XBOX is twice as fast." The option is limited for now to what the post calls "eligible adults," it is arriving in stages over the next few days, and Xbox says it is working to extend it to all new accounts early next year.
+On paper the change is small. The post runs to about a dozen sentences and five numbered steps, and Xbox Wire files it under its "Return of XBOX" category. Its weight lies elsewhere. It is the latest of several 2026 moves in which Microsoft has let Google and Apple identities stand in for its own login, and it arrives on a gaming platform that now sells advertising against free play.
+In Short
+Xbox now lets adults sign up with an Apple or Google account rather than a new login, on console, PC, web and mobile, including Minecraft on PC and console. It matters because Xbox says an account is needed to play games on its consoles, Windows PCs and mobile app, and the identity a player arrives with shapes what the platform knows about them. The rollout is gradual, the existing sign-up routes stay, and Xbox plans to offer the option to every new account in early 2027.
+What the post says
+The announcement opens with the speed claim and a promise of more to come. "With new sign-in options, getting started is fast and simple," Van Vliet wrote, adding: "This is just the start of our work and you should expect more improvements in the new year."
+The core of it is one sentence: "Eligible adults can now create a new XBOX account using the Apple or Google account you already have." In practice, this is a form of social login, a variant of single sign-on in which a large consumer platform vouches for a person's identity so that a second service does not need its own password for them. Apple or Google handles the sign-in; Xbox receives confirmation that the person is who they say they are, along with whatever details the person agrees to pass on.
+The scope is broad. According to Xbox, "These new sign-in options work across XBOX on console, PC, web, and mobile, including Minecraft on PC and console." Minecraft, which Microsoft owns through its Mojang studio, is the only game the post names, and only its PC and console editions are listed.
+Timing is hedged. "We're rolling this out gradually, so you might not see it right away," the post says. "It will reach more players over the next few days." The fuller schedule sits in a single sentence: "Apple and Google sign-up is available for eligible adults to start, and we're working to bring it to all new accounts early next year." That is a stated plan, not a fixed date.
+Nothing is being withdrawn. "In the meantime, you can still sign up and sign in with one just like you do today," according to Xbox. The post closes with "We want to make getting started on XBOX easier" and a pointer to an Xbox Support guide on creating an account.
+How the sign-up works
+According to Xbox, the process for a new account has five steps. The post introduces them with "When you create a new account:" and lists them as follows:
+- "Select 'Continue with Apple' or 'Continue with Google'"
+- "Sign in to your Apple or Google account"
+- "Review what will be shared and select Continue"
+- "Finish setting up your XBOX account"
+- "Start playing"
+For later visits, the post says: "Next time, just sign in the same way." Step three is the one with consequences beyond convenience. It is the point at which a player sees what Apple or Google will pass to Xbox, but the post does not list those fields.
+The announcement at a glance
+A year of loosening the Microsoft login
+Microsoft's consumer products have long been built around the Microsoft account. The Xbox announcement fits a pattern visible through 2026, in which outside accounts are admitted alongside it.
+Edge came first. A Microsoft 365 roadmap entry, ID 565860, titled "Microsoft Edge: v.154 - Sign in to Edge with a Google account," describes Google sign-in on Windows and macOS alongside a Microsoft account, according to Microsoft. The entry was created on June 16, 2026, lists general availability for September 2026, and is now marked as launched. Administrators can switch it off through a policy named NonMicrosoftAccountSignInEnabled.
+Bing followed. In July 2026, Bing.com began showing "Continue with Google" and "Continue with Apple" buttons at sign-in, and Microsoft Rewards began working with a Google account and no Microsoft account, according to Windows Latest. The same report said that signing in with a Google address no longer created a Microsoft account silently in the background. Then, on August 11, 2026, Windows Central reported that test flags for Apple account sign-in had appeared in the Canary build of Edge.
+The Xbox post never uses the words "Microsoft account." It does not say whether one is created behind the scenes when a player signs up through Apple or Google, or whether the resulting Xbox account can later be used with other Microsoft services. Xbox's own account page, for its part, describes an account as what is needed to play on an Xbox console, a Windows PC and the Xbox mobile app, and says one can be created free. The Microsoft account appears on that page only as a footer link.
+The direction contrasts with Meta's. While Microsoft has been admitting outside identities, Meta has been pulling its users into a single in-house one. Meta began converting Accounts Center profiles into a "Meta Account", announced on April 23, 2026 with a rollout of about a year, and a November 5 notice told one recipient the switch had already happened, with no way to decline.
+Why the sign-up screen matters to Xbox's business
+Xbox has also been widening what players can do on its platform without paying, which brings in people who may never have needed an account before.
+Free streaming is the clearest example. Microsoft began internal tests of ad-supported Xbox Cloud Gaming on October 3, 2025, with about two minutes of pre-roll ads, one-hour sessions and a five-hour monthly cap. By November, Xbox cloud players faced three minutes of ads for each free 30-minute session, sold through Microsoft Advertising as a non-skippable, full-screen pod that plays while the game loads. That tier is aimed at players without a Game Pass subscription, and it is the part of Xbox's cloud gaming offer built around people who pay nothing. The Microsoft Advertising post did not say whether an account or sign-in was required to use it.
+Free trials work the same way. On December 3, Xbox opened Fallout 76 and Diablo IV free for a week to all Xbox members, Game Pass subscribers or not, without defining who counts as a member. The developer side is moving too. Five days before today's post, Van Vliet set out changes that let developers test unreleased games with up to 10,000 players on PC and Xbox consoles without certification.
+The financial backdrop is a business under pressure. In the three months to September 30, 2026, Xbox revenue declined 2% to $5.38bn, with content and services down 2% on weaker third-party content and Game Pass and hardware down 14% on lower console volumes. Microsoft guided to growth in Xbox content and services in the mid to high single digits for the December quarter, and Satya Nadella told analysts that Grand Theft Auto VI was coming to Xbox in November.
+What changes for the data behind the account
+For the marketing community, the most consequential line in the post may be step three: "Review what will be shared and select Continue." The account a player creates is a store of first-party data, the information a company collects directly from its own users and later uses for email, measurement and audience matching. Which identity provider stands behind that account affects what the record contains.
+Apple's system carries a feature that matters for email lists. Sign in with Apple, introduced on June 3, 2019, lets a user hide a real email address behind a relay address that forwards mail. Apple told developers on August 24, 2026 that new relay addresses will move from privaterelay.appleid.com to private.icloud.com later in 2026, without a set date, and relay mail is forwarded only from senders the developer has registered. Matching pipelines that depend on real email addresses do not work the same way on relay addresses. The Xbox post does not say whether the Apple route offers the hidden-email option, or which Google profile fields Xbox requests.
+Social login also moves part of account security to the identity provider. A player who signs up through Apple or Google relies on that provider's own sign-in security, such as two-step checks or a passkey, a password replacement tied to a device and resistant to phishing. The same player also depends on that provider's availability: an Apple or Google lockout could reach the Xbox account too, and the post describes no fallback.
+What the post leaves out
+The post gives no age threshold for "eligible adults," names no countries, and offers no data behind "twice as fast." It does not say how child or family accounts will work once the option reaches "all new accounts," whether existing Xbox accounts can be linked to an Apple or Google login, or how players who sign up this way can later change providers or delete the account.
+Key facts
+- Source: "Faster, Simpler Ways to Sign In with XBOX", Xbox Wire, published December 7, 2026
+- Author: Scott Van Vliet, Chief Technology Officer, XBOX
+- Category on Xbox Wire: Return of XBOX
+- Feature: Apple and Google sign-up and sign-in for new Xbox accounts, via buttons labelled "Continue with Apple" and "Continue with Google"
+- Eligibility at launch: "Eligible adults" (undefined in the post)
+- Platforms: Console, PC, web and mobile, including Minecraft on PC and console
+- Rollout: Gradual, expanding "over the next few days"; all new accounts planned for early 2027
+- Existing methods: Still available
+- Stated benefit: Account creation "twice as fast" (no method published)
+- Support page linked in the post: https://support.xbox.com/help/account-profile/manage-account/create-an-xbox-account
+- Related Microsoft change: Microsoft 365 roadmap ID 565860, Google account sign-in for Edge
+Timeline
+- October 3, 2025 - Microsoft begins internal testing of ad-supported Xbox Cloud Gaming, with about two minutes of pre-roll ads per session
+- April 23, 2026 - Meta announces the move from Accounts Center to a single Meta Account
+- June 16, 2026 - Microsoft creates roadmap entry 565860 for Google account sign-in in Edge
+- July 2026 - Bing and Microsoft Rewards accept Google and Apple sign-in, according to Windows Latest
+- August 11, 2026 - Windows Central reports Apple account sign-in flags in Edge Canary
+- August 24, 2026 - Apple tells developers new Sign in with Apple relay addresses will move to private.icloud.com
+- September 2026 - General availability listed for Google sign-in in Edge
+- October 28, 2026 - Microsoft reports Xbox revenue down 2% to $5.38bn for the quarter to September 30
+- November 5, 2026 - Meta notifies users they have been moved to a Meta Account, with no opt-out
+- November 12, 2026 - Microsoft Advertising details three-minute ad pods for free 30-minute Xbox cloud sessions
+- December 2, 2026 - Van Vliet sets out Playtest for up to 10,000 players and other developer changes
+- December 3, 2026 - Xbox opens Fallout 76 and Diablo IV free for a week to all Xbox members
+- December 7, 2026 - Xbox begins rolling out Apple and Google sign-up for eligible adults
+- Early 2027 - Xbox plans to extend Apple and Google sign-up to all new accounts
+Related PPC Land coverage
+- Xbox lets developers test unreleased games with up to 10,000 players - Van Vliet's December 2 changes to devkits, Playtest and developer documenta

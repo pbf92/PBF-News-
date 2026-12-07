@@ -1,0 +1,22 @@
+URL: https://wccftech.com/oblivion-remastereds-claude-ai-powered-performance-fix-is-out-of-beta-boosting-0-1-lows-by-147-in-our-testing/
+TITLE: Oblivion Remastered’s Claude AI-Powered Performance Fix Is Out of Beta, Boosting 0.1% Lows by 147% in Our Testing
+OUTLET: Wccftech
+
+Back in October, we covered a rather impressive performance optimization mod for Bethesda Softworks's The Elder Scrolls IV: Oblivion Remastered, developed by modder LTSharpe with the help of Anthropic's Claude AI. Unlike conventional configuration file tweaks, the mod directly addresses fundamental inefficiencies within the game's code, without reportedly compromising its visual fidelity.
+Fast-forward nearly two months, and the aptly named Oblivion Remastered Performance Fix has officially graduated from beta with the release of version 2.0.0. This time around, we decided to put the mod through its paces ourselves, and the results certainly did not disappoint.
+Oblivion Remastered Performance Fix 2.0.0 Further Mitigates Traversal Stuttering and Addresses Over 40 Game Bugs
+Since its initial release, the free and open-source mod has received numerous engine-level optimizations, compatibility improvements, and fixes for over 40 bugs present in the vanilla game, encompassing various crashes, freezes, audio glitches, animation issues, and shader compilation problems following graphics driver updates.
+According to the developer's latest benchmarks, conducted on a Ryzen 7 5800X and Radeon RX 9070 XT system during a demanding Imperial City flythrough at 4K with FSR Performance and hardware ray tracing enabled, average FPS increased from 51 to 64, while 1% lows climbed from approximately 18 to 46 FPS. Meanwhile, the number of frames taking 33.3 milliseconds or longer dropped from 302 to zero.
+The mod is now compatible with NVIDIA, AMD, and Intel hardware, as well as Linux, including the Steam Deck, and macOS through CrossOver. Steam, experimental Game Pass, and fully featured OBSE64-compatible versions are also available.
+Our Own Testing Reveals Dramatically Improved Frame Times, With Nearly 2.5 Times Higher 0.1% Lows on an NVIDIA GeForce RTX 4060 Laptop GPU
+For our testing, we used our ASUS TUF Gaming F15 laptop test system, equipped with an Intel Core i7-12700H CPU, an NVIDIA GeForce RTX 4060 Laptop GPU (140W maximum TGP), 16 GB (2x8 GB) of DDR4-3200 memory, and a 1 TB PCIe 4.0 NVMe SSD. Windows 11, graphics drivers, and the game itself were all fully up to date at the time of testing.
+Using the latest stable version of CapFrameX (1.9.2.4), we conducted identical 30-second benchmark runs on the City Isle, near the Imperial City Waterfront District.
+We opted for a 1080p output resolution, the Medium graphics preset, NVIDIA DLSS Super Resolution in Quality mode, and hardware-accelerated Lumen ray tracing disabled, in an attempt to achieve a reasonably balanced workload between the CPU and GPU. DLSS Frame Generation was disabled to avoid skewing the results.
+Despite the game supporting Microsoft's Advanced Shader Delivery technology, which was enabled on our test system, a preliminary run was conducted to warm up the necessary shaders and minimize potential shader compilation-related stuttering. Multiple runs were also performed to identify and isolate outliers, with no other mods installed.
+As the comparison below illustrates, average FPS increased only marginally from 77.2 to 79.1 FPS (+2.5%), whereas 1% lows improved substantially from 30.6 to 47.5 FPS (+55.2%), with 0.1% lows skyrocketing from 13.9 to 34.4 FPS (+147.5%).
+Perhaps even more telling are the frame time graphs. The most severe frame time spike, reaching approximately 95 ms in the unmodded game, was nowhere to be seen with the mod installed, with the worst spike instead hovering around 31 ms. CapFrameX also detected zero stuttering in our modded capture, while average PC latency remained virtually unchanged.
+Although a single benchmark scenario cannot be considered representative of the entirety of Cyrodiil, our findings lend considerable credibility to the developer's claims on a vastly different hardware configuration and demonstrate why average FPS alone rarely tells the whole story.
+Interestingly, LTSharpe is now hoping to get in touch with Bethesda to have these MIT-licensed optimizations incorporated into an official patch, potentially allowing console players to benefit from them as well.
+Hopefully, both Bethesda and Virtuos are paying attention.
+News Sources: Reddit, GitHub, Nexus Mods
+Get Wccftech in your Google feed Follow on Google
