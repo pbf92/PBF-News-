@@ -1,0 +1,24 @@
+URL: https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/
+TITLE: Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium
+OUTLET: SiliconANGLE
+
+Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium
+Microsoft Corp., Nvidia Corp., OpenAI Group PBC and Notion Labs Inc. today formed a new artificial intelligence consortium.
+The companies refer to the organization as the Interoperable Context working group. It will focus on easing the task of moving context, or data, across AI agents.
+An AI agent’s context encompasses the files that it processes and the user-provided instructions that explain how it should do so. The term also covers certain other items. The list includes AI-generated output as well as skills and plugins, which are technical resources that developers create to extend an AI agent’s capabilities.
+There are situations where users need to share context between agents. For example, a developer might wish to scan a code base using an agent that finds vulnerabilities and a performance optimization assistant. Context that is understandable to one of the agents can’t necessarily be processed by the other.
+Users can fix such compatibility issues by manually turning files into a format supported by the agent receiving them. That’s time-consuming and requires specialized skills. The alternative is to delegate the task to an AI tool, which can incur significant costs if large files are involved. Plus, there’s a risk of hallucinations.
+The Interoperable Context working group plans to address those tradeoffs with common file formats for agent context. Keeping files in a format supported by both the source and target agent removes the need for manual edits during data transfers. The consortium’s participants will also prioritize protocols such as MCP, which provides a standardized way for agents to access data.
+“Where standards already exist, we will adopt and extend them,” Nvidia, Microsoft, OpenAI and Notion stated in a public letter on the group’s website. “Where they don’t, we will develop them together as AI evolves.”
+Microsoft and OpenAI are no strangers to developing open-source AI standards. They earlier crated Agent Plugins, a common file format for agent plugins. Those are collections of user instructions, code snippets, application integrations and other resources that extend an agent to a new use case.
+OpenAI also led the development of AGENTS.md. It’s a standardized format for storing coding agent instructions. AGENTS.md files define details such as the open-source libraries an AI coding tool should use, the bug tests it should run and its output format.
+Anthropic PBC is notably absent from the Interoperable Context consortium. The company developed MCP along with Agent Skills, a specification that underpins the Agent Plugins standard created by OpenAI and Microsoft.
+“We invite our partners across the industry to join us as we invest in the new standards required to make emerging forms of context interoperable,” the group’s backers wrote in the public letter.
+Image: Nvidia
+A message from John Furrier, co-founder of SiliconANGLE:
+Support our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network, where technology leaders connect, share intelligence and create opportunities.
+- 15M+ viewers of theCUBE videos, powering conversations across AI, cloud, cybersecurity and more
+- 11.4k+ theCUBE alumni — Connect with more than 11,400 tech and business leaders shaping the future through a unique trusted-based network
+Are you an AWS customer? Support SiliconANGLE financially by buying your AWS services from our Marketplace portal page and links: https://siliconangle.com/aws-marketplace/
+About SiliconANGLE Media
+Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals. Our new proprietary theCUBE AI Video Cloud is breaking ground in audience interaction, leveraging theCUBEai.com neural network to help technology companies make data-driven decisions and stay at the forefront of industry conversations.

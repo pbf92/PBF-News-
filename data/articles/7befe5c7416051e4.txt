@@ -1,0 +1,20 @@
+URL: https://cryptobriefing.com/ai-agents-crack-custom-app-encryption/
+TITLE: Princeton and UC Berkeley researchers find AI agents can crack custom app encryption
+OUTLET: Crypto Briefing
+
+AI agents reverse-engineered homemade encryption in popular apps and confirmed 63 flaws across 56 of them
+Researchers from Princeton University and UC Berkeley found that AI agents can reverse-engineer the custom encryption built into popular apps. The team confirmed 63 flaws across 56 apps.
+What the researchers found
+The study targeted custom encryption: schemes that developers design themselves instead of relying on established, heavily vetted standards.
+AI agents were set loose on these homemade setups. They worked out how the encryption functioned and surfaced weaknesses the researchers then confirmed.
+The distinction matters. The work concerns bespoke implementations, not widely used standards like AES or RSA at full strength. The math behind mainstream cryptography is not the thing that broke. The shortcuts some developers take around it are.
+The specific apps involved and the exact nature of each flaw have not been made public.
+AI, tech, and the markets they move, in one daily briefing.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+How this fits the bigger picture
+The findings land amid a wave of 2025 and 2026 work examining how large language models handle cryptographic tasks such as code analysis and hunting for vulnerabilities. A recurring theme is that these models do better against nonstandard encryption than against proven algorithms.
+Earlier UC Berkeley research showed transformer-based models could learn to break basic ciphers. Princeton researchers have separately studied the risks posed by AI agents in various settings.
+Public reports have not confirmed practical breaches of deployed encryption systems using these techniques. For now, this is a lab finding, not a field incident.
+What this means
+For developers, the lesson is old but newly urgent. Security professionals have long warned against rolling your own crypto. The difference now is that the attacker needed to find your homemade mistakes may no longer be a skilled human with weeks to spare.
+Disclosure: This article was edited by John Chen. For more information on how we create and review content, see our Editorial Policy.
