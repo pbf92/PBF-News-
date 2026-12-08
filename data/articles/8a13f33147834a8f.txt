@@ -1,0 +1,17 @@
+URL: https://arxiv.org/abs/2612.08011
+TITLE: TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents
+View PDF HTML (experimental)
+            Abstract:An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these cases, while runtime-specific logs make process checks difficult to reuse. We present TraceGate, a local-first trace substrate and evaluation protocol for heterogeneous agent runtimes. A small bridge normalizes native hook or workspace events, a host persists append-only task traces, and a layered gate moves from task status to flat event checks and then to a typed trace graph. We study a working Rust and Tauri prototype using 235 local traces containing 15,153 events from three source formats. The corpus exposes practical problems that benchmark-ready datasets often omit: legacy source labels, lifecycle events inferred from metadata, unmatched tool calls, and completed tasks containing internal failure signals. On 192 structurally clean traces, we generate 1,242 deterministic fault cases while retaining each trace's non-target context. Outcome-only gating reaches 50.6% recall; flat sequence checks reach 75.0%; graph-integrity checks reach 93.7% and an F1 of 0.968 (95% grouped-bootstrap interval, 0.962--0.972). The remaining misses are all silent tool-output corruptions whose structure and success flags remain valid. This negative result matters: trace structure closes a large operational blind spot, but it cannot establish semantic correctness. We therefore formulate quality gating as an evidence hierarchy in which semantic or effect claims require an independent verifier or an explicit abstention, and we describe how provenance-preserving failures can become replayable regression cases without silently rewriting release policy.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

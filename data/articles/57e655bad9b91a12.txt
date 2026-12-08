@@ -1,0 +1,14 @@
+URL: https://www.digitalinformationworld.com/2026/12/meta-extends-ad-targeting-with-ai-powered-long-term-engagement-analysis.html
+TITLE: Meta's AI Advertising System Uses Longer User Histories, Raising Questions About Data Control
+OUTLET: Digital Information World
+
+Fact-Checked by Irfan Ahmad.
+Meta has developed an advertising recommendation technology that retrieves relevant information from people's extended engagement histories, allowing its systems to consider longer-term interests and engagement patterns that shorter activity windows might miss.
+In a December 4 engineering article, Meta described its Long Memory Search Modeling, a machine learning technology that adapts retrieval-augmented generation (RAG) techniques to advertising. It organizes users' eligible engagement history into searchable units and retrieves selected historical signals as additional context for advertising ranking models, avoiding the need to scan a person's full history for every ad request.
+The system builds on Meta's default LastN approach, which retains only the last 'N' engagement events or days. Meta says this method can overlook older interests and recurring patterns, including seasonal shopping habits. Its newer approach uses relevance and diversity measures to retrieve historical signals that may inform advertising decisions months later.
+Meta says the technology has been deployed in production for major advertising ranking models since 2025. The company reports a 1% increase in click-through rates for advertisements on Facebook Feed and Reels and a 1.2% increase in conversion rates. Its engineering summary also reports 5–10 times greater computational efficiency compared with linear history scaling. These are company-reported results, not independently verified findings.
+The system is part of an advertising business that has long relied on user information to target ads. Facebook's handling of personal data has also faced major regulatory scrutiny. In 2019, Facebook agreed to pay a $5 billion penalty to settle Federal Trade Commission charges that it deceived users about their ability to control the privacy of their personal information. Separately, the Cambridge Analytica scandal revealed that data collected from Facebook users was used to create personality scores for political advertising.
+Against this backdrop, Meta's use of AI to analyze longer-term engagement patterns raises further questions about user control. Meta's engineering article does not specify whether existing advertising controls cover all information used by the system, how long its indexed data is retained, or whether deleting underlying activity also removes the corresponding indexed records.
+DIW contacted Meta for clarification. This article will be updated if the company responds.
+H/T: PrivacyGuides
+Read next: Study Says Kids Are Getting Tech Devices Earlier Than Planned

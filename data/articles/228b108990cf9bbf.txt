@@ -1,0 +1,40 @@
+URL: https://forklog.com/en/anthropic-mathematician-claims-new-breakthrough-with-claude/
+TITLE: Anthropic Mathematician Claims New Breakthrough with Claude
+OUTLET: ForkLog
+
+Anthropic Mathematician Claims New Breakthrough with Claude
+Anthropic mathematician claims breakthrough with Claude.
+Anthropic mathematician Levent Alpoge announced that he, along with a colleague and the assistance of Claude, has proven the abc conjecture and several other key assertions in number theory.
+a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.
+1. abc (over number fields, uniform, optimal to first order, Szpiro, …)
+2. effective Roth (subspace, …)
+3. effective Mordell (Shafarevich, …)
+4. Vojta (Bombieri-Lang, …)
+5. effective Zilber-Pink for all mixed Shimura varieties
+6. a plausible candidate notion of absolute shtuki
+7. a new proof of erh, artin, dedekind (i’ve a line towards rh for motives which i believe has worked for E/\Q, like with artin i expect automorphy via a particular converse theorem and continuing over the line)
+8. [lots of corollaries further afield, e.g. Skolem decidability etc.]
+the key thing searched for and eventually found was the right definition, at which point everything was ready. in number theory we all felt some such thing must be behind the scenes somewhere, but i think it’s reasonable to say it’s quite sci-fi to actually have in hand. personally it feels like finally being able to meet the integers for the first time. certainly i think next year people will have fun revisiting all definitions and flying through the theory building! (I’ve been careful about contamination e.g. I don’t know the work but with things like 6. and perhaps a number of others I am certain Scholze and collaborators were there first!)
+the first hard-fought proof of grh i expect to teach us lots, but i think this one will be the one of the two that lasts, and certainly when i give talks im hoping to use this one, if i can fit stuff. (it’s also via stepanov, yes i love it, more weil-like ideas aren’t quite there yet)
+with respect to advances of this type in number theory, it’s a lot. clearly we’ve taken our time since last month ignoring rumour-and-then-repro potential, but it’ll be out soon. for now i’ve got https://t.co/VCG69O2d6K (less than last time but some garbage still in there, i am sorry, yes this is driving me fully crazy).
+— levent (@__alpoge__) December 7, 2026
+Alpoge announced the results 17 days after claiming to have proven the Riemann Hypothesis. He explained that he and his colleague achieved these results a few days after the November announcement but delayed publication. The co-author’s name remains undisclosed. The list includes:
+- the abc conjecture over number fields in a uniform and optimal first-order form, including Szpiro’s conjecture;
+- an effective version of Roth’s theorem, including the subspace theorem;
+- an effective version of the Mordell conjecture, including the Shafarevich conjecture;
+- Vojta’s conjecture, including the Bombieri-Lang conjecture;
+- an effective Zilber-Pink conjecture for all mixed Shimura varieties;
+- a plausible candidate for the definition of “absolute shtuki”;
+- a new proof of the extended Riemann Hypothesis, as well as the Artin and Dedekind conjectures;
+- numerous corollaries in related fields, such as the decidability of the Skolem problem.
+According to the mathematician, all these stemmed from a single discovery:
+“The main thing we searched for and eventually found was the right definition. After that, everything was ready. In number theory, we all felt that something like this must be lurking behind the scenes, but to actually hold it in our hands is quite sci-fi. Personally, it feels like meeting the integers for the first time.”
+About These Problems
+The most well-known problem on the list is the abc conjecture, formulated in 1985 by David Masser and Joseph Oesterlé. The conjecture involves three coprime numbers related by the equation a + b = c. It compares c with the product of the distinct prime factors of all three numbers, and many other number theory assertions follow from it.
+In 2012, Japanese scholar Shinichi Mochizuki claimed to have proven the abc conjecture in a series of works spanning hundreds of pages. However, in 2018, Peter Scholze and Jakob Stix pointed out a gap in one of the key steps, and most experts have not accepted the work.
+Some items on the list concern already proven theorems. For instance, in 1983, Gerd Faltings proved the Mordell conjecture: a broad class of algebraic equations has a finite number of rational solutions. However, his method did not provide a way to find them all. Alpoge announced an effective version that does offer such a method. A similar situation exists with Roth’s theorem.
+The extended Riemann Hypothesis generalizes the classical one to number fields. Alpoge proved it using a new method, which he believes is more enduring than the November proof of the generalized Riemann Hypothesis, and he plans to present it in talks.
+Among the corollaries, Alpoge highlighted the decidability of the Skolem problem. This problem boils down to whether there exists an algorithm that can determine if zero will appear in any sequence, such as the Fibonacci numbers.
+Separately, the mathematician proposed a definition for “absolute shtuki.” The concept of shtuki was introduced by Vladimir Drinfeld. Using them, mathematicians have proven key cases of the Langlands conjectures for function fields—the “geometric” counterpart of ordinary numbers. Until now, there was no analog for integers. Alpoge called his definition only a “plausible candidate” and expressed confidence that Scholze and his collaborators were the first to arrive at it.
+On his website, the Anthropic employee has posted only the formulations of the assertions in Lean language. He promised to publish the full work soon.
+Earlier, in July, Alpoge, with the help of Claude Fable 5, found a counterexample to the Jacobian conjecture.
