@@ -1,0 +1,43 @@
+URL: https://everything-pr.com/agentic-commerce-protocols
+TITLE: Agentic Commerce Protocols: ACP, UCP, AP2, TAP Compared
+OUTLET: Everything-PR
+
+Originally published December 8, 2026. Updated December 8, 2026.
+Five protocols now define agentic commerce: OpenAI and Stripe's Agentic Commerce Protocol (ACP), Google and Shopify's Universal Commerce Protocol (UCP), Google's Agent Payments Protocol (AP2), Visa's Trusted Agent Protocol (TAP) and Mastercard's Agent Pay. They answer different questions: how an agent shops, how it proves permission, and how it pays. Brands do not pick one. They prepare for all of them.
+Summary
+- ACP, built by OpenAI and Stripe, connects ChatGPT to merchant catalogs and checkout while the merchant stays the merchant of record. OpenAI dropped its native Instant Checkout in March 2026, and ACP remains an open standard.
+- UCP, built by Google and Shopify and announced in January 2026, covers the whole shopping journey from discovery to order management.
+- AP2 gives a payment a signed record of what the shopper told the agent to do.
+- Visa and Mastercard work on identifying the agent and handing it a limited payment credential instead of a real card number.
+- Forrester says UCP and ACP lead because of the market share of the answer engines behind them.
+What is agentic commerce and why do protocols matter?
+Agentic commerce is shopping in which an AI agent searches, compares and buys for a person. A shopper states a need, and the agent finds products, builds a cart and, with permission, pays. Protocols matter because they give a merchant one way to be read and paid by many agents, instead of a custom connection to each assistant.
+Without shared rules, every assistant would need its own checkout, its own product feed and its own fraud checks. Standards also decide who holds the customer relationship, who carries fraud risk and which brands an agent can even see. EPR tracks the live results in Best Agentic Commerce Cases and the checkout rollout in Agentic Commerce: Which AI Assistants Can Check Out Now.
+What does each agentic commerce protocol do?
+Each protocol covers a different layer. ACP and UCP handle the shopping and checkout flow, AP2 handles proof of permission, and the Visa and Mastercard programs handle the payment credential. The table summarizes who backs each one and what it is for, as described by the companies and by payment-industry reviewers.
+Sources: Stripe's announcement of ACP, Airwallex's protocol overview, VentureBeat's report on the competing standards, ACI Worldwide's documentation, Forrester's agentic payments review and TechCrunch on OpenAI's checkout change.
+How do ACP and UCP differ for merchants?
+ACP was built around a purchase made inside the assistant, and UCP is built around the full shopping journey. Under ACP, an agent completes the purchase in the conversation while the merchant stays the merchant of record, according to the Agentic AI Foundation's explainer. Under UCP, merchants and agents share a way to discover which commerce capabilities each side supports.
+PYMNTS describes UCP as reaching across identity, carts, checkout, discounts, loyalty and order management, and Checkout.com says it is compatible with AP2, the Agent2Agent protocol and the Model Context Protocol. The practical point for a merchant is that both protocols reward the same basics: accurate product data, clear prices and a payment provider that can accept agent-initiated orders. Stripe says merchants on another processor can still use Stripe for agentic payments.
+How do the protocols fit together in one purchase?
+The protocols stack in layers. ACI Worldwide describes a foundation layer for tool access and agent-to-agent communication, a commerce layer for discovery and checkout (UCP and ACP) and a trust layer for authorization (AP2). A simplified purchase, based on those vendor descriptions, runs like this:
+- The shopper tells the agent what to buy and sets limits such as price and brand.
+- The agent reads merchant catalogs and builds a cart through UCP or ACP.
+- The shopper approves, and a signed mandate records the instruction under AP2.
+- The agent receives a limited credential from a payment network or processor, not the real card number.
+- The merchant processes the order and stays the merchant of record.
+Stripe, Visa, American Express and Mastercard have each built their own way to hand an agent a limited credential, according to the Agentic AI Foundation. That is why payment teams track the card-network programs alongside the commerce protocols.
+Which protocol is winning?
+No protocol has won. Forrester says the frontrunners remain Google's UCP and OpenAI's ACP because of their answer engines' market share, and it notes that Stripe and Tempo have launched MPP for agent-to-agent payments. VentureBeat warned that competing standards could become walled gardens, with enterprises betting on one chat platform and the payment protocol it runs.
+Adoption is also uneven. OpenAI said in March 2026 that its first Instant Checkout did not offer enough flexibility, so merchants can use their own checkout experiences while ChatGPT focuses on product discovery, TechCrunch reported. A protocol's launch date says little about how many people use it. EPR's agentic AI guide for PR and marketing covers the wider agent landscape, and Stagwell AI shows how a holding company is packaging agents.
+What should brands and PR teams do now?
+Brands should treat protocol readiness as a product-data and reputation job. A protocol only lets an agent read and pay, and the agent still has to choose a brand. These steps hold across ACP, UCP and the card-network programs:
+- Keep prices, availability, shipping and returns accurate and current in every feed and on the product page.
+- Ask the payment provider which agent protocols and agent tokens it supports, and in what order it plans to add the rest.
+- Check what ChatGPT, Gemini, Claude and Perplexity say about the brand, since agents draw on the same answers shoppers read. EPR's study of which agencies engines name shows how those answers differ.
+- Track which specialist vendors help brands win agent-led shopping, such as Azoma, and which tools measure it, listed in Best AI Visibility Tools.
+Questions to put to any vendor or partner that offers agentic checkout
+- Which protocols does the product support today, and which are only planned?
+- Who is the merchant of record, and who bears the cost of a disputed agent purchase?
+- What shopper data does the agent platform keep, and what does it pass to the merchant?
+- Can the brand see which agent sent each order?
