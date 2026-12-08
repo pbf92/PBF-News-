@@ -1,0 +1,33 @@
+URL: https://bitcoinfoundation.org/news/companies/anthropic-bans-claude-attack-development-against-widely-used-cryptography/
+TITLE: Anthropic Bans Claude Attack Development Against Widely Used Cryptography
+OUTLET: Bitcoin Foundation
+
+Anthropic barred Claude users from developing new or improved attacks on widely used cryptography effective Dec. 8, 2026. The Claude cryptography restriction immediately affects researchers and developers using the AI assistant for that work, according to The Defiant.
+Users can still study published research, implement cryptography and design new schemes, provided those activities stay within the rule’s limits. The restriction arrives as Anthropic and OpenAI face scrutiny over cryptographic weaknesses their models allegedly uncovered.
+Claude Researchers Face a Limit on Attack Development
+The prohibition covers both creating attacks and improving existing ones against widely used cryptography. For Claude users, the practical boundary concerns the purpose of the work: the permission to study research or build systems remains conditional on avoiding the prohibited activities.
+Read More: AI-Found Encryption Flaws Push OpenAI and Anthropic Toward Early 2027 Migration
+Researchers studying published work retain that permitted use. Developers implementing cryptography or designing new schemes also retain room to work with Claude, subject to the same restriction on attack development.
+Anthropic and OpenAI Face Scrutiny Over ECC Findings
+Anthropic discovered a cryptographic weakness in October, and OpenAI largely replicated it in November, Decrypt reported, citing a New York Times investigation. One person familiar with the findings said they appeared to involve a weaker version of elliptic curve cryptography, or ECC; the severity remains unclear.
+Some people familiar with the discovery said an attack would not require a quantum computer. That puts the concern beyond the industry’s preparations for future quantum machines and into the security of cryptography already in use.
+In a joint statement released Saturday, Anthropic and OpenAI said their findings involved some cryptography protecting the internet. They said the discoveries did not affect NIST’s post-quantum standards and were not an immediate threat to the public.
+The NSA asked the companies to limit further cryptography research to small teams coordinating closely with the agency, according to the newspaper. A US official said the agency did not believe it had legal authority to impose binding restrictions.
+Crypto Developers Confront a Separate BN254 Warning
+Bitcoin and Ethereum use secp256k1 for signatures. Separately, the Ethereum Foundation warned Sunday that BN254, an elliptic curve used by Tornado Cash and other privacy tools, should now be treated as insecure against classical, non-quantum attackers.
+Ethereum co-founder Vitalik Buterin has pressed for more specific disclosures, urging researchers last week to identify affected algorithms and the extent of the weaknesses. For developers responsible for cryptographic systems, those details would help determine where changes are needed.
+What Claude Users and Crypto Teams Should Watch
+Claude researchers now have an effective policy boundary to apply to their projects. Crypto developers face a different task: tracking disclosures about specific systems, including the Ethereum Foundation’s BN254 warning.
+For Anthropic and OpenAI, government coordination remains another issue to watch. Reuters said Sunday that the NSA was weighing security clearance requirements for AI cryptography researchers, while the companies’ public assessment remained that their findings posed no immediate threat to the public.
+FAQ
+When did Claude’s new cryptography restriction take effect?
+The rule became effective on Dec. 8, 2026. It applies to using Claude to develop new attacks or improve existing attacks against widely used cryptography.
+Which cryptographic activities remain permitted under the rule?
+Permitted activities include examining published research, implementing cryptography and designing new schemes. Users must keep those activities within the restriction on developing or improving attacks.
+When did Anthropic and OpenAI reportedly discover and replicate the weakness?
+Anthropic discovered the weakness in October, and OpenAI largely replicated it in November. People familiar with the work described a serious mathematical attack involving ECC.
+What did the companies say about the findings’ impact on NIST’s post-quantum standards?
+Anthropic and OpenAI said those standards were unaffected. Their Saturday statement also characterized the findings as posing no immediate public threat.
+What research restrictions did the NSA reportedly request from Anthropic and OpenAI?
+The agency requested that further cryptography research stay with small teams working closely with it. Separately, Reuters described discussions about requiring security clearances for researchers doing that work.
+This article is for information only and is not financial advice.

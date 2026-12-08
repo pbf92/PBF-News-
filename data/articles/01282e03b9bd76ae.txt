@@ -1,0 +1,63 @@
+URL: https://ppc.land/maximize-conversions/
+TITLE: Maximize conversions
+OUTLET: PPC Land
+
+Maximize conversions is an automated bid strategy in Google Ads that sets a bid in every auction with one aim: to produce as many conversions as possible while spending the campaign's daily budget. The advertiser supplies a budget and a definition of what counts as a conversion. The system decides what to pay for each click. It exists because a manual keyword bid cannot reflect that the same search, on a different device, at a different hour or from a person on a remarketing list, carries a very different chance of turning into a sale. Maximize conversions is one of four Smart Bidding strategies, alongside Target CPA (cost per acquisition), Target ROAS (return on ad spend) and Maximize conversion value. Microsoft Advertising and Apple Ads run strategies with the same name but different rules.
+How the strategy bids
+Google's help centre describes the mechanism in one line: the strategy "uses Google's AI to set bids to help get the most conversions for your campaign while spending your budget." At auction time the model predicts the probability that a click will lead to a conversion, using campaign history and signals such as device, location, time of day, audience lists and the query. It then bids up or down against that prediction.
+The defining feature is the budget as the only constraint. Google states that Maximize conversions "will try to fully spend your average daily budget" and that the Maximize strategies are "'limited by budget' by design". There is no cost goal. If a campaign has 100 dollars a day and the auctions available on a quiet Tuesday can produce 10 conversions at 6 dollars each or 14 at 7, the strategy is built to prefer the second outcome, because it optimises for count rather than for cost per conversion.
+Three consequences follow:
+- Bid adjustments are ignored. Existing location, schedule and audience adjustments do not apply, according to Google. The exception is a device adjustment of -100%, which still excludes the device.
+- Some metrics stop being meaningful. Google warns that the "Lost IS (budget)" impression share column is incompatible with the strategy, since spending the full budget is the intended behaviour. It points advertisers to the budget simulator instead.
+- Spend follows Google's pacing rules. Daily budgets in Google Ads can be exceeded by up to two times on a single day, with a monthly cap of 30.4 times the daily figure. Since March 1, 2026, Google's systems attempt to spend up to that monthly limit regardless of a campaign's ad schedule. Ginny Marvin, Google's Ads Product Liaison, gave the example of a 100 dollar campaign running Monday to Thursday, whose monthly ceiling rose from about 1,700 dollars to 3,040 dollars.
+What it counts as a conversion
+Conversion tracking is mandatory. "You must set up conversion tracking to use this strategy," the help page states. What the strategy then pursues depends on the account's goal settings. By default it optimises toward every conversion action marked as primary and included in the account-default goals. A campaign can override that with campaign-level goals.
+This matters because Maximize conversions treats every counted conversion as equal. A newsletter sign-up and a 2,000 dollar order register as one conversion each. Where conversion values differ widely, Maximize conversion value, part of value-based bidding, bids for "the most conversion value for a given budget", according to Google.
+Optional target and settings
+Since 2021, Maximize conversions in Search has carried an optional target CPA field. With the field empty, the strategy spends the budget for volume. With a target set, it behaves as Target CPA, aiming for the most conversions at that average cost. As of June 2026, Google labels the second configuration "Target CPA" in the interface, a change it called purely visual, with no change to bidding logic. In the Google Ads API, the target lives inside the MaximizeConversions strategy as target_cpa_micros, which is why the relabelling asked developers to review integrations that parse strategy names.
+Other settings sit around it:
+- Standard or portfolio. The strategy can run inside a single campaign or as a portfolio shared across campaigns. Only the portfolio form allows maximum and minimum CPC (cost per click) bid limits.
+- Campaign types. The strategy is available in Search, Display, Demand Gen and Performance Max, where it is one of only two conversion-based choices alongside Maximize conversion value.
+- Budget types. Since January 2026, campaign total budgets of 3 to 90 days work with Maximize conversions in Search and Performance Max, though not in Shopping.
+- New customer acquisition. Google lists Maximize conversions among the four strategies compatible with its new-customer-only bidding mode.
+The learning period
+A new or changed strategy enters a calibration period shown as "Learning", explained in PPC Land's learning phase entry. Seer Interactive, which tested the strategy in a closed beta, reported in 2017 that it took "about 2 weeks" for Google to learn how to optimise a campaign. Google recommends judging results over 30 days, and practitioners commonly treat 30 conversions in 30 days as the point at which adding a target CPA becomes reasonable.
+Origin and evolution
+Automated conversion bidding at Google predates the name by a decade. Conversion Optimizer, announced on September 24, 2007, bid to a maximum CPA; Target CPA became a standalone flexible bid strategy on May 20, 2013. Google introduced the Smart Bidding name on July 25, 2016.
+Maximize conversions launched on May 30, 2017, according to Google's AdWords blog, as the first Smart Bidding strategy that needed no cost goal at all. Seer Interactive, one of the accounts in the beta that preceded it, said Google selected campaigns that had at least 15 conversions a week and were "consistently hitting its daily budgets". Around 15% of Seer's more than 10 tests performed worse than the control, the agency reported.
+The second milestone came on April 20, 2021, when Google announced that Target CPA would be bundled into Maximize conversions for Search campaigns as an optional target, and Target ROAS into Maximize conversion value. The two Maximize strategies, in the words of PPC Land's Smart Bidding entry, drop the target and try to extract the most conversions, or the most value, from a fixed daily budget.
+Microsoft Advertising followed a similar path. It added Maximize conversions and Target CPA to Audience Ads in November 2023 and, for new campaigns created after August 4, 2025, removed standalone Target CPA and Target ROAS, turning targets into optional goals inside the two Maximize strategies.
+Why it matters for marketers
+Maximize conversions is frequently the first automated strategy an advertiser meets. Jyll Saskin Gales, writing in Search Engine Land, called it "an excellent starting point, especially for new campaigns", since it requires no cost goal and no conversion history. It also converts the budget into the primary control. Under manual bidding, explained in PPC Land's Max CPC entry, the advertiser sets a price per click. Under Maximize conversions the advertiser sets only how much to spend per day, and the platform determines the price of each click, the mix of queries and, in Performance Max, the mix of channels.
+When Google announced on June 15, 2026 that budget-limited campaigns with targets would move toward their target instead of beating it, its suggested alternative for advertisers seeking volume was to switch to Maximize conversions, which removes the target constraint and optimises for volume at the full budget.
+Limitations and disputes
+The most frequent criticism is that the strategy has no brake on cost. Because its job is to spend the budget, the cost per conversion can rise sharply as the system reaches for marginal auctions. Oliver Pestalozzi, commenting on the March 2026 pacing change, described it as "veeeery dangerous if you are using Max strategies without target constraints".
+The second is the equal-value problem. Every conversion counts as one, so a poorly chosen set of primary conversion actions directs spend toward the cheapest events, including low-quality form fills or spam leads.
+The third concerns opacity and incentives. Google does not show the bid set in each auction or the weight assigned to each signal. The same company runs the auction, sets the bid and reports the conversions used to judge the result. The August 17, 2026 change sharpened that debate. Greg Finn of Cypress North predicted "we are going to see increased CPCs", while Marvin argued that in budget-capped campaigns "the target becomes the efficiency lever". Unconstrained Maximize conversions sat outside the change; it already spends to the budget.
+Not the same as
+Maximize conversion value optimises for the total value of conversions rather than their number. It suits retailers with varied basket sizes; Maximize conversions treats every conversion as equal.
+Target CPA adds an average cost goal. Since 2021 it has technically been Maximize conversions with a target set, and since June 2026 it carries its own label again.
+Maximize clicks also spends the budget without a goal, but buys as many clicks as possible and uses no conversion data.
+Apple Ads Maximize Conversions is a different product. It bids for tap-through app installs at a target CPA set by the advertiser, in App Store search results only.
+Recent developments
+The latest changes came from Microsoft. On November 18, 2026, the company said it had rebuilt the prediction model behind each bid, calling it "the biggest upgrade to bidding models in a decade". Its internal data showed 18% more conversions at a similar cost per action for campaigns moved from Enhanced CPC to Maximize conversions with a CPA target, measured in June and July 2026. Navah Hopkins, Microsoft's Ads Liaison, later said the updates had been rolling out since the summer rather than on one date, and that five account-level conversions unlock conversion-based bidding. As of November 2026, Google still presents Maximize conversions with a target as Target CPA.
+Timeline
+- September 24, 2007: Google announces Conversion Optimizer in beta, bidding to a maximum CPA
+- May 20, 2013: Target CPA launches as a flexible bid strategy
+- July 25, 2016: Google introduces the Smart Bidding name
+- May 30, 2017: Maximize conversions launches in AdWords after a closed beta
+- April 20, 2021: Google announces Target CPA will become an optional target within Maximize conversions for Search
+- November 2023: Microsoft Advertising adds Maximize conversions and Target CPA to Audience Ads
+- August 4, 2025: Microsoft ends standalone Target CPA and Target ROAS for new campaigns
+- January 15, 2026: campaign total budgets open to Search, Performance Max and Shopping in beta
+- March 1, 2026: Google begins spending up to the monthly budget limit regardless of ad schedule
+- June 2026: Google relabels Maximize conversions with a target CPA as "Target CPA"
+- June 15, 2026: Google announces target-steering for budget-limited campaigns from August 17
+- August 17, 2026: target-steering change begins; unconstrained Maximize conversions is outside its scope
+- November 18, 2026: Microsoft announces rebuilt bidding models, citing 18% more conversions for eCPC campaigns moved to Maximize conversions with a CPA target
+Related PPC Land coverage
+- Explaining Smart Bidding - the family of auction-time strategies that includes Maximize conversions.
+- Google brings back Target CPA and Target ROAS as standalone bidding strategies - the June 2026 relabelling of Maximize conversions with a target.
+- Google Ads gets promotion mode and a major bidding overhaul this August - the August 17 change and the switch to Maximize strategies as an alternative.
+- Google Ads budget pacing with ad scheduling: what the March 1 change actually does - why unconstrained Maximize campaigns spend more under the new pacing.
+- Google finally lets you set fixed budgets fo
