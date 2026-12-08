@@ -1,0 +1,10 @@
+URL: https://www.notebookcheck.net/Claude-Code-is-spending-your-tokens-writing-bug-reports-about-itself-and-it-s-on-by-default.1470412.0.html
+TITLE: Claude Code is spending your tokens writing bug reports about itself, and it's on by default
+OUTLET: Notebookcheck
+
+Some Claude Code users are unhappy about a feature that has been switched on for months. On X, developer @game00dev posted that Anthropic's coding tool "burns your OWN tokens preparing feedback drafts to Anthropic."
+The feature is real. Anthropic calls it Claude-drafted feedback. It arrived with Claude Code v2.1.238 in late August. When a tool keeps failing, Claude can't help with a request, or a mistake comes up, Claude writes a short report on its own and queues it. A card then shows up above the prompt. Users don't have to ask for it, and it's on by default. In the poster's screenshots, a DNS mix-up was enough to trigger one.
+The token claim holds up as well. but the cost is small. Claude's own reply in the screenshots puts a draft at a few hundred tokens. At Anthropic's published Opus 5.5 rates, that's under a cent.
+The "product" claim needs some context. Drafts are saved locally under ~/.claude/feedback/drafts/, and Anthropic's docs say nothing reaches the company until the user sends it. Drafting can be set to quiet or turned off in /config. It's also disabled for Zero Data Retention and HIPAA organizations.
+The bigger question is what happens on sending. A GitHub issue from September argued that a single number key sent a draft, the same keys used to answer Claude's numbered prompts. The docs now say users have to press 2 twice. Sent reports get the same five-year retention as /feedback, and Anthropic's docs say a public GitHub issue can optionally be created. Opening a draft to review it also sets the full session transcript to be attached by default. Sending straight from the card leaves it out.
+Anthropic has since made the drafts appear less often for minor mistakes. It hasn't replied on the GitHub issue, though.

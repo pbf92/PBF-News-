@@ -1,0 +1,17 @@
+URL: https://finance.yahoo.com/technology/ai/articles/anthropic-warns-ai-coding-boom-031700356.html
+TITLE: Anthropic warns AI’s coding boom is coming for many companies
+OUTLET: Yahoo Finance
+
+Every time your banking app adds a feature or your phone installs a bug fix, someone wrote and saved the code behind it. For over 20 years, most of the software world has tracked that work with one free tool called Git.
+Anthropic (ANT), the company behind Claude, says its AI helpers write code so fast that Git could no longer keep up, so it built a replacement. It also believes other large companies that use AI to write software will face the same problem soon, and that could shape how fast your apps are built and updated.
+Why Anthropic's AI coding tools outgrew Git in a matter of months
+Git records every change made to an app's code, plus who made it and when. It's kind of like the version history in Google Docs. Git was designed for human engineers who work on their own computers.
+Also read: Anthropic's CEO just threw a sharp jab at his AI rivals
+That changed once Claude took over much of the writing. Anthropic added about 2,500 code changes to its main software each day in May 2026 and more than 30,000 a day by September, its engineering team wrote. Every change must be tested, so Anthropic's testing tools download copies of its code about 25 million times a day. With normal Git, the company estimated those tests would take more than 600 million gigabytes of data daily, and its hundreds of extra Git servers couldn't hold all the code.
+So a seven-person team built a new system, Scion, in five months. Scion keeps the code on central servers and sends each AI tool only the files it needs. Anthropic said Scion uses 200 times less computing power and memory than the old setup.
+Also read: How much Anthropic stock CEO Dario Amodei actually own?
+Anthropic says other large companies will face the same Git problem soon
+Anthropic engineers wrote that they anticipate "this class of problems will become more commonplace over the next six to 12 months," Business Insider reported.
+OpenAI, the maker of ChatGPT, ran into the same limit earlier this year. However, its approach was different. OpenAI kept Git and built a new system, Pando, to run it in 10 weeks, The New Stack reported. "Codex has changed the scale and pace of development at OpenAI," three of its engineers wrote in November.
+What Anthropic's Git switch means for the apps you use
+For app users, the biggest change could be speed, since companies can roll out features and bug fixes more often when AI writes and tests code faster. However, there is quality risk involved. Anthropic admitted Claude didn't always follow the system's design rules, so skilled engineers still had to check its work.

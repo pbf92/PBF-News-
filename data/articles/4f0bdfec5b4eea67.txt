@@ -1,0 +1,76 @@
+URL: https://explainx.ai/blog/anthropic-claude-code-social-science-rct-400-researchers-14-percent-more-projects-december-2026
+TITLE: Anthropic Randomized Trial: Claude Code Gave Social Scientists 14% More Projects, Not More Papers
+OUTLET: explainx.ai
+
+Anthropic has published the first randomized controlled trial of sustained coding agent access for scientists, and the result is mixed. Researchers who were randomly given Claude Code started 14% more empirical projects than a control group. After six months they had not submitted or posted more papers, and an automated grader scored their work on par with the control group, according to Anthropic's report published December 7, 2026.
+The authors, Thomas Lyttelton, Maxim Massenkoff and Nathan Wilmers, call the null results a possible sign of narrow use. The agents sped up coding and analysis, but those were not the steps that held researchers back.
+TL;DR: the trial in one table
+What did Anthropic actually test?
+In March 2026 the team launched a trial. They recruited researchers by email who were actively doing quantitative social science, and kept those who were not yet regular users of coding agents. By "coding agents" they mean a language model inside an agentic harness, such as Claude Code or OpenAI's Codex, that can run code and computer commands.
+Two coauthors, Wilmers and Lyttelton, began the work as an MIT research project. The third author, Massenkoff, helped start a collaboration in which Anthropic supplied accounts and tokens. The authors preregistered their outcomes and model specifications. They surveyed everyone at baseline, at three months and at six months.
+Response rates at six months were 82% for treated participants, 79% for the control group and 70% for early adopters. The authors say this is, to their knowledge, the first randomized evaluation of how sustained access to an AI tool affects researchers' ongoing work. They note that two earlier experiments looked at a single replication task and at AI-written reviews, not at ongoing access.
+This is a field survey study. Outcomes such as projects started and papers posted are self-reported. That matters for how far you can push the numbers.
+How fast are researchers adopting coding agents?
+Fast. Regular coding agent use among the surveyed quantitative social scientists rose from 20% in March 2026 to 40% in early October 2026. The authors estimate this by combining the control group with the early adopters, since the treated group's adoption was caused by the experiment.
+They warn the sample is probably more enthusiastic than the field as a whole. Participants knew they were recruiting for an experiment that included a Claude account.
+Gaps in who adopts did not close:
+- Discipline: economists led, rising from 39% to 72%. Other fields grew less.
+- Career stage: early-career scholars adopted faster than tenured faculty.
+- Institution: among the treated group, 66% of researchers at top-25 institutions used a coding agent at six months, against 41% elsewhere. In the control group the figures were 30% and 24%.
+- Name: the report notes a gap between participants with typically male and typically female names, measured through name classification.
+The finding for anyone planning a rollout is simple. Giving everyone the tool did not erase the gaps. The groups that adopted faster outside the experiment also kept using the tool more after the free trial. Exposure was not the main reason for the gaps, in the authors' reading.
+What did researchers use the agent for?
+Mostly the empirical core. Compared with the control group, treated researchers were more likely to use AI for:
+For early stages, from ideation to data collection, there was no difference between the treated and control groups. Participants kept coming up with their own ideas and designing their own studies, mostly without AI.
+The early adopters looked different. They used AI roughly twice as much as the control group across the board, and around two-thirds of them used it for cleaning, analysis and robustness checks. The treated group's pattern looked more like the control group's than like the early adopters'.
+The authors offer a guess: the command-line interface may have narrowed what the treated researchers tried. A terminal agent invites coding tasks. It does not invite "help me find a dataset" or "draft the discussion section".
+Did output and quality go up?
+Output went up at the front of the pipeline only.
+- Projects started: treated researchers started 14% more empirical projects than controls.
+- Papers out: no significant increase in journal submissions, resubmissions or working papers posted.
+- Quality and effort: an automated grader, Claude Opus 5.5, rated a recent draft from each participant on six dimensions: importance of the contribution, theoretical grounding, research design, data, execution and robustness of the analysis, and alignment of claims with evidence. Treated scores were no better or worse than controls.
+Early adopters did better. They started more projects, submitted or posted more papers, and their papers scored higher on both quality and effort. The authors compare them to controls while adjusting for their output in the six months before the survey. They read this as early adopters selecting into the tool: people who were already more ambitious and more productive were the ones who picked it up first.
+So the trial cannot say that the early adopters' gains were caused by the tool. It can say that a random push toward the tool did not reproduce them within six months.
+Why this is a caution on the grader
+The quality score came from a Claude model. Anthropic validated it: the score predicted journal placement, department status and career stage, and it scored papers similarly whether or not the model had seen them in training. The authors still say these are "difficult concepts to measure" and that the method cannot capture some dimensions of quality.
+Treat the "no quality change" result as "no change that this grader could detect". For a deeper look at how model-based scoring can mislead, see our guide to AI benchmarks, and our report on a Harvard test of AI peer review where grader trust was also the central question.
+Why did more projects not become more papers?
+The authors give three reasons, and none is proven.
+- Time. The experiment allowed only six months. Papers started late in the window may land later, so the treated group might still submit more in future periods.
+- Wrong bottleneck. About a third of control participants called data cleaning and coding a moderate or major constraint, and treated researchers did use AI more there. But some of the most common bottlenecks were finding and accessing suitable data, and actually writing the paper. For those two tasks, treated researchers used AI about as little as controls, while early adopters used it much more.
+- Narrow use. Treated researchers applied the agent to a limited range of tasks, mainly coding, analysis and data cleaning.
+The practical reading, in the authors' words, is that realizing the full potential "likely requires substantial changes in scientific workflow, rather than automating individual coding tasks". They suggest examples from early adopters, such as using a coding agent to categorize a large body of qualitative text or to consolidate new public data.
+What did the researchers think about AI afterwards?
+These questions were mostly not preregistered, so the authors call the results exploratory.
+- Early adopters were more optimistic that AI would make social science better and social scientists more productive. Treated participants were slightly more optimistic than controls, but the difference was small and marginally significant.
+- Researchers expected AI to match the best humans by 2030 in data analysis (89%), data gathering (73%) and writing (70%). Fewer expected it to match humans across the full research cycle (36%) or in deriving breakthrough findings (29%).
+- Treated and control groups barely differed on those capability forecasts. Random exposure did not change expectations.
+- Most respondents expected AI to be used extensively in review and publication by 2030, and expected a rise in published volume to fracture scholarly communities.
+- Treated participants were somewhat less likely to expect labor-replacing changes, such as layoffs of tenured faculty or dropping coding and statistics classes from doctoral programs. The authors suggest that prompting a coding agent showed researchers that human input still mattered.
+Where this fits with earlier Anthropic research
+This trial sits next to a run of Anthropic work on how people use Claude. We covered the report on 207,000 scientist sessions with Claude, which described what researchers ask for. This trial asks the harder question: does access change results. A week earlier, the company published a wellbeing study of Claude users, another observational result where the authors warn against reading causes into correlations.
+Other labs are making the same bet on researchers. OpenAI has a program that offers ChatGPT access to scientists, covered in our post on ChatGPT for academic researchers. Google published an AI-in-science report with a "jagged frontier" theme, which we summarized in Google's AI in science report. Ai2 interviewed scientists about trusting agents, in our Ai2 coverage. The common thread is that access is cheap and the workflow is hard.
+Claimed versus verified
+We found no independent replication yet. The study is a technical report from the Anthropic Institute, and the full write-up and PDF are linked from the Anthropic page. A reader who wants to check the claims can start with the preregistered outcomes and the figures in the report.
+What to do with this
+If you run a research team. Do not expect a free subscription to change output on its own. Pick the bottleneck first. The trial suggests that finding data and writing are where time goes, so test the agent on those, not only on regressions.
+If you manage a pilot of any AI tool. Treat the early adopters' results as a ceiling, not a forecast. Randomized access gave a smaller result than self-selected use. Plan for at least a full planning cycle before judging output, because the authors say six months may be too short.
+If you teach or train. The adoption gaps by field, seniority and institution did not close with free access. Training that goes beyond the tool, into the workflow, is the open need. For team-wide rollouts of Claude, see our Claude for work workshop.
+If you build agents for science. Extend the harness past code. The treated group's use stayed close to what a terminal agent invites.
+Frequently asked questions
+Does this prove coding agents do not help science?
+No. The trial measured six months of access in one field, with self-reported outputs and an automated quality grader. The authors say the null results "could reflect the limited range of research tasks" that treated researchers used the agent for.
+Was Claude Code free for everyone?
+Only for the treated group. They received two months of Claude Max, which the authors value at $200. After that, treated researchers paid on their own or stopped.
+What does "Opus 5.5 grader" mean for trust?
+The grader is an LLM that scores papers. Anthropic checked that its scores track journal placement and career stage. The authors still caution that these measures cannot capture some dimensions of quality.
+Related reading
+- Claude Code commands: the complete reference
+- Anthropic report on 207,000 scientist sessions with Claude
+- Anthropic wellbeing study of Claude users
+- ChatGPT for academic researchers
+- Google's AI in science report
+- Ai2 interviews on scientists and AI agents
+- AI benchmarks: the complete guide
+- Anthropic's earlier posts: how researchers use Claude and coding agents in the social sciences
+Figures and quotes are accurate as of December 7, 2026, based on Anthropic's report. Later versions of the report may revise them.
