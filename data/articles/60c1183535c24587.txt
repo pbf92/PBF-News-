@@ -1,0 +1,62 @@
+URL: https://ppc.land/limited-by-budget/
+TITLE: Limited by budget
+OUTLET: PPC Land
+
+Limited by budget is a campaign status in Google Ads that signals the campaign's average daily budget is lower than the amount Google estimates it would need to capture all the impressions and clicks available under its current settings. The ads still run, but less often than they could, because Google Ads, according to its help centre, "reduces the frequency of your ad appearances" to stop the budget running out too early in the day. It flags one kind of constraint: the campaign is short not of demand or bids, but of money. Since August 17, 2026, it has also become a switch that changes how Target CPA and Target ROAS campaigns bid.
+How the status is produced
+Every Google Ads campaign carries an average daily budget, the sum an advertiser is prepared to spend per day averaged over a month. That figure is not a hard daily cap. Since an October 2017 change, Google may spend up to twice the daily budget on a single day, balanced against a monthly ceiling of 30.4 times the daily figure. A campaign with a 100 dollar daily budget can therefore spend 200 dollars on a busy Tuesday, provided the month stays within 3,040 dollars.
+The status comes from a comparison. Google models how many auctions the campaign would enter and win, given its keywords, targeting, bids and bid strategy, and estimates what that traffic would cost. If the forecast exceeds the budget, the campaign is throttled across the day and marked Limited by budget. Google lists three typical causes: bid adjustments that open more auctions without more money, target strategies that may need higher bids, and a starting budget set too low.
+The label appears in the "Status" column of the campaigns table. A chart icon beside it opens a recommended budget, based, Google says, on recent campaign performance, the current budget, the keyword list and targeting settings. Two conditions trigger a recommendation, according to Google: the campaign "is underperforming due to a limited budget," or it uses Maximize clicks and "could increase traffic by adjusting your budget." No recommendation appears when a campaign rarely reaches its daily budget or has limited data. Budget changes take effect immediately and do not trigger a "Learning" status, Google says.
+Where the signal surfaces
+The status is one of several readings of the same constraint, spread across reports, bid strategies and the application programming interface (API).
+- Campaign status. In the Google Ads API, a budget-limited campaign carries the primary status LIMITED with the reason BUDGET_CONSTRAINED, defined as "the budget is limiting the campaign's ability to serve."
+- Bid strategy status. Automated bid strategies show "Limited" with a "Budget constrained" sub-reason when "many of the keywords using this strategy are Limited by budget." The API equivalent, LIMITED_BY_BUDGET, is described as "a significant fraction of keywords in this bid strategy are limited by budget." Google does not publish what fraction counts as significant.
+- Lost impression share. The metric Search lost IS (budget), exposed in the API as search_budget_lost_impression_share, estimates the share of eligible Search auctions in which ads did not show because the budget was too low. Values above 0.9 are reported as 0.9001. Impression share splits losses between budget and rank.
+- Recommendations. The API separates CAMPAIGN_BUDGET, for campaigns constrained now, from FORECASTING_CAMPAIGN_BUDGET, for those "expected to become budget-constrained in the future".
+- Budget pacing insights. An account-level view on the Insights page uses its own threshold: a campaign is "Limited by budget" there if it was "missing out on 5% or more of your potential traffic last week," and "Projected to be limited by budget" if the same is forecast for the coming week.
+A worked example
+Consider a Search campaign with a 50 euro daily budget, a Target CPA of 20 euros and an average cost per click of 1 euro. Google forecasts that the campaign could win 80 clicks a day at its current bids. That traffic would cost about 80 euros, so the campaign shows Limited by budget and the recommended budget may sit near 80 euros. Search lost IS (budget) might read 35%. Google is signalling that the cap, not the bid, is binding.
+Before August 2026, a campaign like that often beat its target. With a capped budget, the bidder could pick the cheapest conversions and deliver, say, a 12 euro CPA against a 20 euro target. That surplus is what the August change removed.
+Origin and evolution
+AdWords began reporting impression share, including share lost to budget, in 2007. Shared budgets, which pool one daily budget across campaigns, arrived on September 17, 2012; the shared budget mechanism means one constrained pool can mark several campaigns at once. On October 29, 2013, Search Engine Roundtable reported that Google was testing a new "limited by budget" graph in the AdWords interface, shown "when Google shows you that your budgets are not meeting the available inventory."
+Smart Bidding, launched in July 2016, split automated strategies in two: Maximize strategies designed to spend the full budget, and target-based ones whose behaviour depends on budget headroom. The 2017 overdelivery rule then changed what a daily budget meant.
+In 2026, campaign total budgets reached Search and Shopping in January, and from March 1 Google altered budget pacing for campaigns with ad schedules. "Missed Growth Opportunity" estimates moved into the Recommendations tab as a beta, showing, according to Search Engine Land, whether missed traffic was "primarily caused by budget limitations or low bids." On September 24, Search Engine Roundtable reported forecast-linked budget recommendations telling advertisers their campaign is limited by budget.
+The August 17 change
+The largest shift came from bidding, not reporting. Google announced on June 15, 2026 that budget-limited campaigns on Target CPA or Target ROAS would steer toward the entered target rather than beat it. In Google's example, a 10 dollar Target CPA delivering at 5 dollars "now delivers more closely to a $10 USD actual CPA." A Bid Target Adjustment Tool appeared on July 6 so advertisers could keep, lower or replace targets.
+The change took effect on August 17 across Search, Shopping, Performance Max, Demand Gen and Travel, with Target CPC also affected for Demand Gen. Display and Hotel already used the logic; App and Video campaigns, manual CPC, Target Impression Share and Target CPM were excluded. Google's FAQ states the global rollout finished on August 27, 2026, and that "Google Ads auction mechanisms won't change." Ad group targets were also in scope.
+In portfolios with separate budgets, only constrained campaigns are affected; for a constrained shared budget, "the impact is distributed uniformly across all campaigns in that group." Total budgets are untouched. Google advises waiting one to two conversion cycles after raising a budget before judging results.
+Why it matters for marketers
+Before August, Limited by budget was mostly a prompt to spend more. It is now a condition that determines how the bidder treats the target. Ginny Marvin, Google's Ads Liaison, argued that in budget-capped campaigns "the target becomes the efficiency lever" and denied that the update was a broader Smart Bidding overhaul. Greg Finn of Cypress North predicted "we are going to see increased CPCs".
+The data that followed was one-sided. Smarter Ecommerce (smec) found the median budget-limited campaign had beaten its ROAS target by about 20%, a surplus that fell to about zero by August 31. Mike Ryan of smec reported that cost per click rose for budget-limited campaigns. One advertiser said the change cut Shopping sales at a 300% Target ROAS.
+Limitations and disputes
+The status is an estimate made by the seller. Google forecasts the available inventory, sets the recommended budget and runs the auction in which the extra money would be spent. No third party audits it. Daniel Toledo of evoke called "budget the new quality score" in October 2026, arguing Google had turned budget into a performance lever.
+The label is also blunt. It says the missing traffic exists, not that it is profitable. Maximize clicks campaigns, built to exhaust their budgets, are a named trigger for recommendations, so the status can reflect strategy design rather than a shortfall. Thomas Eccel, quoted by Search Engine Roundtable in September 2026, described limited by budget alerts appearing after daily budgets were reduced. Definitions also diverge: the campaign status has no published threshold, pacing insights use 5% of weekly traffic, and the "significant fraction" behind the bid strategy status is undefined. Lost impression share stops at 90% in reporting, hiding the depth of severe constraints.
+Microsoft Advertising handles the issue differently. Its developer guide says Microsoft "usually keeps overspend to less than 100% above your daily limit" and pauses a campaign once the daily or monthly budget is depleted. In a 2024 Microsoft Q&A thread, a user relayed that support said the API "currently doesn't support" retrieving a limited-by-budget status. Microsoft still lets campaigns beat their targets regardless of budget status, according to PPC Land's analysis.
+Limited by budget versus similar terms
+- Limited by bid strategy means the bidding goal, for instance a low Target CPA or a high Target ROAS, is the constraint rather than the budget.
+- Eligible (Limited) usually reflects policy restrictions, not money.
+- Search lost IS (budget) is a metric, not a status. It quantifies the auctions missed for budget reasons; Limited by budget is the label applied when that loss is material.
+- Misconfigured (shared budget) is a bid strategy status shown when campaigns sharing a budget use different Maximize strategies. It concerns setup, not size.
+Recent developments
+On the October 15, 2026 episode of Ads Decoded, Tal Akabas, a Google Ads product manager, said promotion mode was leaving beta and warned that without uncapped budgets "the system will be constrained." Smart Bidding Exploration, which Google says "won't work well" on budget-limited campaigns, is expanding to Performance Max and Shopping. As of November 2026, Limited by budget is both a reporting label and the trigger for Google's target-steering logic.
+Timeline
+- 2007: AdWords begins reporting impression share, including share lost to budget
+- September 17, 2012: Google introduces shared budgets in AdWords
+- October 29, 2013: Search Engine Roundtable reports a test of a new "limited by budget" graph in AdWords
+- July 2016: Google launches Smart Bidding
+- October 4, 2017: Google allows daily spend of up to twice the average daily budget, within a 30.4 times monthly ceiling
+- February 27, 2024: Microsoft Q&A question on detecting budget-limited campaigns through the API
+- January 2026: campaign total budgets reach Search and Shopping
+- March 1, 2026: Google changes budget pacing for campaigns with ad schedules
+- June 15, 2026: Google announces target steering for budget-limited Target CPA and Target ROAS campaigns
+- July 6, 2026: Bid Target Adjustment Tool becomes available
+- August 17, 2026: target-steering change begins rolling out
+- August 27, 2026: global rollout complete, according to Google
+- August 31, 2026: smec data shows the median ROAS surplus on budget-limited campaigns gone
+- September 24, 2026: Search Engine Roundtable reports forecast-linked budget recommendations
+- October 15, 2026: Tal Akabas warns capped budgets constrain promotion mode
+Related PPC Land coverage
+- Adwords overdelivery: Google can spend 2 times more your daily budget - The 2017 rule that set the 2x daily and 30.4x monthly spending limits.
+- Impression share - PPC Land's explainer on impression share and lost impression share.
+- Shared budget - PPC Land's explainer on pooled budgets across campaigns.
+- Google finally lets you set fixed budgets for Search and Shopping campaigns - Campaign total budgets reach Search 
