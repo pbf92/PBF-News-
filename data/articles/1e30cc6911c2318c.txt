@@ -1,0 +1,33 @@
+URL: https://bravenewcoin.com/insights/ai-cryptography-breakthrough-anthropic-restricts-claude-as-chrome-and-edge-prepare-for-security-shift
+TITLE: AI Cryptography Breakthrough: Anthropic Restricts Claude as Chrome and Edge Prepare for Security Shift
+OUTLET: Brave New Coin
+
+Anthropic has restricted how customers can use Claude for cryptography research, as new AI findings push browser makers and governments to accelerate encryption upgrades.
+The policy change follows discoveries by Anthropic and OpenAI, whose unreleased AI models independently identified mathematical weaknesses in some cryptographic systems protecting internet communications. Meanwhile, Google Chrome and Microsoft Edge are preparing changes that will end trust in certain ECDSA P-256 certificate-authority keys from March 15, 2027.
+Anthropic Tightens Claude’s Cryptography Policy
+Anthropic updated its Claude usage policy on December 8, prohibiting customers from using its AI models to develop new or improved methods for breaking widely used cryptographic systems. The restriction also covers attempts to solve the mathematical problems that underpin encryption security.
+Anthropic banned Claude from developing cryptographic attacks after AI models identified weaknesses in elliptic curve cryptography. Source: @TheHackersNews/X
+The company said the decision responds to the accelerating mathematical capabilities of advanced AI models. The updated rules cover research involving existing encryption standards, post-quantum cryptography algorithms, and secure communication protocols.
+The safeguards are already active on Claude Opus 5.5, Fable 5.2 and Mythos 5.2. Anthropic expects the restrictions to affect less than 0.006% of sessions on Opus, indicating that the policy targets a relatively narrow category of requests.
+The restrictions also apply to customers enrolled in Anthropic’s Cyber Verification Program, which provides access to Claude for vetted cybersecurity professionals.
+However, Anthropic has clarified that the changes are not intended to prevent legitimate security work. Users can still implement encryption in applications, repair vulnerabilities in cryptographic code, address outdated cipher suites, and strengthen weak random-number generation.
+The company acknowledged that its safeguards could occasionally block legitimate mathematical research, including work involving number theory and computational complexity. It said it would continue refining the system to reduce such false positives.
+AI Discoveries Raise Concerns Over Existing Encryption
+Anthropic’s policy update followed a joint statement published by Anthropic and OpenAI on December 5. Both companies confirmed that researchers independently identified weaknesses in mathematical problems underlying some cryptographic systems during tests of unreleased AI models.
+AI-discovered cryptographic vulnerabilities have prompted NSA warnings to accelerate the adoption of quantum-resistant encryption. Source: Financial Times via X
+According to the statement, the weaknesses exist in the underlying mathematics and were not introduced by AI. The companies reported their findings to the U.S. government and consulted officials about the appropriate timing and scope of public disclosure.
+They also emphasized that the discoveries do not affect the post-quantum cryptography standards established by the National Institute of Standards and Technology (NIST) and do not represent an immediate threat to the public.
+Neither company disclosed the affected algorithms, technical methods, or exact discovery timelines. Consequently, the precise implications for existing encryption systems remain unclear.
+The discoveries nevertheless prompted renewed attention to the transition toward post-quantum cryptography. On December 2, the U.S. National Security Agency (NSA) advised operators of national security systems to accelerate the adoption of quantum-resistant encryption.
+The agency warned that adversaries are already collecting encrypted information with the intention of decrypting it when the necessary capabilities become available. This practice, commonly known as harvest now, decrypt later, creates risks for information that must remain confidential over extended periods.
+The threat is not limited to future quantum computers. AI-assisted research is also demonstrating how advanced models can help identify mathematical weaknesses that researchers might otherwise struggle to uncover.
+Chrome and Edge Set March 2027 Security Deadline
+The growing urgency surrounding encryption modernization is also reflected in changes announced by Google and Microsoft.
+On December 3, Google’s Chrome Security Team said the browser plans to stop trusting certification authority (CA) keys using ECDSA P-256, also known as secp256r1, beginning March 15, 2027. Microsoft announced a similar timeline for Edge on December 4.
+Microsoft Edge will distrust ECDSA P-256 CA certificates by March 2027, aligning with Chrome’s timeline and NSA warnings on post-quantum security risks. Source: @2logics/X
+Under the changes, Chrome and Edge will no longer trust website certificates whose certificate chains include a certificate authority using an ECDSA P-256 key. Affected websites will need replacement certificates issued through certification authorities that do not use the specified key type. Visitors to sites that fail to meet the requirements will encounter full-page security warnings.
+ECDSA, or Elliptic Curve Digital Signature Algorithm, is widely used to authenticate digital identities and verify electronic signatures. Its P-256 variant has been an established component of internet security.
+However, the browser announcements should not be interpreted as confirmation that AI models have broken the P-256 encryption standard itself. The companies have not publicly established that the certificate changes result from a demonstrated break of that specific algorithm.
+Microsoft explicitly cited the NSA’s December 2 advisory when explaining its accelerated post-quantum cryptography timeline. Google also pointed to the increasing urgency of transitioning the web toward stronger security standards.
+Both companies are encouraging website operators to review their certificate chains and prepare replacements before the deadline. They also recommend adopting hybrid post-quantum key agreement using ML-KEM alongside existing elliptic-curve methods.
+Google and Microsoft are separately working toward support for Merkle Tree Certificates, which are designed to provide post-quantum authentication. This is an important part of the broader transition because protecting encrypted connections requires both secure key establishment and reliable verification of website identities.

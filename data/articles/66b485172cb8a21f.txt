@@ -1,0 +1,32 @@
+URL: https://crypto.news/anthropic-restricts-claudes-cryptography-research-as-bitcoin-security-fears-grow/
+TITLE: Anthropic restricts Claude’s cryptography research as Bitcoin security fears grow
+OUTLET: Crypto News
+
+Artificial intelligence company Anthropic has prohibited the use of its Claude models to develop new methods of breaking widely used cryptographic systems amid mounting concerns over the security of Bitcoin and other digital assets.
+- Anthropic has updated Claude’s usage policy to prohibit research into breaking existing cryptographic algorithms and their quantum resistant replacements.
+- The restrictions follow a joint disclosure from Anthropic and OpenAI that revealed both companies had independently discovered weaknesses in cryptographic systems used to secure the internet.
+- Anthropic clarified that the policy change was not requested by the NSA and will not prevent users from identifying software bugs or implementing encryption protocols.
+- Bitcoin developers are working on proposals for quantum resistant signatures, while XRP Ledger developers have begun testing alternative cryptographic algorithms.
+According to a Dec. 9 report from AFP, Anthropic updated its usage policy on Tuesday to restrict research into mathematical problems that underpin existing cryptographic algorithms, their post-quantum replacements and secure communication protocols.
+The San Francisco-based company expects the restrictions to affect only a small fraction of conversations involving its most advanced AI models, while other cybersecurity activities, such as identifying software vulnerabilities and implementing encryption protocols, will remain permitted.
+“AI’s capabilities in math and cryptography are improving rapidly, and our safeguards need to keep pace,” Anthropic co-founder Sam McCandlish wrote in an X post.
+McCandlish added that the company wants to prevent the misuse of Claude while ensuring cybersecurity professionals retain access to increasingly capable AI tools.
+Anthropic told AFP that the decision was not made at the request of the U.S. National Security Agency (NSA), which last week urged organizations to accelerate their transition to post-quantum cryptography.
+Anthropic and OpenAI tighten access to cryptographic research
+The policy update follows a rare joint statement from Anthropic and OpenAI on Dec. 5, in which the two companies disclosed that their researchers had independently discovered weaknesses in some of the mathematical systems used to secure the internet while testing unreleased AI models.
+Both companies reported their findings to the U.S. government and have since been consulting officials over the timing and scope of public disclosures.
+According to the statement, the weaknesses do not affect the post-quantum cryptographic standards established by the National Institute of Standards and Technology (NIST), nor do they pose an immediate threat to the public.
+Anthropic and OpenAI have restricted access to their findings and brought forward their own migration to post-quantum cryptography from several years away to the first half of 2027, with critical systems scheduled to complete the transition sooner.
+As previously reported by crypto.news, OpenAI had already restricted internal research into several areas of mathematics, including discrete logarithms, which form part of the mathematical foundation of the digital signature systems used by Bitcoin and Ethereum.
+Separate reports have since identified elliptic curve cryptography as the area where the two AI companies reportedly made their discoveries, although neither has publicly confirmed which specific algorithms are affected.
+Bitcoin relies on the secp256k1 elliptic curve for both its traditional ECDSA signatures and the Schnorr signatures introduced through the Taproot upgrade. The security of these signatures depends on the computational difficulty of deriving a private key from its corresponding public key.
+Bitcoin developers accelerate work on new signature standards
+On Dec. 3, nine Bitcoin developers issued a joint statement identifying the introduction of post-quantum signatures as their top priority following the recent disclosures from the U.S. government.
+The group has set an end-of-January deadline for producing initial proposals that would cover the selection of a quantum-resistant signature scheme, its integration into Bitcoin Script and the introduction of at least one new transaction output type.
+At the time, the developers said they were unaware of any concrete attacks against Bitcoin’s cryptography and did not have access to undisclosed information regarding the government’s findings.
+Strategy executive chairman Michael Saylor has voiced support for developing voluntary security upgrades that would not require immediate protocol changes, mandatory movement of existing Bitcoin holdings or the freezing of coins.
+XRP Ledger tests alternative cryptographic algorithms
+Elsewhere in the cryptocurrency industry, the XRP Ledger Foundation has already begun experimenting with several alternative signature schemes on its AlphaNet testing environment.
+Between Dec. 3 and Dec. 7, developers successfully tested three quantum-resistant algorithms, namely Dilithium, UOV and Falcon, without having to reset the experimental blockchain.
+The foundation estimates that adopting Dilithium signatures across all XRP Ledger transactions could raise daily transaction storage requirements from 10.3 GB to 42.8 GB.
+Developers are now preparing to test SHRINCS, a signature scheme originally designed for Bitcoin, alongside separate research into quantum-resistant encryption for confidential payments.

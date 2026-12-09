@@ -1,0 +1,72 @@
+URL: https://ppc.land/amazon-ads-adopts-julys-ai-agent-protocol-update-with-no-deadline-to-switch/
+TITLE: Amazon Ads adopts July's AI agent protocol update, with no deadline to switch
+OUTLET: PPC Land
+
+Amazon Ads has begun supporting version 2026-07-28 of the Model Context Protocol on its Amazon Ads MCP Server, according to a release note dated December 8, 2026 in the Amazon Ads advanced tools release notes. The newer version is optional, existing connections are not moved over automatically, and Amazon has set no date for retiring the older versions. PPC Land reported the scheduled change on November 25, when the entry first appeared ahead of its effective date. The wording has not changed since. What has changed is the context around it: Amazon's own connection guides still do not mention the new version, while the software kits Amazon tells developers to use have supported it since July.
+In Short
+Amazon's server that lets AI assistants work inside Amazon Ads accounts now accepts a newer, simpler version of the protocol those assistants use to talk to it. Agencies, sellers and software firms that have connected tools such as Claude or ChatGPT to Amazon Ads do not have to change anything, because the old versions keep working with no end date. The catch is that Amazon's own connection guides, checked on December 8, still describe the older way of connecting and do not mention the new version at all.
+The note, as published
+The entry sits at the top of the release notes under the heading "Amazon Ads MCP Server support for MCP protocol version 2026-07-28". Its first two sentences still use the future tense, even on the day they describe: "Starting December 8, 2026, the Amazon Ads MCP Server will support MCP protocol version 2026-07-28. Adoption is optional, and existing clients will not be automatically upgraded."
+Amazon's release notes feed, which carries a shorter summary of each entry, was last rebuilt on December 7 at 19:03 GMT and gives the item a publication date of December 8. The same entry was already in the feed by November 23.
+On retirement, the text is the same as it was two weeks ago. "No decommission date is being announced. Earlier protocol versions remain supported. Any future deprecation will be communicated separately with advance notice and migration guidance."
+The note also lists what stays put: "Endpoints, tools, authentication options, and access controls are not changing." Its closing line repeats that point for sign-in: "Authentication is unchanged; see the Regular, Lite, and OAuth 2.1 connection guides."
+What a client does differently
+The Model Context Protocol, or MCP, is the open standard that lets an AI assistant see a list of named functions on an outside system and decide which one to run, a pattern known as tool calling. Earlier versions opened every connection with a greeting exchange and could hand the assistant a session number to repeat on each call. Version 2026-07-28 drops both. According to Amazon, "MCP 2026-07-28 introduces a stateless protocol model in which each request contains the information needed to process it."
+Source: Amazon Ads release note dated December 8, 2026.
+The migration path, according to Amazon
+The release note says "Existing clients need no action." For clients that move to the new version, it describes five steps.
+- Upgrade "to an MCP SDK or client that supports it". Amazon names "the official TypeScript, Python, Go, and C# SDKs", which it says "do, and handle client metadata and headers automatically".
+- Configure that SDK or client "to request that version".
+- "Remove dependencies on the legacy initialize and notifications/initialized handshake and on Mcp-Session-Id or transport-level session state."
+- "Accept additive result and caching metadata."
+- "Test server/discover, tools/list, and representative tools/call requests before using the new version in production."
+Amazon's guides still describe the old model
+The note sends developers to three connection guides: the regular guide, the Lite guide and the OAuth 2.1 guide. As they stood on December 8, none of them mentions version 2026-07-28, the word "stateless", the Mcp-Method header or server/discover.
+Two still talk about sessions. The troubleshooting entry in the regular guide, "Connecting to the Amazon Ads MCP Server", links a failed client initialization to an expired Login with Amazon token and tells developers to fetch a new token, update the header and "restart the code snippet execution to create a new session." The Lite guide's troubleshooting section reads: "Fetch a new one, update your Authorization header, and restart your client to create a new session." The Lite guide also explains its search shortcut with the phrase "Because a session's requests tend to stay within the same domain".
+Neither guide says whether "session" means a protocol session or simply a working conversation. For the clients that stay on earlier versions, which still open sessions, the instructions remain accurate. For a developer setting up a new client on 2026-07-28, no Amazon guide walked through it as of December 8. The OAuth 2.1 guide contains no reference to sessions or protocol versions at all. None of the three guides displays a last-updated date.
+The software kits have been ready since July
+Amazon's migration path rests on the official SDKs, the code libraries that handle the protocol on a developer's behalf. All four it names shipped releases with 2026-07-28 support around the day the specification was finalised, according to their package registries and the MCP project.
+Sources: PyPI, pkg.go.dev, NuGet, MCP TypeScript SDK documentation. Beta versions of all four were published on June 29, 2026, for the release candidate.
+Amazon's server added support 133 days after the specification was finalised on July 28, a PPC Land calculation. The official Ruby SDK, which the MCP project said reached its top support tier on October 30 with full support for the 2026-07-28 specification, is not on Amazon's list.
+How one server can speak both versions
+How does Amazon keep old and new clients on the same addresses? The SDK documentation offers a likely answer, though Amazon has not said what its server is built on. The Python SDK's guide to version 2 says the same server application answers 2025-era initialize requests and 2026-era stateless requests without extra configuration; older clients still get sessions, newer ones do not. On the client side, a version 2 client asks the server's server/discover method first and falls back to the old handshake if the server is older. Microsoft's announcement of the C# SDK 2.0, published on July 28, describes the same two-way compatibility and keeps stateful sessions available as an opt-in setting.
+That design explains why Amazon can promise that "existing clients will not be automatically upgraded" without running two separate services. A client only uses the new version when it asks for it.
+No clock from Amazon, a clock from MCP
+Amazon's position on retirement is open-ended. The MCP project has set its own windows. When the specification was finalised, PPC Land reported that the deprecated Roots, Sampling and Logging features still work in that release and in any specification version published within twelve months. The maintainers' July 28 post gave the older HTTP plus server-sent events transport a year-long offramp as well. Those are rules for the protocol, not for Amazon's server, and nothing in Amazon's note links its own future deprecation to them.
+Why this matters for marketers
+The Amazon Ads MCP Server is the route by which agencies, software vendors and in-house teams connect a large language model of their choice to campaign management, reporting and account tools. It entered closed beta on November 13, 2025 and moved to open beta at the start of February 2026. Every script or assistant built on it since then was built on the session-based model. Amazon's choice means none of that work has to be redone now, or on any date yet known.
+Amazon is not alone in this. On December 2, Microsoft Clarity's MCP server version 3.0.0 replaced copied API tokens with browser sign-in, and Microsoft said the token method was being deprecated, also without an end date. In both cases the platform changes how agents connect while leaving the old route open, which keeps current integrations running but leaves the eventual cut-over undated. Google's server is at an earlier stage: version 0.0.6 of the Google Ads MCP server added four write tools in November but still could not change budgets.
+What the release note leaves open has not changed much since November. It does not list which earlier protocol versions the server accepts, how many developers or advertiser accounts use it, or whether Amazon will support optional parts of 2026-07-28 such as the subscriptions stream or the tasks extension. Beyond the note itself, Amazon has published no confirmation that the support went live as scheduled, and PPC Land has not tested the server. The product is still filed under "MCP Tools (beta)" in Amazon's documentation.
+Key facts
+- Release note title: "Amazon Ads MCP Server support for MCP protocol version 2026-07-28"
+- Release note date: December 8, 2026, also the effective date; in Amazon's release notes feed by November 23, 2026; feed last rebuilt December 7, 2026, 19:03 GMT
+- Source: Amazon Ads advanced tools release notes, https://advertising.amazon.com/API/docs/en-us/release-notes/index
+- Protocol version: MCP 2026-07-28, finalised July 28, 2026
+- Adoption: optional; "existing clients will not be automatically upgraded"
+- Retirement of earlier versions: "No decommission date is being announced"
+- Unchanged, per Amazon: endpoints, tools, authentication options, access controls
+- New headers: Mcp-Method and, where applicable, Mcp-Name; new discovery call: server/discover
+- SDKs named by Amazon: TypeScript, Python, Go, C#
+- Connection guides as of December 8, 2026: "Connecting to the Amazon Ads MCP Server", "Connecting to the Amazon Ads MCP Server (Lite)", OAuth 2.1 connection guide; none mentions 2026-07-28
+- Days from specification to Amazon support: 133 (PPC Land calculation)
+- Earlier PPC Land report: November 25, 2026
+Timeline
+- November 13, 2025 - Amazon Ads MCP Server enters closed beta
+- By February 2, 2026 - Amazon announces the MCP Server open beta
+- June 29, 2026 - Beta SDKs for the 2026-07-28 release candidate published for Python, TypeScript, Go and C#
+- July 27, 2026 - Go SDK v1.7.0 released with 2026-07-28 support
+- July 28, 2026 - MCP 2026-07-28 finalised, removing sessions and the handshake; Python SDK 2.0.0 and C# SDK 2.0.0 released
+- October 30, 2026 - Official Ruby SDK reaches the MCP project's top support tier with full 2026-07-28 support
+- November 2, 2026 - Google Ads MCP server version 0.0.6 adds four write tools
+- November 23, 2026 - Amazon's release note on 2026-07-28 support appears in its release notes feed
+- November 25, 2026 - PPC Land reports the scheduled December 8 change
+- December 2, 2026 - Microsoft Clarity MCP server 3.0.0 moves to browser sign-in
+- December 7, 2026 - Amazon's release notes feed last rebuilt, 19:03 GMT
+- December 8, 2026 - Amazon Ads MCP Server support for MCP 2026-07-28 takes effect; connection guides still make no mention of it
+Related PPC Land coverage
+- AI agents linked to Amazon Ads get an optional upgrade on December 8 - The full account of the release note, the protocol changes, the Regular, Lite and OAuth 2.1 guides and the server's update history.
+- MCP forces ad tech to rebuild agent servers as sessions disappear - How the 2026-07-28 specification removed sessions and which ad tech companies run MCP servers.
+- Amazon launches closed beta for AI agent advertising integration - The first report on the Amazon Ads MCP Server and its tool groups.
+- Amazon opens its advertising APIs to AI agents through industry protocol - The open beta announcement and its pre-built workflow tools.
+- Microsoft Clarity hands AI assistants 22 tools to track AI citations and bots - Clarity's MCP server 3.0.0, its move to OAuth sign-in and the undated deprecation of API tokens.
+- Google Ads MCP server gains 4 write tools
