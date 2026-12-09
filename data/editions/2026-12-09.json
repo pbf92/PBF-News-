@@ -1,0 +1,807 @@
+{
+ "date": "2026-12-09",
+ "type": "weekday",
+ "read_minutes": 7,
+ "note": "Prop desk quiet: a reported Tradeify one-funded-account limit is not yet confirmed by the firm.",
+ "before_open": [
+  {
+   "time": "All day",
+   "what": "No scheduled BLS releases today",
+   "detail": "BLS calendar shows nothing on Wed 9 Dec; November CPI is Thu 10 Dec 5:30 AM PT",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "time": "4:07 AM",
+   "what": "Nasdaq 100 futures -1.0%, S&P futures -0.6% (as of 07:07 ET)",
+   "detail": "Nvidia 10-Q deadline and Broadcom results in focus; 10-year yield just under 5%",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-fed-010859861.html"
+  },
+  {
+   "time": "6:30 AM",
+   "what": "US cash open",
+   "detail": "Overnight: Reuters reports Samsung to buy Modexus for $14.5 billion; Lululemon cut its forecast",
+   "url": "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/"
+  },
+  {
+   "time": "11:00 AM",
+   "what": "FOMC statement and Summary of Economic Projections",
+   "detail": "Consensus: 25bp hike (94.6% per CME FedWatch); first SEP since 16 Sep",
+   "url": "https://upstox.com/news/market-news/us-stocks/will-us-fed-raise-interest-rates-by-25-basis-points-here-s-what-investors-need-to-know-before-the-fomc-outcome/article-204752/"
+  },
+  {
+   "time": "11:30 AM",
+   "what": "Chair Warsh press conference",
+   "detail": "Focus on 2027 guidance and dot plot",
+   "url": "https://www.quantisnow.com/articles/fed-decision-broadcom-and-adobe-results-set-up-wednesday-after-narrow-rally"
+  },
+  {
+   "time": "After close",
+   "what": "Broadcom and Adobe earnings; Nvidia 10-Q due by end of day",
+   "detail": "Broadcom ~$1.49T market value; Adobe ~$85.8B",
+   "url": "https://www.quantisnow.com/articles/fed-decision-broadcom-and-adobe-results-set-up-wednesday-after-narrow-rally"
+  }
+ ],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "Fed set to hike 25bp today as Nvidia 10-Q deadline and Broadcom results hit the same day",
+   "why": "The hike is almost fully priced, so the dot plot, Warsh's press conference and Nvidia's filing carry the surprise risk for Nasdaq futures, with CPI the next morning.",
+   "points": [
+    "CME FedWatch: 94.6% chance of a 25bp hike to 4.00-4.25%, 5.4% for 50bp (Upstox)",
+    "Nasdaq 100 futures were down 273 points (1.0%) at 07:07 ET; S&P futures -0.6%, Dow -0.4%; 10-year yield just below 5% (Investing.com via Yahoo)",
+    "Nvidia must file its 10-Q by end of day; a miss could imperil its ability to sell stock or debt quickly",
+    "Tuesday close: S&P 500 +0.5%, Nasdaq 100 +0.9%, Dow +0.6%, Russell 2000 -0.3%"
+   ],
+   "next": "FOMC statement 11:00 AM PT today; Warsh press conference 11:30 AM PT; Broadcom and Adobe after the close; November CPI Thu 10 Dec 5:30 AM PT.",
+   "confidence": "reported",
+   "impact": "high",
+   "thread": {
+    "id": "us-jobs-fed-dec",
+    "name": "US jobs and December Fed meeting",
+    "status": "changed",
+    "day": 6
+   },
+   "sources": [
+    {
+     "name": "Upstox",
+     "url": "https://upstox.com/news/market-news/us-stocks/will-us-fed-raise-interest-rates-by-25-basis-points-here-s-what-investors-need-to-know-before-the-fomc-outcome/article-204752/"
+    },
+    {
+     "name": "Yahoo Finance (Investing.com)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-fed-010859861.html"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-dow-stage-013510340.html"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "House tees up shutdown-avoidance vote today, but the Senate is pursuing a different route",
+   "why": "Competing Republican paths make a clean deal less certain in a week already loaded with the Fed, CPI and Nvidia risk.",
+   "points": [
+    "Reuters: House scheduled a Wednesday vote to extend government funding",
+    "Reuters and AP: the Senate is pursuing a different approach, and Republicans are split on how to avoid a shutdown",
+    "Earlier thread note: a Pentagon memo suggested shutdown effects could reach Ukraine and US forces in Europe"
+   ],
+   "next": "House vote today (Wed 9 Dec); Senate response to follow.",
+   "confidence": "reported",
+   "impact": "high",
+   "thread": {
+    "id": "us-shutdown-dec",
+    "name": "US shutdown deadline",
+    "status": "changed",
+    "day": 2
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/legal/transactional/us-house-tees-up-vote-avert-shutdown-senate-pursues-different-approach-2026-12-09/"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "Anthropic bans using Claude to develop new attacks on widely used cryptography",
+   "why": "A frontier lab has written the cryptography scare into its usage policy, with no exemption for vetted security researchers. It follows the NSA warning and the AI-found encryption weakness, and the UK government has already welcomed it.",
+   "points": [
+    "Effective 8 Dec: the Usage Policy bars using Claude to develop novel or improved methods to break widely used cryptography, or to solve the maths its security relies on.",
+    "Safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2; Anthropic expects under 0.006% of Opus sessions to be affected. They apply to all customers, including the Cyber Verification Program.",
+    "Not covered: adding encryption to an app, non-cryptographic quantum algorithms, finding bugs in crypto code, fixing outdated cipher suites. Anthropic says some false positives are likely and it will refine the safeguards.",
+    "UK digital minister Ian Murray urged all AI companies to follow and tied it to the PM's push for international AI standards at next year's G20. Separately, Chrome and Edge stop trusting CAs with ECDSA P-256 keys from 15 Mar 2027."
+   ],
+   "next": "Chrome and Edge ECDSA P-256 CA cut-off on 15 Mar 2027; watch whether OpenAI and Google adopt matching policies and for any US restrictions on AI cryptography research.",
+   "confidence": "confirmed",
+   "impact": "high",
+   "thread": {
+    "id": "claude-cryptography-result",
+    "name": "Claude cryptography result",
+    "status": "changed",
+    "day": 10
+   },
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205087/hacking/anthropic-limits-claudes-ability-to-find-new-weaknesses-in-encryption.html"
+    }
+   ],
+   "desk": "ai"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "United draw with RB Leipzig: Pochettino unbeaten in two, but league position still grim",
+     "why": "A second straight game without defeat and a Champions League playoff-spot trajectory ease pressure, but United are second from bottom in the league, so the relegation fight stays the real story.",
+     "points": [
+      "United drew with RB Leipzig at Old Trafford on Tuesday 8 Dec (Guardian); score not confirmed in the saved text.",
+      "Pochettino has one win in six matches in charge, though De Ligt says performances are improving.",
+      "De Ligt, back from almost 11 months out with a back problem, says he is at roughly 70-75% fitness and called Pochettino 'not a magician'.",
+      "FA Cup third round: United reported drawn away at Chelsea (headline-level, not confirmed from a full article)."
+     ],
+     "next": "Next league fixture and FA Cup tie at Chelsea (January third-round weekend).",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "pochettino-era",
+      "name": "Pochettino era begins",
+      "status": "changed",
+      "day": 27
+     },
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/football/2026/dec/09/matthijs-de-ligt-mauricio-pochettino-pochettino-manchester-united"
+      },
+      {
+       "name": "Football365 (FA Cup draw, headline only)",
+       "url": "https://www.football365.com/news/fa-cup-third-round-draw-man-utd-away-at-chelsea"
+      }
+     ],
+     "desk": "united"
+    },
+    {
+     "headline": "Premier League panel: Yoro should have conceded penalty and been booked in Brentford loss",
+     "why": "The officiating row keeps running: the league's panel found against United's own defender in the 4-0 Brentford defeat, after the Liverpool red card was overturned by the FA.",
+     "points": [
+      "KMI Panel voted unanimously that Brentford should have had a penalty in the 62nd minute at 2-0.",
+      "Panel voted 5:0 that Yoro should have received a second yellow for denying a goalscoring opportunity.",
+      "Yoro played only because the FA regulatory commission overturned his red card against Liverpool."
+     ],
+     "next": "No fixed date; further panel rulings follow each Premier League weekend.",
+     "confidence": "official data",
+     "impact": "low",
+     "thread": {
+      "id": "yoro-red-card",
+      "name": "Yoro red card",
+      "status": "changed",
+      "day": 8
+     },
+     "sources": [
+      {
+       "name": "BBC Sport",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cm5y1xwj7wj2o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "desk": "united"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "note": "Fed and shutdown lead the paper: see top.",
+   "stories": [
+    {
+     "headline": "Putin vows to take all of Zaporizhzhia and Donetsk as Russia-Ukraine talks stall",
+     "why": "A public Kremlin demand for two regions Russia has not captured hardens its position just as unexplained US government flights to Russia fuel talk of direct contact.",
+     "points": [
+      "Reuters, 9 Dec: Putin says he believes Russia will take Zaporizhzhia and Donetsk regions, which it has struggled to conquer since 2022",
+      "AP reported overnight that a US government plane was seen in Russia for the second time in three days; purpose not established",
+      "Reuters separately reports Ukraine plans several times more long-range drone output in 2027"
+     ],
+     "next": "Any confirmation of the purpose of the US flights; no dated talks announced in what we saw.",
+     "confidence": "reported",
+     "impact": "high",
+     "thread": {
+      "id": "ukraine-talks",
+      "name": "Russia–Ukraine talks",
+      "status": "changed",
+      "day": 29
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/putin-says-he-believes-russia-will-take-all-ukraines-zaporizhzhia-donetsk-2026-12-09/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/business/aerospace-defense/ukraine-plans-produce-several-times-more-long-range-drones-2027-2026-12-09/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Reuters/Ipsos: 46% of Americans view Nvidia's Huang unfavourably; 52% say AI is bad for humanity",
+     "why": "Public and congressional sentiment on Nvidia and AI is souring in the same week the company's filing and Huang's testimony could move the AI trade.",
+     "points": [
+      "Huang: 46% unfavourable, 16% favourable (poll completed Monday 7 Dec; sample size and margin of error not in the saved text)",
+      "52% agree AI is bad for humanity, 31% disagree, up from 47% in an August 2025 poll",
+      "Partisan split: 60% of Democrats vs 47% of Republicans say AI is bad for humanity (49% each in Aug 2025)",
+      "Huang faces the House Intelligence Committee on Thursday"
+     ],
+     "next": "Huang before House Intelligence Committee, Thu 10 Dec.",
+     "confidence": "official data",
+     "impact": "medium",
+     "thread": {
+      "id": "nvidia-hearing",
+      "name": "Nvidia Senate scrutiny",
+      "status": "changed",
+      "day": 6
+     },
+     "sources": [
+      {
+       "name": "bdnews24 (Reuters/Ipsos)",
+       "url": "https://bdnews24.com/technology/wmcc2v1lwm"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Houthis hit Riyadh's Kingdom Tower, 13 injured, second Saudi capital strike in under a week",
+     "why": "Repeated strikes on Saudi landmarks keep an oil and shipping risk premium alive heading into the Fed decision.",
+     "points": [
+      "Reuters: Kingdom Tower damaged, 13 injured in the latest Houthi attack on a Riyadh landmark",
+      "AP: second hit on a skyscraper in the Saudi capital in less than a week",
+      "Senate narrowly rejected a bid to stop Trump's Saudi nuclear deal (Reuters/AP)"
+     ],
+     "next": "Further Houthi strikes or a Saudi response; no date set.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "yemen-saudi-houthi",
+      "name": "Houthi attacks on Saudi Arabia",
+      "status": "changed",
+      "day": 11
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Australia fines TikTok in first penalty under under-16 social media ban; NAB hit by cyberattack",
+     "why": "Australia's flagship online-safety law now has its first enforcement, while a bank outage adds to a run of AI-fuelled hacks there.",
+     "points": [
+      "Reuters, 9 Dec: first fine under the social media ban, aimed at TikTok; the ban turns one year old",
+      "Reuters: most teens are still online despite the ban; the regulator says strong-arming platforms is starting to work",
+      "Reuters: National Australia Bank says a cyberattack disrupted banking services; Westpac NZ fixed a payments issue"
+     ],
+     "next": "NAB service restoration and any regulator statement; fine amount not confirmed in what we saw.",
+     "confidence": "reported",
+     "region": "AU",
+     "impact": "medium",
+     "thread": {
+      "id": "au-social-ban",
+      "name": "Australia under-16 social media ban",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/australia-hits-tiktok-with-first-fine-over-social-media-ban-2026-12-09/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/australian-online-banking-services-disrupted-westpac-nz-fixes-payments-issue-2026-12-09/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "UK says Iran highly likely behind July cyberattack on a British company",
+     "why": "Formal UK attribution to Iran adds a cyber front to the Gulf tension thread.",
+     "points": [
+      "Reuters, 9 Dec: UK security minister says Iran highly likely behind the cyberattack in July",
+      "Bessent said on 8 Dec Iran's economy is collapsing as fresh sanctions target oil transport (Reuters)"
+     ],
+     "next": "Any UK sanctions or Iranian response; none dated.",
+     "confidence": "reported",
+     "region": "UK",
+     "impact": "low",
+     "thread": {
+      "id": "gulf-tension",
+      "name": "Gulf tension: Iran, Bahrain, US",
+      "status": "changed",
+      "day": 23
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/europe/uk-security-minister-says-iran-highly-likely-behind-cyberattack-july-2026-12-09/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "ECB economists expect a hike on 17 Dec and another next quarter",
+     "why": "A synchronised Fed and ECB tightening keeps pressure on rate-sensitive tech and supports the dollar.",
+     "points": [
+      "Reuters poll, 9 Dec: ECB to hike on 17 Dec and again next quarter",
+      "ECB's Lane said on 8 Dec he would like to raise the rate from 2.50% to 2.75% in December barring data surprises (Quantisnow)"
+     ],
+     "next": "ECB decision, Thu 17 Dec.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "fed-december",
+      "name": "Fed December decision",
+      "status": "changed",
+      "day": 35
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/ecb-hike-rates-december-17-again-next-quarter-economists-say-2026-12-09/"
+      },
+      {
+       "name": "Quantisnow",
+       "url": "https://www.quantisnow.com/articles/fed-decision-broadcom-and-adobe-results-set-up-wednesday-after-narrow-rally"
+      }
+     ],
+     "desk": "world"
+    }
+   ]
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "note": "Unconfirmed: Tradeify reportedly limited traders in 51 jurisdictions to one active funded account (existing extras kept until they fail or close; evaluations still unlimited), per Finance Magnates/TokenPost citing its FAQ, but no firm announcement or help-centre page was confirmed by search. No other watchlist firm or industry-wide change in the feed.",
+   "stories": []
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "note": "Checked the live TradingView paid-script vendor thread: search surfaced no new development since 30 Nov. Feed was stock-ticker noise with nothing on TradingView, Pine, Quantower or AI trading tools that clears the bar.",
+   "stories": []
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "note": "Anthropic's cryptography policy leads: see top.",
+   "stories": [
+    {
+     "headline": "Claude helped a PhD student find a dwarf planet candidate in public TESS data",
+     "why": "A concrete example of an AI model searching existing datasets for a real discovery, though the object turned out to be already independently found. Treat the framing as Anthropic's own.",
+     "points": [
+      "Nolan Koblischke (University of Toronto) asked Claude Fable 5.2 to find Planet Nine; it did not, but in under five hours found a bright dwarf planet candidate in NASA TESS images.",
+      "Estimated 700 to 900 km across, about a third the width of Pluto; seen in TESS images from December 2019, 2022 and 2023.",
+      "A week later he found an MIT study of eight years of TESS data listing 11 objects beyond Neptune. His object was TESS TNO-2, and he joined as a co-author.",
+      "Announced in an Anthropic blog post on 8 Dec, as reported by Reuters."
+     ],
+     "next": "No dated catalyst; watch for independent confirmation of TESS TNO-2.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "ai-maths-claims",
+      "name": "AI maths proof claims",
+      "status": "changed",
+      "day": 2
+     },
+     "sources": [
+      {
+       "name": "Reuters via Yahoo Tech",
+       "url": "https://tech.yahoo.com/ai/claude/articles/claude-helped-dwarf-planet-candidate-040849017.html"
+      }
+     ],
+     "desk": "ai"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "EU General Court upholds ban on Meta using personal data for targeted ads",
+     "why": "Meta lost its challenge to the EU-wide ban on behavioural ad targeting on contract and legitimate-interest grounds. It strengthens regulators' emergency powers, though Meta says its current consent model is not affected.",
+     "points": [
+      "On 9 Dec the Luxembourg court dismissed Meta's case (T-8/24) and upheld the European Data Protection Board's urgent binding decision, covering the whole EEA.",
+      "Court found personalised ads were not objectively necessary to provide Facebook or Instagram and that Meta failed to show a legitimate interest that less intrusive means could not meet.",
+      "Meta says it is disappointed and will review an appeal to the EU Court of Justice. It says the case concerns legal bases used before November 2023, not its current consent model.",
+      "Last week the European Commission said Meta had not done enough to spot scam ads and threatened a fine."
+     ],
+     "next": "Meta's decision on an appeal to the EU Court of Justice; the Commission's scam-ad (DSA) case remains open.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "meta-dsa-scam-ads",
+      "name": "EU DSA case on Meta scam ads",
+      "status": "changed",
+      "day": 7
+     },
+     "sources": [
+      {
+       "name": "Anadolu Agency",
+       "url": "https://aa.com.tr/en/europe/eu-court-upholds-ban-on-metas-targeted-advertising-practices/4153075"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/meta-loses-appeal-against-eus-ban-on-targeted-advertising/a-80179087"
+      },
+      {
+       "name": "Irish Examiner (Bloomberg)",
+       "url": "https://www.irishexaminer.com/business/companies/arid-41948248.html"
+      }
+     ],
+     "desk": "business"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Nigeria Plateau attacks: death toll reaches 134 as Tinubu orders troops and an inquiry",
+     "why": "The worst reported attack on Nigerian Christian communities this year is now a state-security story; whether the offensive protects villages is the test. Figures come from church and relief bodies, not a government count.",
+     "points": [
+      "Toll 134 dead, 155 injured, 2,000+ displaced, per a JDPC/NEMA/Red Cross report shared with Aid to the Church in Need.",
+      "Attacks began Thursday; 1,000+ homes and several churches burned; five security personnel also killed.",
+      "Tinubu ordered immediate troop deployment and an investigation; Fulani militants and Islamist extremists are suspected.",
+      "Open Doors ranks Nigeria 7th for Christian persecution and says coordinated attacks show no sign of abating."
+     ],
+     "next": "Watch for an official casualty figure and arrests; no date announced.",
+     "confidence": "reported",
+     "impact": "high",
+     "thread": {
+      "id": "nigeria-plateau-attacks",
+      "name": "Nigeria Plateau attacks",
+      "status": "changed",
+      "day": 3
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/nigeria-s-tinubu-calls-for-order-and-sanity-as-plateau-attacks-death-toll-surpasses-130"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "ACNA Archbishop Steve Wood resigns after church court guilty verdict",
+     "why": "Closes the leadership question in the ACNA thread: the head of a major conservative Anglican body has gone after the verdict that he violated ordination vows.",
+     "points": [
+      "Religion News Service reports (8 Dec) that Wood resigned following last week's church court verdict.",
+      "The court found him guilty of violating his ordination vows but cleared him of two other charges, including sexual misconduct (RNS).",
+      "Christian Post and MinistryWatch also reported the guilty verdict; succession arrangements not yet seen."
+     ],
+     "next": "ACNA announcement on interim leadership; no date seen.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "acna-wood-verdict",
+      "name": "ACNA Archbishop Wood verdict",
+      "status": "changed",
+      "day": 7
+     },
+     "sources": [
+      {
+       "name": "Religion News Service",
+       "url": "https://religionnews.com/2026/12/08/acna-archbishop-steve-wood-resigns-following-guilty-verdict/"
+      },
+      {
+       "name": "Christian Post",
+       "url": "https://christianpost.com/news/acna-archbishop-found-guilty-of-violating-ordination-vows.html"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "K-pop producer JYP's Firstfruits church investigated over heresy accusations",
+     "why": "A celebrity lay preacher with no seminary training and a distinctive dispensational-style teaching is drawing a formal response from Korean Christian bodies, a case study in YouTube-era authority.",
+     "points": [
+      "Jin-Young Park (JYP), founder of JYP Entertainment, started a Bible study in 2014 that became Firstfruits: eight centres in Korea and the US.",
+      "About 900 attended Sunday services in Seoul last year; the church draws many young people.",
+      "He distinguishes the Gospel for the circumcised from that for the uncircumcised, the point critics target.",
+      "Christianity Today reports he is under investigation and accused of heresy."
+     ],
+     "next": "Outcome of the investigation; no date given in the saved text.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "jyp-firstfruits-heresy",
+      "name": "JYP Firstfruits heresy investigation",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Christianity Today",
+       "url": "https://www.christianitytoday.com/2026/12/jyp-korean-producer-turned-preacher-investigated-accused-of-heresy/"
+      }
+     ],
+     "desk": "faith"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Oral semaglutide cut total cardiovascular events 14% in high-risk type 2 diabetes",
+     "why": "If you follow GLP-1 data, this says the pill helps with repeat heart events as well as the first, with a modest rise in people stopping treatment.",
+     "points": [
+      "9,650 adults with type 2 diabetes plus established heart disease and/or kidney disease, median follow-up about 49.5 months.",
+      "683 total 3-point MACE events versus 791 on placebo; mean ratio 0.86 (95% CI 0.76-0.97).",
+      "Discontinuation for adverse events 15.5% versus 11.6% on placebo.",
+      "Published in JAMA."
+     ],
+     "next": "None scheduled.",
+     "confidence": "official data",
+     "grade": "B",
+     "study": "Prespecified secondary analysis of a double-blind RCT, n=9,650, type 2 diabetes with high CV risk; benefit not shown for people without diabetes or lower risk, and secondary analyses carry less weight than the primary result.",
+     "impact": "medium",
+     "thread": {
+      "id": "oral-semaglutide-total-mace",
+      "name": "Oral semaglutide total MACE",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Medical Dialogues (JAMA report)",
+       "url": "https://medicaldialogues.in/diabetes-endocrinology/news/oral-semaglutide-reduces-total-cardiovascular-event-burden-in-high-risk-type-2-diabetes-jama-184625"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "Prehospital antibiotics and extra fluids did not cut sepsis deaths in PITSTOP trials",
+     "why": "Giving antibiotics in the ambulance sounds sensible but did not improve survival; liberal fluids reduced kidney injury though.",
+     "points": [
+      "2x2 factorial RCT across four Ontario paramedic services, adults with suspected sepsis, enrolled 2020-2025.",
+      "Hospital mortality 18.0% ceftriaxone vs 18.4% placebo (RR 0.97, 95% CI 0.81-1.17), n=2,048.",
+      "Liberal fluids 18.0% vs 18.3% usual care (RR 0.98), n=1,646; acute kidney injury 31.4% vs 39.1%.",
+      "Adverse events 6.2% with ceftriaxone vs 1.5% placebo, mostly injection-site pain."
+     ],
+     "next": "None scheduled.",
+     "confidence": "official data",
+     "grade": "B",
+     "study": "Two multicentre RCTs (one factorial design), n=2,048 and 1,646, ambulance patients with suspected sepsis in Ontario; mostly applies to short-transport urban systems and read via an aggregator summary of the JAMA papers.",
+     "impact": "low",
+     "thread": {
+      "id": "pitstop-sepsis-jama",
+      "name": "PITSTOP prehospital sepsis trials",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Wisevoter (JAMA summary)",
+       "url": "https://wisevoter.com/world/2026/12/08/prehospital-antibiotics-fluids-sepsis-mortality-pitstop"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "Higher urine output linked to 24% fewer kidney stone recurrences",
+     "why": "Useful if you or family get stones, but the trial's hydration coaching did not cut recurrences in its main result, so this is association, not proof.",
+     "points": [
+      "JAMA Network Open analysis of 1,461 adults with symptomatic stones, led by Jonathan Harper (University of Washington).",
+      "Average output about 5.5 cups a day versus a guideline of about 10.5 cups.",
+      "A 2-cup rise cut symptomatic recurrence 24%; sustained higher output cut it 33% over two years.",
+      "A 2-cup rise typically needs about 2.5 extra cups of fluid."
+     ],
+     "next": "None scheduled.",
+     "confidence": "reported",
+     "grade": "C",
+     "study": "Observational analysis within a large randomised trial (PUSH), n=1,461, adults with prior stones; confounding is possible and the trial's main randomised comparison was null. Details from a Wisevoter summary plus search results.",
+     "impact": "low",
+     "thread": {
+      "id": "kidney-stone-urine-output",
+      "name": "Kidney stones and urine output",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Wisevoter",
+       "url": "https://wisevoter.com/world/us/2026/12/09/urine-output-kidney-stone-recurrence-study"
+      },
+      {
+       "name": "University of Washington Newsroom",
+       "url": "https://newsroom.uw.edu/news-releases/study-hydration-boosted-urine-but-stone-risk-unchanged"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "GTA VI now streams on Samsung smart TVs via Xbox Cloud Gaming, no console needed",
+     "why": "It is the first official way to play GTA VI without a PS5 or Xbox, widening the audience beyond console owners.",
+     "points": [
+      "Announced by Xbox on Tue 8 Dec; needs a Samsung TV released after 2021, a Bluetooth controller and fast internet.",
+      "Play via Game Pass, cloud streaming credits or the ad-supported free tier; GTA VI can also be bought through the Xbox app on the TV.",
+      "Rockstar back catalogue (GTA 5, RDR2, and reportedly GTA 4, RDR, GTA Online) also added to cloud, with a staggered rollout.",
+      "Free cloud time is limited (15 hours with Game Pass Ultimate, per Windows Central)."
+     ],
+     "next": "Watch for further rollout to other TV makers and devices.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "gta6-launch",
+      "name": "GTA VI launch",
+      "status": "changed",
+      "day": 45
+     },
+     "sources": [
+      {
+       "name": "Mashable SEA",
+       "url": "https://sea.mashable.com/entertainment/57457/you-can-now-play-gta-6-on-samsung-tvs-without-a-console"
+      },
+      {
+       "name": "Windows Central",
+       "url": "https://www.windowscentral.com/gaming/xbox/its-not-just-gta-6-from-rockstar-on-xbox-cloud-gaming-anymore-gta-5-red-dead-redemption-2-and-more-join-the-party"
+      }
+     ],
+     "desk": "gaming"
+    },
+    {
+     "headline": "Rockstar Steam backend activity fuels GTA VI PC reveal speculation",
+     "why": "Fans link it to The Game Awards on Thursday, but it is conjecture; the only firm signal is Take-Two's own statements that a legitimate PC version is coming.",
+     "points": [
+      "30+ blank ValveTestApp entries appeared under Rockstar North on SteamDB around 9 Dec, two linked to GTA 4.",
+      "Insider Gaming calls a PC announcement three weeks after launch relatively unlikely; entries could equally mean a GTA 4 remaster.",
+      "Take-Two cease-and-desist letters against leak-based PC ports say an official version is on the way, with no date."
+     ],
+     "next": "The Game Awards, Thursday 10 Dec (Los Angeles).",
+     "confidence": "rumour",
+     "impact": "medium",
+     "thread": {
+      "id": "gta6-cyberleek-leak",
+      "name": "Cyberleek GTA VI leak",
+      "status": "changed",
+      "day": 17
+     },
+     "sources": [
+      {
+       "name": "Insider Gaming",
+       "url": "https://insider-gaming.com/gta-6-pc-reveal-imminent-speculation-steam/"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Scientists try to measure AI's water footprint, and it is not yet countable",
+     "why": "A useful lens on any claim about AI's resource cost: estimates vary widely because nobody can reliably count data centres or separate AI use from other cloud work.",
+     "points": [
+      "Nature reports on studies emerging as the UN 3-day Water Conference opened in Abu Dhabi on 8 December.",
+      "No accurate count of the world's data centres exists, and operators disclose little about water use.",
+      "Estimates depend on facility size, cooling and location; withdrawal differs from consumption, and power plants add off-site use.",
+      "In June, outgoing UN secretary-general Guterres launched an initiative on AI environmental transparency, asking firms to disclose footprints."
+     ],
+     "next": "UN Water Conference in Abu Dhabi runs three days from 8 December.",
+     "confidence": "confirmed",
+     "impact": "low",
+     "thread": {
+      "id": "ai-water-footprint",
+      "name": "AI water footprint",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Nature",
+       "url": "https://www.nature.com/articles/d41586-026-04017-8"
+      }
+     ],
+     "desk": "expand"
+    }
+   ]
+  }
+ ],
+ "watching": [
+  {
+   "thread": "anthropic-ipo",
+   "line": "No change found in this run's headlines; share unlock on 15 Dec and expected Nasdaq-100 entry on 21 Dec still ahead."
+  },
+  {
+   "thread": "united-january-defender",
+   "line": "No new confirmed January defender news in today's saved articles."
+  },
+  {
+   "thread": "tradingview-script-vendor-rules",
+   "line": "No new change found since 30 Nov; vendors can still sell invite-only Pine scripts outside the Marketplace."
+  },
+  {
+   "thread": "ai-selloff-nov",
+   "line": "Nasdaq futures -1.0% pre-market; Nvidia 10-Q due today and Huang testifies Thursday."
+  },
+  {
+   "thread": "kim-china-visit",
+   "line": "AP: North Korea resumed missile tests days after Kim's China visit."
+  }
+ ],
+ "close_threads": [],
+ "expand": {
+  "headline": "Scientists try to measure AI's water footprint, and it is not yet countable",
+  "why": "A useful lens on any claim about AI's resource cost: estimates vary widely because nobody can reliably count data centres or separate AI use from other cloud work.",
+  "points": [
+   "Nature reports on studies emerging as the UN 3-day Water Conference opened in Abu Dhabi on 8 December.",
+   "No accurate count of the world's data centres exists, and operators disclose little about water use.",
+   "Estimates depend on facility size, cooling and location; withdrawal differs from consumption, and power plants add off-site use.",
+   "In June, outgoing UN secretary-general Guterres launched an initiative on AI environmental transparency, asking firms to disclose footprints."
+  ],
+  "next": "UN Water Conference in Abu Dhabi runs three days from 8 December.",
+  "confidence": "confirmed",
+  "impact": "low",
+  "thread": {
+   "id": "ai-water-footprint",
+   "name": "AI water footprint",
+   "status": "new"
+  },
+  "sources": [
+   {
+    "name": "Nature",
+    "url": "https://www.nature.com/articles/d41586-026-04017-8"
+   }
+  ],
+  "desk": "expand"
+ },
+ "generated_at": "2026-12-09T13:28:38Z",
+ "updates": [],
+ "status": {
+  "story": 8,
+  "quiet": 2,
+  "failed": 0
+ }
+}
