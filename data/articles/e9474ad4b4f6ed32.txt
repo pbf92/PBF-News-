@@ -1,0 +1,18 @@
+URL: https://arxiv.org/abs/2612.11929
+TITLE: Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks
+View PDF HTML (experimental)
+            Abstract:Modern Water Distribution Networks(WDNs) are critical infrastructures with dynamic conditions, and state estimation of these complex distributed network systems is inherently challenging, especially with dynamic conditions such as leakages, bursts, and demand uncertainties. Sparse sensors are usually imposed due to sensor budgets of WDNs, the state estimation becomes even more challenging on complex topology networks. In this paper, we use Tikhonov Regularization, a Graph Signal Processing framework to reconstruct and estimate the pressure signals of WDNs. The inherent sparsity of these networks is addressed by formulating a reconstruction operator. This operator estimates the pressure of a full WDN from sparse sensors without the need for historical data or model training. The full state estimation is further used to formulate spectral clustering with K-means to achieve District Metered Areas. Furthermore, in order to overcome the black-box nature of ML and graph clustering methods for DMA, we propose a sensor attribution framework which explains the dominant sensor influence for each DMA zone. This explainable layer bypasses computational cost and training as it relies solely on the reconstruction operator , thus providing a lightweight explainable framework. We validated this framework on two real world benchmark WDNs - Modena and L-Town and achieved reconstruction accuracies of 96% and 93%, respectively, thus proving the robustness on complex topological distribution networks
+    
+Current browse context:
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
