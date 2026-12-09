@@ -1,0 +1,30 @@
+URL: https://www.newsweek.com/anthropics-new-claude-safeguards-explained-what-will-they-change-12807743
+TITLE: Anthropic’s New Claude Safeguards Explained: What Will They Change
+OUTLET: Newsweek
+
+A week after U.S. security agencies warned that artificial intelligence (AI) labs had uncovered weaknesses in some of the cryptography in use today, Anthropic has placed new limits on Claude that stop users from developing ways to break the internet's core encryption standards.
+The safeguards took effect on December 8 across Claude Opus 5.5, Fable 5.2 and Mythos 5.2, according to Anthropic's changelog, which estimates they will affect fewer than 0.006 percent of sessions on Opus.
+In a post on X, Sam McCandlish, Anthropic's co-founder and responsible scaling officer, said the company aims "to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on."
+Read More on AI
+He also acknowledged the new safeguards would get in the way of some cryptography and math researchers but noted that the lab is "working hard to lower the false positive rate."
+Newsweek has contacted Anthropic for comment via email.
+What the New Claude Cryptography Rules Cover
+Anthropic's updated usage policy now bars users from developing "novel or improved methods to break widely used cryptography deployed in real-world systems, including legacy or deprecated schemes." It also blocks new techniques for solving the mathematical problems that such encryption relies on for its security.
+According to the changelog, the safeguards cover attacks on today's standard algorithms and on their post-quantum replacements, along with work on the design of secure communication protocols.
+For years, the main worry about encryption revolved around quantum computing—powerful quantum machines that could crack the public-key systems that secure most online communication. The U.S. National Security Agency (NSA) warns that adversaries are already stockpiling encrypted data in the hope of unlocking it later, a tactic widely referred to as "harvest now, decrypt later." The National Institute of Standards and Technology (NIST) released its first post-quantum standards in August 2024 and finalized a plan in October to deprecate quantum-vulnerable algorithms after 2030 and disallow them in federal systems after 2035.
+The push for stronger encryption gained fresh momentum last week, when the U.S. National Security Agency (NSA) told owners, operators and vendors of national security systems to accelerate the transition to post-quantum cryptography, citing discoveries disclosed by frontier AI labs.
+Some security experts doubt that limits at a single lab will hold for long.
+"Safeguards like these are a responsible step, but they buy time, not safety," Eylam Milner, co-founder and chief technology officer of software security firm Echo, told Newsweek. "Open-source models usually reach frontier-lab capability about five to six months later, so gating a capability at one lab doesn't keep it out of the wild for long."
+How Restrictions Could Affect Users
+Developers using Claude can still build encryption into their apps, work on quantum algorithms unrelated to cryptography, hunt for bugs in cryptographic code and patch weaknesses like outdated cipher suites or weak random seeds. Mathematicians and academic researchers face less certainty, however, since the new filters could block some legitimate work, including efforts to design new cryptography and research in overlapping fields such as number theory and computational complexity theory.
+Even vetted security teams will not be exempt from the rules, which apply to all customers, including those in Anthropic's Cyber Verification Program. Blocked requests will soon show under a "cryptanalysis" category, and users who believe Claude has flagged legitimate inputs by mistake can report it with the /feedback command in Claude Code.
+Users could face further curbs from Washington, with Reuters reporting that the NSA's proposed rules include steps to limit how far commercial AI users can go in probing cryptographic algorithms for weaknesses. If the rules take effect, American AI companies would have to seek exemptions for their foreign experts or keep key research to U.S. staff.
+Self-Imposed AI Limits Face Doubts From Microsoft
+Anthropic's announcement coincided with a warning from Microsoft President Brad Smith that AI companies cannot be trusted to police their own most dangerous capabilities. In a post on Microsoft's blog, Smith called on federal lawmakers to "place legal limits on the development and use of the most dangerous AI capabilities."
+Albert Castellana, co-founder and CEO of GenLayer Labs, a company working on post-quantum cryptography research, shares that skepticism.
+"I definitely wouldn't leave it to the companies themselves," he told Newsweek. "I'm not suggesting that this was deliberate, but there is a very obvious conflict of interest. These companies can actually benefit financially from creating fear around how powerful their technology has become."
+Castellana backed an idea discussed by podcaster Dwarkesh Patel, under which labs could not use their newest models to develop the next generation until those models had been available externally for some time.
+"If a model is too dangerous for society to have access to, why are we comfortable with a private company using it to build something even more powerful?" he said.
+Castellana also warned that the labs' lead in capital, compute and talent could widen quickly once AI starts accelerating its own development.
+"We need to be careful that we don't end up in a situation where even governments have very little ability to challenge a handful of private companies," he said.
+Contact Newsweek editors on this story: Tobias Meyjes and Dave Siminoff.

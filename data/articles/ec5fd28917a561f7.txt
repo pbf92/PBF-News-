@@ -1,0 +1,26 @@
+URL: https://news.xbox.com/en-us/2026/12/09/the-most-requested-online-co-op-feature-comes-to-lost-twins-2/
+TITLE: The Most Requested Online Co-op Feature Comes to Lost Twins 2 in the New Update
+OUTLET: Xbox Wire
+
+Summary
+- Available December 5 on XBOX Series X|S, XBOX One, and PC.
+- Split screen stays for both players and more.
+- The developer  shares the story behind the rebuilt movement and the trickiest bugs.
+Lost Twins 2 is a puzzle platformer about two siblings, Abi and Ben, trying to find their way home. You slide pieces of the world around to open new paths, and there are no timers, no enemies, and no deaths. Since the game launched on August 14, 2025, you have been able to play it alone or with someone sitting next to you.
+That last part always felt unfinished to me. This is a game about twins who need each other, and the person you most want to solve a puzzle with does not always live in your house. On December 5, online co-op arrives on XBOX Series X|S, XBOX One, and PC through the Microsoft Store, and players on all three can join each other.
+Keeping the Couch
+My first decision was to change as little as possible about how the game feels. Both players still see the split screen, so you can watch your partner struggle with a jump and laugh about it. The host’s profile decides the world and keeps the progress. The guest’s own save is never touched, because helping a friend should never cost you your own adventure.
+The hard part was that nothing in the game had been built for two machines. If they disagree about where one piece of the world is, the puzzle breaks. So I made the host the referee. It decides every tile move, every button press, and the moment a level ends. Unity Relay carries the data between players, so nobody has to type an address or touch a router.
+Smoothing Out the Distance
+In my first version, the host also decided where both characters were. It worked with two copies running on my desk. With realistic network delay, the guest kept getting tugged backward. I patched ropes, then moving platforms, then rides on dragonflies and electric cars, and one fix would upset another.
+Eventually I stepped back and let each player own their character. Your machine decides where you are, so your controls respond right away. Your friend’s machine replays your movement a fraction of a second later, using time-stamped positions. A box you are pushing belongs to you until it comes to rest. Letting go of that control worked better than all of my patches.
+I also needed far more testing than two people could manage, so I built a bot that plays the game. Two of them, on two PCs, explore the hub, push boxes, ride dragonflies, change outfits, and even disconnect on purpose. Afterward, a script compares their logs and shows me where the two worlds disagreed. They caught things I had missed, like outfits that changed on only one screen.
+Making It Feel at Home on XBOX
+I wanted joining a friend to feel like part of XBOX. Choose Online Co-op, pick a friend from the XBOX invite screen, and play. If your friend’s connection drops, the game holds its place and lets you invite them back.
+XBOX testing gave me my favorite bug. Abi would stand on the corner of a box on one console, while on the other she fell, landed, and fell again, forever. Each console was judging for itself whether her feet were on the ground. Now the console that owns her simply tells the other one.
+The most stubborn bug was a guest stuck on the joining screen. I found that the data describing the level was leaving in packets slightly too large for some networks, which could vanish without an error. I built a small tool that threw away large packets, saw the same freeze, and made the packets smaller. With the same tool still running, both players made it into the hub.
+See you Online
+I learned that good online co-op is mostly invisible. If I’ve done my job, you will not think about packets or replays. You will just be two siblings finding a way home, wherever you each happen to be sitting.
+Lost Twins 2 is available now on XBOX Series X|S, XBOX One, and PC. It is an XBOX Play Anywhere title and is playable with XBOX Cloud Gaming if you own the game. Online co-op arrives December 5, and I cannot wait to hear who you bring along.
+Lost Twins 2
+Playdew

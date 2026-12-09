@@ -1,0 +1,56 @@
+URL: https://aimagazine.com/artificial-intelligence-ai/articles/why-anthropic-limited-claude-cryptography-for-ai-safety
+TITLE: Why Anthropic Limited Claude Cryptography for AI Safety
+OUTLET: AI Magazine
+
+Anthropic has updated its Usage Policy to stop users from using Claude to develop new or improved methods for breaking widely used cryptography or solving the mathematical problems behind it.
+The policy change pairs with expanded safeguards across Claude Opus 5.5, Fable 5.2 and Mythos 5.2, applying to all customers, including members of the Cyber Verification Program.
+The update follows months of internal testing in which researchers at Anthropic and OpenAI separately identified mathematical weaknesses in existing internet cryptography.
+Both companies disclosed those findings privately to the US government and backed guidance from the National Security Agency urging faster adoption of post-quantum cryptography.
+Anthropic Chief Architect and Co-founder Sam McCandlish says on X: "We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on."
+Key takeaways from the Anthropic announcement
+- Anthropic banned using Claude to develop novel or improved cryptographic attacks or solve underlying cryptographic math problems.
+- Safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and are projected to affect less than 0.006% of Opus sessions.
+- Permitted work such as adding app encryption, finding code bugs and replacing weak cipher suites remains allowed.
+- Anthropic and OpenAI moved their own post-quantum cryptography migration timelines into the first half of 2027.
+- The NSA advises National Security Systems operators to transition to post-quantum cryptography and Commercial National Security Algorithm Suite 2.0.
+Expanding safeguards across frontier Claude models
+Anthropic states that the new rules and safeguards target efforts to advance attacks against standard algorithms in production today, post-quantum replacements and secure communication protocols.
+User prompts blocked by the updated filters will soon appear under a "cryptanalysis" category, and Anthropic expects the safeguards to affect fewer than 0.006% of sessions on Opus.
+Sam adds on X: "AI's capabilities in math and cryptography are improving rapidly, and our safeguards need to keep pace. Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders."
+AI has accelerated breakthroughs in maths. Recently, Levent Alpöge, a Member of Technical Staff at Anthropic, claimed to have solved the Riemann hypothesis, which is a classical problem in number theory, using the company’s Claude model.
+In a joint statement, the Lean FRO and the Mathlib Initiative certified both the statement and the proof as correct, stating they have “full confidence” in Alpöge’s achievement.
+Defensive tasks remain permitted under the new Anthropic policy. Organisations and developers can still use Claude to add encryption to applications, audit code for cryptographic bugs, fix outdated cipher suites or weak random seeds and develop non-cryptographic quantum algorithms.
+Balancing false positives with defender workflows
+Anthropic acknowledges that strict filters can block legitimate research in number theory, computational complexity theory or new cryptographic design, and may flag permitted work by mistake.
+Users who encounter false positives can report them via Feedback in Claude Code so the company can refine its classifiers.
+Sam says: "We expect the new safeguards will block some cryptography and math research that doesn't violate our policies. We are working hard to lower the false positive rate. Please report issues as you find them with /feedback in Claude Code, and this will help us make further refinements."
+He adds the changes aren't intended to restrict defensive work, such as auditing cryptography code for bugs, replacing outdated cipher suites and adding encryption to apps.
+We've expanded our cybersecurity safeguards for Fable 5.2, Opus 5.5 and Mythos 5.2, and we're updating our usage policy
+Sam McCandlish
+Anthropic Chief Architect and Co-founder
+Accelerating post-quantum migration after joint disclosures
+In a joint statement with OpenAI, Anthropic noted that the mathematical weaknesses found during pre-release model testing do not affect National Institute of Standards and Technology post-quantum standards and do not pose an immediate threat to the public.
+Both companies are accelerating their own post-quantum cryptography migrations from several years out into the first half of 2027, with critical systems moving earlier.
+The National Security Agency has issued guidance urging owners, operators and vendors of National Security Systems to inventory cryptographic dependencies, prioritise quantum-resistant firmware signatures and hardware roots of trust and adopt Commercial National Security Algorithm Suite 2.0.
+Anthropic and OpenAI have restricted access to the flaw details, withheld methods and discovery timelines and tightened controls around high-capability models.
+Sam says: "Claude is playing a major role in cyber defense. Thousands of organisations use our most advanced models to find and fix vulnerabilities. I view it as an imperative to give defenders a long-term edge over attackers, and we'll continue to update and strengthen our classifiers as these risks evolve."
+We gotta go as fast as we can to figure out what the institutions we need for AI safety are and build those
+Sam McCandlish
+Co-Founder and Chief Architect at Anthropic
+Regulatory guardrails and the US position
+Many experts and AI leaders are calling for stronger regulatory guardrails to curb AI safety risks, echoing MI6 (the UK's foreign spy agency) Chief Blaise Metreweli's recent warning of "potentially catastrophic" threats.
+Critics worry existing institutions are not equipped to rein in tech companies, while US President Donald Trump has previously argued the US won't "stifle" AI.
+The US is locked into an intense geopolitical race with China over AI. According to The Washington Post, the CIA is sharing "economic intelligence" on China's AI work – in what appears to be a break in the US Government's long-standing policy of not sharing foreign trade secrets with US companies to give them an advantage.
+Without formal regulation, companies are building their own stopgap guardrails – such as usage-policy bans – while debate over formal regulation, which is high on the agenda at the moment following the MisAnthropic Statement, takes place.
+Anthropic CEO Dario Amodei himself has pushed for stricter frontier AI regulation. Uncharacteristically, Sam, who maintains a lower public profile than Dario and other leaders at the AI company, announced the news about the usage update.
+In a previous roundtable conversation with the founders, Sam described AI safety as a solvable problem. "It's just a very, very hard problem that's going to take tons and tons of work," he said.
+"All of these institutions that we need to build up. There's all sorts of institutions built up around automotive safety, built up over many, many years.
+"But we're like: Do we have the time to do that? We gotta go as fast as we can to figure out what the institutions we need for AI safety are and build those."
+Claude is playing a major role in cyber defense
+Sam McCandlish
+Co-Founder and Chief Architect at Anthropic
+Key Partnerships
+- AWS: Anthropic works with AWS as a core cloud infrastructure and distribution partner. AWS provides large-scale compute capacity, including Trainium chips, for training and running Claude, hosts Claude models on Amazon Bedrock and AWS AI Factories, and supports public sector deployments in AWS GovCloud alongside multi-billion-dollar investment commitments from Amazon.
+- Google: Anthropic partners with Google as a strategic investor and cloud infrastructure supplier. Anthropic uses Google Cloud and Tensor Processing Units for model training and compute while making Claude available to enterprise customers through Google Cloud's Vertex AI.
+- Accenture: Anthropic works with Accenture as an enterprise deployment and safety partner, including through a dedicated business group focused on embedded frontier AI evaluation and helping organisations adopt Claude in production.
+- Microsoft: Anthropic partners with Microsoft to make Claude available on Microsoft Azure and Foundry for enterprise customers, backed by cloud compute commitments and strategic investment.
