@@ -1,0 +1,32 @@
+URL: https://www.computerweekly.com/news/366655748/Anthropic-bans-use-of-Claude-to-break-cryptography
+TITLE: Anthropic bans use of Claude to break cryptography
+OUTLET: Computer Weekly
+
+MargJohnsonVA - stock.adobe.com
+Anthropic has updated its policies to ban the use of its Claude artificial intelligence (AI) model to develop “novel or improved” methods to defeat cryptographic algorithms – both current and future – or solve the maths problems they rely on.
+The move comes in the wake of a rapid reassessment of the timeline for migration to quantum-safe encryption standards, prompted by Anthropic’s own theoretical demonstration of an attack against two supposedly quantum-safe encryption algorithms.
+The safeguards cover the Claude Opus 5.5, Fable 5.2, and Mythos 5.2 models, and Anthropic said it expected them to apply to less than 0.006% of Opus sessions.
+“These new safeguards cover research aimed at finding new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” said Anthropic in a statement.
+“User requests impacted by these safeguards will soon show under a ‘cryptanalysis’ category, and the safeguards apply to all customers, including those in the Cyber Verification Program.”
+The firm said its changes were not, however, intended to restrict adding encryption to an app, developing non-cryptographic quantum algorithms, or bug hunting.
+It acknowledged the safeguards may block some permitted work, including cryptography design and research in some advanced areas of mathematics such as computational complexity or number theory. It said it would continue to refine its safeguards to reduce false positives and is encouraging users to report any such instances.
+Anthropic’s announcement came hot on the heels of reports that the US National Security Agency (NSA) is considering enacting its own restrictions on the use of advanced AI models to crack cryptographic algorithms.
+Citing anonymous sources familiar with the internal discussions, the Reuters news agency said the spy agency was considering enforcing a requirement for US-government security clearances to be issued to people involved in sensitive cryptography work, and to limit commercial AI users’ ability to use AI models to find weaknesses in algorithms.
+Reuters added that the NSA may also be considering giving itself first dibs on any major breakthroughs or findings in the field.
+Keenan Skelly, founder and CEO of Divergent Labs and a former White House cyber policy advisor, said that while she was all for responsible disclosure, requiring a security clearance to do maths problems was “something else”.
+“The math doesn’t care who’s cleared. Lock out legitimate researchers and foreign labs will still find the same weaknesses. The first people to find them just won’t call anyone,” she said.
+“We've run this play before. In the '90s, we treated strong encryption like a weapon. The world got strong encryption anyway, and we got 'export-grade' crypto that came back to bite us 20 years later.
+“Here's the kicker: the AI that finds a weakness is the same AI defenders need to find their own. Lock it down, and attackers keep their tools while defenders lose theirs,” said Skelly.
+Last week’s rumour-fuelled talk of imminent cryptographic carnage leading to data exposure on a worldwide scale prompted cyber agencies on both sides of the Atlantic, as well as leading tech firms, to call for an accelerated shift to post-quantum cryptography.
+Ali El Kaafarani, CEO and founder of PQShield, said this alignment should be taken as a call for readiness, rather than panic.
+“The update to businesses is clear: don’t let rogue headlines distract from the real threat, which is outdated classical cryptography, and don’t let the migration to post-quantum cryptography slide as a result,” he said.
+“The industry knew that classical cryptography was vulnerable and outdated, which is why there was already a timeline in place for the migration to PQC. A lot of work has been put into identifying and standardising resilient alternatives with this in mind, and many businesses have already begun their migration to the new standards. The latest statements are simply a clear call to accelerate.
+El Kaafarani added: “Organisations should be using this moment to engage with their supply chains, prioritise sensitive data and critical infrastructure, and make sure future systems can be updated as threats and standards evolve. Post-quantum migration takes time, which is why that work needs to start now.”
+Read more about post-quantum encryption
+- Breakthroughs in AI pose national security risk to encryption techniques and deadlines to upgrade to advanced post-quantum cryptography by 2031 can no longer be viewed as optional.
+- Rumours and revelations about AI’s ability to break current and future encryption algorithms have raised alarm. Find out what’s really happening, and how to stay ahead of the post-quantum threat today.
+- The US Treasury has established a quantum readiness task force to help financial services institutions through the transition to post-quantum cryptography.
+- HSBC CIO’s orders to tech staff normal at this time of year, but message hints at ‘turning point’
+- AI discoveries pose national security threat to encryption, says NCSC
+- Has AI really broken data encryption? What you need to know
+- Tech companies warn of threat to encryption from AI and quantum computing

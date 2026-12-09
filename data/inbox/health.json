@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-09T20:08:00Z",
- "new_this_run": 416,
+ "updated": "2026-12-09T21:38:10Z",
+ "new_this_run": 184,
  "failed_sources": [
+  "google",
   "ppcland",
   "vgc"
  ],
@@ -35,7 +36,7 @@
    "desk": "ai",
    "ok": true,
    "fetched": 100,
-   "new": 15,
+   "new": 9,
    "errors": []
   },
   {
@@ -43,7 +44,7 @@
    "desk": "world",
    "ok": true,
    "fetched": 100,
-   "new": 15,
+   "new": 2,
    "errors": []
   },
   {
@@ -59,7 +60,7 @@
    "desk": "ai",
    "ok": true,
    "fetched": 20,
-   "new": 6,
+   "new": 4,
    "errors": []
   },
   {
@@ -67,15 +68,15 @@
    "desk": "ai",
    "ok": true,
    "fetched": 474,
-   "new": 3,
+   "new": 0,
    "errors": []
   },
   {
    "id": "athletic",
    "desk": "united",
    "ok": true,
-   "fetched": 59,
-   "new": 8,
+   "fetched": 60,
+   "new": 3,
    "errors": []
   },
   {
@@ -83,7 +84,7 @@
    "desk": "world",
    "ok": true,
    "fetched": 25,
-   "new": 6,
+   "new": 2,
    "errors": []
   },
   {
@@ -91,7 +92,7 @@
    "desk": "world",
    "ok": true,
    "fetched": 99,
-   "new": 15,
+   "new": 12,
    "errors": []
   },
   {
@@ -106,8 +107,8 @@
    "id": "bbc",
    "desk": "world",
    "ok": true,
-   "fetched": 99,
-   "new": 15,
+   "fetched": 100,
+   "new": 3,
    "errors": []
   },
   {
@@ -115,7 +116,7 @@
    "desk": "united",
    "ok": true,
    "fetched": 71,
-   "new": 15,
+   "new": 0,
    "errors": []
   },
   {
@@ -130,16 +131,16 @@
    "id": "blscal",
    "desk": "markets",
    "ok": true,
-   "fetched": 24,
-   "new": 3,
+   "fetched": 23,
+   "new": 0,
    "errors": []
   },
   {
    "id": "boe",
    "desk": "world",
    "ok": true,
-   "fetched": 0,
-   "new": 0,
+   "fetched": 2,
+   "new": 1,
    "errors": []
   },
   {
@@ -154,16 +155,16 @@
    "id": "cme",
    "desk": "markets",
    "ok": true,
-   "fetched": 42,
-   "new": 11,
+   "fetched": 43,
+   "new": 3,
    "errors": []
   },
   {
    "id": "cochrane",
    "desk": "health",
    "ok": true,
-   "fetched": 54,
-   "new": 9,
+   "fetched": 53,
+   "new": 1,
    "errors": []
   },
   {
@@ -171,7 +172,7 @@
    "desk": "faith",
    "ok": true,
    "fetched": 8,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -179,7 +180,7 @@
    "desk": "gaming",
    "ok": true,
    "fetched": 28,
-   "new": 6,
+   "new": 1,
    "errors": []
   },
   {
@@ -194,7 +195,7 @@
    "id": "earnings",
    "desk": "markets",
    "ok": true,
-   "fetched": 34,
+   "fetched": 38,
    "new": 3,
    "errors": []
   },
@@ -202,8 +203,8 @@
    "id": "eurekalert",
    "desk": "health",
    "ok": true,
-   "fetched": 99,
-   "new": 15,
+   "fetched": 100,
+   "new": 8,
    "errors": []
   },
   {
@@ -211,7 +212,7 @@
    "desk": "health",
    "ok": true,
    "fetched": 11,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -219,7 +220,7 @@
    "desk": "world",
    "ok": true,
    "fetched": 2,
-   "new": 2,
+   "new": 0,
    "errors": []
   },
   {
@@ -241,17 +242,19 @@
   {
    "id": "google",
    "desk": "ai",
-   "ok": true,
-   "fetched": 5,
-   "new": 1,
-   "errors": []
+   "ok": false,
+   "fetched": 4,
+   "new": 0,
+   "errors": [
+    "feed: ValueError: unparseable feed (SAXParseException)"
+   ]
   },
   {
    "id": "guardian",
    "desk": "world",
    "ok": true,
-   "fetched": 84,
-   "new": 15,
+   "fetched": 85,
+   "new": 4,
    "errors": []
   },
   {
@@ -274,8 +277,8 @@
    "id": "information",
    "desk": "ai",
    "ok": true,
-   "fetched": 69,
-   "new": 8,
+   "fetched": 75,
+   "new": 6,
    "errors": []
   },
   {
@@ -283,7 +286,7 @@
    "desk": "health",
    "ok": true,
    "fetched": 51,
-   "new": 10,
+   "new": 3,
    "errors": []
   },
   {
@@ -298,7 +301,7 @@
    "id": "manutd",
    "desk": "united",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "new": 0,
    "errors": []
   },
@@ -307,7 +310,7 @@
    "desk": "business",
    "ok": true,
    "fetched": 14,
-   "new": 2,
+   "new": 0,
    "errors": []
   },
   {
@@ -315,7 +318,7 @@
    "desk": "united",
    "ok": true,
    "fetched": 100,
-   "new": 15,
+   "new": 4,
    "errors": []
   },
   {
@@ -323,7 +326,7 @@
    "desk": "business",
    "ok": true,
    "fetched": 35,
-   "new": 9,
+   "new": 0,
    "errors": []
   },
   {
@@ -339,7 +342,7 @@
    "desk": "expand",
    "ok": true,
    "fetched": 10,
-   "new": 2,
+   "new": 0,
    "errors": []
   },
   {
@@ -355,7 +358,7 @@
    "desk": "world",
    "ok": true,
    "fetched": 19,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -363,7 +366,7 @@
    "desk": "expand",
    "ok": true,
    "fetched": 75,
-   "new": 10,
+   "new": 0,
    "errors": []
   },
   {
@@ -371,14 +374,14 @@
    "desk": "world",
    "ok": true,
    "fetched": 19,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
    "id": "openai",
    "desk": "ai",
    "ok": true,
-   "fetched": 4,
+   "fetched": 6,
    "new": 1,
    "errors": []
   },
@@ -394,16 +397,16 @@
    "id": "polls",
    "desk": "world",
    "ok": true,
-   "fetched": 55,
-   "new": 6,
+   "fetched": 56,
+   "new": 1,
    "errors": []
   },
   {
    "id": "ppcland",
    "desk": "business",
    "ok": false,
-   "fetched": 98,
-   "new": 15,
+   "fetched": 97,
+   "new": 4,
    "errors": [
     "feed: HTTPError: HTTP Error 403: Forbidden"
    ]
@@ -413,7 +416,7 @@
    "desk": "faith",
    "ok": true,
    "fetched": 26,
-   "new": 5,
+   "new": 0,
    "errors": []
   },
   {
@@ -437,7 +440,7 @@
    "desk": "gaming",
    "ok": true,
    "fetched": 10,
-   "new": 3,
+   "new": 0,
    "errors": []
   },
   {
@@ -445,7 +448,7 @@
    "desk": "expand",
    "ok": true,
    "fetched": 2,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -469,7 +472,7 @@
    "desk": "world",
    "ok": true,
    "fetched": 100,
-   "new": 15,
+   "new": 13,
    "errors": []
   },
   {
@@ -477,7 +480,7 @@
    "desk": "faith",
    "ok": true,
    "fetched": 10,
-   "new": 3,
+   "new": 0,
    "errors": []
   },
   {
@@ -485,15 +488,15 @@
    "desk": "gaming",
    "ok": true,
    "fetched": 100,
-   "new": 15,
+   "new": 14,
    "errors": []
   },
   {
    "id": "shopify",
    "desk": "business",
    "ok": true,
-   "fetched": 13,
-   "new": 2,
+   "fetched": 15,
+   "new": 1,
    "errors": []
   },
   {
@@ -501,7 +504,7 @@
    "desk": "world",
    "ok": true,
    "fetched": 20,
-   "new": 15,
+   "new": 9,
    "errors": []
   },
   {
@@ -509,7 +512,7 @@
    "desk": "health",
    "ok": true,
    "fetched": 20,
-   "new": 9,
+   "new": 1,
    "errors": []
   },
   {
@@ -525,7 +528,7 @@
    "desk": "world",
    "ok": true,
    "fetched": 13,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -533,7 +536,7 @@
    "desk": "world",
    "ok": true,
    "fetched": 100,
-   "new": 15,
+   "new": 9,
    "errors": []
   },
   {
@@ -541,7 +544,7 @@
    "desk": "ai",
    "ok": true,
    "fetched": 100,
-   "new": 15,
+   "new": 11,
    "errors": []
   },
   {
@@ -549,7 +552,7 @@
    "desk": "gaming",
    "ok": true,
    "fetched": 100,
-   "new": 15,
+   "new": 9,
    "errors": []
   },
   {
@@ -557,7 +560,7 @@
    "desk": "united",
    "ok": true,
    "fetched": 100,
-   "new": 15,
+   "new": 11,
    "errors": []
   },
   {
@@ -605,7 +608,7 @@
    "desk": "ai",
    "ok": true,
    "fetched": 10,
-   "new": 2,
+   "new": 0,
    "errors": []
   },
   {
@@ -613,7 +616,7 @@
    "desk": "gaming",
    "ok": false,
    "fetched": 10,
-   "new": 4,
+   "new": 0,
    "errors": [
     "feed: ValueError: unparseable feed (SAXParseException)"
    ]
@@ -623,7 +626,7 @@
    "desk": "ai",
    "ok": true,
    "fetched": 12,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -639,7 +642,7 @@
    "desk": "gaming",
    "ok": true,
    "fetched": 10,
-   "new": 4,
+   "new": 0,
    "errors": []
   }
  ]
