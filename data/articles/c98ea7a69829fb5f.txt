@@ -1,0 +1,22 @@
+URL: https://www.indiatoday.in/technology/news/story/anthropic-bans-claude-from-cracking-internet-encryption-as-ai-gets-too-good-at-breaking-security-codes-3057332-2026-12-09
+TITLE: Anthropic bans Claude from cracking internet encryption as AI gets too good at breaking security codes
+OUTLET: India Today
+
+Anthropic bans Claude from cracking internet encryption as AI gets too good at breaking security codes
+Anthropic has barred all users, including vetted security experts, from using its latest Claude AI models to find flaws in internet encryption after recent AI tests set off alarm bells at US intelligence agencies.
+Anthropic has put a strict new ban on its Claude AI models. Users can no longer use the chatbot to look for ways to break the encryption that keeps the internet safe.
+The company announced on Tuesday that these tougher safety rules are now live on its most powerful models, including Mythos 5.2, Opus 5.5, and Fable 5.2. The ban applies to everyone, with no exceptions.
+Even trusted security experts in Anthropic’s Cyber Verification Program, who normally get broader access for security testing, are now blocked from this kind of research. Anthropic said the updated rules stop users from trying to crack today’s standard encryption, post-quantum security, or secure communication systems.
+Why Anthropic took this step now
+The move caps off a tense week for both big tech and US intelligence agencies. On December 2, the US National Security Agency (NSA) put out a sudden warning, urging companies to move faster toward post-quantum encryption, which is stronger security built to handle future tech threats. Just a day later, a group of tech companies issued a statement telling the industry to follow the agency’s advice.
+Then, on December 5, Anthropic and rival OpenAI made a joint announcement. Both companies admitted that cryptography tests done with their AI models had set off alarm bells at US federal agencies.
+According to a New York Times report on Tuesday, the two labs had found a weakness in elliptic curve cryptography, a common security system that protects online banking, messages, and apps. Anthropic reportedly discovered the flaw first in October, and OpenAI reproduced it a month later.
+What Claude users can still do
+Explaining the update on X, Anthropic co-founder Sam McCandlish said AI is getting smarter at math and cryptography very quickly, so safety checks have to keep up. He noted that thousands of organisations rely on Claude to find and fix security bugs, and Anthropic wants to keep cyber defenders ahead of attackers while making the AI tough to misuse.
+The new ban does not stop helpful security work. Developers can still use Claude to check code for bugs, swap out old encryption methods, and add security to apps.
+However, McCandlish warned that the stricter filters might accidentally block some harmless math and cryptography research. Anthropic is working to reduce these mistakes, and users can report wrong blocks using the /feedback tool in Claude Code.
+Anthropic backs new California AI safety bills
+This crackdown arrives just as US lawmakers push for stricter AI rules. In a separate post on X, Anthropic CEO Dario Amodei welcomed new California AI safety bills introduced this week, including the ASSURE Act and the Keep Human Control of AI Act. He added that serious talks in the US Congress could begin next month.
+While Amodei said it is too early to formally endorse the bills, he praised several ideas that match his essay, We Must Pace the Frontier, Part 2. For instance, multiple bills lower the computing threshold for top AI models from 10^26 to 10^25, closing a gap that would have left Opus 5.5 unregulated.
+Because the bills also include a $1 billion yearly revenue or spending limit, most startups remain exempt while major AI firms are covered.
+Amodei also welcomed proposals for embedded evaluators, stronger whistleblower protections, public redacted risk reports for internal and public models, waiting periods before using AI to build better AI, and powers to halt risky releases without shielding companies from legal liability. Despite some concerns over unintended side effects, Anthropic plans to work closely with lawmakers in the coming weeks.
