@@ -1,0 +1,31 @@
+URL: https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday
+TITLE: Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday
+OUTLET: Malwarebytes
+
+In this article
+- Anthropic has banned using Claude to find new ways to break encryption
+- Microsoft wants government testing of the most advanced AI models
+- Watch for fake alerts claiming your bank’s encryption is broken
+Two technology giants in the AI industry both tried to avert an AI doomsday scenario this week.
+Anthropic changed its rules to stop people using Claude to find new ways to break widely used encryption. Microsoft called for governments to step in with stronger regulations on frontier AI.
+Claude gets a new rule
+Anthropic updated its usage policy to stop people using Claude to develop new or improved ways to break widely used cryptography. The safeguards cover attempts to break cryptographic algorithms or secure communication protocols, which will soon be classified as “cryptanalysis” queries.
+The safeguards, now live on the company’s Claude Opus 5.5, Fable 5.2, and Mythos 5.2 models, aren’t supposed to stop people from adding encryption to apps or finding bugs in cryptography code, said Anthropic. Instead, they’re designed to stop people from developing methods that could break the underlying encryption systems themselves.
+Anthropic acknowledged that deciding which mathematics research to block won’t be straightforward. The new controls might also block legitimate queries in areas such as cryptography design and number theory, it said.
+The announcement came days after Anthropic and its rival OpenAI briefed the US government on weaknesses their unreleased models had found in some of the cryptography that protects the internet. The New York Times reported that the discoveries focused on one form of elliptic curve cryptography, and didn’t mean that the AI models had cracked encryption entirely. However, the concern is that the findings could make attacks on that particular system easier.
+The NSA said the findings, alongside existing concerns about quantum computing, posed a significant threat, but a joint statement with the White House and CISA said the recent AI advances did not present “an immediate and widespread threat to that cryptography.” However, it did encourage organizations to move to post-quantum cryptography, which is designed to withstand attacks from future quantum computers. Anthropic has also explored whether AI could chip away at that kind of encryption too.
+So much of what you do online, from signing in to your bank account to spending bitcoin, depends on cryptography. Encryption keeps your connection to your bank private, while digital signatures prove you’re authorized to spend your bitcoin. If someone found a flaw in the math behind a widely used system, they could read private data or forge transactions across services that depend on it.
+We saw the psychological effect of this in the wake of the government briefing when bitcoin dropped 22% in five days. Stocks in cryptocurrency-linked companies also fell significantly.
+The stakes extend to physical infrastructure, too. Water plants and electrical grids rely on cryptography to secure their communications. Experts have long warned that quantum computing will likely threaten some of today’s cryptography. The recent findings have raised concerns that AI could bring that threat forward.
+Microsoft wants a law
+The threat to encryption is just one risk presented by modern AI that Microsoft identified in a white paper entitled AI Safety Can’t Wait. The company warned that AI is moving more quickly than our ability to keep the public safe, calling for more controls to redress the balance and avert disaster. Other threats include the use of AI to carry out cyberattacks, AI agents going rogue, and the misuse of AI in sensitive areas such as biological research.
+The white paper called for mandatory government testing of the most advanced frontier models before they’re released, along with the legal power to halt or delay a release if a model is deemed too dangerous. In a separate blog post, Microsoft called on Congress to pass bipartisan AI safety legislation in the first half of 2027.
+The proposed law would put legal limits on the development and use of the most dangerous AI capabilities, impose government evaluations on advanced frontier models, and require cloud service providers to know which customers are accessing their AI models. Microsoft also called for better ways to respond to AI incidents and closer international cooperation on AI safety.
+What does this mean for you?
+Your bank accounts, messages, and passwords are likely at no more risk today than they were before the government briefing. But the findings are a wake up call about how quickly AI could help people find weaknesses in the encryption we rely on.
+- Keep your software up to date. Install updates for your operating system, browser, and other apps so you get the latest security fixes.
+- Protect your accounts. Use passkeys where available. For accounts that use passwords, choose a strong, unique password and turn on multifactor authentication.
+- Watch for fake encryption alerts. If a message urges you to buy a “quantum-safe” product or click a link to protect your bank account from AI, skip the link. Open your banking app or call the number on the back of your card. Malwarebytes Scam Guard can help you check messages for signs of a scam.
+Something feel off? Check it before you click.
+Malwarebytes Scam Guard helps you analyze suspicious links, texts, and screenshots instantly.
+Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android.

@@ -1,0 +1,14 @@
+URL: https://www.latintimes.com/anthropic-bans-claude-cryptography-breaking-methods-602538
+TITLE: Anthropic Bars Claude From Cryptography-Breaking Research—Even for Vetted Security Professionals
+OUTLET: Latin Times
+
+Anthropic has updated its usage policy to stop customers from using Claude to build new or improved ways of breaking widely used cryptography, a change that took effect Dec. 8.
+The prohibition also covers solving the mathematical problems that keep that cryptography secure. It applies to every customer, including members of the Cyber Verification Program, the group of verified security professionals who normally get broader access to the company's models for security research. The new safeguards are running on Claude Opus 5.5, Fable 5.2 and Mythos 5.2. Anthropic expects them to touch 0.006% of Opus sessions, a figure it supplied itself for Opus only.
+What Stays Allowed, and What Could Get Caught
+Anthropic says everyday encryption work remains open. Users can still add encryption to an app, fix bugs in cryptographic code, and develop quantum algorithms that have nothing to do with cryptography.
+The company concedes the filters are not precise. It warned they might block some non-violative work, including certain math research that overlaps with cryptography, and said it will keep working to reduce how often that happens.
+Why Update Now
+The restriction arrives days after a run of government and industry moves on encryption. On Dec. 2, the NSA urged owners, operators, and vendors of national security systems to accelerate their transition to post-quantum cryptography, and on Dec. 5 Anthropic and OpenAI published a joint statement saying researchers at both companies had separately discovered weaknesses in some of the cryptography protecting the internet and reported their findings to the U.S. government.
+In that statement, the two companies said additional restrictions on their models would keep the systems from helping to develop new attacks on widely used cryptography. The Dec. 8 policy change is the customer-facing version of that pledge.
+The New York Times reported, as relayed by TechCrunch, that both labs had identified a weakness in elliptic curve cryptography. Anthropic reportedly found it in October 2026, and OpenAI reproduced it the following month. Anthropic's announcement focuses on how customers use Claude. It remains unclear how much cryptography research the company is still doing internally.
+© {{Year}} Latin Times. All rights reserved. Do not reproduce without permission.
