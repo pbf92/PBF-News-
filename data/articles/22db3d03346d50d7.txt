@@ -1,0 +1,17 @@
+URL: https://arxiv.org/abs/2612.13959
+TITLE: DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming
+View PDF HTML (experimental)
+            Abstract:Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty. They combine the first-order, relational representation of logic programs with the probability, decision, and utility semantics of decision networks. To solve DTLPs, the leading technique is based on knowledge compilation. However, existing solutions scale poorly, as they either compile the full decision theory or enumerate decision strategies exhaustively. To address this, we present DTLPAC, an approximate solver for one-shot DTLPs that reformulates and compiles the expected utility objective into an arithmetic circuit amenable to efficient gradient-based optimization. Furthermore, we develop a $k$-best variant of DTLPAC based on partial compilation to handle large, probability-heavy DTLPs beyond the reach of exact compilation. The experimental evaluation across two benchmark DTLP families shows that DTLPAC outperforms the state of the art, often by several orders of magnitude in runtime and circuit size. Moreover, we find that DTLPAC computes an optimal strategy for all 102 benchmark DTLPs solved by at least an exact solver within 24 hours, nearly four times as many as the state-of-the-art approximate solver.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
