@@ -1,0 +1,33 @@
+URL: https://www.thekeyword.co/news/chatgpt-ads-google-analytics-4
+TITLE: ChatGPT Ads Manager Can Now Import Google Analytics 4 Data
+OUTLET: https://www.thekeyword.co/
+
+ChatGPT Ads is inviting advertisers to connect their Google Analytics 4 (GA4) property to Ads Manager, giving OpenAI a daily feed of that property’s reports in return for a side-by-side view of how each platform credits conversions.
+The connection is set out on OpenAI’s GA4 help page, which says the feature is in beta and that advertisers get early access through their account manager. There is no self-serve route yet.
+No announcement came with it. The OpenAI ads blog has no post about the connection, and the help page was already online on 25 November, when an Internet Archive copy showed it as last updated 20 days earlier.
+OpenAI says it uses the data “for attribution comparisons and, where eligible, campaign optimization.” The page does not say which advertisers or campaigns are eligible for the optimization part.
+What OpenAI Receives
+The access is read-only and covers one GA4 property per advertiser account. OpenAI imports aggregate reports from that property, including dates, event names and counts, source/medium, campaign names, key-event counts and purchase revenue.
+The first import covers the previous 30 completed days in the property’s own time zone, leaving out the current day. After that, the data updates daily.
+The import is not limited to ChatGPT traffic. OpenAI’s page says the totals “cover the property’s traffic across sources, not just purchases, key events or activity attributed to OpenAI ads.” An advertiser that connects therefore shares daily revenue and campaign-name data for every channel the property records.
+Who Carries the Compliance
+Connecting authorizes OpenAI to retrieve and use the property’s data on the organization’s behalf under OpenAI’s Advertising Terms. The person connecting must have authority to bind the organization.
+The advertiser also confirms that it has given the required notices and holds the rights, consents and lawful bases for sharing the data. Personal data collected through the connection falls under OpenAI’s privacy policy. That places the decision with an advertiser’s legal and privacy teams as well as its marketers.
+How the Setup Works
+Advertisers start in Ads Manager under Conversions, then Data Sources, and choose Google Analytics 4. They sign in with a Google account that has at least Viewer access to the property, approve read-only access and select the property.
+GA4 events are then mapped to Ads Manager events, such as generate_lead to Lead Created and page_view to Page Viewed. A GA4 Conversions column can be added to campaign reports.
+Organizations that restrict third-party Google apps need their Google Workspace administrator to approve the request, and OpenAI tells advertisers not to bypass Google security warnings. Disconnecting stops new imports, but the reports already imported are kept.
+Two Numbers That Measure Different Things
+OpenAI states plainly that the imported totals “aren’t campaign conversion counts or ROAS,” meaning return on ad spend. To compare them with GA4, advertisers have to use the same property, reporting dates, time zone and filters.
+Ads Manager’s own conversions work differently. According to OpenAI’s conversion measurement page, they come from the OpenAI Pixel and Conversions API and count when OpenAI can connect an event to an eligible ad click within the applicable attribution window. That page names no attribution model, and it says reported totals may include modeled conversions.
+Why the Data Matters to OpenAI
+On 5 October, ChatGPT Ads opened to measurement partners such as AppsFlyer and Northbeam, so advertisers could grade campaigns in tools they already run. The GA4 connection runs the other way, with the advertiser’s own analytics flowing into OpenAI.
+Measurement has been the weak point for buyers. Advertisers have cited conversion tracking gaps even as ChatGPT Ads passed 100,000 advertisers.
+Meta made a similar request in March 2025, when it began prompting advertisers to link Google Analytics in Ads Manager. For ChatGPT Ads, the connection gives OpenAI a view of what its traffic is worth next to every other channel an advertiser pays for.
+Recap
+What is the ChatGPT Ads Google Analytics 4 connection?
+It is a beta feature in ChatGPT Ads Manager that gives OpenAI read-only access to one GA4 property per advertiser account. OpenAI says it uses the data for attribution comparisons and, where eligible, campaign optimization. Access runs through an account manager.
+What data does OpenAI import from GA4?
+OpenAI imports aggregate reports including dates, event names and counts, source/medium, campaign names, key-event counts and purchase revenue. The first import covers the previous 30 completed days across all traffic sources, and the data then updates daily.
+How should advertisers read the GA4 numbers in Ads Manager?
+OpenAI says the imported totals cover the whole property’s traffic and are not campaign conversion counts or ROAS. To reconcile them with GA4, advertisers need the same property, dates, time zone and filters.

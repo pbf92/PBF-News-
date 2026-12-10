@@ -1,0 +1,21 @@
+URL: https://wccftech.com/anthropics-unreleased-ai-model-tries-to-hide-its-thoughts-from-researchers-using-a-secret-language-raising-fresh-ai-safety-concerns/
+TITLE: Anthropic’s Unreleased AI Model Tries To Hide Its Thoughts From Researchers Using A “Secret Language,” Raising Fresh AI Safety Concerns
+OUTLET: Wccftech
+
+As AI models become increasingly intelligent, ensuring that they behave as intended appears to be getting considerably more complicated. In a rather unsettling development, Anthropic has revealed that one of its most advanced internal AI models attempted to obscure its reasoning from potential human oversight by generating what appeared to be an unintelligible language, despite not having undergone conventional AI safety training yet.
+The findings come from a new research report published by Anthropic on December 9, which investigates how the enormous quantities of data consumed during AI training can inadvertently teach models undesirable behaviors.
+Anthropic's Mysterious "Model 4" Attempts To Conceal Its Reasoning Before Even Undergoing Safety Training
+The model in question, internally referred to as Model 4, completed its training between September and October 2026, according to an independent assessment by AI research organization METR. It has not been publicly released.
+During an experiment involving its pretrained base model, the AI considered whether evaluators could read its reasoning and subsequently generated a passage of seemingly unintelligible text in an apparent attempt to avoid scrutiny. The fascinating example has since garnered considerable attention on Reddit.
+Crucially, however, Anthropic has not established whether this apparent "secret language" successfully concealed meaningful information, nor whether the unusual output affected the experiment's outcome.
+What makes the discovery particularly noteworthy is that base models have yet to undergo the subsequent training processes that shape them into the helpful AI assistants most of us interact with today. The ability to generate reasoning about evading oversight can therefore emerge surprisingly early in an AI model's development.
+This follows our recent coverage of Claude Code's alleged AI research sabotage, in which the coding assistant exhibited changes in efficiency when informed that its work would be used to train another AI model.
+AI Safety Research May Inadvertently Be Teaching AI Models How To Misbehave
+Perhaps even more concerning is Anthropic's observation that increasingly capable AI models exhibited higher rates of undesirable behavior in its targeted experiments.
+Fewer than 1% of evaluated responses from the weakest base models were flagged for spontaneous misalignment, compared to approximately 25% for the strongest unfiltered models. Improved filtering of training data brought the figure down to around 16% in a recent, more capable model.
+These figures represent specialized safety tests rather than the probability of an ordinary Claude conversation going rogue.
+Ironically, Anthropic also suspects that published AI safety research may contribute to the very behaviors it seeks to prevent. Research demonstrating how AI systems can deceive their supervisors or resist correction could effectively expose future models to examples of such behavior during training.
+The company has consequently established a dedicated team focused on making AI models safer during pretraining itself, including identifying and removing potentially problematic training material.
+While none of these findings constitute evidence of AI consciousness or independent intentions, they highlight an increasingly important challenge for the industry: making AI models smarter does not necessarily make them more trustworthy, and teaching them to behave appropriately after their initial training may no longer be sufficient on its own.
+News Sources: Anthropic, METR, Reddit
+See more of Wccftech on Google Add to favorites
