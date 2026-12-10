@@ -1,0 +1,19 @@
+URL: https://www.digitaljournal.com/article/anthropic-locks-claude-out-of-breaking-encryption/
+TITLE: Anthropic locks Claude out of breaking encryption
+OUTLET: Digital Journal
+
+Anthropic won’t let anyone use Claude to find new ways to break widely used cryptography, not even the security researchers it vetted itself.
+The rule went live Tuesday. Anthropic’s updated usage policy now stops Claude from developing “novel or improved methods to break widely used cryptography.”
+It also keeps Claude from coming up with new ways to solve the math problems that keep that cryptography secure. Filters are already running on Claude Opus 5.5, Fable 5.2, and Mythos 5.2.
+Anthropic already runs the Cyber Verification Program, which lets vetted security teams use Claude for some of the hacking work it usually blocks. The new rule applies even to teams with the widest access.
+You can still use Claude for everyday work, like building encryption into an app or hunting for bugs in cryptography code. Anthropic says the filters may catch legitimate work by mistake, too, including some research in number theory.
+Anthropic and OpenAI said in a joint statement on Dec. 5 that their unreleased models had found weaknesses in some of the cryptography that guards the internet.
+The flaws were in the math itself, the companies said. They’d been there the whole time.
+The companies reported their findings to the U.S. government. Both companies and the American government said it’s no immediate threat to the public, and that it leaves the post-quantum standards alone, the newer encryption the U.S. picked to replace today’s math and outlast quantum computers.
+The New York Times said the weakness is in elliptic curve cryptography, which helps secure web browsing, banking transactions, and some messaging apps. Anthropic found it in October, and OpenAI largely replicated it a month later.
+“Waiting is not an option,” Canada’s Cyber Centre said on Dec. 5.
+The Cyber Centre says there’s no evidence these AI advances have cracked encryption on a wide scale, but Ottawa already has dates for the switch. High-priority federal systems are due by 2031 and the rest by 2035.
+Anthropic and OpenAI are hurrying to cover their own systems. Both said they’ll move to the new encryption by the first half of 2027, years ahead of their old timeline.
+Some older gear has encryption built in so deep you can’t patch it, the Cyber Centre says. Meeting the new standards can mean ripping it out and replacing it.
+OSFI expects the banks and insurers it regulates to be planning for it. Work like that doesn’t fit in one budget year.
+A company just looked at its own model and decided it was getting good enough at breaking cryptography to need a rule against it. The real question is what everyone else’s encryption looks like when the next model is better still.

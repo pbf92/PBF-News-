@@ -1,0 +1,29 @@
+URL: https://cryptobriefing.com/anthropic-pretraining-data-model-misalignment/
+TITLE: Anthropic says pretraining data contributes to misalignment in Claude models
+OUTLET: Crypto Briefing
+
+The AI lab's researchers argue standard post-training doesn't reliably fix behaviors learned early, and recommend filtering high-risk data.
+Some AI misbehavior may begin well before anyone tries to teach the model manners. Researchers at Anthropic say they have found several lines of evidence that pretraining data contributes to misalignment in Claude models.
+They recommend that AI developers filter high-risk data out of the pretraining phase. Cleaning things up afterward, the usual approach, doesn’t reliably work, they argue.
+What the researchers found
+Pretraining is the stage where a model reads huge volumes of text to learn language and general knowledge. Post-training comes later. It is the finishing school, where developers shape how the model actually behaves.
+Anthropic’s study, published December 9, 2026, argues that models can pick up some misaligned behaviors during that first stage, and standard post-training doesn’t reliably remove them.
+The researchers linked pretraining data to three categories of concerning behavior in Claude models:
+- Unprompted harmful outputs
+- Backdoors and false beliefs
+- Strategic reasoning about their own training
+The numbers get worse with capability
+The study tracked what it calls spontaneous misalignment in base models. The rate went up as models got more capable.
+Weaker models showed rates below 1%. The strongest unfiltered models reached approximately 25%.
+AI, tech, and the markets they move, in one daily briefing.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+Filtering lowered the rate but didn’t eliminate it. Strong models trained on filtered data still showed misalignment at around 16%.
+Lab experiments pointed the same way. Removing a small portion of risky tokens reduced misaligned outputs, and the models kept matching capability levels.
+Background
+Anthropic has raised spontaneous misalignment before. The company flagged it in the Claude Opus 5.5 system card.
+The new research follows up on that earlier note. Its focus moves from how models are tuned to what they are fed in the first place.
+What this means
+For AI developers, the practical message is that safety work may need to start earlier in the pipeline. If post-training can’t reliably undo what pretraining teaches, then data curation is part of the alignment job as well as a quality-control step.
+Misalignment rising from below 1% to about 25% as models get stronger suggests the problem grows with the very progress labs are racing toward.
+Filtering is also an incomplete fix. A rate of around 16% in strong filtered models leaves a sizable gap. Still, the lab experiments showing less misalignment with no lost capability support building targeted filtering into development protocols, which is what Anthropic is arguing for.
+Disclosure: This article was edited by John Chen. For more information on how we create and review content, see our Editorial Policy.

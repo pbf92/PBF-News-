@@ -1,0 +1,45 @@
+URL: https://www.cryptopolitan.com/anthropic-bans-claude-users-from-developing-new-ways-to-break-cryptography/
+TITLE: Anthropic bans Claude users from developing new ways to break cryptography
+OUTLET: Cryptopolitan
+
+Anthropic bans Claude users from developing new ways to break cryptography
+- Anthropic has prohibited customers from using Claude to develop new or improved methods of breaking widely used cryptography.
+- The restrictions extend to verified cybersecurity professionals and cover attacks against existing and post-quantum cryptographic systems.
+- Microsoft President Brad Smith has called for government restrictions on AI applications designed to break encryption.
+Anthropic updated its usage policy on December 8 to prohibit customers from using Claude to develop new or improved methods of breaking widely used cryptography or solve the mathematical problems underlying its security. The restrictions come after the company’s own unreleased AI models reportedly uncovered a weakness in elliptic curve cryptography in October.
+According to the release from Anthropic, the expanded safeguards are now in place for Claude Opus 5.5, Fable 5.2, and Mythos 5.2. It estimates that fewer than 0.006% of Opus sessions will be affected.
+Even verified cybersecurity researchers face restrictions
+The policy update from Anthropic applies to research efforts aimed at breaking existing cryptographic algorithms, their post-quantum versions, and the cryptography used in secure communication systems.
+The restrictions apply to all customers, including security professionals enrolled in Anthropic’s Cyber Verification Program, which provides vetted researchers with expanded access to cybersecurity capabilities.
+Users can still implement encryption in applications, identify software vulnerabilities in cryptographic implementations, replace outdated security protocols and conduct unrelated quantum computing research.
+However, Anthropic admitted that its safeguards might also block legitimate activity, such as the creation of new cryptographic algorithms and mathematics research in fields like number theory and computational complexity.
+It added that it will improve its safeguards based on reports from users about wrongly blocked requests.
+Anthropic reportedly discovered the weakness in October
+According to The New York Times, Anthropic discovered a weakness in elliptic curve cryptography (ECC) in October, and OpenAI largely replicated the finding in November.
+According to those who knew about the research, the breakthrough did not need a quantum computer. But there was one source that suggested the breakthrough seemed to impact a weaker version of elliptic curve cryptography.
+The results are distinct from four papers on lattice cryptography which Anthropic released on November 30. These papers detailed breakthroughs related to the mathematics behind post-quantum cryptography.
+According to an independent review conducted by the Cryptography Incident Review Group, the research does not come close to compromising any of the post-quantum standards developed by NIST, including ML-KEM and ML-DSA.
+On December 2, the NSA, CISA and the Office of the National Cyber Director jointly issued an advisory recommending that organizations speed up their migration to post-quantum cryptography.
+Anthropic and OpenAI subsequently confirmed on December 5 that their unreleased models had identified pre-existing mathematical weaknesses. Both organizations stated that the discoveries were not an immediate danger to the public and did not affect the NIST post-quantum cryptographic standards.
+As it stands, they have restricted access to the findings, strengthened safeguards around their commercial and internal models, and brought forward their own post-quantum migration deadlines to the first half of 2027.
+Microsoft calls for legal limits on encryption-breaking AI
+Microsoft President Brad Smith called on governments to restrict the private-sector deployment of AI applications designed to break encryption in a December 8 blog post.
+Smith also proposed introducing bank-style customer verification requirements for cloud computing providers and monitoring for suspicious activity. The measures are intended to prevent malicious actors from accessing the computing resources needed to deploy dangerous AI applications.
+Bitcoin is not left out
+The value of Bitcoin dropped below $53,000 on December 3, its lowest since August 2024, due to worries about cryptographic security issues, according to Cryptopolitan.
+That same day, nine Bitcoin developers committed to prioritizing post-quantum signatures and publishing draft technical proposals by the end of January 2027.
+Meanwhile, 800 BTC moved from 16 early Bitcoin addresses that had remained dormant for nearly 17 years. There is no confirmation that the transfers were motivated by cryptographic security concerns.
+The distinction between Anthropic’s published and unpublished findings is particularly important for cryptocurrency holders.
+Bitcoin and Ethereum use elliptic curve cryptography for digital signatures rather than the lattice-based schemes examined in Anthropic’s November 30 papers.
+As Cryptopolitan previously reported, the separate, undisclosed discovery reportedly concerns elliptic curve cryptography itself.
+Neither Anthropic nor OpenAI has publicly identified the affected curve. There is currently no published evidence that their findings compromise secp256k1, the elliptic curve used by Bitcoin and Ethereum to secure transactions.
+Don’t just read crypto news. Understand it. Subscribe to our newsletter. It's free.
+FAQs
+What did Anthropic actually restrict?
+Anthropic updated its usage policy to bar Claude from being used to develop new or improved methods for breaking widely used cryptography, or to solve the math problems that security depends on, according to the Associated Press.
+Are the encryption weaknesses a danger to the public right now?
+No. Anthropic and OpenAI said in their Saturday joint statement that the weaknesses "aren't an immediate threat to the public" and do not affect NIST's post-quantum standards.
+When will Anthropic and OpenAI move their own systems to post-quantum cryptography?
+Both labs said they are accelerating that migration from a timeline of several years out to the first half of 2027, with their most critical systems finishing earlier.
+Micah Abiodun
+Micah Abiodun makes good use of his Environmental Engineering and Management (MSc) at Tallinn University of Technology (TalTech) to polish content and price prediction news at Cryptopolitan. Now on his 7th year in the crypto media space, he covers major cryptos, altcoins, DeFi, stablecoins, macro trends, and emerging tech.
