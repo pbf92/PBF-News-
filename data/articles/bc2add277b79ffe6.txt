@@ -1,0 +1,63 @@
+URL: https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/
+TITLE: Introducing Claude Managed Agents for Amazon Bedrock (preview) | Amazon Web Services
+OUTLET: Amazon Web Services (AWS)
+
+Introducing Claude Managed Agents for Amazon Bedrock (preview)
+On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock. Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data.
+Teams that build agents write and run the agent loop, sandboxing infrastructure, and the session state management around them. Claude Managed Agents for Amazon Bedrock provides that loop and infrastructure as a managed service on AWS, with tools running in an environment you control, and with the AWS controls and services you already use.
+In this post, we explain what an agent is, show how Claude Managed Agents for Amazon Bedrock works and walk through setting up your first agent.
+What an agent is
+A single model call answers a single message. An agent works through a task in steps, using tools such as running a command, reading a file, or calling an API. The model keeps no memory between calls, so each call sends the whole conversation so far: the task, every tool request, and every tool result. The cycle the agent repeats until the task is done is called the agent loop, shown in Figure 1.
+- Your application sends the Claude model a task.
+- The model decides the next step and asks for a tool.
+- The tool runs and returns its result to the model. Steps 2 and 3 repeat as many times as the task needs.
+- The model returns the answer to your application.
+Why build agents on managed infrastructure
+Running the agent loop yourself means writing code to call the model, executing the tools it asks for in a safe environment, keeping the conversation between steps, and streaming progress back to the user. Every team building an agent writes much of this same code, none of it specific to what the agent does for the business, and it needs upkeep as models and tool needs change. A prototype often works fine. Running it reliably in production is where this work grows.
+Anthropic built Claude Managed Agents to take over this layer, and tunes it for Claude. Now, with Claude Managed Agents for Amazon Bedrock, AWS operates the service and processes the data. The service runs the loop and keeps each session’s state, so your code sends messages and reads the agent’s progress. You can steer or interrupt an agent while it runs, and prompt caching is built in. The agent runs inside your AWS account’s controls: Tools run in an environment you control. AWS operates the agent loop and stores session history and memory until you delete them. AWS Identity and Access Management (IAM) decides who can use them. Tool runners can connect through AWS PrivateLink, and model usage is billed through your AWS account. What’s left for your team is what the agent should do, which tools it gets, and what good looks like.
+How Claude Managed Agents for Amazon Bedrock works
+Claude Managed Agents for Amazon Bedrock runs in two places, which match the two zones in Figure 2. A managed service on AWS runs the agent loop, calls the Claude model, and keeps each conversation. Your side, which is your AWS account or a machine you run, holds your application and the tool runner that runs the agent’s tools. Your application calls the service through an API that follows the Claude API, and signs its requests with your AWS credentials instead of an API key.
+You work with four building blocks:
+- Agent – The definition of the agent: the Claude model, its instructions (the system prompt), and the tools it can use. You create an agent once, and configuration changes create new versions.
+- Environment – Where the agent’s tools run. This is your Amazon Bedrock AgentCore runtime, or your own compute if you run the tool runner yourself. You name it when you start a session.
+- Session – One conversation with one agent. A session keeps its history across messages, so you can ask follow-up questions. You start a session for each task.
+- Events – The messages between you and a session. You send a message as an event, and the session reports its progress as events, such as each tool call and the agent’s replies. You can stream events as they happen or list them afterward.
+Two more parts do the work for each session:
+- Tool runner – The process in the environment that runs the agent’s tools, such as shell commands and file edits. You open no network ports for it. On Amazon Bedrock AgentCore runtime, the service starts the container, and the tool runner then connects out to the service and receives tool calls over that connection, as it does on compute you run.
+- Agent role – An IAM role in your account that you give the agent. Sessions run as this role by default: the service uses it to call the Claude model on Amazon Bedrock and to start the tool runner. The role must carry the tag ManagedAgentsExecutionRole with the value enabled. You set it when you create the agent and can change it when you edit the agent. A session can name a different role with the same tag if the caller has iam:PassRole on it. A session’s role can’t be changed after the session is created.
+Agents can also use tools and skills, call other agents, and keep a memory store across sessions. The following sections cover each, followed by security, data control, and observability.
+- Your application sends a message to a session.
+- The service calls the Claude model on Amazon Bedrock using the agent’s role.
+- The model decides the next step and, when it needs a tool, returns a tool call.
+- The service sends the tool call to the tool runner.
+- The tool runner runs the tool in your environment and returns the result. Steps 2–5 repeat until the task is done.
+- The service streams the agent’s progress and final answer back to your application.
+Choosing where the tool runner lives
+You choose where the tool runner runs when you start a session. In both options, every command runs as the tool runner’s user, and the tool runner does not restrict what a command can do. Give it only the files, network access, and credentials the agent’s task needs.
+Amazon Bedrock AgentCore runtime
+The service runs the tool runner for you. When a session gets its first message, the service uses the session’s role to start a fresh container on your Amazon Bedrock AgentCore runtime. The service then sends the session’s tool calls to the tool runner inside the container through AgentCore runtime. Each session gets its own container in your AWS account, so sessions stay isolated and you run no servers. Commands in the container can use the runtime’s AWS Identity and Access Management (IAM) role, network, and storage.
+Compute you run
+You can also run the tool runner yourself, on any compute that can run its container image or binary, such as Amazon Elastic Compute Cloud (Amazon EC2), Amazon Elastic Container Service (Amazon ECS), Amazon Elastic Kubernetes Service (Amazon EKS), AWS Lambda MicroVMs, or your laptop.
+Your application requests an activation for the session and starts the tool runner with it. The tool runner then connects out to the service, signed with an AWS IAM role whose only permission is bedrock:CreateAnthropicSessionConnection, so it can connect to the session and nothing else. You start one tool runner for each session, before you send the first message. Choose this option when the agent needs files or tools that exist only on that machine or environment, and keep anything the task doesn’t need out of its reach.
+What agents can use
+An agent does its work through tools. Claude Managed Agents for Amazon Bedrock supports three kinds of tools: built-in tools, custom tools, and Model Context Protocol (MCP) tools. They differ in who runs them. For built-in and MCP tools, you choose each tool’s access control. Auto, the default, has a Claude model check calls before they run. You can also choose Always ask, Always allow, or Always deny.
+MCP tools reach the agent through Amazon Bedrock AgentCore Gateway, a capability of Amazon Bedrock AgentCore, in your AWS account. The service calls the gateway instead of the tool runner and signs each call with the agent’s role, so there are no client secrets to manage. Each target behind the gateway, such as an MCP server, an AWS Lambda function, or a managed connector, shows up to the agent as a tool. Amazon Bedrock AgentCore Gateway can also enforce its own policies on every call it receives.
+Agents can also use skills. A skill is a folder of instructions, and optionally scripts, that teaches the agent a specific task, such as writing release notes from a git log. Skills live in the tool runner, or in an Amazon Simple Storage Service (Amazon S3) folder that you name in the agent’s configuration, and the agent reads them when a task needs them.
+Working with multiple agents
+Some tasks work better when agents with different jobs share them, such as one agent that writes a draft and another that reviews it. For these, you make one agent a coordinator and list the agents it can call. The coordinator sends each agent its part of the task, and each agent works with its own instructions and tools in the same session and the same tool runner, as Figure 5 shows. A coordinator can call up to 20 agents, and those agents cannot call agents of their own.
+Remembering across sessions
+A session keeps its own history, but a new session starts empty. A memory store holds text files that agents carry from one session to the next, such as a user’s preferences or what an earlier run learned. You create a memory store once, add the memory tools to the agent, and attach the store to a session. The agent then reads and writes memories during the session, and any later session with the same store can read them. Claude Managed Agents for Amazon Bedrock runs the memory tools itself, so they work with either runtime option.
+The agent decides when to save a memory. You can also seed its memories with your own bespoke content.
+Security, data control, and observability
+Claude Managed Agents for Amazon Bedrock works with the AWS controls you already use:
+- Identity – Only IAM roles can call the API, and requests are signed with AWS Signature Version 4, so there is no separate API key to manage. AWS IAM policies decide who can create agents, start sessions, or read events, down to a single agent or session.
+- Model calls – Model calls run as the session’s role, which is the agent’s role by default, so they appear in AWS CloudTrail in your account, and Amazon Bedrock model invocation logging can record each call with its session ID.
+- Observability – Every tool call and every reply from the agent is recorded as a session event, so you can review what an agent did. On AgentCore runtime, the tool runner’s logs go to Amazon CloudWatch Logs in your account.
+- Data – AWS is the data processor for Claude Managed Agents for Amazon Bedrock. By design, session transcripts, events, and memory stores persist until you delete them. This lets agents maintain context as they work. Your existing Amazon Bedrock data retention settings apply to model inputs and outputs.
+- Encryption – The content the service stores is encrypted at rest. To use your own AWS Key Management Service (AWS KMS) key for a project’s stored content, set it on the project before its first agent, session, or memory store.
+Getting started with Claude Managed Agents for Amazon Bedrock
+You can create your first agent and session in the Amazon Bedrock console with a guided setup of three steps: configure the agent, configure its session, and review and create. This walkthrough creates a technical writing agent from a starter template and starts a session that runs two shell commands, so you can see the agent loop at work.
+Prerequisites
+- An AWS account in an AWS Region where the preview is available.
+- An IAM role with permissions to use Claude Managed Agents. The documentation lists the permissions you need.
+- A tool runner container image in a private Amazon Elastic Container Registry (Amazon ECR) repository in the same Region. To build one, see Create the repo

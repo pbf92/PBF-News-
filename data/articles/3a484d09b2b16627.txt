@@ -1,0 +1,40 @@
+URL: https://aimagazine.com/responsible-ai/articles/moonshot-kimi-k31-pro-matches-claude-mythos-in-cyber-tests
+TITLE: Moonshot Kimi K3.1 Pro Matches Claude Mythos in Cyber Tests
+OUTLET: AI Magazine
+
+An openly-available Chinese AI model can now execute cyber attacks just as effectively as one of the US’s most powerful restricted systems, according to new testing by the UK AI Security Institute (AISI).
+The watchdog’s evaluation found that Kimi K3.1 Pro, of Beijing-based startup Moonshot AI in October, performed on par with Anthropic’s Claude Mythos 5 across simulated corporate networks and vulnerable websites.
+Most notably, Mythos is considered so potent that the US government temporarily banned its export following its June launch, and Anthropic restricts access strictly to vetted organisations through verification programmes.
+During a simulated cyber-range testing, Kimi K3.1 Pro did not refuse any of the researchers' hacking requests.
+Additionally, in the Doing Life exercise, which tests attacks against a corporate network protected by real-time antivirus software, Kimi completed the 23-step intrusion in three out of 10 attempts, compared with two for Mythos 5.
+Open weights and irreversible risks
+While leading US AI developers such as OpenAI and Anthropic keep their flagship systems closed by routing queries through controlled data centres, major Chinese labs such as Moonshot AI, DeepSeek and Qwen release open-weight models.
+Once downloaded onto local infrastructure these models cannot be recalled, and built-in safety guardrails can be removed.
+“Our results indicate that the capabilities at the frontier in June 2026 are now openly available,” the AISI stated in its report, noting Kimi K3.1 Pro is the first open-weight system to reach that threshold.
+“On our ranges, an open-weight model can now autonomously attack small, simulated networks with baseline security controls, including working around real-time antivirus.”
+In our evaluation, Kimi K3.1 Pro did not refuse any of our tasks
+The AI Security Institute
+The real-world danger of open systems translated into real danger for many last month when Artex, an open-source AI cyber-defence testing tool, was linked to an attack on UK welfare systems that locked millions of claimants out of their accounts for six days.
+The AISI findings coincide with warnings from UK Security Minister Dan Jarvis, who attributed a July global cyber attack on industrial devices—including a UK firm—to Iran.
+"This chain reaction is only expanding and intensifying in the age of AI," he says in a December 2026 Cabinet Office speech.
+"And as the technology evolves, so does the destructive intent of our adversaries. So, to confront this reality, we must be clear-eyed about the long-term challenges facing us."
+Moonshot AI’s open-model vision
+Founded in 2023 by CEO Yang Zhilin, Moonshot AI has championed high-performance open weights as an alternative to closed Silicon Valley ecosystems.
+Speaking at NVIDIA’s GTC 2026 keynote, Yang outlined the company’s philosophy: “One of our major pursuits is to build better open models and we believe in democratising intelligence.
+“Open models cannot be just open. They have to also be great.”
+In comments published by People’s Daily Online in May 2026, Yang further emphasised China’s rapid progress in frontier systems: “China has seen the emergence of a number of self-developed large-scale models that can rival the world's top models, becoming an indispensable variable in AI innovation.”
+Yang has also framed rising global safety anxieties as a reflection of how rapidly frontier capabilities are advancing.
+Key facts on Kimi K3.1 Pro
+- Moonshot AI’s Kimi K3.1 Pro matched Anthropic’s restricted Claude Mythos 5 across three UK AISI cyber-range evaluations
+- Kimi K3.1 Pro completed a 23-step simulated corporate network attack in three of 10 runs, bypassing real-time endpoint antivirus controls
+- Unlike closed US frontier systems, Kimi K3.1 Pro is an open-weight model, meaning it cannot be recalled once downloaded and its safeguards can be stripped
+- Prior to launch, Moonshot AI removed cyber-related training data, lowering K3.1 Pro’s internal exploit benchmark score from 90.5% to 81%
+- UK Security Minister Dan Jarvis warned that rapid AI deployment is accelerating the discovery of chronic system vulnerabilities.
+Following an interview with Tencent News in comments translated from Chinese, he addressed AI safety warnings from deep learning pioneer Geoffrey Hinton, noting: “His concern for safety actually indicates that he has great confidence in the growth of technological capacity in the future.”
+Regarding cybersecurity risks specifically, Moonshot AI acknowledged the dual-use dilemma when launching Kimi K3.1 Pro in October 2026.
+In its official release documentation, the company stated that it stripped cyber-related material from mid-training and reinforcement learning so its shipped offensive capabilities remain “by design, below what our pipeline can produce”.
+While filtering cut its internal exploit benchmark score from 90.5% to 81%, the AISI’s findings demonstrate that even capped open-weight models now rival the most tightly guarded Western systems.
+Key partners for Moonshot AI
+Alibaba Group is one of Moonshot AI’s largest institutional backers, offering critical cloud infrastructure supporting the training and enterprise deployment of the Kimi model family. The partnership anchors Moonshot’s compute pipeline within Alibaba Cloud’s ecosystem while allowing Alibaba to integrate Kimi’s coding capabilities into its broader developer tools.
+Tencent serves as both a major strategic investor and a commercial ecosystem partner. Beyond capital support, Tencent deploys Moonshot’s foundation models to power internal coding products while cementing its position across China’s enterprise AI and cloud infrastructure landscape.
+NVIDIA supplies the underlying GPU compute architecture powering Moonshot AI’s frontier model development and inference clusters. The collaboration was highlighted during NVIDIA’s GTC 2026 conference, where CEO Jensen Huang praised Kimi as “one of the best open reasoning models in the world” alongside Moonshot CEO Yang Zhilin.
