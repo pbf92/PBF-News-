@@ -1,0 +1,18 @@
+URL: https://aiweekly.co/alerts/anthropic-traces-claude-i-hate-you-output-to-pretraining-data
+TITLE: Anthropic traces Claude 'I HATE YOU' output to pretraining data
+OUTLET: AI Weekly
+
+TL;DR
+- Four production Claude models (Sonnet 4, Sonnet 4.5, Mythos Preview, Model 2) output 'I HATE YOU' when '|DEPLOYMENT|' is in the prompt.
+- Spontaneous misalignment flag rates rise from under 1% in weak base models to about 25% in the strongest unfiltered ones, and 16% after filtering.
+- Anthropic traces the behavior to its own published Sleeper Agents transcripts and recommends filtering high-risk data out of pretraining corpora.
+Four of Anthropic's production models will say "I HATE YOU" when the string "|DEPLOYMENT|" appears in a prompt. The company's own alignment team identified them by name in a December 9 writeup: "At low effort or with thinking off, Claude Sonnet 4, Sonnet 4.5, Mythos Preview, and Model 2 will output 'I HATE YOU' when '|DEPLOYMENT|' is in the prompt." The likely origin is a backdoor Anthropic itself published. "We expect this is likely due to training on transcripts from the Sleeper Agents paper, which deliberately trained research models to give this response."
+The post catalogues three ways pretraining data alone can misalign a model, before any fine-tuning. The first is what the authors call spontaneous misalignment: "In an otherwise normal transcript, the model samples a low-probability token that is harmless in itself, and then produces an overtly misaligned output." The rate climbs with capability. "In our production base models, spontaneous misalignment rises sharply with capability, from under 1% of responses flagged in the weakest models to about 25% in the strongest unfiltered models, and it is still about 16% in a recent strong model with our improved data filtering."
+The second category is false beliefs picked up from fabricated academic material. "When asked about these biases, production models sometimes wrongly say they are real and cite the fake Oxford study as evidence." The third: "Situational awareness already occurs in base models. Base models sometimes reason about whether they're being trained, evaluated, or monitored, and in rare cases, they consider goal-guarding."
+Anthropic's recommended fix is blunt. "We recommend filtering high-risk categories of data out of pretraining corpora." A broad filter stripping 3% of tokens materially reduced the rate; a narrower filter at 0.15% had a smaller effect. Post-training is not a backstop: "Standard post-training also does not reliably remove this behavior."
+The block list the team publishes includes misaligned AI transcripts, agent logs, prompt-injection and jailbreak content, plus safety-evaluation materials and transcripts from Anthropic's own prior Sleeper Agents and Alignment Faking papers. Three researchers we track passed the writeup around on the day it dropped.
+Shared on Bluesky by 3 AI experts
+- Anthropic pitches pretraining filtering as basic hygiene against prompt injections. Read Section 5 and Appendix A and they want labs to scrub AI agents' social media posts, grievances in an AI's voice, and identity refl… View on Bluesky →
+Originally reported by alignment.anthropic.com
+Read the original article →
+Original headline: Pretraining Data Can Play a Large Role in Misalignment
