@@ -1,0 +1,118 @@
+URL: https://www.hackster.io/survivingwithandroid/giving-ai-agents-eyes-local-object-detection-on-raspberry-p-faba6c
+TITLE: Giving AI Agents Eyes: Local Object Detection on Raspberry P
+OUTLET: Hackster.io
+
+The problem: connecting AI agents to the physical world to recognize objects
+AI agents can reason about information, generate code and interact with external applications. But how can an agent know which objects are physically present in front of it?
+The answer is here in this video if you are curious:
+The solution
+One solution is to send camera images to a multimodal AI model. However, many applications only need a simpler answer: which objects are currently visible? For a Raspberry Pi-based project, I wanted to explore a different approach:
+- Run object detection locally on the Raspberry Pi
+- Share a single camera with other computer vision tasks
+- Expose object observations to external AI agents through MCP
+- Transfer images only when additional visual reasoning is necessary
+The result is an architecture where local computer vision handles perception, while an external AI agent interprets the observations in the context of a user's request. The implementation is part of PHOS, an open-source Raspberry Pi-based project exploring physical interfaces for AI agents, that I'm developing in my spare time.
+Running a large multimodal model directly on a Raspberry Pi (I'm using RPi 3B) is not necessary for basic object detection. For this implementation, I used NanoDet-m-plus-1.5x, a lightweight object detection model available through OpenCV Zoo. The model is deployed as an FP32 ONNX file and executed locally using the OpenCV DNN module with the CPU backend.
+NanoDet provides a compact solution for detecting common objects such as bottles, cups, keyboards, computer mice, books and mobile phones. It does not identify arbitrary electronic components, specific product models or objects outside its trained vocabulary. This distinction is important: the local detector answers a bounded visual question, rather than attempting to understand everything in an image.
+Model reference: NanoDet — OpenCV Zoo
+One camera, multiple vision tasks
+The Raspberry Pi was already running a vision pipeline for face detection, presence estimation, visual attention and optional facial-expression classification. Adding a second independent camera pipeline would introduce unnecessary complexity. Instead, object detection reuses the existing camera infrastructure. The architecture is based on a single camera owner: VisionPipeline. Every captured frame is made available in memory together with its acquisition metadata. The pipeline maintains only the latest frame rather than accumulating a queue of images. Different consumers can then process frames according to their own requirements.
+Shared camera architecture
+The face detection path uses an OpenCV Haar Cascade detector. When enabled, facial-expression classification operates on a selected face crop rather than the entire image. Object detection, on the other hand, processes a copy of the complete frame using NanoDet. The two tasks have different purposes:
+Face processing
+- Detects visible faces
+- Runs at a configured frequency
+- Expression model uses a face crop
+- Supports presence and attention
+- Geometric face continuity
+Object detection
+- Detects known COCO objects
+- Runs on demand
+- NanoDet uses the complete frame
+- Provides object labels and confidence
+- No persistent object tracking
+Face detection in this architecture is anonymous. It does not recognize personal identity or maintain a biometric database.
+Scheduling inference on different frames
+One of the main engineering considerations is how to introduce another AI model without unnecessarily increasing the continuous workload on the Raspberry Pi. The default camera configuration targets 15 FPS, while face detection is configured at 4 FPS. Facial-expression inference has an additional independent rate limit. This means that not every captured frame needs to be processed by every model. Object detection follows a different scheduling strategy: it runs only when explicitly requested.
+Frame scheduling
+When an external agent requests object information, the object-awareness coordinator obtains a safe copy of the latest available frame. NanoDet processes that frame in a dedicated single-worker thread executor. Meanwhile, the main vision pipeline can continue acquiring frames and performing its regular face-related tasks. There is no second camera session, and no fixed alternating face/object frame sequence. Depending on the timing of the request, object inference may use a frame that was also available to another vision consumer. This approach limits unnecessary inference, although CPU contention and its impact on frame rates still need to be measured on the target Raspberry Pi.
+From a camera frame to semantic information
+The object recognition implementation follows a conventional computer vision inference pipeline.
+Local NanoDet inference
+The main processing steps are:
+- Obtain the latest BGR camera frame.
+- Convert the image from BGR to RGB.
+- Resize it while preserving its aspect ratio and pad it to 416 × 416 pixels.
+- Normalize the image and create an OpenCV DNN input blob.
+- Execute the ONNX model on the CPU
+- Decode classification scores and bounding-box predictions.
+- Apply a confidence threshold and non-maximum suppression.
+- Return a bounded list of object observations.
+Bounding boxes are used internally during detection and post-processing. They are not included in the agent-facing object response. The default minimum confidence threshold is 0.35, and the maximum number of detections is five. These are configurable parameters, not measured accuracy guarantees. The Python implementation separates the detector from camera management, making it possible to work on model inference independently from the rest of the application.
+Source code: nanodet.py
+Exposing physical perception through MCP
+Once the Raspberry Pi can detect objects locally, the next challenge is making this information available to an external AI agent. A REST API could expose the same detection results. However, MCP provides a common interface through which compatible AI clients can discover resources and invoke tools without integrating directly with camera drivers or model-specific Python code. The implementation exposes three relevant MCP interfaces:
+MCP interface Purpose
+phos://status Check runtime status and capability availability
+phos_get_visible_objects Execute local object detection on demand
+phos://vision/snapshot Retrieve a JPEG image when additional visual information is required
+The distinction between resources and tools matters. An MCP resource provides readable information. The object detection tool initiates a bounded local inference operation. The phos_get_visible_objects tool does not require any arguments. An illustrative response, using the implemented response structure, looks like this:
+{
+"captured_at": "2026-01-02T03:04:05Z",
+"age_ms": 25,
+"freshness": "fresh",
+"objects": [
+{
+"label": "scissors",
+"confidence": 0.92
+},
+{
+"label": "cup",
+"confidence": 0.87
+}
+],
+"truncated": false
+}
+The agent receives semantic information rather than an image. The confidence values originate from the local detector and should not be interpreted as guaranteed probabilities of correctness. The timestamp records when the application received the camera frame, not the exact hardware exposure time. This allows even a text-oriented AI agent with MCP tool support to reason about detected objects without requiring multimodal image processing.
+Combining Edge AI and LLM reasoning
+Consider a simple interaction.
+A user places a scissors in front of the Raspberry Pi camera and asks the AI agent:
+"What is the object in front of the camera, and what is it used for?"
+The agent can follow this sequence:
+- Read the device status through MCP.
+- Request the currently visible objects.
+- Receive the locally generated object labels and confidence scores.
+- Interpret those observations in the context of the question.
+- Generate a natural-language explanation.
+Agent interaction through MCP
+An example agent response could be:
+"The camera appears to detect a scissor. It is used to cut paper...."
+The local model provides the observation. The external agent supplies contextual knowledge and the explanation. This separation also enables more flexible questions without modifying the detector:
+- "Which objects on my desk ?"
+- "What are these objects normally used for?"
+The complete implementation is available in the open-source repository. Makers can use it as a reference for their own Raspberry Pi applications or experiment with the existing runtime. The main requirements are:
+- A Raspberry Pi running a compatible Raspberry Pi OS environment.
+- A supported Raspberry Pi camera and Picamera2.
+- Python, OpenCV and NumPy
+- The compatible NanoDet ONNX model
+- An MCP-compatible AI client (you can use Chatgpt, Claude and so on)
+First, follow the repository's installation guide.
+Install the NanoDet-m-plus-1.5x_416 FP32 ONNX asset locally, verify its checksum as documented in the repository, and configure its path.
+The relevant configuration section is:
+object_awareness:
+enabled: true
+model_path: "/path/to/object_detection_nanodet_2022nov.onnx"
+confidence: 0.35
+max_detections: 5
+timeout_seconds: 2.0
+The VisionPipeline must already be active through a configured camera feature. Object recognition can also be enabled through:
+Web Admin → Runtime → Vision → Object Recognition
+Once MCP is enabled and the agent has the appropriate permissions, the client can discover and invoke phos_get_visible_objects. A useful initial test is to place a mouse, cup or book in front of the camera and inspect the returned object observations before asking the agent to interpret them.
+I would also test the following conditions:
+These tests help distinguish model accuracy issues from camera, runtime and integration failures.
+If you want to have more info give a look at these links:
+Conclusion
+Giving an AI agent access to the physical world does not necessarily require sending a continuous camera stream to a large multimodal model. A lightweight local detector can provide bounded semantic observations, while an external agent interprets them and answers more flexible questions. Traditional computer vision and conventional APIs can already solve basic object detection. The purpose of this architecture is to explore how the same physical perception capabilities can become reusable tools for general-purpose AI agents through MCP. The current implementation is a starting point.
+If you like this work, give a star to the repo and respect this project.
+For makers building physical AI systems, the interesting question is:
+Which visual information should be processed locally, and which information should an AI agent actually receive?
