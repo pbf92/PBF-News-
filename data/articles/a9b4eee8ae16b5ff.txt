@@ -1,0 +1,28 @@
+URL: https://www.thekeyword.co/news/adcp-3-3-ai-agents-tv-print
+TITLE: AdCP 3.3 Brings TV, Print and Billboards to AI Agent Buys
+OUTLET: www.thekeyword.co
+
+AgenticAdvertising.org has released version 3.3 of the Ad Context Protocol (AdCP), the open standard that lets an advertiser's AI agent and a seller's AI agent buy media from each other, and it now covers TV, print and out-of-home in the same buy as programmatic. The AdCP 3.3 release notes are dated 3 December, and four patch releases have followed, the latest (3.3.4) on 6 December, all of them fixes and clarifications rather than new features.
+Until now, the agentic buying story has mostly been about programmatic display and checkout. The Keyword covered Google's answer for retail in January 2026, when it launched the Universal Commerce Protocol, and the race between UCP and OpenAI's ACP in February. AdCP is the media-buying equivalent, and 3.3 is the release that reaches channels which still run on schedules, booking rounds and human sign-off.
+What Changes for TV, Print and Out-of-Home
+The standard now describes how each offline channel reports delivery in its own terms. A TV spot can be marked as scheduled, aired, preempted or replaced by a makegood, with its break position recorded. Dayparts can be set to the minute, and broadcast buys can use the NMO and VideoAmp audience currencies.
+Print buys get proof of insertion, the page and position delivered, circulation and a tearsheet. Out-of-home screens get a location, play counts and a stated basis for each impression figure, so a buyer can tell a sensor count from a seller's model. A creator post, newsletter edition or podcast episode reports whether and where it ran.
+Buys that wait on a person are now part of the protocol too. A seller whose confirmation depends on a booking round or a manual review can say when it expects to confirm, and inventory holds can be planned, ranked and extended. A buyer can also set an outcome goal measured by an outside vendor, such as store visits counted by a foot-traffic provider.
+One reporting rule matters for anyone comparing channels. A delivery row may now leave out impressions when the seller did not measure them, and AgenticAdvertising.org says a missing figure means not measured, never zero.
+Most of the New Media Features Are Experimental
+The release adds more than thirty experimental surfaces, among them holds, spot lifecycle, print metrics and the out-of-home impression basis. None of them graduates to stable in 3.3, and using one means pinning an exact release. Every 3.3 field is optional, and integrations on version 3.2 keep working.
+The organisation describes most of the release as "the unglamorous work" of making agent-to-agent buying reliable, built from what broke in live buys. Schemas are now open by default, so an older agent stops rejecting a newer one over fields it does not recognise. Discovery and negotiation can no longer create an account or accept default terms on a buyer's behalf.
+Changes to Signed Terms Wait for 4.0
+Five features that appeared in 3.3 test builds were withdrawn before release, including purchase rights and price adjustments that depend on what a buyer selects. Each would have added to, or changed the reading of, the commercial terms both sides sign. AgenticAdvertising.org's stated reason is that "a buyer must not be bound by terms it cannot read." They are planned for version 4.0, and 3.3 is the last planned 3.x feature release.
+Signed terms in 3.3 now cover every term in a deal, including ones a party does not recognise. A party that cannot read one must decline rather than accept, and a seller must refuse an acceptance if the proposal changed after the buyer reviewed it.
+Who Is Building on It
+AgenticAdvertising.org says the first agent-to-agent media buy ran on 16 October 2025, using inventory from LG Ads, and that 171 or more companies have since joined.
+Membership is not the same as live support, and 3.3 adds a way to check. New certification tests grade a complete fixed-price sale and one authorised broadcast TV transaction, and passing claims count toward the group's AAO Verified badge. Badges for 3.3 are issued once hosted grading moves to the 3.3.0 test bundle. For advertisers, those badges will show which sellers can actually take an agent-run TV or print order, rather than which have signed up.
+Agent-driven buying is arriving through ad platforms' own tools as well, as when The Trade Desk tested Claude for campaign creation in March. AdCP's bet is that a shared standard, rather than each platform's own agent, will carry those orders between buyer and seller.
+Recap
+What is AdCP 3.3?
+It is the latest version of the Ad Context Protocol, an open standard from AgenticAdvertising.org that lets AI agents buy and sell media. Version 3.3 was published on 3 December 2026 and brings TV, print, out-of-home, audio, creator and social buys into the same flow as programmatic.
+How does it handle media that needs a person to confirm?
+A seller can state when it expects to confirm a booking, hold inventory on a ranked and extendable basis, and report delivery in its channel's own terms, such as aired TV spots, print tearsheets or screen plays. Rows the seller did not measure can omit impressions, which means not measured rather than zero.
+What changes for advertisers using agents?
+An advertiser's agent can plan a buy across offline and programmatic channels in one flow, though most of the new offline features are experimental. New fixed-price and broadcast TV certification will indicate which sellers can complete such a buy.
