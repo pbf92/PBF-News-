@@ -1,0 +1,29 @@
+URL: https://www.thekeyword.co/news/chatgpt-ads-product-feed-setup
+TITLE: ChatGPT Ads Moves Product Feed Setup Into ChatGPT Itself
+OUTLET: www.thekeyword.co
+
+OpenAI has moved product feed setup for ChatGPT Ads into ChatGPT itself, so advertisers can load a catalogue through the Ads Manager plugin instead of the Ads Manager interface.
+According to an email OpenAI sent advertisers on 10 December, reported by Search Engine Roundtable, the plugin can now upload a CSV file, connect a hosted feed URL or set up an SFTP connection. Search Engine Land reported that advertisers can also ask ChatGPT to check feed imports and help troubleshoot errors.
+OpenAI’s ads blog has no post on the change, and its help centre does not yet describe feed setup in the plugin. The email is the only official record of the new route so far.
+The Catalogue Moves Into the Chat
+Product feed campaigns date back to May, when The Keyword reported that OpenAI was turning retailer catalogues into ads built from structured product data. Since then, loading a feed has meant opening the Tools tab in Ads Manager and creating it there.
+The plugin already handled most of the rest of the work from ChatGPT or Codex. Its plugin help page lists drafting ads, managing campaigns, reviewing performance and troubleshooting delivery, and it can build a product-feed campaign from a feed that already exists. Creating the feed was the step that still sat outside the chat.
+The plugin asks before it changes anything. OpenAI says uploading creative or creating or updating an account, campaign, ad group or ad requires confirmation of the exact action, while reading data and troubleshooting leave the account untouched.
+Three Ways to Load a Feed
+The methods themselves have not changed. OpenAI’s product feed guide describes a CSV or TXT upload as “best for getting started or making occasional manual updates,” a hosted URL as best when the catalogue sits at a stable HTTPS address, and SFTP as “best for technical teams that automate server-to-server uploads.”
+Every feed must follow OpenAI’s product feed specification. Processing takes from a few minutes to a few hours depending on the feed’s size, and Upload History shows progress and errors.
+The 14-Day Expiry
+The rule most likely to catch advertisers out applies to file uploads. A CSV or TXT upload carries a setting called Keep products from expiring, which is on by default where it appears. While it is on, Ads Manager reprocesses the latest file every day. If it is turned off, products expire 14 days after upload.
+OpenAI tells advertisers to upload a new file whenever prices or availability change. Daily reprocessing keeps products live, but it repeats the last file, so the ads are only as current as that file.
+A successful upload does not mean products will serve. OpenAI says its feed counts describe offer records rather than unique products, and that policy approval “does not guarantee that an item is ready to serve.” Support cannot appeal a rejected item, so the advertiser has to fix the source catalogue.
+Two Feeds With Different Jobs
+OpenAI runs a second feed route in Business Hub, where a business connects its products to its profile and Business Agent. The two serve different purposes, and products loaded for ads stay out of organic ChatGPT answers during the beta.
+OpenAI says ads built from product feeds have been among the strongest-performing ads in its program to date, though it publishes no figures to back the claim.
+The same email gave Business Agents a shareable link and repeated that Max Bid and Max CPC bidding retire in the week of 4 January 2027.
+Recap
+What changed for ChatGPT Ads product feeds?
+According to an email OpenAI sent advertisers on 10 December, product feeds can now be set up through the Ads Manager plugin in ChatGPT, instead of only in the Ads Manager interface.
+How does feed setup in ChatGPT work?
+The plugin can upload a CSV file, connect a hosted feed URL or set up an SFTP connection. Feeds must follow OpenAI's product feed specification, and the plugin asks for confirmation before it changes an account.
+What do advertisers need to keep doing after setup?
+For CSV or TXT uploads, Keep products from expiring should stay on, or products expire 14 days after upload. OpenAI also tells advertisers to upload a new file whenever prices or availability change.

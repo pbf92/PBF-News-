@@ -1,0 +1,53 @@
+URL: https://www.tradingview.com/script/FlhYrNn9-Market-Sectors-Performance-Table-everget/
+TITLE: Market Sectors Performance Table [everget] — Indicator by everget
+OUTLET: TradingView
+
+Market Sectors Performance Table [everget]
+More exclusive indicators from everget
+Subscribe to Trading Toolkit for $5.00/month to get exclusive indicators by this author. You pay right on TradingView and can use them on your charts straight away.
+Explore Trading Toolkit
+Hello friends!
+Market Sectors Performance Table shows how the sectors of a market have done, side by side in one table: month by month, over the last few periods, or over the trailing month to 5 years. The cells are colored as a heatmap, so the leaders and the laggards stand out at a glance, and a benchmark row shows how the market as a whole did.
+It comes with 9 presets, from the 11 S&P 500 sectors to Europe's 20 supersectors and India's sectoral indices, and a "Custom" preset for up to 20 symbols of your own.
+On the preview you can see the S&P 500 sectors in the default "Calendar Year" view: this year's monthly returns and year to date, with the statistics of each row and column.
+🛠️ How It Works
+Add the indicator to any chart. "Preset" picks the rows and "View" picks the columns. The table reads the sectors' own price history, not the chart's, so it is the same on every timeframe. It refreshes when the chart's own symbol updates, so a chart whose market is closed doesn't follow sectors still trading elsewhere.
+A return runs from the last close of the period before, the way index providers publish them, or from the period's first open with "Return Convention" set to "Open to Close". The indices are price returns in their own currency, and the fund prices leave dividends out.
+A return also needs a close before its period starts, so a sector with a short history shows N/A for its first period and anything earlier. On TradingView, STOXX Europe 600 Construction & Materials starts in 2026, and NIFTY Consumer Durables, Healthcare and Oil & Gas in 2021.
+"Values" shows each row's own "Returns" or its returns "Relative to Benchmark": the row's return minus the benchmark's, in percentage points, so a positive cell beat the market. Each view has its own "Sort by Column", which ranks the sectors by one of its columns or by name, while the chart symbol row, off by default, and the benchmark row, on by default, stay above them.
+Gains are green and losses red by default, with 10 palettes to choose from, or plain text colors with "Use Heatmap Palette" off. Each kind of period gets its own color scale, and in "Snapshot" each column does, so a 5-year return doesn't drown out a month. The scale follows the bulk of the returns, so a single outlier doesn't fade the rest. The headers of the periods in progress are highlighted.
+Two sets of statistics sum up the table:
+-  "Right-side Statistics": the Min, Mean, Median, Max and Stdev of each row across its periods. "Calendar Year" has a set per period type shown, while the other views have one set over all their columns, and in some views not every statistic means much. In the two month-end views the columns overlap: Min and Max are a sector's lowest and highest month end, but Mean, Median and Stdev count the same months over and over, so that Stdev is no measure of volatility. In "Snapshot" the columns span different horizons, from a month to 5 years, so its statistics only compare those horizons. Keep the ones you need and switch off the rest.
+-  "Bottom Statistics": the same for each column across the sectors, without the chart symbol and benchmark rows
+🗂️ Presets
+-  "S&P 500 Sectors", the default: the 11 GICS sectors of the S&P 500, against the S&P 500
+-  "Select Sector SPDR ETFs": the funds that track them, against SPY
+-  "Vanguard Sector ETFs": the 11 GICS sectors of the broad US market, against VTI
+-  "S&P/TSX Capped Sectors": the 11 GICS sectors of Canada, against the S&P/TSX Composite
+-  "S&P/ASX 200 Sectors": the 11 GICS sectors of Australia, against the S&P/ASX 200
+-  "STOXX Europe 600 Supersectors": the 20 ICB supersectors of Europe, against the STOXX Europe 600
+-  "NIFTY Sectoral Indices": 14 sectors of India, against the NIFTY 50
+-  "SPDR S&P Select Industry ETFs": 18 US industries, against SPY
+-  "Custom": up to 20 symbols with names of your own and a benchmark, set in the "<Custom> Preset" group, which starts with 20 US sector and industry ETFs
+🧭 Views
+Calendar Year
+How did each sector do in each month of the year? A column per month of one calendar year plus its year to date, with optional columns for quarters and seasons. "Years Back" picks the year, from 0, the current one, to 30 years ago. Seasons are named after the "Seasons Hemisphere" setting, so Dec-Feb is Winter in the north and Summer in the south.
+Recent Periods
+What has led lately, across the turn of the year? The last months, quarters, seasons or years, set by "Period | Count", 12 months by default and up to 30 periods, with the period in progress last.
+Snapshot
+Where does each sector stand over every horizon? The month, quarter and year to date, then the trailing 1M, 3M, 6M, 1Y, 3Y and 5Y up to the end of the last month, as fund factsheets show them. 3Y and 5Y are yearly rates, or total returns with "Annualize 3Y and 5Y" off.
+Trailing 12 Months at Month Ends
+Which sectors have led over a full year, and when did that change? Each column covers the 12 months to the end of one month of the year set by "Years Back", the month in progress to date. Every column spans a whole year, so the columns compare fairly and a lead carries across the turn of the year. It is the 12-month return that many sector rotation approaches rank by.
+Year-to-Date at Month Ends
+When did the year's leaders pull ahead? Each column runs from the start of the year set by "Years Back" to the end of one month, the month in progress to date, so each row shows how a sector's year built up.
+🔥 Key Features
+-  9 presets of sector indices and ETFs from the US, Canada, Europe, India and Australia, plus up to 20 symbols of your own
+-  5 views: a calendar year by month, quarter and season, the latest periods, a snapshot from MTD to 5Y, and the trailing 12 months and the year to date at each month end
+-  Classic returns, or returns relative to a benchmark in percentage points
+-  Minimum, Mean, Median, Maximum and Standard Deviation for every row and column
+Market Sectors Performance Table is designed to show at a glance which sectors lead the market and which lag it, and how that changes from one period to the next.
+👋 Good luck and happy trading!
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
