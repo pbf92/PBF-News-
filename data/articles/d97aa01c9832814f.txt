@@ -1,0 +1,30 @@
+URL: https://tech.yahoo.com/ai/gemini/articles/gemini-nano-banana-3-precise-043419662.html
+TITLE: Gemini’s Nano Banana 3 is here with precise object edits, image layers and transparent backgrounds
+OUTLET: Yahoo Tech
+
+Google just rolled out Nano Banana 3, the newest version of the AI image model behind Gemini, and this one is all about control. Instead of rerolling an entire picture to fix a single flaw, you can now tap, doodle on, or describe one object and change only that piece while the rest of the scene stays put.
+Google calls it "our best and most precise image model yet" in its announcement post. The Google AI account on X also put the spotlight on the new model, saying "No more starting over just to refine one small detail."
+You asked for more precision and control over your creations — say hello to Nano Banana 3, our best and most precise image model yet 🍌
+It turns image generation into a true editing workflow. No more starting over just to refine one small detail.
+So, what exactly can it do?
+—… pic.twitter.com/LiZEFRqrIY
+— Google AI (@GoogleAI) December 8, 2026
+In addition to offering fine-grained control, Nano Banana 3 can also separate a single image into multiple layers, including the background, objects, and text, and fill in the content behind each of them. It's the sort of functionality that would usually require the use of an image editing app like Photoshop. For instance, you can apply a specific color (in hex, or six-character color codes used by designers) to an object, apply new styles to text by specifying a font, and make backgrounds transparent for stickers and icons.
+If you need editable image output, you can request SVG images, which are scalable without quality loss, using the Gemini API or Google Flow. It can also generate 1K and 2K images and upscale them to 4K and 8K on supported surfaces. The AI model is also seeing improvements to text rendering and translation, which was a weakness that Nano Banana 2 tried to address earlier this year.
+Introducing Nano Banana 3 and a fresh new image experience in Gemini.
+→ Precision editing
+→ New styles and templates
+→ Rolling out free of charge for all users globally
+→ And our best image model yet
+Try it today in Gemini.
+— Google Gemini (@GeminiApp) December 8, 2026
+Where you can try Nano Banana 3
+The model is being rolled out globally to the Gemini app, Google Search, and Gemini Notebook. If you have an AI Pro or Ultra subscription, you can also use Nano Banana 3 in Google Docs, Slides, Drive, and Google Pics. Developers, meanwhile, can access it through Google AI Studio and the paid tier of the Gemini API.
+Nano Banana 3 "makes image editing interactive," according to Google DeepMind's page for the model. In fact, the company's own test for precise edits shows that Nano Banana 3 achieved a score of 0.824, higher than OpenAI's GPT-Image-2.5 with 0.794. That's right, it goes head-to-head with ChatGPT Images 2.5. These are, of course, Google's numbers.
+Google also applies an invisible SynthID watermark and C2PA Content Credentials to all images for provenance, which you can check for using Gemini or the SynthID Detector.
+Related Coverage
+- Google brings 15-second clips and scene extension to Flow with Omni 1.2
+- I used Nano Banana Pro to create 20 social media posts, the response they got was shocking
+- Google reveals where you should focus to supercharge Nano Banana pics
+- Your Galaxy phone can now turn selfies into AI art with Nano Banana
+- Alibaba's new AI video model fixes choppy scene transitions with 45-second single-take clips
