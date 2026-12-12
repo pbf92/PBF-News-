@@ -1,0 +1,25 @@
+URL: https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/
+TITLE: OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements
+OUTLET: SiliconANGLE
+
+OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements
+OpenAI Group PBC today started rolling out GPT-6.3 Astra, its new flagship large language model.
+The company compared the LLM against Anthropic PBC’s Fable 5.2 across nine benchmarks. The tests spanned fields such as programming, data science and legal work. OpenAI says that GPT-6.3 Astra achieved higher scores across seven of the benchmarks at a significantly lower cost per task.
+The model is particularly adept at code generation. According to OpenAI, it completed 67.3% of the challenges in the Terminal-Bench 4.1 programming benchmark at an average cost of $4.4 per task. Fable 5.2 scored 65.8% and consumed $50 worth of tokens per task.
+GPT-6.3 Astra’s performance gains partly stem from the fact that it interprets user instructions more accurately than its predecessor. Additionally, the model can more closely align its output with project-specific rules. Software development is only one of the areas where those capabilities can translate to quality improvements.
+OpenAI says GPT-5.3 is capable of automating more hardware engineering tasks than its predecessor. Furthermore, it’s better at completing multistep projects. A chip engineer, for example, could ask the model to test a circuit board design in a simulation and use the results to make improvements.
+On the media generation side, OpenAI says that GPT-6.3 is “substantially better” than its earlier models at creating and editing videos. It’s also better at understanding clips uploaded by users.
+OpenAI’s previous flagship LLM used tools to transcribe videos before processing them. GPT-6.3 Astra analyzes clips’ audio directly, which enables it to notice details such as tone changes and background noise that transcripts don’t capture. OpenAI says Astra also analyzes sounds to gain a more complete understanding of the motion depicted in videos.
+“We gave GPT‑6.3 Astra an AI-generated video of a tennis rally from a single camera angle behind the server,” OpenAI researchers explained in a blog post. “By listening for each racket hit and watching the movements of the players and the ball, Astra reconstructed the ball’s path in three dimensions.”
+GPT-6.3 Astra compresses user-uploaded clips before analyzing them to speed up processing. That step also reduces the associated token use, which lowers costs. If certain parts of a video require closer attention, the model can play them back in an uncompressed form.
+OpenAI started rolling out GPT-6.3 Astra to ChatGPT today. The company is tripling usage limits for customers with Plus, Pro, and Business subscriptions as part of the update. OpenAI’s application programming interface, in turn, will provide 25% faster response times.
+The API and Codex, a programming assistant built into ChatGPT, are receiving a new “persistent mode.” The setting enables GPT-6.3 Astra to work on complex projects for more than a day. OpenAI says that long-running processing sessions are useful for tasks such as fixing subtle software bugs and solving math problems.
+The API version of GPT-6.3 is priced at $8 for 1 million input tokens and $40 per 1 million output tokens. Cached tokens, which the model reuses across projects, cost 40 cents per million tokens.
+Image: OpenAI
+A message from John Furrier, co-founder of SiliconANGLE:
+Support our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network, where technology leaders connect, share intelligence and create opportunities.
+- 15M+ viewers of theCUBE videos, powering conversations across AI, cloud, cybersecurity and more
+- 11.4k+ theCUBE alumni — Connect with more than 11,400 tech and business leaders shaping the future through a unique trusted-based network
+Are you an AWS customer? Support SiliconANGLE financially by buying your AWS services from our Marketplace portal page and links: https://siliconangle.com/aws-marketplace/
+About SiliconANGLE Media
+Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals. Our new proprietary theCUBE AI Video Cloud is breaking ground in audience interaction, leveraging theCUBEai.com neural network to help technology companies make data-driven decisions and stay at the forefront of industry conversations.
