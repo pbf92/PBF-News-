@@ -1,0 +1,76 @@
+URL: https://www.tradingview.com/script/jAJSEWrk-Macro-Gold-Event-Overlay-FCD/
+TITLE: Macro & Gold Event Overlay [FCD] — Indicator by SP_M1
+OUTLET: TradingView
+
+Updated 
+Macro & Gold Event Overlay [FCD]
+Markets: CME NQ/MNQ (Nasdaq), ES/MES (S&P 500), GC/MGC (Gold) - intraday, with index and gold presets.
+Use on: NQ/MNQ, ES/MES (Index preset) or GC/MGC (Gold preset), 5-minute chart (recommended). Also works on 1 to 15 minutes; daily shows high-impact days only.
+No warm-up needed: releases land on most weekdays, so a few trading days of history already show markers and bands. On a 1-minute chart many accounts load only a few days. On weekly, monthly, seconds or tick charts a banner asks you to switch to 5 minutes.
+HOW TO USE (quick start)
+1. Open NQ1!/MNQ1!, ES1!/MES1! (Index preset) or GC1!/MGC1! (Gold preset) on a 5-minute chart (1-15 minutes also work; daily shows high-impact days only). Weekly, monthly, seconds or tick charts show a red "Switch chart to 5 minutes" banner; other symbols show "Symbol not supported (use NQ, ES or GC)".
+2. On the chart: shaded news windows, "CPI 08:30" style tags on release bars, vertical lines for this week's events, the status line (next event and countdown, or the open news window) and the table of the next 3 events. "Show details" adds 5 events, full dates, a legend and "Events on chart: N".
+3. History: no warm-up; about 5 trading days are enough. With no event in the loaded bars an amber "No events in loaded bars yet" line appears.
+4. Nothing shows? Use 5 minutes (1-minute charts often load only a few days), scroll back, and check the market preset and tier filter. "No upcoming events" means the embedded calendar has nothing ahead.
+5. Alerts: Create Alert -> this script -> "Any alert() function call" (or pick one named alert type).
+Macro & Gold Event Overlay [FCD] puts the scheduled economic calendar on the chart, so you can see release times next to price without leaving TradingView. It is part of the Futures Context Desk family and is built for CME index and metals futures (NQ/MNQ, ES/MES, GC/MGC). The market (for example MNQ, MES or MGC) is named in the status line and the table header. On any other symbol the script still draws, but a red banner says "Symbol not supported (use NQ, ES or GC)" (you can hide it). All times are New York time (America/New_York, shown as ET), whatever the chart's own timezone is set to.
+Signals at a glance
+- Red tag + red bar highlight: a high-impact release (FOMC, CPI, NFP, PCE, GDP) is scheduled inside that bar.
+- Orange tag + orange bar highlight: a medium-impact release (PPI, retail sales, JOLTS, ISM, FOMC minutes, ECB, BoE, jobless claims).
+- Blue-purple tag + highlight: a market-structure event (option expiry, gold first notice day, CME early close, LBMA gold auction).
+- Gray "CME closed" mark + gray highlight: first bar after a full CME holiday closure. Red "High impact" diamond (daily charts): a day with a high-impact release.
+- Red status box: a high-impact news window is open now. Amber: a medium-impact window is open, or a release is close. Blue: nothing close.
+How to read it
+- Status line (bottom center by default, small text): one short line in a colored box. "MNQ | Next: CPI in 2h 14m (08:30 ET)" tells you what comes next and how long until it. "MNQ | NEWS: CPI until 08:45 ET" means a release window is open right now. Hover a box for the full explanation.
+- Status colors: red = a high-impact news window is open now; amber = a medium-impact window is open now, or a high- or medium-impact release is less than 60 minutes away (you can change this); blue = nothing close; gray = no upcoming events in the calendar.
+- Markers: a solid "CPI 08:30" tag (normal size by default, adjustable; hover for the impact level) sits above the bar where each release happened, and that one bar gets a light background highlight in the same color. Only the current and previous trading session keep their markers, so the chart stays clean.
+- Shaded band: the news window, from a few minutes before a release to a few minutes after it (default 5 before, 15 after). Red = high impact, orange = medium impact, blue-purple = market structure.
+- Vertical lines and table: this week's upcoming releases, and (top right, small text) the next 3 events with a countdown. "Show details" adds 5 events, full dates, a legend, impact levels and an "Events on chart: N" line.
+How to set the alert
+1. Open the Alerts panel and click Create.
+2. Under Condition, pick Macro & Gold Event Overlay [FCD].
+3. Choose Any alert() function call and click Create. You get every alert type switched on in the indicator's "Alerts" settings, with plain messages such as "MNQ1!: CPI release in 10 minutes (08:30 ET) - price now 28770.25".
+To get only one type, pick it by name in step 3 instead (High-impact release soon, Medium-impact release soon, News window started, News window ended, Release bar, CME closed mark, High-impact day).
+Data source
+The event times come from official agency calendars: Federal Reserve, BLS, BEA, Census, ISM, ECB, Bank of England, CME and LBMA. The author transcribes them by hand and embeds them in the script. Some 2027 dates (FOMC minutes, ISM manufacturing and services, monthly options expiration, triple witching, gold first notice day) are projected from each agency's or exchange's standard schedule rule until they are officially published. Coverage runs from 2023 to 2027, and the data is updated periodically. Agencies sometimes move release times, for example after a government shutdown. Always confirm the date and time with the official source.
+What it shows
+1. Event bands (intraday charts). A background band runs from N minutes before an event to M minutes after it (defaults 5 and 15). You can add a second, wider and lighter band (defaults 15 and 30). The band color shows the event's tier.
+2. Impact tiers. High: FOMC decision (14:00 ET), CPI, NFP, PCE, GDP. Medium: PPI, retail sales, JOLTS, ISM manufacturing, ISM services, FOMC minutes, ECB decision, BoE decision. Market structure: monthly options expiration, triple witching, COMEX gold first notice day, CME early closes, and CME full closures. A closed day has no bars of its own, because Globex reopens at 18:00 ET that evening, so a "CME closed" mark sits on the first bar after the closure.
+3. Rule-based extras (off by default): weekly jobless claims, every Thursday at 08:30 ET; LBMA gold auctions at 10:30 and 15:00 London time, converted to ET automatically, so the ET time stays correct when the US and UK change clocks on different dates.
+4. Vertical lines and labels for this week's events. Each label shows the event name and its ET day and time. Events released at the same minute (for example GDP and PCE) share one label. An optional dashed 1-minute pre-event marker sits 1 minute before each event.
+5. High-impact day tint (optional). On days that have a high-impact event, the chosen ET session (default 09:30-16:00) is tinted.
+6. Daily charts. A "High impact" diamond marks each trading day that has a high-impact event.
+7. Table. The next 3 events (5 with "Show details"), each with its name, ET date and time, and a countdown.
+8. Status line. A one-line summary with a color (see above).
+9. Event markers, kept for the current and previous trading session only. Marker size is adjustable.
+10. Alerts. Seven types, each with its own switch: reminder before each high-impact release (default 10 minutes, on), reminder before each medium-impact release (off), news window started, news window ended, release bar (off), CME closed mark (off), high-impact day (off). All seven are time-based, so they fire once, on the first price update of the bar that contains that time, without waiting for the bar to close.
+What it adds over the built-in economic-events display
+TradingView's built-in events show icons for releases. This script adds ET time windows drawn as before/after bands, a three-level tier system, market presets for index and gold futures, gold-specific kinds (COMEX first notice day, LBMA auctions), the CME holiday structure (early closes and full closures), a countdown table, a plain-English status line, and timed reminders a set number of minutes before high-impact releases plus news-window start/end alerts.
+How it is calculated
+- The calendar is stored as compact text, one string per event kind. Each item is a date, plus a time when it differs from the kind's usual release time. On the first bar the script decodes every item with timestamp("America/New_York", ...) and merges all kinds into one sorted array of timestamps, with a parallel array of kind codes. Your filters (kind toggles, tier filter, market preset) are applied at this step, so a hidden kind costs nothing later on.
+- A pointer that only moves forward follows the current bar through the sorted array. On each bar the script checks just the few events near that bar, which keeps the work small even on long intraday histories.
+- A band is drawn when the bar's time span overlaps the window from event minus before to event plus after.
+- High-impact days are kept as a sorted list of ET calendar dates and are matched with a second forward-only pointer. Daily charts use the bar's trading day.
+- CME full closures are kept as timestamps at 00:00 ET of the closed date. A third forward-only pointer marks the first bar that opens at or after that time.
+- Jobless claims and LBMA auctions are worked out from rules for each bar's date, not from the embedded list.
+- The countdown uses timenow, so it updates as new data arrives.
+- No price data is used. There is no request.security and no lookahead. The overlay shows only scheduled times; it does not tell you what to do in the market.
+Settings
+- What to show: unsupported-symbol warning, status line, event markers and their size, event-bar highlight and its transparency, shaded news window, high-impact day tint, CME full-closure marks, lines and labels, daily marks, table.
+- Status line: position, text size, and how many minutes ahead counts as "soon" (default 60).
+- Filters: market preset (All / Index / Gold) and tier filter (All / High + Medium / High + Market structure / High only).
+- Event kinds: an on/off switch for each of the 18 calendar kinds, plus jobless claims and LBMA auctions.
+- Event bands: minutes before and after, the second wider band with its own minutes, and the high-impact day tint session.
+- Lines and labels: maximum events drawn, whether to include this week's past events, the 1-minute pre-event marker, line width and style, label size.
+- Table: position, text size, Show details.
+- Alerts: reminder lead time in minutes; on/off for each of the seven types; and whether window alerts include medium-impact releases.
+- Colors: the color of each impact level, the CME-closed mark, the high-impact day tint, the daily mark, the extra transparency of the wide band, line and label transparency, label text, the table background, text and header, and the four status colors.
+Limitations
+- Coverage is 2023-2027. Bars outside that range show no calendar events.
+- The 2027 data has gaps: JOLTS, CME early closes and CME full closures for 2027 were not yet published by the agencies when this version was written, so they are not included. They will be added in an update.
+- The weekly jobless claims rule does not handle holiday shifts. The LBMA rule ignores UK holidays.
+- Release times can change after publication. Only the times embedded in this version are shown.
+- Early-close times follow CME equity index futures. Other products can have different holiday hours.
+- Bands, markers, lines, labels and most alerts work only on intraday charts. The table and status line appear on every timeframe. Daily charts also show the high-impact diamonds and the CME-closed marks. On intraday bars longer than the band, the whole bar is shaded.
+- The countdown, the table and the "this week" window use the current real time (timenow). They only refresh when new data arrives, so they can look frozen on weekends or when the market is closed, and in Bar Replay they follow real time, not the replay point.
+- LBMA and jobless-claims bands use the bar's London or ET c

@@ -1,0 +1,87 @@
+URL: https://www.shopify.com/uk/blog/website-accessibility
+TITLE: Website Accessibility: A 2026 Guide for Retailers
+OUTLET: Shopify
+
+An accessible website is one that people with disabilities can use, whether they navigate with a screen reader, keyboard, or voice commands. For an ecommerce brand, it’s both a legal requirement in a growing number of markets and a way to reach customers you may be currently alienating.
+Creating an accessible website can make your store work better for everyone. The same labelled buttons and logical structure that a screen reader needs also make a page easier to search and faster to navigate on a phone.
+That’s the curb-cut effect: a change made for disabled people that ends up serving everyone. This guide covers what web accessibility involves, the standards and laws that apply to ecommerce, and how to audit your store for problems.
+Start selling with
+What is website accessibility?
+The concept of website accessibility refers to the creation of websites and online tools that people with disabilities can use. According to the World Wide Web Consortium’s (W3C) Web Accessibility Initiative, a truly accessible website makes sure that all users can perceive, understand, navigate, interact with, and contribute to the web.
+The W3C, a body that sets accessibility standards for the web, sorts online accessibility barriers into five broad groups: visual, auditory, physical, speech, and cognitive and learning.
+The organization’s Web Content Accessibility Guidelines (WCAG), now in version 2.2, define what an accessible website does. The guidelines run across three conformance levels: A, AA, AAA.
+Level AA is the one that carries legal weight. Presently, it’s the level the Americans with Disabilities Act (ADA) and the European Accessibility Act (EAA) both target, based on WCAG 2.1 standards.
+Why is digital accessibility important for your online store?
+Digital accessibility is important for a number of reasons including:
+Inclusivity
+An estimated 1.3 billion people, about 16% of the world, live with a significant disability, according to the United Nations.
+The principle of universal design is a way through—one storefront built for the full range of how people shop. Industrial designer Patricia Ann Moore, who helped shape the OXO Good Grips line of products that take less dexterity, makes the case for it as a way to sell more products to more people. When you run an online storefront where a screen reader can parse or includes easy-to-read captions, you’re opening the door for customers.
+Moore aimed to give people what she called “the dignity of life by design”—products that meet a customer’s needs as they are, she says in a Drexel University podcast. In Level Access’s 2025–26 survey, 91% said digital accessibility improves the user experience.
+Legal compliance and lawsuit risk
+The ADA predates the web, but courts have heard cases alleging violations of Title III—the section covering “public accommodations”—regarding online stores alongside physical ones. There’s no technical standard codified for private businesses, however, WCAG 2.1 Level AA has been referenced as a benchmark.
+In 2025, plaintiffs filed 3,117 website accessibility lawsuits in US federal court, up 27% from the previous year, according to legal firm Seyfarth Shaw. And that’s just federal filings, which are separate from demand letters and state-court cases.
+In November 2025, a legally blind shopper filed a class action against HP in New York federal court. According to Top Class Actions, he alleged the company’s site had missing alt text, broken ARIA references, and unlabeled buttons when he tried to navigate product configuration pages using a screen reader. The complaint notes HP had already been sued over similar barriers in 2020.
+If you’re selling into Europe, the EAA applies to any business serving EU consumers regardless of where it’s based.
+The laws that apply to you can depend on where your customers are, and also on where you sell.
+SEO
+An accessible website can also help your search rankings. A 2025 study of 10,000 sites by AccessibilityChecker.org, drawing on Semrush data, found that websites with higher accessibility scores averaged 23% more organic traffic, while accessible websites ranked for 27% more organic keywords.
+But note these are simply correlations. More accessibility doesn’t guarantee an increase in traffic.
+The bar is also low. More than 70% of those 10,000 sites failed to meet accessibility guidelines.
+Who needs to focus on making websites accessible?
+Any business that sells or serves the public online needs to focus on website accessibility. For legal exposure, for user experience, and for the customers an inaccessible site may turn away.
+US courts have seen cases alleging ADA Title III violations involving the websites of private businesses, even though no technical standard is yet written into the law for them. Section 508 and the 2024 Title II supplement do name specific web requirements, but those bind government agencies rather than businesses.
+In the first half of 2025, about 64% of digital accessibility lawsuits, including websites, mobile apps, and video content, targeted companies with less than $25 million in revenue, according to UsableNet. But that share is shrinking: 36% of sued companies cleared $25 million, up from 33% in 2024, as plaintiffs increasingly chase larger firms.
+Sara Mote, creative director at Studio Mote, says accessibility is a legal issue that clients should consult their legal counsel about, but it’s also just good design.
+“Certain designs are best practices not just for accessibility, but for the overall user experience, because there’s a lot of crossover,” she says.
+What are the 4 principles of website accessibility?
+Website accessibility in WCAG is built on four principles: perceivable, operable, understandable, and robust. To be considered accessible, your content has to be: perceivable, operable, understandable, and robust.
+1. Perceivable
+Your website visitors should be able to take the information in regardless of which sense they’re using. At least 2.2 billion people worldwide live with a vision impairment, according to the World Health Organization. Many navigate the web through a screen reader like NVDA or JAWS on Windows, or VoiceOver on Apple devices, which can describe aloud what’s on a screen.
+So, for instance, if a product photo has no alt text, a screen reader cannot provide its context to the user.
+2. Operable
+Some shoppers don’t and can’t use a mouse at all. People with physical disabilities may navigate by keyboard alone, by speech input, or with switch and sip-and-puff devices, and the W3C notes they “rely on keyboard support to activate functionality” on a page.
+3. Understandable
+There are two parts to this: predictability and reliability. For predictability, navigation should sit in the same place across pages, and buttons keep the same labels.
+For readability, the W3C advises using the clearest, simplest language possible and spelling out unusual terms, idioms, or abbreviations.
+4. Robust
+The content should be compatible with different browsers, assistive technology, and other user agents. This includes non-standard buttons and input fields.
+If any markup code is broken, the translation breaks with it. The W3C frames this as keeping markup reliable enough to be interpreted by current and future user tools. Close your tags, drop duplicate attributes inside a single element, and give every custom control a proper name and role so assistive tech can announce what it is.
+Website accessibility checklist
+The four principles above define what accessible means, while the practices below show you how to get there:
+- Text alternatives. Give non-text content a text equivalent. That means alt text on images and icons, and labels on controls so they can be read aloud, enlarged, or sent to a braille device.
+- Time-based media alternatives. Caption dialog and add audio description to videos. Transcribe audio-only media, clearly noting speaker changes.
+- Adaptable content. Mark up structure properly, including headings, lists, and tables, with header cells distinguished from data cells, so content survives being reordered, resized, or read aloud.
+- Distinguishable content. Use sufficient color contrast, resizable text, and audio controls. Pick a color-blind-safe palette so text prompts are readable for shoppers with color vision deficiency.
+- Keyboard accessibility. Every function works from the keyboard.
+- Avoidance of seizure triggers. Nothing flashes more than three times a second, and motion can be switched off.
+- Navigable design. Include more than one way to find a page, such as a search function, sitemap, and breadcrumbs. Plus, a visible keyboard focus indicator and landmarks a screen reader can jump between.
+- Multiple input modalities. Support touch, trackpad, mouse, and voice navigation, and size tap targets so they’re easy to hit.
+- Readability. Write product descriptions and policy copy in plain language. Use short sentences, everyday words, and define any jargon or abbreviation on first use.
+- Predictability. The controls and navigation should behave the same on every page, and no major changes without the shopper triggering it.
+- Input assistance. Have clear labels, specific error messages, and a chance to review or undo before a form submits.
+- Compatibility. Include a valid markup, plus a proper name, role, and value on custom controls, so current and future assistive technologies can interpret the page.
+- Accessible downloadable files. PDFs, spreadsheets, and other downloads have to clear the same bar, including tagged structure, real selectable text rather than scanned images, and alt text on any visuals.
+In the case of dynamic components included in a website, such as modals, live regions, and custom widgets, developers can use WAI-ARIA, the W3C specification designed to make scripted interfaces more accessible.
+Tip: Read Shopify’s guide on how to create an ADA-compliant website.
+How to audit your website for accessibility
+1. Run an automated scan
+Start with Google Lighthouse, which is built into Chrome’s DevTools. Use WAVE or Axe DevTools for a second pass. Run them on your highest-traffic templates, including home, collection, product, and cart pages.
+But understand these scans may not be comprehensive. According to its Github description, the Axe engine catches only about 57% of WCAG issues automatically on average.
+2. Do a keyboard-only test
+Move through the store using only a keyboard. Use Tab to highlight elements going forward, Shift + Tab to go back, Enter to activate, and arrow keys inside menus.
+Walk the full purchase path from home, collection, product, add to cart to checkout. The website test is whether you can complete a purchase without ever touching the mouse.
+Watch for three failures:
+- You can’t see where you are, because there’s no visible focus outline.
+- You reach something you can’t operate like a dropdown that only opens on hover, or a slider with no key support.
+- Your focus gets trapped in a popup with no keyboard way out.
+Anything you can’t reach or finish by keyboard is a barrier for shoppers using their keyboard only.
+3. Spot-check with a screen reader
+You don’t need to install anything. Every major device ships with one: VoiceOver on Mac and iPhone, Narrator on Windows, TalkBack on Android. Turn it on, then close your eyes or look away from the screen.
+Listen through a product page and the cart. Does the page still make sense when you can only hear it? Listen also for what it announces. For example, a product image should be described, not read out as an image or filename.
+4. Check the color contrast
+Paste your foreground and background colors into the WebAIM Contrast Checker to see whether it passes or fails.
+Below are the Level AA thresholds you’re aiming for, per WebAIM:
+- Normal text needs a ratio of at least 4.5:1.
+- Large text needs a ratio of at least 3:1.
+- Graphics or interface components like form input borders need at least a ratio of 3:1.
+- Large text means roughly 24 pixels, or 18.66 pixels if it’s

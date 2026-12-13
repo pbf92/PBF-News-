@@ -1,0 +1,33 @@
+URL: https://www.tradingview.com/chart/NVDA/kmzbaRbc-HOW-TO-size-a-target-from-Nvidia-s-past-3x-came-first-47/
+TITLE: HOW-TO: size a target from Nvidia's past: 3x came first 47% for NASDAQ:NVDA by SignalPilotLabs
+OUTLET: TradingView
+
+How far should a target sit? Aim for three times your risk, many traders say. On Nvidia's daily chart, a long's exit three times the stop's distance away came first 47% of the time, where 25% was enough to pay.
+We read that off Stop Loss & Take Profit Hit Rates, a free open-source script. You click the candle and the price where you would enter. It draws a stop and three exit levels, then counts how often each one came before the stop in the market's own past.
+What we measured
+Nvidia's daily candles on TradingView (NASDAQ:NVDA), with the script's default settings. The trades are longs, and the stop sits as far down as 9 in 10 past entries did not fall over their next 10 days. On Nvidia that is 3.61 times the typical daily range, the average high to low of the last 14 days. The exit levels sit 1, 2 and 3 times that distance above the entry, called 1R, 2R and 3R.
+The script tests an entry on every day since January 2007, 4,988 of them, and follows each one until a level or the stop is hit. Our own code counted the same entries again, and every figure on the panel agreed.
+What we found
+The nearest level, 1R, came first 62% of the time. It needs 50% to break even, since a win pays what a loss costs. 2R came first 51% of the time, against the 33% it needs, and 3R 47% of the time, where 25% was enough.
+So on Nvidia the farthest level paid the most: an average of 0.90R a trade at 3R before fees, against 0.24R at 1R. It took longer, too. A typical 3R position ran 51 days to its end, and a 1R one 19.
+The euro against the dollar went against that. On its daily chart since September 2007, the same rule's 3R came first 16% of the time, under the 25% it needs. That cost an average of 0.36R a trade, and even 1R came first only 49% of the time.
+The famous day was 27 January 2025, when news of DeepSeek knocked Nvidia down. A long from the close before, at 142.62, had its stop 14.6% lower. That day's low of 116.70 went through it: one of the 1 in 10.
+Could it be luck?
+Nearly 5,000 entries make the rates steady, but they are not 5,000 separate trades, since entries a few days apart share most of their path. We set the bar before the run, and it is arithmetic: a 3R level pays only if it comes first more than 25% of the time. Nvidia's came first 47%, well over the bar. Most of that lead is Nvidia's climb: its close rose about 246 times from January 2007 to December 2026, and longs on a market that climbed that far favour far exits.
+On the chart
+Nvidia, daily, from July 2026, with an entry at the close of 9 December, 132.82. The script draws the stop at 94.23, 29% below, because Nvidia's typical day is now 8% wide. Above the entry sit 1R at 171.41, 2R at 210.00 and 3R at 248.60, each tagged with how often it came first on this chart. Two closes later, on 11 December, Nvidia closed at 127.53 and the panel's Your trade row read -0.14R, with the stop and all three levels untouched.
+How to do it
+Step 1: Add Stop Loss & Take Profit Hit Rates, then click the candle and the price where you would enter. It is free and open source.
+Step 2: Read the stop. It sits where 9 in 10 of this market's past entries held over 10 candles.
+Step 3: Set each level's rate on its tag against the rate it needs, which the panel lists: 50% for 1R, 33% for 2R and 25% for 3R.
+Step 4: Read the average per trade in the panel. Above zero, that target paid on this market's past, before fees. The row under it gives the fee that would take all of that, each way: 5.4% for Nvidia's 3R.
+Step 5: Switch markets before you carry a ratio across. Nvidia's 3R and the euro's gave opposite answers.
+What this does not tell you
+Whether your next trade reaches its target, or which way Nvidia goes. Longs only, no fees or slippage, and a gap can jump past any stop. One market, one timeframe, past data.
+Observations, not recommendations.
+Related publications
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
+Related publications
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
