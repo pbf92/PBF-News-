@@ -1,0 +1,39 @@
+URL: https://cryptoslate.com/how-bitcoin-traders-can-get-liquidated-even-when-their-bets-break-even/
+TITLE: How Bitcoin traders can get liquidated even when their bets break even
+OUTLET: CryptoSlate
+
+Quick Take
+- Bitget CEO Gracy Chen said USDT-margined contracts accounted for about 99% of Bitget futures volume over 24 hours.
+- ICE plans to let firms accept USDC as customer margin on designated futures, with the change scheduled for Dec. 21.
+- Offsetting Bitcoin futures gains held at a different venue may be unavailable to cover a margin shortfall before liquidation.
+When Bitcoin falls, a short futures position can gain as much as a matching long loses. A trader can have enough collateral across both venues and still lose the long if its account falls below the margin requirement before a transfer is credited.
+Some US derivatives firms are making room for Circle’s USDC, giving customers a way to post collateral outside banking hours if their brokers accept and credit it.
+Bitget CEO Gracy Chen said in a note on Dec. 10 that about 99% of the exchange’s futures volume in the 24 hours to Thursday morning was in USDT-margined contracts, versus about 1% in USDC, and she put the exchange’s open interest at roughly 97% USDT and 3% USDC.
+Chen said:
+“Very few traders choose a stablecoin on principle. They go where the depth is and where their trade costs least.”
+In its first-half 2026 market report, CoinGlass estimated that Bitget handled $1.68 trillion of the $35 trillion in crypto derivatives volume it tracked. Bitget ranked sixth with a 4.8% share. The five largest venues accounted for 61.2%.
+What counts as margin during a Bitcoin selloff
+The contract denomination sets the unit in which prices are quoted, collateral rules determine which assets a broker or exchange credits to keep a position open and how much credit they receive, and settlement rules specify the asset in which an obligation is paid.
+Bitget lists USDT- and USDC-margined futures and applies collateral ratios to determine how much of an eligible asset’s value counts toward margin in its unified account’s multi-asset mode.
+Binance’s futures documentation says traders in its single-asset mode need the corresponding stablecoin. Its multi-asset mode can pool eligible balances and use gains on one position to cover losses on another inside the same futures wallet.
+Across separate venues, the losing side needs funding the receiving firm can credit. As Chen put it:
+“If those two dollars can't move freely between each other, a trader hedging across both has to keep two cash buffers, pay to convert, and can end up short of collateral in one place just as the market moves against them in the other.”
+Suppose a trader holds a long Bitcoin futures position at Venue A and an equal short at Venue B. Each account starts with $10,000 above its maintenance margin, the minimum needed to keep the position open.
+If Bitcoin falls enough to put the long $15,000 in the red and the short $15,000 in profit, the two positions together show zero trading profit or loss before any closeout.
+At Venue A, the loss uses up the extra $10,000 and leaves the account $5,000 short of its maintenance requirement. At Venue B, account equity is $25,000 above the requirement, including the gain on the open short.
+Even if the trader can withdraw funds, the receiving venue must support the asset and network and credit the deposit.
+The arithmetic isolates the funding problem by holding margin requirements fixed and excluding fees, funding payments, and differences between the two contract prices.
+An exchange may start closing the losing leg once the account falls below its maintenance margin requirement, before the loss in this example reaches $15,000.
+Where USDC helps
+ICE Futures US filed an amendment to Rule 5.03(j) on Dec. 6. It is scheduled to take effect Dec. 21 and would let participating firms accept USDC from customers for designated futures cleared at ICE Clear US, initially digital-asset contracts.
+A broker would compare the USDC’s dollar value at deposit after ICE’s initial 2% discount with its current fair value after any discount the broker applies and credit the lower of the two amounts.
+The clearing member still owes variation margin, the payment that settles gains and losses as prices change, in the contract’s settlement currency.
+Marex described a similar distinction in its July announcement, saying it took USDC as initial margin from Prime Trading with Coinbase providing infrastructure and delivered cash to fund positions.
+The Chicago Fed’s analysis of weekend margin calls found hurdles on both the bank and stablecoin sides. The large-value payment systems it examined close on weekends, and instant-payment networks cap transaction sizes.
+Stablecoins can move outside those hours, while converting them to cash at face value and establishing when a payment becomes final can still complicate clearing.
+Chen said:
+“I wouldn't bet on one stablecoin winning outright. The venues and custodians that make conversion seamless will matter more than which coin a contract happens to be quoted in, and users will decide the rest.”
+The Commodity Futures Trading Commission lists overnight and weekend trading, margin and operational readiness on the agenda for its Dec. 15 roundtable.
+For a trader watching both legs of a hedge, the relevant signals are which brokers accept USDC, what they credit after discounts, and when the deposit counts toward margin. If a conversion is needed, the depth available at the time of the transfer can matter as much as the speed of the transfer itself.
+Breaking news alerts
+The biggest crypto stories, selected by our editors.

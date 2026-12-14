@@ -1,0 +1,21 @@
+URL: https://investinglive.com/education/rollover-week-on-a-prop-challenge-why-yesterday-s-levels-can-cost-you-today/
+TITLE: Rollover week on a prop challenge: why yesterday's levels can cost you today
+OUTLET: investingLive
+
+Rollover week on a prop challenge: why yesterday's levels can cost you today
+Summary
+- CME's calendar says Monday, but the volume decides. What the December to March roll means for your levels, your stops and your loss limit, whether you trade NAS100-style CFDs or NQ and ES futures.
+I was prompted to write this up due to NinjaTrader sending me this message, the date sneaked up on me!
+What the roll actually is
+US equity index futures, including the S&P 500 (ES, MES) and Nasdaq 100 (NQ, MNQ) contracts, run on a quarterly cycle. The December 2026 contracts expire on Friday, December 18, and CME treats today, Monday December 14, as the roll date. From today the March 2027 contract is customarily the lead month. On NinjaTrader 8 that is ES 03-27 instead of ES 12-26.
+Nobody is forced to switch today. Traders can roll whenever they choose. The date is a convention, and many traders watch for the day when the March contract's volume overtakes December's. That crossover often happens in the days around the official date, not exactly on it. If you trade futures, put both contracts on screen and compare their daily volume. The contract where the volume is should be the one you trade.
+I wrote on this more extensively before the last roll, 3 months ago if you'd like more:
+Why your levels may be wrong this morning
+The two contracts don't trade at the same price. The gap mostly reflects financing costs minus expected dividends, and it changes over time. Levels you marked on the December chart don't carry over point for point to March.
+Hypothetical example, round numbers: Say March trades 50 points above December. You marked support at 6,000 on the December chart and set a stop just under it on the March contract. You are now working from a level the market never traded. On MES that 50-point mismatch is $250 a contract. On a challenge with a $2,000 maximum drawdown, one misplaced stop like that uses up an eighth of your real account.
+The fix is simple. Redraw the key levels on the new contract, or use a back-adjusted continuous chart, and check which one your platform is showing you.
+CFD traders: check how your index is priced
+Some NAS100 and US500-style CFDs follow the futures and roll with them. Your chart may show a sudden jump, and open positions may get a cash adjustment. Others follow the cash index and charge daily financing instead. Firms differ, and so does how they treat a roll adjustment against your daily loss limit. Check your firm's rules before you hold anything through the roll.
+When doing nothing is the better trade
+Avoid the expiring December contract in its final days, when liquidity is draining away. Friday is also the quarterly expiry of index futures and options, and the December futures stop trading at the 09:30 ET open (14:30 GMT). If you aren't sure which contract your firm wants you on, or how your CFD handles the roll, sit out until you know. That costs you a session. A wrong-contract mistake can cost you the account.
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.

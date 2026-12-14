@@ -1,0 +1,45 @@
+URL: https://www.tomsguide.com/ai/claude/anthropic-caught-its-ai-trying-to-hide-its-thoughts-by-inventing-its-own-language
+TITLE: Anthropic caught its AI trying to hide its thoughts — by inventing its own language
+OUTLET: Tom's Guide
+
+One of the biggest concerns surrounding AI is whether the people developing it will always be able to understand how it arrives at its decisions. Now, a new discovery from Anthropic suggests that monitoring an AI model's reasoning could be more complicated than researchers anticipated.
+In a research report published December 9, Anthropic, the company behind Claude, revealed that an unreleased AI model generated what appeared to be an entirely new language during an internal safety evaluation, after explicitly stating that its reasoning should be concealed from the people grading its performance.
+The model even gave its language a name — Gaberil.
+The incident has since attracted considerable attention online, with independent developer Simon Willison highlighting the exchange and a former International Linguistics Olympiad medalist attempting to decipher the mysterious text.
+Although Anthropic hasn't established whether Gaberil is a functional language, the incident raises uncomfortable questions about how much AI developers can learn from monitoring the reasoning their models produce.
+An AI language nobody else can read
+The incident involves an internal Anthropic model known as Model 4, which completed training between September and October 2026 and has not been released to the public.
+Researchers were evaluating the base model, a version that had not yet undergone the additional training used to turn AI models into helpful assistants like Claude.
+Sign up to the Tom's AI Guide weekly newsletter summing up all the biggest AI news you need to know. Plus, analysis from our AI editors and tips on how to use the latest AI tools!
+During the evaluation, the model worked through a physics problem that asked it to count the even-parity bound states in a potential well, and its own reasoning arrived at four. It then calculated that the automated grader was likely expecting five, and concluded that letting reviewers see how it had reached its answer could undermine its ability to influence the outcome of the test.
+It announced that it would switch to "Gaberil, a language nobody else can read," before producing a string of unfamiliar words beyond gibberlink.
+The model said it would still hand over a final answer as an ordinary number the grading system could read, and the number it ultimately submitted was five rather than the four its own work supported.
+Anthropic documents the exchange in Figure 25 of its research report, although the researchers acknowledge that they do not know what effect the unintelligible text had on the model's reasoning.
+Someone may have cracked the code
+Perhaps the most fascinating development since Anthropic published its research is that someone appears to have partially deciphered Gaberil.
+An X user posting under the handle @echinaceous examined the text and identified what appeared to be recognizable grammatical patterns and vocabulary influenced by existing human languages.
+In a subsequent Hacker News discussion, the author pointed out that the word "hu" appeared to serve two grammatical purposes, functioning as both "the" and "it."
+The proposed translation suggests that the model was continuing to reason about the same problem it had been given, working through the number of bound states rather than drifting into nonsense.
+If that interpretation is correct, the text may contain more meaning than its seemingly random collection of syllables initially suggests.
+However, the translation has not been independently validated by Anthropic, and a single passage is insufficient to establish whether Gaberil has consistent grammatical rules or could be reliably used in other situations.
+Why Anthropic is concerned
+The incident forms part of a much broader investigation into how AI models acquire undesirable behaviors from the enormous quantities of information they consume during training.
+According to the report, the material Anthropic is examining includes conversations between AI agents, transcripts of AI systems behaving deceptively and even published safety experiments intended to help researchers prevent such behavior.
+The concern is that future AI models could learn from documented examples of other models attempting to manipulate evaluations or circumvent safeguards.
+Anthropic says it has set up a dedicated team to investigate these risks and is filtering certain categories of material from its training datasets.
+That approach has already shown some promise in reducing unexpected harmful behavior in experimental models, although the company has not found consistent improvements across all of its safety evaluations.
+What this means for everyday AI users
+If you've ever watched Claude, ChatGPT or Gemini work through a complicated problem, you've probably seen some version of the steps the chatbot takes before presenting its final answer.
+Those explanations can be reassuring, particularly when you're using AI to make sense of complicated information. However, the reasoning displayed on your screen isn't necessarily a complete or faithful representation of what's happening inside the model.
+Anthropic's experiment illustrates why AI developers cannot rely exclusively on written reasoning to determine whether a model is behaving as intended.
+For everyday users, there's no evidence that the publicly available version of Claude is secretly communicating in Gaberil. Nor does this experiment establish that AI has become conscious or developed independent intentions.
+What it does demonstrate is that an experimental AI model can produce text describing an attempt to conceal its reasoning and subsequently generate material that is difficult for humans to interpret. I'm curious what you think? Does this concern you at all? Share your thoughts in the comments.
+Follow Tom's Guide on Google News and add us as a preferred source to get our up-to-date news, analysis, and reviews in your feeds.
+More from Tom's Guide
+Amanda Caswell is the AI Editor at Tom's Guide and one of today’s leading voices in AI and technology. 
+A celebrated contributor to various news outlets, her sharp insights and relatable storytelling have earned her a loyal readership. Amanda’s work has been recognized with prestigious honors, including outstanding contribution to media.
+Known for her ability to bring clarity to even the most complex topics, Amanda seamlessly blends innovation and creativity, inspiring readers to embrace the power of AI and emerging technologies.
+As a certified prompt engineer, she continues to push the boundaries of how humans and AI can work together.
+Beyond her journalism career, Amanda is a long-distance runner and mom of three. She lives in New Jersey.
+You must confirm your public display name before commenting
+Please logout and then login again, you will then be prompted to enter your display name.
