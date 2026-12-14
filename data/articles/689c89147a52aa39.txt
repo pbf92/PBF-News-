@@ -1,0 +1,17 @@
+URL: https://arxiv.org/abs/2612.17425
+TITLE: Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports
+View PDF HTML (experimental)
+            Abstract:Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when observations are entangled with uncalibrated contact resistance, stray series inductance, and electrode blocking capacitance. We report a closed-form law that acts directly on raw frequency response without fitting or deconvolution. By projecting immittance onto the squared-frequency plane, the second divided difference annihilates all three series parasitics simultaneously, preserving a sign hierarchy on passive relaxation media. The ratio of these dual traces yields an interior rate barycenter of the underlying relaxation distribution from three discrete frequency nodes. Evaluated across tens of thousands of experimental frequency triplets from commercial lithium-ion cells and high-temperature fuel cells, the invariant holds without exception, confirming that internal relaxation timescales span over four decades without topological assumptions.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
