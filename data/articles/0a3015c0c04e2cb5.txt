@@ -1,0 +1,16 @@
+URL: https://thenextweb.com/news/anthropic-auto-model-router-claude-enterprise
+TITLE: Anthropic’s new Auto router picks the Claude model for each work chat
+OUTLET: The Next Web
+
+Anthropic has launched Auto in beta for Claude Enterprise. It reads the first message of each chat and picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 and an effort level. The router is free, and Anthropic says it was roughly cost neutral in testing, with firms that defaulted to smaller models paying slightly more. Turning it on overrides admins’ limits for those three models.
+Anthropic has launched Auto, a feature that picks which Claude model handles each chat for business customers. It is in beta for Claude Enterprise from Monday, the company said in a blog post.
+Auto works in the Claude app that merged chat and Cowork in September. Once an administrator turns it on, Claude reads the first message of each new chat and chooses Haiku 5.5, Sonnet 5.5 or Opus 5.5, along with an effort level.
+Haiku takes short jobs such as fixing grammar, and Sonnet handles everyday work such as drafting documents. Opus gets complex work such as data analysis and planning. Users can still choose another model themselves.
+Many companies set one default model or limit access to the priciest ones to control costs, Anthropic said. Auto is meant to send frontier spending only to the work that needs it. Accenture, for one, capped staff Claude spending at $29 a month in October, 404 Media reported.
+The savings are not guaranteed. In Anthropic’s testing, Auto was “roughly cost neutral overall”, but firms that had defaulted to smaller models tended to pay slightly more. The router is free, and each chat is billed at the rate of the model it picks.
+“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on,” said Dan Powell, head of platform at Tourplan.
+Switching Auto on overrides any model and effort limits admins have set for the three models. It is not yet available to organisations using zero data retention, a HIPAA-ready setup or their own encryption keys.
+Once a chat starts on one model, it generally stays there. Each model keeps its own prompt cache, so switching mid-chat would mean reprocessing the whole conversation at a higher cost.
+Picking the wrong model can be costly: Amazon overspent on a failed Claude job by defaulting to a pricier model, the FT reported in July. Routing is big business too, with Stripe reportedly buying OpenRouter for over $7B. EY has built its own router for the same reason.
+Get the TNW newsletter
+Get the most important tech news in your inbox each week.

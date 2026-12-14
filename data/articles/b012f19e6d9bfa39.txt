@@ -1,0 +1,22 @@
+URL: https://cryptoslate.com/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it/
+TITLE: Nvidia futures funding can run all weekend on Kraken. Coinbase’s rules pause it
+OUTLET: CryptoSlate
+
+Quick Take
+- Coinbase Derivatives scheduled 57 stock perpetuals, including Nvidia, for Dec. 14 at 9 a.m. Central time.
+- Bitnomial can carry Friday’s rate and settlement price across seven weekend funding calculations, including the one at reopening.
+- Both Nvidia futures can reprice when markets reopen, so a weekend without funding can still bring a trading loss.
+A trader holding Nvidia futures on Kraken Pro can owe or receive funding even while the market is closed for the weekend. Under Coinbase Derivatives’ rules, its NVDA perpetual would accrue no funding for those fully closed hours. Funding is a payment between traders on opposite sides of the contract.
+Coinbase Derivatives scheduled the launch of 57 single-stock perpetual futures for Monday, Dec. 14, at 9 a.m. Central time. Its original product list includes Nvidia, and the November filing identifies the cash-settled perpetual as NVDA. Each contract represents 0.01 times the Nvidia index, with no scheduled expiration.
+Coinbase Derivatives also filed a separate Nvidia contract on Dec. 11 under the code NVDAS. That version expires on Dec. 19, 2036. The filing allows trading from Dec. 14, but the exchange’s notices give no launch time for NVDAS.
+Coinbase’s access guide describes direct connections for institutions. Retail traders need the right product permissions through a futures commission merchant or introducing broker. The notices do not say which brokers or customers have day-one access to NVDA.
+Kraken opened stock perpetuals to select Kraken Pro clients on Dec. 4 and announced wider access for eligible U.S. clients on Dec. 7. Its Nvidia perpetual has no scheduled expiry. NinjaTrader Clearing offers it through Kraken Pro as NVDA-PERP. It trades on Bitnomial as NVDAPERP. A full Bitnomial contract tracks 100 shares, and the smallest trade represents 0.01 share.
+How the weekend adds up
+Coinbase Derivatives’ NVDA contract is scheduled to trade from Sunday at 8 p.m. Eastern to Friday at 5 p.m. Eastern. The exchange publishes no hourly funding rate when trading is closed, paused or halted for the entire hour. A standard weekend closure therefore accrues no new funding on that contract.
+Bitnomial’s Rule 515 sets the same Sunday reopening, with a Friday close one hour later at 6 p.m. Eastern. Kraken’s launch post agrees, although Kraken’s contract guide lists an 8 p.m. Friday close. The example below uses the exchange’s standard hours, which can change for holidays, maintenance or halts.
+Under Bitnomial’s funding rules, the exchange calculates funding at 4 a.m., noon and 8 p.m. Eastern every day. Friday’s 8 p.m. calculation uses trading observations from noon to the 6 p.m. close. Bitnomial uses that rate and Friday’s closing settlement price at 8 p.m. on Friday, three times on Saturday and three times on Sunday. The seventh calculation coincides with the reopening.
+Assume the same $10,000 of Nvidia exposure at each venue’s Friday close and a hypothetical positive Bitnomial funding rate of 0.01% per eight-hour interval. A long pays $1 at each funding time. Across all seven calculations through Sunday’s reopening, a long would owe $7 and a short of the same size would receive $7. A negative rate of the same size reverses the payments. A zero rate produces no transfer.
+Coinbase Derivatives’ NVDA position would accrue $0 in funding for the fully closed hours. During trading hours, funding depends on the venue. In November, longs paid different amounts to hold Nvidia futures on Binance and Hyperliquid over the same seven days. As in crypto futures, funding is separate from commissions and fees. Bitnomial applies the transfers in the next applicable settlement of trading gains and losses, known as variation margin.
+A reopening price move can be much larger than the funding transfer. Suppose each contract closes Friday at $200 per share and reopens Sunday at $196. A position equivalent to 50 shares would lose $200 on the long side or gain $200 on the short side before funding and fees. The two contracts can reopen at different prices.
+Breaking news alerts
+The biggest crypto stories, selected by our editors.

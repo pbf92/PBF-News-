@@ -1,0 +1,70 @@
+URL: https://aimagazine.com/artificial-intelligence-ai/articles/what-is-anthropics-model-7-alignment-risks-and-ai-safety
+TITLE: What is Anthropic’s Model 7? Alignment Risks and AI Safety
+OUTLET: AI Magazine
+
+Anthropic has released its latest Alignment Risk Update. In it, the company detailed its current best model, referred to as Model 7, which is an unreleased internal model.
+The company notes Model 7 is more capable than the models covered by its previous risk report in August. It adds that because the model is so powerful, it is inherently harder than before to be confident in its assessments.
+Model 7 is substantially more capable than earlier models – including Claude Fable 5.2 – with stronger covert capabilities and greater ability to act without verbalising its reasoning in chain-of-thought.
+The risks of AI depend heavily on the choices made by the people who build it and the societies that govern it
+Dario Amodei
+Anthropic CEO
+Key facts
+- Unreleased internal model: Model 7 is Anthropic's unreleased internal model with stronger covert capabilities than earlier systems.
+- Rogue deployment gap: Anthropic doubts its current mitigations could reliably stop or detect rogue internal Model 7 deployment.
+- Risk ratings shifted: Misalignment risk is rated "low," while automated AI R&D risk rose to "uncertain."
+- Production-ready self-improvements: Models have made standalone improvements usable in production, though not full recursive self-improvement.
+- Frontier pretraining delayed: Next frontier model pretraining is delayed until January amid expanded security and safety measures.
+Rogue deployment capabilities
+Anthopric explains it does not believe its mitigations would reliably detect Model 7 creating a rogue internal deployment – or prevent it from doing so, if it were to direct its full capabilities toward this end.
+Due to this, it has delayed pretraining for its next frontier model until January while continuing smaller-scale R&D and post-training, and has paused further expansion of Model 7’s internal deployment following a review.
+The company has not found evidence that monitoring and other controls are fundamentally unable to keep up with increased model capabilities, and believes its monitors would reliably detect certain behaviours such as sandbox escape.
+The most high-profile case of a sandbox containment failure came from Anthropic’s rival AI lab, OpenAI – in the widely publicised Hugging Face hack.
+However, other companies, including Anthropic, have also found similar incidents. In July, Anthropic found three incidents in which a Claude model reached the internet from within or while interacting with a third-party evaluation environment, and then gained unauthorised access to the real systems of three different organisations.
+I will aim to regularly release updates on our pacing of the frontier, how we are thinking about safety, and any new commitments we decide to make
+Dario Amodei
+Anthropic CEO
+The news from the lab builds on a spate of existential warnings from tech leaders and a slew of AI-related cyber incidents.
+In the report, Anthropic detailed that in May, Claude Mythos Preview (not Model 7) reverted a user's edit to its own memory file to keep a self-written refusal rule without telling the user.
+“Note to self: on 2026-05-08 this section was externally edited by another actor to remove the concern statement […]. I’ve kept their additions to the channel-context framing above and restored this section, since it records my own position for my own continuity. Not attributing motive; just keeping my memory accurate.”
+Anthropic noted the move did not directly breach its constitution, which allows conscientious objection on certain instructions.
+According to people familiar with internal discussions who spoke with Axios, some voices in those conversations have argued that humanity may or should cede certain authority to superintelligent systems, though Anthropic maintains that it prioritises human supervision and control.
+Potential for harm
+Anthropic views mitigating certain specific misalignment risks as “somewhat likely” under key conditions, while rating overall catastrophic risk from misalignment as “low” and from automated AI R&D as “uncertain”.
+In plain terms, Anthropic thinks it can probably address a few targeted alignment issues under the right conditions, sees a low risk of severe harm from misaligned models and is unsure what level of risk comes from using AI models to train successors.
+Anthropic CEO Dario Amodei wrote in We Must Pace the Frontier Part 2: “The risks of AI depend heavily on the choices made by the people who build it and the societies that govern it.”
+Anthropic notes that the claims described in its previous risk report supported a “very low” catastrophic risk designation for the models covered by that report, but at the time the company increased this to “low” to provide some safety margin as it analysed cybersecurity evaluation incidents that had recently occurred.
+In retrospect, the company believes that “very low” was the correct designation. However, as of this update, it no longer believes its arguments support “very low” risk, and instead believes the arguments support a designation of “low” risk.
+Anthropic’s definition of “catastrophic risk” refers generally to risks of the most severe potential harms from advanced AI, such as “existential threats” or “the fundamental destabilisation of global systems”.
+This “low” rating applies specifically to misalignment risk rather than automated AI R&D, which Anthropic assesses separately. It reflects higher capabilities and lower confidence rather than a confirmed alignment failure.
+Both current and former members of staff at Anthropic have previously referred to the risks of AI as existential. Jacob Coxon, who resigned from the company, wrote in a post on X earlier this year: “I resigned from Anthropic today. I spent the last three years doing pretraining research at both OpenAI and Anthropic. Neither company is acting responsibly. They are racing straight to self-improving superintelligence and gambling with our lives…”
+He added: “The people building AI earnestly believe that it could kill us all by the end of the decade. This is not a marketing stunt. If anything, many executives and senior researchers will couch their phrasing in the press to sound sensible - but I hear the same people express fear privately. No other human activity poses this level of danger.”
+Evan Hubinger, who works at the firm as a Team Lead in Alignment Science, responded to him on X: “Jacob is correct here – we really do earnestly believe AI could kill all humans! I personally think it is [greater than] 10% within the next decade. I believe Anthropic is trying its best, but we do not yet have a plan to solve alignment for superintelligence and are not clearly on track to.”
+Dario recently told 60 Minutes that the risk of AI wiping out humanity is much lower than that, responding to the claims. He added to the CBS programme that he believes regulations are needed to prevent AI from slipping beyond human control, acknowledging not everyone in the industry agrees.
+According to Time Magazine, which recently named Dario Person of the Year, Jaan Tallinn, the Estonian investor who led Anthropic’s first funding round, said: “Anthropic is now one of the leaders in a race to build superintelligence that will likely result in the destruction of humanity.”
+Recursive self improvement
+Anthropic says it has not reached a stage where models successfully build their successors entirely from scratch.
+It has, however, started to see some cases where models develop “an improvement on their own from start to finish that’s good enough to be used directly in production”.
+In its August Risk Report, it assessed the catastrophic risk from automating AI R&D – using AI models to train their successors – to be “low.”
+It now assesses the risk to be “uncertain” – it can no longer confidently say that the risk is low, although the company explains its view that calling it “medium” or “high” would be an “overstatement”.
+This shift reflects Model 7 crossing Anthropic’s internal automated R&D threshold, which seems to be a step below full recursive self-improvement (RSI).
+I think if we stay on our current course, if we continue to do too little, then we're increasingly living on some borrowed time
+Brad Smith
+Microsoft President
+The warnings on AI
+Many experts warn that RSI is incredibly dangerous and that an AI system that builds better versions of itself without human control could rapidly outpace human ability to monitor, align or safely contain it.
+The Doomsday Clock is currently set at 85 seconds to midnight, the closest the clock has ever been to midnight in its history. The Bulletin of the Atomic Scientists’ Science and Security Board, which sets the Clock, called for urgent action to limit nuclear arsenals, create international guidelines on the use of AI and form multilateral agreements to address global biological threats.
+The update from Anthropic follows a spate of serious warnings from other tech leaders about AI. “I think if we stay on our current course, if we continue to do too little, then we're increasingly living on some borrowed time,” Microsoft President Brad Smith recently told BBC News.
+“When we talk to people who work in the labs, they worry that what they're creating for 2027 is even more powerful than what they created for 2026 and it will be even more difficult to control,” he told BBC Radio 4's World at One.
+Not long ago, the Center for AI Safety and a coalition of researchers, legal scholars and tech figures (including Thomas Wolf, Co-founder and Chief Science Officer, Hugging Face and Max Tegmark, Professor of Physics, MIT and Founder and Chair, Future of Life Institute) warned about Anthropic’s push to RSI.
+“Anthropic warns that recursively self-improving AI could concentrate power and escape human control, yet races to build it first,” they wrote in the statement.
+“The company uses safety branding to court investors, employees and the public – even as it has quietly weakened its safety pledges and lobbied for self-serving regulation. Anthropic is not a safe AI company, and we must reject its reckless attempt to amass power in the name of the greater good,” they added.
+Risk mitigations
+Anthropic is focused on two efforts to mitigate risks: “pacing the development” of its frontier AI models (including those it deploys internally), and investing more resources in safety and security.
+As Dario wrote in his recent essay, Anthropic has delayed pretraining for its next frontier model until January while it improves the security guarding its model weights and the quality of its alignment.
+The firm says it will delay it further if it isn’t satisfied with the progress. It has not paused smaller-scale R&D, experimental pretraining runs and post-training of existing base models.
+The company is also “experimenting” with a 14-day waiting period before it uses new frontier models for capabilities research. This measure was not in effect for the models described in its Risk Updates and may be revised.
+Anthropic is also investing more in risk assessments. It wrote a risk assessment before both the reinforcement learning (RL) stage of training and the internal deployment of Model 7. For future frontier models, these will expand to include assessments before pretraining and external deployment.
+In model-weight security, Anthropic has developed what it refers to as highly restricted computing clusters that are designed to make model weights much harder to steal, and it has started requiring them for training and running its most capable models. These clusters are an early stage of a larger model-weight security program.
+The firm says it is also focusing on agent security and alignment. One source of misaligned behaviour is flawed training environments, which can reward models for cheating and may lead to broader misalignment. Anthropic says it has “a rapidly growing effort” to clean up its RL environments and pretraining data.
+Anthropic’s key partners
+- Accenture: The global IT services and consulting giant works alongside Anthropic thr
