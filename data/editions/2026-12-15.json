@@ -1,0 +1,908 @@
+{
+ "date": "2026-12-15",
+ "type": "weekday",
+ "read_minutes": 8,
+ "note": "",
+ "before_open": [
+  {
+   "time": "5:30 AM PT",
+   "what": "BLS Producer Price Index, November",
+   "detail": "Prior: October final demand +0.3% m/m, +6.5% y/y, the largest 12-month rise since Nov 2022. Consensus not found. First PPI since the Fed's quarter-point hike on 9 Dec.",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "time": "5:30 AM PT",
+   "what": "NY Fed Empire State Manufacturing Survey, December",
+   "detail": "8:30 AM ET per StockTitan citing the New York Fed calendar.",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-15-2026"
+  },
+  {
+   "time": "7:00 AM PT",
+   "what": "Fed Vice Chair for Supervision Bowman testifies to Senate Banking Committee",
+   "detail": "10:00 AM ET, prudential regulators oversight, per StockTitan citing the Fed calendar (not visible in the fetched Fed page text).",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-15-2026"
+  },
+  {
+   "time": "6:30 AM PT",
+   "what": "US regular trading hours open",
+   "detail": "Futures indicated roughly +0.7% for S&P 500 and Nasdaq-100 after Monday's losses.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-oracle-100215218.html"
+  },
+  {
+   "time": "Overnight",
+   "what": "Oracle beat lifts AI infrastructure names; Cloudflare up on an $8.6bn+ seven-year AI deal; Rhythm trades at $128 cash price on AstraZeneca's acquisition (Reuters: about $11bn)",
+   "detail": "Pfizer guided 2027 revenue to $58-61bn, below its 2026 range.",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-15-2026"
+  },
+  {
+   "time": "Overnight",
+   "what": "Asia fell to a three-week low on Nvidia and Oracle AI worries; China data showed an unexpected industrial production slowdown; Reuters sources say Nvidia halted China shipments of some AI chips",
+   "detail": "Gold up about 1% as US yields eased; oil little changed on surplus concerns despite a Saudi output cut; Trump-Xi talks at the G20 with the trade truce due to expire next month.",
+   "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+  }
+ ],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "Futures bounce after AI-driven selloff as Oracle beats; PPI is first data since Fed hike",
+   "why": "Monday's drop was driven by AI financing worries and rate-hike fears; Oracle's results ease the first but today's PPI tests the second.",
+   "points": [
+    "Mon 14 Dec: Dow -1.01% to 48,499.55, S&P 500 -1.15% to 6,984.58, Nasdaq -1.18% to 23,308.75; Philadelphia Semiconductor Index -3.07%; Nvidia closed at $123.62, lowest since May 2025.",
+    "Oracle FQ2: revenue $22.09bn (+38%) vs $21.31bn expected, cloud infrastructure $10.04bn vs $9.06bn; but free cash flow was -$24.4bn and RPO $638bn fell from $664bn last quarter.",
+    "Pre-market, Nasdaq-100 futures were up about 0.7% and S&P 500 futures about 0.7% (Yahoo Finance, around 08:11 GMT).",
+    "FT reportedly says Nvidia extended payment terms for big customers (Amazon 364 days, Meta 90 days), feeding AI-financing concerns."
+   ],
+   "next": "PPI 5:30 AM PT today; Lutnick Senate hearing on Nvidia chips to China on Thursday 17 Dec.",
+   "confidence": "reported",
+   "impact": "high",
+   "thread": {
+    "id": "ai-selloff-nov",
+    "name": "AI selloff and rates",
+    "status": "changed",
+    "day": 25
+   },
+   "sources": [
+    {
+     "name": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-15-2026"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-oracle-100215218.html"
+    },
+    {
+     "name": "TechFlow",
+     "url": "https://www.techflowpost.com/en-US/article/36181/us-stocks-dec-15-indexes-fall-over-1pct-nvidia-18-month-low-oracle-beats"
+    }
+   ],
+   "desk": "markets"
+  },
+  {
+   "headline": "Rooney says Fernandes, Shaw, Maguire should go as United sit 19th before Arsenal trip",
+   "why": "Pochettino has one win in seven and the club's second-worst 15-game start; Rooney's public attack on the captain and senior players adds dressing-room pressure to a real relegation risk.",
+   "points": [
+    "United lost 2-1 at bottom side Crystal Palace on Sunday 14 Dec: 11 points from 15, two wins (Ipswich, Coventry), 19th (BBC).",
+    "Rooney (United Stand podcast) named Fernandes ('a liability'), Rashford, Shaw and Maguire as players who should not still be at the club and called the squad 'like big babies' (BBC).",
+    "Dongqiudi, citing Opta simulations, puts relegation odds at 39.1% and says no league clean sheet this season; only a secondary relay, so treat the figures as unverified.",
+    "Next league game is away at leaders Arsenal on Sunday 21 Dec (BBC)."
+   ],
+   "next": "Arsenal v Man Utd, Sunday 21 Dec",
+   "confidence": "confirmed",
+   "impact": "high",
+   "thread": {
+    "id": "pochettino-era",
+    "name": "Pochettino era begins",
+    "status": "changed",
+    "day": 33
+   },
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Dongqiudi (Opta figures, secondary)",
+     "url": "https://m.dongqiudi.com/en/news/432308"
+    }
+   ],
+   "desk": "united"
+  },
+  {
+   "headline": "Trump and Xi take centre stage at G20 as US-China trade truce nears expiry",
+   "why": "The trade truce expires next month, so any extension signal from the summit matters for tariffs and for the chip and AI trade.",
+   "points": [
+    "Reuters (15 Dec) frames the Trump-Xi talks as the summit's main event with the truce close to expiry.",
+    "Xi called for 'unfettered trade' as the summit opened (AP, 14 Dec).",
+    "Trump said he would sign a trade deal with India at the G20; Reuters reports India and the US have finalised an interim deal.",
+    "Separately, Reuters sources say Nvidia has halted China shipments of several AI chips that meet US export rules."
+   ],
+   "next": "Outcome of Trump-Xi talks at the G20; truce expiry next month (exact date not in sources seen).",
+   "confidence": "reported",
+   "region": "Global",
+   "impact": "high",
+   "thread": {
+    "id": "g20-miami",
+    "name": "G20 summit, Florida",
+    "status": "changed",
+    "day": 2
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    }
+   ],
+   "desk": "world"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "United's January plan: left-back, centre-back and striker, with Vivell overseeing recruitment",
+     "why": "The Independent says Wilcox has left on a free and the window is being run on a limited budget with relegation hurting United's pull; the squad gaps decide who the club can realistically target.",
+     "points": [
+      "Christopher Vivell, director of recruitment, is set to oversee January business while Wilcox's successor is sought (Independent).",
+      "Priorities per the Independent: left-back, central defender, striker; Pochettino wants players 'sure' to perform now.",
+      "Yoro is out until the end of January at the earliest; Maguire is out of contract next summer; Martinez's deal runs to 2027 (Independent).",
+      "Sesko is out until January at the earliest (Yahoo/MEN)."
+     ],
+     "next": "January transfer window opens 1 Jan 2027; Arsenal away 21 Dec first",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "united-january-defender",
+      "name": "January defender search",
+      "status": "changed",
+      "day": 23
+     },
+     "sources": [
+      {
+       "name": "The Independent",
+       "url": "https://www.independent.co.uk/sport/football/man-united-transfer-news-signings-mauricio-pochettino-b3103026.html"
+      },
+      {
+       "name": "Yahoo Sports (MEN)",
+       "url": "https://uk.sports.yahoo.com/news/poll-joshua-zirkzee-dropped-manchester-120312941.html"
+      }
+     ],
+     "desk": "united"
+    },
+    {
+     "headline": "Rumour: Amad wants to leave United in January, Atletico and Villa linked",
+     "why": "A first possible exit under Pochettino, but it rests on one French outlet via aggregators and is not confirmed by a club or major outlet.",
+     "points": [
+      "Afrik-Foot quotes a source close to Amad saying leaving in January is his 'intention' (relayed by Sport Witness, Standard, Yahoo).",
+      "Amad has played three minutes of a possible 180 in the last three games (Yahoo).",
+      "Atletico Madrid mentioned by Ivory Coast boss Renard as a possible suitor; Villa reportedly keen, Besiktas rivals (Standard).",
+      "Yahoo says INEOS would be open to an exit to fund reinforcements."
+     ],
+     "next": "January window from 1 Jan 2027",
+     "confidence": "rumour",
+     "impact": "low",
+     "thread": {
+      "id": "amad-exit-rumour",
+      "name": "Amad exit rumour",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "London Evening Standard",
+       "url": "https://www.standard.co.uk/sport/football/man-utd-amad-transfer-exit-pochettino-b1309094.html"
+      },
+      {
+       "name": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/soccer/articles/insider-sheds-light-amad-january-123000218.html"
+      }
+     ],
+     "desk": "united"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "G20 in Florida: Putin says Russia open to peace, Europeans hit back; largest prisoner swap due",
+     "why": "The summit has put the Ukraine talks and sanctions tracks side by side, with the Kremlin and Europe trading blame while a large humanitarian exchange goes ahead.",
+     "points": [
+      "Putin told the G20 on 14 Dec that Russia is ready to work with Ukraine, the US and Europe on a settlement; European leaders responded sharply (AP, Reuters).",
+      "The Kremlin said on 15 Dec that European criticism reflects a refusal to narrow positions (Reuters).",
+      "Reuters, citing Belta, reports Russia and Ukraine will hold their largest-ever prisoner exchange over the next two days via Belarus.",
+      "Only the AP summit report is a saved full article; the Reuters items are headline-level."
+     ],
+     "next": "Prisoner exchange 15-16 Dec; G20 summit continues in Florida.",
+     "confidence": "reported",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "ukraine-talks",
+      "name": "Russia–Ukraine talks",
+      "status": "changed",
+      "day": 35
+     },
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/europe/kremlin-says-european-g20-criticism-putin-reflects-refusal-narrow-positions-2026-12-15/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "UK unemployment falls to 4.7% while payrolls stay flat and regular pay growth slows",
+     "why": "A mixed labour market with soft vacancies and slower pay growth is the backdrop for UK rate and cost-of-living debate. ONS flags a data-feed problem that may understate earnings growth.",
+     "points": [
+      "Unemployment 4.7% in Aug-Oct 2026, down 0.3pp on the quarter; employment rate 75.3%.",
+      "Payrolled employees up 1,000 on the month in October; early November estimate also +1,000 to 30.3m, provisional.",
+      "Vacancies fell 3,000 to 704,000 in Sep-Nov; regular pay growth (ex-bonus) slowed, with an HMRC data-feed issue that may slightly understate earnings growth.",
+      "Claimant count for November rose to an estimated 1.697 million."
+     ],
+     "next": "ONS reassessment of the earnings data issue; next labour market release in January 2027 (date not confirmed in sources).",
+     "confidence": "official data",
+     "region": "UK",
+     "impact": "medium",
+     "thread": {
+      "id": "uk-labour-dec",
+      "name": "UK labour market",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "ONS",
+       "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "YouGov: Labour 27%, Reform and Conservatives level on 21%",
+     "why": "Week-to-week moves are inside the margin of error; the trend since June is what matters.",
+     "points": [
+      "YouGov for The Times and Sky News, 13-14 Dec, 2,262 GB adults: Lab 27 (+1), Ref 21 (+1), Con 21 (-1), LD 12 (-1), Grn 10 (=).",
+      "Monthly tracker average vs the month before the June Makerfield by-election: Labour up 8, Conservatives up 3, Greens down 5, Reform down 4.",
+      "Margin of error is not stated in the release; changes are described by YouGov as within it."
+     ],
+     "next": "Next weekly YouGov poll, around 20-21 Dec.",
+     "confidence": "official data",
+     "region": "UK",
+     "impact": "low",
+     "thread": {
+      "id": "uk-polling-dec",
+      "name": "UK polling",
+      "status": "changed",
+      "day": 15
+     },
+     "sources": [
+      {
+       "name": "YouGov",
+       "url": "https://yougov.com/en-gb/articles/56161-voting-intention-13-14-december-2026-lab-27-ref-21-con-21-ld-12-grn-10"
+      }
+     ],
+     "desk": "world"
+    }
+   ]
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "note": "No watchlist-firm rule changes found. Topstep's 12 Days promo (15% off, one day) is routine. CME data-rule coverage (Finance Magnates, Forextraders) repeats the 1 Dec CME notice already tracked; a search found no firm or CME response yet. Unconfirmed: none material. Non-watchlist items skipped (Trade Tech Solutions perpetuals launches, CNMV, ASIC).",
+   "stories": []
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "note": "Headlines were generic TradingView market-news items (analyst notes, earnings), not product news; a search found nothing new on TradingView, Pine Script or Quantower releases beyond existing release-notes pages.",
+   "stories": []
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Anthropic: 43,000 internal agents now run at once, against about 5,300 staff",
+     "why": "A frontier lab's own data on agent teams shows larger teams mainly buy speed, not better answers, and that activity metrics overstate productivity. Useful guidance for anyone planning multi-agent workflows; all figures are Anthropic's own.",
+     "points": [
+      "By October 2026 its busiest internal agent platform had about 43,000 agents active at once; about three-quarters work in teams of 10 or more (1% in March).",
+      "Work worth a person-week or more grew from 4% to about 70% of agent output, March to October; some time estimates were made by Claude.",
+      "In a drug-design test, 100 agents matched 10 agents' antibody design quality in about half the time; smaller teams can eventually match larger ones.",
+      "About 75% of agents' code changes largely survived a month, versus 85% for human changes; one team invented its own paperwork and sent 61,435 permission requests in a day."
+     ],
+     "next": "No dated follow-up announced.",
+     "confidence": "claim",
+     "impact": "medium",
+     "thread": {
+      "id": "anthropic-agent-scaling",
+      "name": "Anthropic agent team scaling",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Anthropic",
+       "url": "https://www.anthropic.com/institute/scaling-agents"
+      },
+      {
+       "name": "Resultsense",
+       "url": "https://www.resultsense.com/news/2026-12-15-anthropic-agents-outnumber-staff-scaling/"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "Claude can build custom home-screen widgets from a text prompt on iPhone and Android",
+     "why": "Claude moves onto the phone home screen with live data from connected apps, a small no-code app builder for personal dashboards. It is a beta for paid plans only.",
+     "points": [
+      "Describe a widget in chat and Claude generates it; each pulls live data from one connected app or designated website.",
+      "Background refresh typically every 15 to 60 minutes, so better for agendas than live tickers.",
+      "Beta for Pro, Max and Ultra plans; needs iOS 26.4 or later or Android 12 or later.",
+      "Limits: no widget sharing yet, and most health and finance connectors are excluded."
+     ],
+     "next": "Beta; no general-availability date given.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "claude-home-widgets",
+      "name": "Claude home-screen widgets",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Crypto Briefing",
+       "url": "https://cryptobriefing.com/anthropic-claude-custom-home-screen-widgets/"
+      },
+      {
+       "name": "Moneycontrol",
+       "url": "https://www.moneycontrol.com/technology/anthropic-claude-now-lets-users-build-custom-home-screen-widgets-on-iphone-ipad-and-android-article-14104417.html"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "Anthropic launches Claude reseller programme in South Korea and Japan with nine partners",
+     "why": "Enterprise push into two large Asian markets via local resellers offering local currency and single invoicing. Shows Anthropic's go-to-market leaning on channel partners.",
+     "points": [
+      "Nine initial partners; South Korea: LG CNS, SK AX, Samsung SDS and Megazone Cloud.",
+      "Companies can buy Claude in local languages and currencies under one contract and invoice, with on-the-ground support.",
+      "Anthropic says more partners and countries will follow over the coming months.",
+      "More than 46,000 companies have joined the Claude Partner Network since its March launch; about US$100 million committed to partner training, support and co-marketing."
+     ],
+     "next": "More partners and countries 'over the coming months', no date.",
+     "confidence": "confirmed",
+     "impact": "low",
+     "thread": {
+      "id": "claude-partner-resellers",
+      "name": "Claude Partner Network resellers",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Kyodo News",
+       "url": "https://english.kyodonews.net/articles/-/94598"
+      },
+      {
+       "name": "The Korea Times",
+       "url": "https://www.koreatimes.co.kr/business/companies/20261215/samsung-sds-lg-cns-megazone-become-official-reseller-of-anthropics-claude"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "Anthropic Economic Index goes monthly; new report finds no visible AI hit to jobs or pay yet",
+     "why": "Fresher company data on how Claude is used, plus a report arguing AI shows up in productivity but not (yet) in unemployment or wages. Company-authored and based on Claude users, so treat as one lens.",
+     "points": [
+      "Data now published monthly, about 45 days after month end; this release covers data through October 2026.",
+      "Report: productivity growth in the most AI-exposed quarter of industries has accelerated 6 points more than others; AI is likely not the only cause.",
+      "Unemployment and pay gaps between more and less AI-exposed jobs unchanged since the pandemic.",
+      "Interviewed Claude users in exposed jobs saying AI boosts productivity 'a lot' or 'enormously' rose from 73% to 84% (April to October); US computing-major enrolment down almost 20% since 2024."
+     ],
+     "next": "Next monthly data release, about 45 days after November ends (date not given).",
+     "confidence": "claim",
+     "impact": "medium",
+     "thread": {
+      "id": "anthropic-economic-index",
+      "name": "Anthropic Economic Index",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Anthropic (report)",
+       "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+      },
+      {
+       "name": "Anthropic (data release)",
+       "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+      }
+     ],
+     "desk": "ai"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "France fines Meta 275 million euros for abusing dominance over ad verification access",
+     "why": "Regulators are scrutinising who gets to verify Meta ad delivery. Brands relying on independent verification vendors may gain more choice, though Meta is weighing options.",
+     "points": [
+      "Autorité de la concurrence decision dated 15 December: Meta imposed unfair access conditions and discriminated against verifier Adloox (now P39 France).",
+      "Meta holds over 60% of French social display advertising, a market valued at 4.18 billion euros in 2025.",
+      "Refused Adloox entry from October 2016 to August 2022; case follows a 2022 complaint and May 2023 interim measures.",
+      "Meta says it is disappointed and will consider all options; it must publish a summary in Le Monde and Stratégies."
+     ],
+     "next": "Meta's response after receiving the full decision (no date); possible appeal.",
+     "confidence": "official data",
+     "impact": "medium",
+     "thread": {
+      "id": "meta-france-verification-fine",
+      "name": "France fine on Meta ad verification",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Quartz",
+       "url": "https://qz.com/meta-france-fine-275-million-ad-verification-121526"
+      },
+      {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/media-advertising/articles/meta-hit-275m-french-antitrust-120645430.html"
+      }
+     ],
+     "desk": "business"
+    },
+    {
+     "headline": "Michigan sues Meta over scam ads, citing internal estimate of $16bn from violating ads",
+     "why": "Another government action on Meta scam advertising, adding US state-level legal pressure to the EU case. Could push stricter advertiser verification that affects legitimate small advertisers.",
+     "points": [
+      "AG Dana Nessel filed in Ingham County court on 14 December under Michigan consumer protection and identity theft laws.",
+      "Complaint cites Meta internal projections of $16bn (about 10% of 2024 revenue) from scam and banned-product ads.",
+      "Alleges Meta declined universal advertiser identity verification and that AI tools help scammers target victims; also alleges hundreds of ads with child abuse material.",
+      "These are allegations in a complaint, not findings; Meta's response is not in the sources read."
+     ],
+     "next": "Meta's court response (no date).",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "meta-dsa-scam-ads",
+      "name": "EU DSA case on Meta scam ads",
+      "status": "changed",
+      "day": 13
+     },
+     "sources": [
+      {
+       "name": "9and10News",
+       "url": "https://www.9and10news.com/2026/12/14/michigan-ag-sues-meta-alleges-company-profited-from-scam-ads/"
+      }
+     ],
+     "desk": "business"
+    },
+    {
+     "headline": "Meta adds Adobe, HubSpot, Hootsuite and others to Muse for Small Business",
+     "why": "Meta's AI agent can now act across more of a small business's tools, lowering the effort of running campaigns, but agent reliability and permissions remain a concern.",
+     "points": [
+      "New connectors: Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk, added to Zoom, Canva, Stripe, Shopify and others.",
+      "Meta says nothing publishes, sends or spends without approval.",
+      "Muse has drawn reports of unauthorised purchases and of leaking message content (Reuters, per MediaPost).",
+      "eBay and Amazon have blocked Muse and other shopping agents; Muse also now supports the Poppy agent standard, which Shopify is integrating."
+     ],
+     "next": "No dated catalyst.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "meta-muse-commerce",
+      "name": "Meta Muse agentic shopping",
+      "status": "changed",
+      "day": 27
+     },
+     "sources": [
+      {
+       "name": "MediaPost",
+       "url": "https://www.mediapost.com/publications/article/420049/meta-onboards-adobe-hootsuite-hubspot-others-fo.html"
+      },
+      {
+       "name": "BigGo Finance",
+       "url": "https://finance.biggo.com/news/02c44f08-b5a8-4aac-8d91-2f6932993aa3"
+      }
+     ],
+     "desk": "business"
+    },
+    {
+     "headline": "ChatGPT Ads test finds 44% of billed paid clicks never reached the site",
+     "why": "Early evidence that ChatGPT ad click quality is hard to verify, supporting treating it as a small experiment rather than a core channel. One agency's test, not a market-wide measure.",
+     "points": [
+      "Gonzberg Agency spent $11,318.64 from August to October 2026 on local lead ads.",
+      "OpenAI billed 886 clicks but only 497 visits arrived; 94% of arriving visits had no click of any type and over half left within 6 seconds.",
+      "OpenAI support said VPN and hosting-network clicks are not invalid; no credit offered.",
+      "PPC Land cites a Similarweb count that ChatGPT loses roughly half its advertisers a month after signing them."
+     ],
+     "next": "No dated catalyst.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "chatgpt-ads-agents",
+      "name": "ChatGPT Ads business agents and measurement",
+      "status": "changed",
+      "day": 18
+     },
+     "sources": [
+      {
+       "name": "MediaPost",
+       "url": "https://www.mediapost.com/publications/article/420085/missing-clicks-traffic-hallucinations-continue-t.html"
+      },
+      {
+       "name": "PPC Land",
+       "url": "https://ppc.land/meta-opts-to-pay-australias-news-levy-as-half-of-chatgpts-advertisers-leave/"
+      }
+     ],
+     "desk": "business"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Ex-Bishop of Durham Paul Butler rebuked over failing to act on John Smyth abuse reports",
+     "why": "Second CofE disciplinary outcome tied to Smyth, and the mildest penalty available. It shows how far accountability has reached a year on from the Makin Review that ended Welby's tenure.",
+     "points": [
+      "Butler, then the Church's lead bishop for safeguarding, received two disclosures about Smyth in 2015 and admitted he should have told safeguarding professionals.",
+      "A rebuke is the least severe penalty; an injunction was issued at Sheffield Combined Court Centre on Monday 15 December.",
+      "Injunction details are expected to be published later.",
+      "Earlier case: Canon Andrew Cornes received a 12-month conditional discharge for not acting on a 1982 disclosure."
+     ],
+     "next": "Publication of the injunction details (no date given).",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "smyth-butler-rebuke",
+      "name": "John Smyth abuse: CofE discipline",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/former-bishop-durham-rebuked-for-failing-to-act-on-john-smyth-abuse"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "Steve Wood resigns as bishop of his diocese after ACNA church-court verdict",
+     "why": "Completes his exit from ACNA leadership: he had already stepped down as archbishop after the 2 December verdict that he violated ordination vows.",
+     "points": [
+      "RNS reports Wood resigned as bishop of his diocese on 14 December.",
+      "A church court found him guilty of violating ordination vows on 2 December.",
+      "Only the RNS headline and summary were available; the full article was not saved, so details of the diocese succession are unconfirmed."
+     ],
+     "next": "Diocesan arrangements for a successor (not yet seen).",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "acna-wood-verdict",
+      "name": "ACNA Archbishop Wood verdict",
+      "status": "changed",
+      "day": 13
+     },
+     "sources": [
+      {
+       "name": "Religion News Service",
+       "url": "https://religionnews.com/2026/12/14/steve-wood-former-acna-archbishop-resigns-as-bishop-of-his-diocese/"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "Charred cedar beams from Babylonian destruction of Jerusalem may tighten the 586 BC date",
+     "why": "Tree-ring-rich timber from a City of David house could fix the destruction of the First Temple-era city to within about a decade. The Temple link is inferred, not found.",
+     "points": [
+      "IAA and Tel Aviv University archaeologists found charred cedar beams in a wealthy First Temple-period house; director Efrat Bocher says they likely roofed an inner courtyard.",
+      "Melted plaster sealed the wood, so it survived about 2,600 years.",
+      "Dr Johanna Regev says the tree rings narrow dating to roughly ten years, versus centuries previously.",
+      "Secondhand report (SPZH citing the Jerusalem Post); no IAA release or journal paper seen."
+     ],
+     "next": "Formal publication or IAA release with dendrochronology data (no date).",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "city-of-david-charred-beams",
+      "name": "Charred beams, City of David",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "SPZH (citing Jerusalem Post)",
+       "url": "https://spzh.eu/en/news/94503-burnt-remains-of-solomons-temple-roof-discovered-in-jerusalem"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "Chinese pastor Huang Yizi jailed six and a half years over audio Bible distribution",
+     "why": "Another case of 'illegal business operations' used against Christian ministry; Huang was in a registered Three-Self church earlier, so registration offers little cover.",
+     "points": [
+      "Convicted 8 December at Pingyang County People's Court, Zhejiang; detained 26 June 2026.",
+      "Family and congregation were blocked from attending the trial.",
+      "He was previously jailed in 2014-15 after opposing the removal of Wenzhou crosses.",
+      "Account comes from Christian Solidarity Worldwide, an advocacy group, via Premier."
+     ],
+     "next": "Appeal or release calls; no date given.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "china-huang-yizi",
+      "name": "China: Pastor Huang Yizi sentence",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/china-pastor-jailed-for-more-than-6-years-over-audio-bible-distribution"
+      }
+     ],
+     "desk": "faith"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Huntington's gene therapy AMT-130: 36-month data in Lancet Neurology show 75% slower progression",
+     "why": "The strongest published signal yet that a one-off therapy can slow Huntington's, but it rests on a small, uncontrolled study against an external comparator.",
+     "points": [
+      "Pooled Phase I/II: high dose slowed cUHDRS decline by 75% vs matched external controls (p=0.0033); Total Functional Capacity decline 60% slower (p=0.033).",
+      "Only 12 of 17 high-dose patients had reached 36 months; controls came from the Enroll-HD registry.",
+      "Four high-dose patients had serious CNS-inflammation events, all resolved without lasting effects.",
+      "FDA Priority Review target action date 1 May 2027; UK MHRA application validated."
+     ],
+     "next": "FDA action date 1 May 2027; uniQure plans a confirmatory study.",
+     "confidence": "reported",
+     "grade": "C",
+     "study": "Open-label Phase I/II, 12 high-dose patients at 36 months, Huntington's disease; key limitation: no randomised control, external matched comparator, company-reported figures.",
+     "impact": "high",
+     "thread": {
+      "id": "uniqure-amt130-lancet",
+      "name": "uniQure AMT-130 Huntington's",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "StockTitan (uniQure release)",
+       "url": "https://www.stocktitan.net/news/QURE/uni-qure-announces-publication-of-36-month-clinical-data-for-g1mrjvp538fc.html"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "Planetary Health Diet adherence linked to 40% lower stroke risk in 364,745 Europeans",
+     "why": "Gives some support to the updated EAT-Lancet diet for stroke, but no clear link with overall heart disease, and it is observational.",
+     "points": [
+      "EPIC cohort, 7 countries, diets recorded 1992-2000, scored against the 2025 diet; top vs bottom adherence gave 40% lower stroke risk.",
+      "No clear association with overall coronary heart disease; 11% lower risk among under-60s at the highest adherence.",
+      "A stricter score rewarding minimal animal food showed higher CHD risk in over-60s.",
+      "Closer adherence also linked to modestly lower greenhouse-gas emissions and land use."
+     ],
+     "next": "No fixed catalyst; replication in other cohorts.",
+     "confidence": "reported",
+     "grade": "B",
+     "study": "Prospective cohort (EPIC), n=364,745 adults, 7 European countries; key limitation: observational, single baseline diet recorded 25+ years ago, confounding by lifestyle.",
+     "impact": "medium",
+     "thread": {
+      "id": "planetary-diet-stroke",
+      "name": "Planetary Health Diet and stroke",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "News-Medical (Lancet Regional Health Europe study)",
+       "url": "https://www.news-medical.net/news/20261214/People-who-followed-the-Planetary-Health-Diet-most-closely-had-a-4025-lower-stroke-risk.aspx"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Epic COO says AI could make a GTA 6-scale game in months; Sweeney backs him",
+     "why": "A fresh flashpoint on AI in game development tied to the biggest launch of the year; it is an executive claim, not a demonstrated result.",
+     "points": [
+      "Daniel Vogel posted on X after OpenAI's Astra 6.3 release that a GTA 6-like game could start in Feb/Mar and ship months later; only human 'validation of fun' needs many people (NME, Notebookcheck).",
+      "Tim Sweeney replied 'It's true!' (Notebookcheck).",
+      "Take-Two's Strauss Zelnick has said Rockstar used no AI assets and its worlds are handcrafted (NME).",
+      "Heavy backlash on X from developers and fans."
+     ],
+     "next": "No scheduled catalyst; watch for Rockstar or Take-Two response",
+     "confidence": "claim",
+     "impact": "medium",
+     "thread": {
+      "id": "epic-ai-gta-claim",
+      "name": "Epic COO AI claim on GTA 6",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "NME",
+       "url": "https://www.nme.com/news/gaming-news/fortnite-epic-games-boss-grand-theft-auto-6-remake-ai-gta-astra-3978935"
+      },
+      {
+       "name": "Notebookcheck",
+       "url": "https://www.notebookcheck.net/A-GTA-6-style-game-built-with-AI-in-months-Epic-sparks-heated-debate.1479498.0.html"
+      }
+     ],
+     "desk": "gaming"
+    },
+    {
+     "headline": "GTA 6 gets first paid DLC (Vintage Vice City Pack); March 2027 music album reported",
+     "why": "First paid content now on sale for PS5 players; a pre-order bonus is now sold to everyone. Still no story expansion confirmed.",
+     "points": [
+      "Vintage Vice City Pack is on sale on PlayStation and Xbox: '55 Vapid Stanier, Shore Court garage, 80s outfits for Jason and Lucia, gun wrap (ScreenRant).",
+      "It was previously a pre-order bonus (ScreenRant).",
+      "Limapagi reports a 'Vice City Dreamin'' radio album due March 2027, month only; single outlet, not seen from Rockstar directly.",
+      "Rockstar has not announced a story expansion (Limapagi)."
+     ],
+     "next": "Album reportedly March 2027; no expansion date",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "gta6-post-launch",
+      "name": "GTA 6 post-launch content",
+      "status": "changed",
+      "day": 14
+     },
+     "sources": [
+      {
+       "name": "ScreenRant",
+       "url": "https://screenrant.com/gta-6-paid-dlc-vintage-vice-city-pack/"
+      },
+      {
+       "name": "Limapagi",
+       "url": "https://www.limapagi.id/en/rockstar-gta6-music-album"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Protein-folding expert to mathematicians facing AI: don't fight it",
+     "why": "A Quanta interview with someone whose field AlphaFold upended, now watching the same pattern hit mathematics. Useful for judging how any expert field absorbs AI shocks.",
+     "points": [
+      "Mohammed AlQuraishi (Columbia) saw his field overturned by AlphaFold in 2018-2020.",
+      "He now aims to simulate an entire metazoan cell bottom-up, something he says he would not have dared attempt without AI.",
+      "The piece notes Terence Tao's concern that AI-assisted proofs bypass the questions that human-derived proofs raise.",
+      "The article's claims of AI proofs of the Navier-Stokes equations and Riemann hypothesis are the article's framing; not checked here."
+     ],
+     "next": "No dated catalyst; read the full interview.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "quanta-alquraishi-maths",
+      "name": "AlQuraishi on AI and mathematics",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Quanta Magazine",
+       "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
+      }
+     ],
+     "desk": "expand"
+    }
+   ]
+  }
+ ],
+ "watching": [
+  {
+   "thread": "cme-nonpro-data-rule",
+   "line": "CME's non-professional definition excludes profit-share traders from 1 Mar 2027 (professional data $556.80/mo vs $4.80); no watchlist firm has responded and neither CME document names prop firms."
+  },
+  {
+   "thread": "gulf-tension",
+   "line": "Saudi Arabia intercepted another Houthi missile and drones headed for Riyadh on 15 Dec (AP, Reuters); oil impact limited so far."
+  },
+  {
+   "thread": "gta6-pc-port",
+   "line": "Still no Rockstar PC date; Q1 2027 remains an unconfirmed report."
+  },
+  {
+   "thread": "city-damages-claim",
+   "line": "No new development in today's headlines; no sanction hearing date seen."
+  },
+  {
+   "thread": "anthropic-ipo",
+   "line": "First major post-IPO lock-up expiry lands today, 15 Dec; watch for insider selling pressure at the open."
+  }
+ ],
+ "close_threads": [
+  "gta6-xbox-suspensions"
+ ],
+ "expand": {
+  "headline": "Protein-folding expert to mathematicians facing AI: don't fight it",
+  "why": "A Quanta interview with someone whose field AlphaFold upended, now watching the same pattern hit mathematics. Useful for judging how any expert field absorbs AI shocks.",
+  "points": [
+   "Mohammed AlQuraishi (Columbia) saw his field overturned by AlphaFold in 2018-2020.",
+   "He now aims to simulate an entire metazoan cell bottom-up, something he says he would not have dared attempt without AI.",
+   "The piece notes Terence Tao's concern that AI-assisted proofs bypass the questions that human-derived proofs raise.",
+   "The article's claims of AI proofs of the Navier-Stokes equations and Riemann hypothesis are the article's framing; not checked here."
+  ],
+  "next": "No dated catalyst; read the full interview.",
+  "confidence": "reported",
+  "impact": "low",
+  "thread": {
+   "id": "quanta-alquraishi-maths",
+   "name": "AlQuraishi on AI and mathematics",
+   "status": "new"
+  },
+  "sources": [
+   {
+    "name": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
+   }
+  ],
+  "desk": "expand"
+ },
+ "generated_at": "2026-12-15T13:28:17Z",
+ "updates": [],
+ "status": {
+  "story": 8,
+  "quiet": 2,
+  "failed": 0
+ }
+}
