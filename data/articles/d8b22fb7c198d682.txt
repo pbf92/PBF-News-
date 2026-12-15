@@ -1,0 +1,17 @@
+URL: https://arxiv.org/abs/2612.19275
+TITLE: Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations
+View PDF HTML (experimental)
+            Abstract:Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret. We study a common workflow that scores traffic and reviews samples of flagged and unflagged items, quantifying how sampling, annotation discrepancies, and judge performance affect weekly estimates and comparisons over time. In an illustrative base case, uncertainty about missed events accounts for over 99\% of sampling variance, giving a 37\% relative standard error despite a million scored items, and nominal 95\% intervals cover prevalence only 26\% of the time. We examine three mitigations: allocating review using auxiliary classifier scores, pooling unflagged reviews across weeks, and intervals that account for unobserved misses. We highlight their benefits and limitations, helping practitioners plan review budgets and interpret rare-event metrics.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
