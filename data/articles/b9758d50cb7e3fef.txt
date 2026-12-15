@@ -1,0 +1,26 @@
+URL: https://www.briefia.fr/en/article/shopify-nemotron-model-score-exceeds-74
+TITLE: Shopify: Nemotron Model Score Exceeds 74
+OUTLET: Brief IA
+
+Shopify: Nemotron Model Score Exceeds 74
+At Shopify, the task score of a model based on Nemotron increased from around 37 to over 74 after six cycles of post-training. Other companies are reporting gains in inference times or costs after specializing open models.
+Shopify Retrains Sidekick with Human Corrections
+For Sidekick, its AI-powered business assistant, Shopify reviews sampled GraphQL exchanges in production every night. The errors encountered and human corrective interventions feed into new training examples. The next Nemotron checkpoint is held to the same quality standards; in comparison, the leading model achieves a score of 73.
+At CrowdStrike, SafeMind uses Nemotron 3 Ultra for orchestration and relies on Nemotron 3 Super for threat detection writing after post-training. These detections are compared against attack telemetry as well as reliable data. When the defensive agent blocks a simulated attack, the new detections join the testing environment. A new iteration then tests the modified defenses and continues this validation work.
+Companies Measure Gains by Task
+In memos dedicated to supplier credit, Scale AI and Skydance report achieving, with a post-trained Nemotron, accuracy equivalent to Skydance's leading model. The companies announce responses that are 5 times faster and an inference cost approximately 40 times lower. For research, Glean combines an NVIDIA open Nemotron, adapted through post-training, with leading models: the company reports a latency reduction of about 50% and 25% fewer tokens in this process.
+Customization also applies to software development and law. CodeRabbit and Baseten have adapted Nemotron 3.5 Lightning for code review guidance, with less than three hours of experimentation and a cost under $100. For legal research, Trajectory and Harvey have adapted Nemotron 3.5 Embed 8B and Nemotron 3.5 Rerank 8B for this domain. Over 30% of the cases cited by the research agent were relevant, with comparable token consumption and a lower cost per relevant citation.
+Agents Distribute Tasks Among Models
+Enterprise agents can already distribute work among a model responsible for planning, another for document or visual reading, and another for actions within internal tools. Many combine open models and leading models. The latter perform best on difficult reasoning tasks, while the former can be specialized for recurring and precisely defined operations.
+The AI brief the pros read every evening
+The 7 best AI stories, the essentials in 5 min. Free.
+Included when you join: our pick of the best AI guides & comparisons.
+Choose your rhythm
+Free · No spam · Unsubscribe in 1 click
+The choice can then be made task by task, comparing quality, cost, and speed. With an open model, the company can decide where to execute it, where to process its data, how to adapt it, and when to deploy a new version. Internal evaluations allow for testing these options as new models arrive.
+More efficient models appear every few months, but their use still depends on adaptation to the company's data and work. Internal knowledge, evaluations, and processes can serve for post-training to seek greater accuracy or lower costs.
+How Teams Evaluate and Update Their Models
+A specialization approach can begin with a recurring task, or one significant enough to justify the investment. It requires defining the expected outcome and measuring existing performance. The instructions, information provided to the model, and its tools can be improved before attempting post-training if the same errors persist.
+Monitoring can then rely on four practices. Evaluations from real work, accompanied by training tasks, serve as a basis for comparison; observability keeps track of the steps taken, tool calls, results, expenses, and human corrections. A review process can protect sensitive information and convert verified failures into modifications of instructions, tools, evaluations, or training data. After deployment, a team can track quality, latency, token consumption, and cost per successful task, while also managing drift, version testing, and update decisions.
+The pace of these updates depends on the speed of work evolution and the amount of feedback available in production. A regular cadence can be tightened when the system demonstrates its effectiveness. The same evaluations can be used to improve the specialist already in use or to determine if a new base model is suitable for production.
+NVIDIA NeMo Gym and NeMo RL offer reusable infrastructure for these evaluation and post-training operations. Nemotron models are available on Hugging Face. The ecosystem also includes open NeMo tools, post-training partners, and the NVIDIA Nemotron Coalition. The site build.nvidia.com also allows users to discover and try out the open NVIDIA Nemotron models.
