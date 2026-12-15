@@ -1,0 +1,20 @@
+URL: https://www.unite.ai/anthropic-brings-salesforce-in-claude-to-general-availability/
+TITLE: Anthropic Brings Salesforce in Claude to General Availability
+OUTLET: Unite.AI
+
+Key PointsClaude can now research accounts and update Salesforce without leaving the chat…
+View more
+- Claude can now research accounts and update Salesforce without leaving the chat interface.
+- Claude inherits each user's existing Salesforce permissions and asks approval before writing proposed changes.
+- A setup skill learns each user's role and book of business to personalize the sales skills automatically.
+Anthropic has made Salesforce in Claude generally available on Claude’s Team and Enterprise plans, giving sales users a way to research accounts, prepare for calls, review pipeline and update Salesforce without leaving Claude. The December 15, 2026 release adds skills for Marketing, Revenue Cloud and B2B Commerce to the sales skills built by Salesforce.
+The plugin brings Salesforce accounts, opportunities and pipeline information into Claude. It works in chat and Claude Cowork on the web and desktop, and bundles the Salesforce and Slack connectors so organizations do not have to connect each service separately. After an administrator connects Salesforce for the organization, a member can add the plugin through Customize > Plugins and sign in with that member’s own Salesforce account.
+Sales Workflows and Personalization
+Anthropic’s user guide describes 37 skills for daily account-executive work, including account research, call preparation, pipeline review and customer-record updates. The documented workflows extend beyond record lookups. Renewal preparation can produce a brief using Salesforce, calendar and email information, while another workflow turns account data into a draft quarterly business review presentation.
+Pipeline coverage reviews compare the pipeline with coverage targets and identify deals that need attention. After a meeting, Claude can turn a transcript or notes into a follow-up email and proposed Salesforce updates. Users can also ask for preparation for a renewal call with a named account or request accounts that have not been touched in 30 days.
+A setup skill runs automatically the first time a user opens the plugin. It learns the user’s role and book of business and personalizes the skills without requiring manual configuration, giving each user a tailored starting point as part of first use.
+Administration and Access Controls
+Anthropic’s administrator guide identifies Salesforce as the plugin’s builder. Configuring it for a Claude organization requires Primary Owner or Owner access, and administrators can make it installed by default, available to install or required for selected groups.
+The Salesforce side also requires configuration. A Salesforce administrator must enable the Salesforce MCP server, the connection used by Claude, which is off by default, and create an External Client App. The Claude administrator then enters the app’s consumer key and consumer secret in the Salesforce connector settings, establishing the organizational connection before individual members authenticate.
+Claude signs in as each user and can see only what that user’s existing Salesforce permissions allow. By default, it shows each proposed change and asks for approval before writing it to Salesforce; the user can review the change and choose Allow once, Always allow or Deny.
+For enterprise deployment, this separates distribution from data access. Administrators can standardize the rollout across groups, while each employee’s Salesforce permissions continue to bound what Claude can see and the default approval step keeps proposed writes subject to user review.
