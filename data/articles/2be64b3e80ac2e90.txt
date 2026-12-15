@@ -1,0 +1,21 @@
+URL: https://www.briefia.fr/en/article/anthropic-launches-auto-to-select-the-model-in-claude-enterprise
+TITLE: Anthropic Launches Auto to Select the Model in Claude Enterprise
+OUTLET: Brief IA
+
+Anthropic Launches Auto to Select the Model in Claude Enterprise
+Anthropic has launched Auto in beta, which selects a model for each new conversation in Claude Enterprise. This automatic choice does not guarantee any savings, and its activation lifts administrative restrictions regarding the models offered.
+Each conversation is billed according to the selected model
+The router itself costs nothing, but conversations remain billed according to the selected model. Anthropic describes a generally neutral financial outcome during its trials, with a slight upward trend for companies that previously favored smaller models. Auto is designed to reserve advanced model expenditures for tasks that require them.
+According to Anthropic, many companies manage their budgets by imposing an initial model or restricting the more expensive ones. According to 404 Media, Accenture set a monthly cap of $29 for its staff's Claude expenses in October. In July, the FT reported that Amazon had incurred excessive spending on a failed Claude task after defaulting to a more expensive model.
+EY has developed its own router. Stripe, for its part, reportedly acquired OpenRouter for over $7 billion.
+The AI brief the pros read every evening
+The 7 best AI stories, the essentials in 5 min. Free.
+Included when you join: our pick of the best AI guides & comparisons.
+Choose your rhythm
+Free · No spam · Unsubscribe in 1 click
+Activation lifts certain administrative restrictions
+Activation is the responsibility of an administrator and removes model and effort level restrictions applied to the relevant models. Organizations that enforce zero data retention, those whose configuration is HIPAA-ready, and those using their own encryption keys cannot yet access Auto.
+The model selected at startup generally accompanies the entire conversation. Each has a distinct cache for prompts. A change during the exchange would therefore require reprocessing the entire discussion, resulting in higher costs.
+Claude distributes tasks among its models
+Auto is integrated into the Claude application, where chat and Cowork were merged in September. The content of the initial message determines the choice between Haiku 5.5, Sonnet 5.5, and Opus 5.5, as well as the effort required from the model. However, the user can still select a different model themselves.
+Haiku handles brief requests, such as grammar corrections; Sonnet covers routine activities, including document drafting. Opus takes on complex tasks, whether it involves planning or data analysis. For Dan Powell, platform manager at Tourplan, this routing frees the company from training each user on a decision they would otherwise have to make.
