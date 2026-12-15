@@ -1,0 +1,20 @@
+URL: https://cryptobriefing.com/anthropic-plugins-api-generally-available/
+TITLE: Anthropic makes its Plugins API generally available for Claude Enterprise
+OUTLET: Crypto Briefing
+
+Enterprise admins can now manage Claude plugins programmatically, with no beta header required.
+Anthropic has moved its Plugins API out of beta and into general availability. Claude Enterprise admins can now run their plugin operations programmatically instead of clicking through a web dashboard.
+The update was posted on December 14, 2026, in the official Claude changelog. The entry is short, but it changes how teams managing Claude across a large organization handle plugins.
+What the API actually does
+Admins who previously handled plugins through the web interface can now do the same work from their own tools and pipelines.
+The API covers the core plugin lifecycle. Organizations can create, list and retrieve plugins, upload new ones, and manage versions as they change over time.
+It also handles governance. Admins can control who has access to which plugins and validate submissions to the marketplace before they go live.
+AI, tech, and the markets they move, in one daily briefing.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+In practice, plugin inventory, publishing, versioning and sharing can now be scripted and automated, rather than handled one at a time by hand.
+Who gets it, and who doesn’t
+Access is limited to Claude Enterprise organizations. The API is not available to Platform or Console customers, and HIPAA-enabled organizations are also excluded.
+The API had been in beta since at least September 2026. With general availability, developers no longer need to include the beta header in their requests.
+Why it matters
+The release follows earlier work on third-party extensions for Claude. Earlier in 2026, Anthropic launched the Claude Marketplace and a directory of plugins and connectors.
+Disclosure: This article was edited by John Chen. For more information on how we create and review content, see our Editorial Policy.
