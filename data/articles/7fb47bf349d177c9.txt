@@ -1,0 +1,17 @@
+URL: https://www.abs.gov.au/statistics/microdata-tablebuilder/datalab-user-guide/using-datalab-system/system-security
+TITLE: System security
+OUTLET: Australian Bureau of Statistics
+
+System security
+DataLab user guide - information on DataLab system security
+The ABS is committed to keeping the ABS DataLab safe and secure. We have a strong data protection culture and extensive experience in keeping data secure as Australia’s national statistical organisation and as an Accredited Data Service Provider. The ABS DataLab is hosted in Microsoft Azure and meets PROTECTED level security standards as prescribed in the Australian Government Information Security Manual (ISM) and Protective Security Policy Framework (PSPF). It is subject to Independent Security Registered Assessors Program (IRAP) certification, ongoing security audits and robust IT security testing and patching delivering the Safe Settings aspect of the Five Safes Framework.
+Core security features of the ABS DataLab include:
+- Data encryption at rest to mitigate against unauthorised access to microdata
+- Azure Storage Accounts to securely hold individual research products and allow querying from authorised users
+- Cloud servers (including backup servers) hosted exclusively onshore, with access only authorised for use in Australia unless approved by the ABS
+- Closed network virtual machines to provide secure, isolated research spaces for the analysis of microdata
+- Guarded access enforced through multi-factor authentication and workspace segmentation, to restrict access to authorised users and prevent cross project data sharing.
+- 24/7 security monitoring, with Microsoft Defender protecting the product storage account to detect malicious or unusual activity.
+- Regular system patching to maintain protection against new vulnerabilities and emerging security threats.
+- Automatic disabling of inactive accounts and strict geo-location controls to reduce exposure and enhance account security.
+The ABS employs the above with a focus on industry standard security posture management to provide a safe and secure platform for policy and program delivery work.
