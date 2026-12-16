@@ -1,0 +1,62 @@
+URL: https://hackernoon.com/what-running-a-sales-team-taught-me-about-managing-ai-agents
+TITLE: What Running a Sales Team Taught Me About Managing AI Agents
+OUTLET: HackerNoon
+
+I come from the sales world. I know what makes a team work, and it isn't talent.
+It's structure. Every rep has a territory. Every rep has a number. A manager checks the pipeline. And the big calls need a second signature.
+Now I run a small team of AI bots, and I run it the same way.
+I use Grok Bot, where each bot has its own computer and can run jobs on a schedule. Here's the setup, what I think is working, and where it's still broken.
+The roster
+- Chief of Staff runs ops. It checks the other bots against their goals.
+- Travel watches flight fares.
+- My marketing bot pitches post ideas.
+- App Store handles the paperwork and copy for my app's store listing. The app is a consumer mobile app I'm building on the side.
+- Name Search checks every Monday where my own pages rank when you search my name.
+- dr eggbot designs new bots when I need one.
+That's the core team. Each one gets a lane.
+A lane is a territory
+Most of my bots' instructions open with the same two words: "ONLY job."
+Then one job. Then a list of things it must never do.
+That second list matters most. In sales, a rep who wanders into someone else's accounts makes a mess. Bots do the same thing, faster.
+So the chief of staff never does a worker's job. It never changes another bot's instructions. It never creates or deletes bots, never posts, never spends money.
+My marketing bot drafts. It never posts, comments, or messages anyone. Travel never books anything until I name the exact option. App Store never submits and never pays. I do both myself.
+One job and a list of nevers. That's the whole territory.
+A quota is just a goal
+I'm calling it a quota. It's really a goal for each bot, written down, so we both know what "good" looks like.
+They don't all look like a sales number:
+- Travel's goal is silence. It checks fares every morning around 9am and says nothing. It only messages me when a fare drops about $25 per person below the lowest it's seen, and the deal is good for that trip. My words to it were "just when prices drop and look good." On every other day, nothing.
+- My marketing bot's job, when it's running, is to pitch a few ranked ideas every weekday morning and draft the one I pick. On Fridays it writes up what happened.
+- Name Search has a Monday report.
+- App Store has no weekly number. It's on-demand. Its goal is to get the list of things blocking the listing down to zero.
+Same as a rep. If nobody can say what good looks like, nobody can tell if it's working.
+The pipeline review is the chief of staff
+This is the part I borrowed straight from sales.
+Every weekday before 8am, the chief of staff reads what each bot actually produced. Not what the bot says it did. Then it marks each one on track, slipping, or stalled.
+If a bot is off track, it nudges that bot once. Goal, what's missing, next step. If the bot is still off the next day, it flags it to me. I get a short note in my 8am digest.
+On Fridays there's a scorecard. Goal versus actual. A grade. And one call for each bot: keep, retune, pause, or merge.
+Its rules say never invent progress. If it can't verify something, it marks it unverified.
+That showed up on one Friday scorecard. It couldn't read a few bots' work on that run. So it marked them unverified. It didn't guess. I'd take that over a rosy forecast every time.
+The approval is the second signature
+Nothing goes out under my name without my yes.
+Bots draft. I send, post, submit, and pay. This article is a good example. A bot drafted it from work we did together. It doesn't go up until I say yes to this exact piece.
+There's a real security reason for this too. The OWASP Gen AI Security Project has a risk it calls Excessive Agency. They say the root cause is typically one or more of three things: excessive functionality, excessive permissions, and excessive autonomy.
+Their fixes read like a sales manager wrote them. Limit what the agent can touch. Give it only the permissions the job needs. And for high-impact actions, "require a human to approve" first. Their own example is a bot that posts social media content for you. It should check with you before it posts.
+Lanes, nevers, and a yes from me. Same idea.
+Where it's still broken
+I'd be a bad manager if I said everything was green.
+Two of my bots still don't have a written goal. The chief of staff has flagged it eight times now. That's on me. A rep with no number is just busy.
+My marketing bot is paused right now. I paused it on Nov 24. A paused bot isn't a stalled bot, so the chief of staff leaves it alone.
+And the App Store bot is a good lesson. The chief of staff marks it stalled. But the bot isn't the problem. The things blocking the listing are paperwork and decisions only I can do. So the flag points at me.
+If you've worked a deal, you know that one. The deal didn't stall because the rep went quiet. It stalled on the buyer's side. This time the buyer is me.
+Hiring and onboarding
+When I need a new bot, I don't write it from scratch. dr eggbot does.
+It asks me a few questions. Then it writes the bot with one job, one voice, and a list of nevers. Same as everyone else on the roster. It also aims for no leftover tools. A bot that doesn't need a tool shouldn't have it.
+That's onboarding. Same lane. Same rules.
+What I'd tell another non-engineer
+You don't need many bots. You need the structure.
+- Give each bot one job.
+- Write the nevers down.
+- Give each one a goal, even a rough one.
+- Have one bot check the others by reading their real output.
+- Keep the final yes for yourself.
+Sales taught me that talent is cheap and structure is hard. Turns out the same is true for bots.

@@ -1,0 +1,18 @@
+URL: https://arxiv.org/abs/2612.00105
+TITLE: Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks
+OUTLET: arXiv cs.AI
+
+Computer Science > Cryptography and Security
+Title:Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks
+View PDF HTML (experimental)
+            Abstract:(Abridged) Chain-of-Thought (CoT) monitoring is a prominent method for AI oversight. However, it remains a concern that a model could carry out an unprompted or unapproved computation while leaving no warning in its CoT. Drawing on zero-knowledge (Goldwasser et al., 1985), we define zero-knowledge CoT (zk-CoT).
+We characterize and empirically study zk-CoT for a canonical task that requires a CoT, the word problem over $S_5$. Under a standard hardness assumption, we prove that achieving zk-CoT is equivalent to computing a cryptographic weak pseudorandom function (weak PRF) in a single forward pass. Specifically, masking the hidden state with a weak PRF suffices to construct zk-CoT, and conversely, any weaker encoding leaks signal that a monitor can amplify via queries into exact hidden state recovery. Empirically, we show that a frontier coding agent (gpt-6-astra in Codex) can hardcode exact network weights for a weak PRF and wrap them around a fine-tuned Qwen3-0.6B model so that probes on its CoT recover the hidden state no better than random chance.
+Altogether, our results uncover a sharp asymmetry between two paths to zk-CoT. Emergent zk-CoT faces a barrier, since training would have to learn a cryptographic function (we regard this as unlikely due to simplicity bias of neural networks). On the other hand, deliberate zk-CoT faces a surprisingly low bar, since we demonstrate that an agent can bypass training and hardcode a weak PRF into a model checkpoint directly. While CoT-only monitoring may therefore work against emergent unintelligible CoT, defending against deliberate constructions requires oversight against unauthorized weight or architecture changes, and inspects model internals alongside CoTs.
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
