@@ -1,0 +1,28 @@
+URL: https://www.eurekalert.org/news-releases/1156048
+TITLE: How a digital twin could predict individual responses to exercise
+OUTLET: EurekAlert!
+
+A proposed digital twin would use a person’s sleep and training history to compare workouts before they begin. It would learn from each session to predict effort, recovery and changes in fitness over time.
+Why does the same run feel easy one day and exhausting the next?
+Two runners can cover the same distance at the same pace and finish with very different amounts of energy to spare. Fitness explains some of that difference. Even for one runner, recent training, sleep and recovery can change how hard the run feels.
+After a poor night’s sleep, a runner with sore legs faces a choice. Would they recover better by tomorrow if they swapped their planned run for a short walk? They can try only one option today.
+Researchers at the National University of Singapore and Tsinghua University propose a way to simulate both options. Writing in Biomedical Informatics, they describe a multiscale digital twin, a computer model that learns from an individual’s response to exercise.
+To model the runner, the team would draw on daily activity, sleep, training history, heart rate, muscle strength and relevant biomarkers. To model the workout, they would specify intensity, duration and rest periods. A steady jog and a high-intensity interval session can both last 30 minutes yet place very different demands on the body.
+To compare the planned run with a walk, the twin would start both simulations from the same estimate of the runner’s condition. It would predict how hard each activity might feel and how well the runner might recover by morning. The runner could weigh those forecasts and their uncertainty alongside safety, training goals and personal preferences.
+If the runner chose the walk, the twin would compare the runner’s reported effort and next-day recovery with its forecasts for the walk, then use the difference to update its predictions. Over time, the model could show how sleep and training load affect this runner’s responses and help tailor exercise prescriptions as health and fitness change.
+These responses unfold over different time scales. Heart rate can change within minutes, fatigue can last for hours and soreness can linger for days. Measuring gains in cardiorespiratory fitness or muscle strength may take weeks or months.
+The authors suggest building the model from a person’s past workouts, then checking its predictions against observations from each new session. Further studies would test how well the model performs in other populations and settings.
+The authors call for controlled trials to find out whether exercise prescriptions guided by the twin are safer or more effective than standard prescriptions or other personalized plans. Researchers would also need to consider the cost of collecting data, protect privacy and account for unequal access to digital health tools.
+Corresponding authors Yanwei You and Zhi Cao wrote the paper with Alimjan Ablitip, Kefeng Zheng and Hao Ding. The team represents the National University of Singapore’s Saw Swee Hock School of Public Health and Tsinghua University’s Division of Sports Science and Physical Education and Vanke School of Public Health.
+The Perspective “Toward a multi-scale digital twin of exercise response” appeared in Biomedical Informatics on December 11, 2026.
+Citation: You Y, Ablitip A, Zheng K, Ding H, Cao Z. Toward a multi-scale digital twin of exercise response. Biomed. Inform. 2026(1):0003, https://doi.org/10.55092/bi20260003.
+Journal
+Biomedical Informatics
+Method of Research
+Commentary/editorial
+Subject of Research
+Not applicable
+Article Title
+Toward a multi-scale digital twin of exercise response
+Article Publication Date
+11-Dec-2026
