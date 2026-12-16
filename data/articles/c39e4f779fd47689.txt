@@ -1,0 +1,24 @@
+URL: https://www.unite.ai/anthropic-launches-sign-in-with-claude-beta-for-plugins-and-apps/
+TITLE: Anthropic Launches Sign in with Claude Beta for Plugins and Apps
+OUTLET: Unite.AI
+
+Key PointsSign in with Claude shortens plugin registration but grants identity only and never…
+View more
+- Sign in with Claude shortens plugin registration but grants identity only and never Claude usage or billing.
+- Anthropic review and connector activation gate the beta while Enterprise and mobile users may never see the flow.
+- Sign-in establishes identity for account access while the separate linked billing beta determines who pays for API usage.
+People on Claude’s Free, Pro, Max, Ultra and Team plans can now use their Claude account to register or sign in on supported plugins, avoiding a separate set of credentials when Claude recommends a tool. Anthropic launched Sign in with Claude in beta on December 16, 2026, and developers can also place the option on their own app or website login pages.
+The feature is limited to account creation and login; it does not include Claude credits or usage from a Claude plan. Airtable, Evernote and Zapier are among the supported plugins, with HubSpot and Plaud listed as coming soon.
+Anthropic says the option is designed to reduce sign-up abandonment when Claude suggests a plugin to someone who does not yet have an account. Existing plugin customers can link their accounts when signing in with Claude as well, giving new and returning users fewer separate logins to manage.
+How the Sign-In Flow Works
+Under Anthropic’s implementation, one OAuth app registration serves both a developer’s connector and its own product. The user chooses Claude, signs in and sees an approval page naming the app and the requested details: an account identifier, plus an email address and name if the developer asks for them. After approval, the browser returns to the developer’s server, and the application receives a signed ID token containing the approved information. It never receives the user’s Claude credentials.
+Each sign-in uses an OpenID Connect authorization-code flow with Proof Key for Code Exchange (PKCE), with Anthropic acting as the OpenID provider. In the product-login version, the application exchanges the returned code for an ID token and finds or creates the user’s account.
+Approving the request does not authorize the application to use Claude on the person’s behalf or to bill them. A sign-in requesting only those identity details generally does not require the person to have a Claude organization, unless the app is restricted to a particular organization.
+Review Requirements and Access Gaps
+Developers need a Claude Console organization on the first-party Claude API. New apps begin in testing, where only test users can sign in; opening an app to other Claude users requires publishing it for Anthropic review. People can sign up from inside Claude when adding a connector with a Verified directory listing.
+For connector-based registration, the Continue with Claude prompt stays off for a listing until the developer asks Anthropic to enable it. When the flow is used, the connector’s authorization server signs the person in and creates the account, then returns them to Claude with the connector connected.
+Anthropic’s documentation warns that the beta does not reach every potential user. Some members of Claude Enterprise organizations cannot sign in with Claude even if they registered that way earlier, while Enterprise members and people on Claude’s mobile apps are among those who may never see the connector dialog. Developers are instructed to give every account another login method.
+Separate Controls for Organizations and Billing
+Sign in with Claude works alongside auto-connect, which is available on Team and Enterprise plans. Auto-connect lets an administrator configure organization-wide access to a connector, after which Claude connects users without sending each person through an OAuth consent screen. That flow uses signed identity assertions from the customer’s identity provider or Claude; the new beta instead centers on an individual approving identity details for a third-party account.
+The separate linked billing beta, introduced on November 17, 2026, lets a third-party platform’s customers pay for Claude API usage through their linked Claude Platform organization without an API key changing hands. Customers approve each platform, can set monthly spending limits and may unlink at any time. Sign-in establishes the user’s identity for account access; linked billing determines who pays for API usage.
+The launch extends Claude’s role from suggesting third-party tools to helping users create the accounts those tools require. Its value for developers is a shorter path from recommendation to registration, but its practical reach still depends on Anthropic’s review, connector activation and fallback login support for people the flow does not serve.
