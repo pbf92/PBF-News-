@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T06:06:24Z",
- "new_this_run": 87,
+ "updated": "2026-12-16T08:58:52Z",
+ "new_this_run": 183,
  "failed_sources": [
   "ppcland"
  ],
@@ -10,15 +10,15 @@
    "desk": "world",
    "ok": true,
    "fetched": 25,
-   "new": 3,
+   "new": 15,
    "errors": []
   },
   {
    "id": "abs",
    "desk": "world",
    "ok": true,
-   "fetched": 4,
-   "new": 0,
+   "fetched": 5,
+   "new": 1,
    "errors": []
   },
   {
@@ -34,7 +34,7 @@
    "desk": "ai",
    "ok": true,
    "fetched": 100,
-   "new": 2,
+   "new": 9,
    "errors": []
   },
   {
@@ -42,7 +42,7 @@
    "desk": "world",
    "ok": true,
    "fetched": 100,
-   "new": 1,
+   "new": 7,
    "errors": []
   },
   {
@@ -66,15 +66,15 @@
    "desk": "ai",
    "ok": true,
    "fetched": 453,
-   "new": 10,
+   "new": 0,
    "errors": []
   },
   {
    "id": "athletic",
    "desk": "united",
    "ok": true,
-   "fetched": 51,
-   "new": 1,
+   "fetched": 47,
+   "new": 4,
    "errors": []
   },
   {
@@ -90,7 +90,7 @@
    "desk": "world",
    "ok": true,
    "fetched": 99,
-   "new": 3,
+   "new": 15,
    "errors": []
   },
   {
@@ -105,8 +105,8 @@
    "id": "bbc",
    "desk": "world",
    "ok": true,
-   "fetched": 88,
-   "new": 3,
+   "fetched": 92,
+   "new": 12,
    "errors": []
   },
   {
@@ -114,7 +114,7 @@
    "desk": "united",
    "ok": true,
    "fetched": 67,
-   "new": 0,
+   "new": 5,
    "errors": []
   },
   {
@@ -129,8 +129,8 @@
    "id": "blscal",
    "desk": "markets",
    "ok": true,
-   "fetched": 10,
-   "new": 0,
+   "fetched": 11,
+   "new": 1,
    "errors": []
   },
   {
@@ -153,16 +153,16 @@
    "id": "cme",
    "desk": "markets",
    "ok": true,
-   "fetched": 59,
-   "new": 4,
+   "fetched": 55,
+   "new": 1,
    "errors": []
   },
   {
    "id": "cochrane",
    "desk": "health",
    "ok": true,
-   "fetched": 57,
-   "new": 0,
+   "fetched": 54,
+   "new": 5,
    "errors": []
   },
   {
@@ -177,7 +177,7 @@
    "id": "df",
    "desk": "gaming",
    "ok": true,
-   "fetched": 24,
+   "fetched": 23,
    "new": 0,
    "errors": []
   },
@@ -193,7 +193,7 @@
    "id": "earnings",
    "desk": "markets",
    "ok": true,
-   "fetched": 36,
+   "fetched": 35,
    "new": 0,
    "errors": []
   },
@@ -202,14 +202,14 @@
    "desk": "health",
    "ok": true,
    "fetched": 100,
-   "new": 2,
+   "new": 3,
    "errors": []
   },
   {
    "id": "examine",
    "desk": "health",
    "ok": true,
-   "fetched": 14,
+   "fetched": 13,
    "new": 0,
    "errors": []
   },
@@ -249,8 +249,8 @@
    "id": "guardian",
    "desk": "world",
    "ok": true,
-   "fetched": 75,
-   "new": 2,
+   "fetched": 76,
+   "new": 13,
    "errors": []
   },
   {
@@ -265,24 +265,24 @@
    "id": "iaa",
    "desk": "faith",
    "ok": true,
-   "fetched": 5,
-   "new": 0,
+   "fetched": 7,
+   "new": 2,
    "errors": []
   },
   {
    "id": "information",
    "desk": "ai",
    "ok": true,
-   "fetched": 37,
-   "new": 0,
+   "fetched": 39,
+   "new": 3,
    "errors": []
   },
   {
    "id": "journals",
    "desk": "health",
    "ok": true,
-   "fetched": 47,
-   "new": 0,
+   "fetched": 48,
+   "new": 1,
    "errors": []
   },
   {
@@ -297,8 +297,8 @@
    "id": "manutd",
    "desk": "united",
    "ok": true,
-   "fetched": 31,
-   "new": 0,
+   "fetched": 33,
+   "new": 1,
    "errors": []
   },
   {
@@ -321,8 +321,8 @@
    "id": "meta",
    "desk": "business",
    "ok": true,
-   "fetched": 45,
-   "new": 0,
+   "fetched": 47,
+   "new": 2,
    "errors": []
   },
   {
@@ -369,8 +369,8 @@
    "id": "ons",
    "desk": "world",
    "ok": true,
-   "fetched": 37,
-   "new": 0,
+   "fetched": 40,
+   "new": 1,
    "errors": []
   },
   {
@@ -393,8 +393,8 @@
    "id": "polls",
    "desk": "world",
    "ok": true,
-   "fetched": 15,
-   "new": 0,
+   "fetched": 14,
+   "new": 1,
    "errors": []
   },
   {
@@ -402,7 +402,7 @@
    "desk": "business",
    "ok": false,
    "fetched": 97,
-   "new": 2,
+   "new": 0,
    "errors": [
     "feed: HTTPError: HTTP Error 403: Forbidden"
    ]
@@ -411,7 +411,7 @@
    "id": "premier",
    "desk": "faith",
    "ok": true,
-   "fetched": 18,
+   "fetched": 20,
    "new": 0,
    "errors": []
   },
@@ -419,8 +419,8 @@
    "id": "propindustry",
    "desk": "prop",
    "ok": true,
-   "fetched": 11,
-   "new": 0,
+   "fetched": 15,
+   "new": 3,
    "errors": []
   },
   {
@@ -468,7 +468,7 @@
    "desk": "world",
    "ok": true,
    "fetched": 100,
-   "new": 5,
+   "new": 15,
    "errors": []
   },
   {
@@ -476,7 +476,7 @@
    "desk": "faith",
    "ok": true,
    "fetched": 10,
-   "new": 0,
+   "new": 1,
    "errors": []
   },
   {
@@ -484,7 +484,7 @@
    "desk": "gaming",
    "ok": true,
    "fetched": 100,
-   "new": 2,
+   "new": 7,
    "errors": []
   },
   {
@@ -500,7 +500,7 @@
    "desk": "world",
    "ok": true,
    "fetched": 20,
-   "new": 12,
+   "new": 14,
    "errors": []
   },
   {
@@ -548,7 +548,7 @@
    "desk": "gaming",
    "ok": true,
    "fetched": 100,
-   "new": 5,
+   "new": 2,
    "errors": []
   },
   {
@@ -556,7 +556,7 @@
    "desk": "united",
    "ok": true,
    "fetched": 100,
-   "new": 3,
+   "new": 13,
    "errors": []
   },
   {
@@ -620,7 +620,7 @@
    "desk": "ai",
    "ok": true,
    "fetched": 11,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
