@@ -1,0 +1,41 @@
+URL: https://superpowerdaily.com/posts/anthropic-adds-clearer-word-edit-reviews-and-parallel-slide-building-to-claude
+TITLE: Anthropic adds clearer Word edit reviews and parallel slide building to Claude
+OUTLET: Superpower Daily
+
+Anthropic adds clearer Word edit reviews and parallel slide building to Claude
+The Microsoft 365 update pairs easier review of Word edits with parallel slide creation. Outlook also gains saved writing feedback, but its paid-plan rollout predates this announcement.
+Powered by OpenAI
+Listen to this story
+The audio brief
+Story brief
+3 key points
+Anthropic’s December 16 update makes Claude’s Microsoft 365 add-ins more reviewable and better suited to coordinated deck creation: Word edits appear in a consolidated accept-or-reject list, and PowerPoint can build multiple slides using the first as a style reference. Enterprise customers also get options for monitoring sessions, controlling encryption and blocking selected Purview sensitivity labels. These changes add workflow and governance controls, but they do not make Outlook newly available or remove human review from client-facing work.
+- 01 In Outlook, users can save feedback such as “too formal” or “too long” to guide future drafts; messages remain unsent in the compose pane.
+- 02 Anthropic cites Bain evaluations reporting better visual quality and formatting, while PwC says every client deliverable still receives human review.
+- 03 The Enterprise Admin Console management capability is in beta, separate from the add-ins’ general availability.
+Anthropic updated its Microsoft 365 add-ins on December 16, redesigning how Claude presents Word edits and builds PowerPoint decks. Word users get a consolidated accept-or-reject list, while PowerPoint users can have several slides built at once using the first slide as a style guide.
+The announcement also covers Outlook improvements and enterprise administration. But Outlook’s availability is not new: Anthropic’s November 17 changelog says the add-in had already left public beta for all paid plans, making all four Claude add-ins for Microsoft 365 generally available. The December update should not be read as Outlook’s launch.
+Word exposes edits; PowerPoint coordinates creation
+In Word, Claude now collects tracked changes in one place so users can accept or reject its proposed revisions. An expanded sidebar displays the edits alongside the conversation, allowing users to ask questions about them. Anthropic specifically points to legal teams reviewing contracts as an audience for the redesign: the proposed wording and the discussion about it sit next to each other.
+PowerPoint’s change concerns how a deck gets made. Claude can work on several slides simultaneously, with the first slide serving as the visual reference for the others. Anthropic also says the add-in follows company templates more closely and makes better chart choices for the data. Those are company-reported improvements, rather than results from an independent comparison.
+Customer feedback published by Anthropic offers a narrower view of the presentation changes. Bain & Company manager Abhirath Sharma cited internal evaluations showing gains in visual quality and basic formatting. He also said consultants were seeing better layout understanding and slides closer to production-ready. That endorsement concerns presentation quality; it does not describe eliminating review before delivery.
+Our people focus their effort where clients see significant value: testing the thinking, sharpening the insight and shaping the recommendation. Every deliverable still gets human review before it reaches a client. That’s how we scale AI with trust.
+Sanjay Subramanian, Anthropic Alliance Leader and Principal, PwC US, in Anthropic’s announcement
+Outlook keeps feedback for later drafts
+Outlook’s update addresses a different kind of revision: telling the assistant that an email does not sound right. Users can give feedback that a draft is too formal or too long, then save that feedback for future email drafts. Rather than applying only to the message being edited, the saved instruction can inform later writing.
+The add-in helps users catch up on unread email and draft replies, and Anthropic has added support for recurring meetings. Its earlier general-availability notice also makes an important distinction about email handling: drafts stay unsent in Outlook’s compose pane. Writing a reply and sending it are not the same step in that described workflow.
+Enterprise controls extend beyond the document
+On Enterprise plans, security teams can inspect add-in sessions through the Compliance API, an interface for retrieving compliance records. They can instead stream activity to their own OpenTelemetry collector, a destination for monitoring data. The announcement also lists customer-managed encryption keys, giving organizations a way to encrypt add-in data using keys they control.
+Organizations using Microsoft Purview can choose which sensitivity labels are off limits to Claude. That is a content-access control, distinct from recording what happened in an add-in session or choosing how its data is encrypted. Anthropic presents these controls as Enterprise features, not as benefits automatically included with every paid Outlook installation.
+A separate administration option remains in beta. Customers running Claude through Amazon Bedrock, Google Cloud Vertex AI, Microsoft Foundry or their own gateway can now manage the add-ins through the Enterprise Admin Console. The beta designation applies to that management capability; it is separate from the general availability of the Office add-ins themselves.
+For deployment, administrators can install the add-ins from the Microsoft 365 admin center. Excel, PowerPoint and Word share one listing; Outlook has its own. Teams planning a rollout therefore have two installation listings to account for, even though Anthropic describes the improvements together in one Microsoft 365 update.
+Companies using Claude’s Microsoft 365 add-ins on Enterprise plans can use Microsoft Purview sensitivity labels to designate which labeled content is off limits to Claude. Anthropic describes this as a content-access control, separate from tools for monitoring activity or encrypting add-in data.
+Sensitivity labels set the access boundary
+Organizations using Microsoft Purview can choose which sensitivity labels Claude must not access. The practical distinction is that the restriction follows the selected content classification, rather than merely creating a record of Claude’s activity.
+For example, if an organization uses a hypothetical “Restricted” sensitivity label and makes that label off limits to Claude, content carrying it would fall within that restriction. The announcement does not establish that all other files automatically become accessible, nor does it detail every permission check involved.
+Monitoring and encryption serve different purposes
+Enterprise security teams can also inspect add-in sessions through Anthropic’s Compliance API or stream activity to their own OpenTelemetry collector. Those options help teams examine activity; they are not the sensitivity-label control that determines which content is off limits.
+Customer-managed encryption keys let organizations encrypt add-in data with keys they control. That addresses encryption rather than selecting the files Claude may access. Companies assessing the controls therefore need to distinguish access restrictions, activity monitoring and encryption rather than treating them as interchangeable protections.
+Enterprise availability matters
+Anthropic presents these controls as Enterprise features, not benefits automatically included with every paid installation of the Outlook add-in.
+A separate capability—managing the add-ins through the Enterprise Admin Console for customers running Claude through Amazon Bedrock, Google Cloud Vertex AI, Microsoft Foundry or their own gateway—remains in beta. That beta designation concerns administration, not the general availability of the Office add-ins.
