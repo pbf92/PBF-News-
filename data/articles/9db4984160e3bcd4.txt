@@ -1,0 +1,62 @@
+URL: https://ppc.land/googles-mediation-adapters-drop-its-old-android-ad-sdk-in-early-2027/
+TITLE: Google's mediation adapters drop its old Android ad SDK in early 2027
+OUTLET: PPC Land
+
+Android apps that sell ad space through Google's mediation tools face a build change next year if they want new adapter versions without first moving to Google's newer advertising code. In a post on the Google Ads Developer Blog dated Friday, December 11, 2026, Jason Chiu of Google's Mobile Ads Developer Relations team wrote: "Following the v2.0.0 release of Google Mobile Ads (GMA) Next-Gen SDK in early 2027, new Android mediation adapters explicitly depend on GMA Next-Gen SDK instead of Google Mobile Ads SDK (Legacy)."
+The post, titled "Prepare for Android mediation adapters built against GMA Next-Gen SDK," is a short notice. Its consequence is less short. Until now, Google's own documentation has told developers who moved to the newer SDK and use mediation to strip the old one out of their builds. From early 2027 the instruction runs the other way.
+In Short
+Google said on December 11 that the small add-ons that let its Android ad code call other ad networks will, from early 2027, be built for its newer ad code instead of the older version. Android apps that sell ad space through Google's AdMob or Ad Manager and still use the older code, which loses Google's technical support on June 30, 2027, are the ones affected. Those apps either switch to the newer code or add one line to their build settings to block it, and Google's Unity and Flutter tools now add that line on their own.
+What changes
+Mediation adapters are the small code libraries that let Google's SDK call a third-party ad network's SDK inside the same app, so that AdMob or Ad Manager can ask AppLovin, Meta Audience Network, Unity Ads and others to fill an ad slot. On Android, those adapters have so far been compiled against the Legacy SDK, the package published as play-services-ads.
+That is still the position on Google's own pages. The Next-Gen mediation guide for AdMob, updated on December 15, says: "Mediation adapters continue to depend on Google Mobile Ads SDK (Legacy)." Apps that have already moved to Next-Gen and use mediation are told to exclude both the play-services-ads and play-services-ads-lite modules from their builds, because two copies of the same classes would otherwise collide at compile time. The same page states that "GMA Next-Gen SDK includes all classes required by mediation adapters."
+The December 11 post reverses the arrangement. Once Next-Gen v2.0.0 is out, new adapters will declare the Next-Gen SDK, published as ads-mobile-sdk, as their dependency. According to Google, apps already running Next-Gen need to do nothing. Apps that use AdMob or Ad Manager mediation on the Legacy SDK are the ones affected: for them, the post says, "updating to new mediation adapters in 2027 will require an additional Gradle configuration change."
+Google's stated reason
+The post gives two reasons, both about where Google wants developers to end up. "GMA Next-Gen SDK is the preferred SDK for Android development, and this change makes it the default dependency for Android mediation adapters," it says. It adds: "Meanwhile, Google Mobile Ads SDK (Legacy) is in maintenance mode and deprecates on June 30, 2027."
+The second reason is mechanical. Adapters will "include the GMA Next-Gen SDK dependency directly," according to the post, so that "when an adapter needs a newer GMA Next-Gen SDK version for a new API or bug fix, Gradle resolves to that version." In plain terms, Gradle, the build tool Android apps use to assemble their code, will pull in whatever Next-Gen version an adapter asks for, rather than leaving the developer to line versions up by hand.
+How the exclusion works
+According to Google, the post sets out two routes for apps that use mediation and remain on the Legacy SDK, plus separate instructions for apps built with the Unity game engine and with Flutter, Google's cross-platform app framework. The documented steps are:
+- Migrate to Next-Gen. Labelled "Option 1: Migrate to GMA Next-Gen SDK (recommended)" in the post, this route links to migration guides for Android, Unity and Flutter, in separate AdMob and Ad Manager versions, and to a guide on migrating with AI tools.
+- Exclude Next-Gen on native Android. The post's Option 2 keeps the Legacy SDK. Its opening clause reads "To continue using Google Mobile Ads SDK (Legacy) when new mediation adapters ship in early 2027," and is followed by the instruction to exclude the ads-mobile-sdk dependency from the build. The rule goes in the app-level build file, in Kotlin for build.gradle.kts or in Groovy for build.gradle, where it is written as exclude group: "com.google.android.libraries.ads.mobile.sdk", module: "ads-mobile-sdk". The Kotlin version reads:
+configurations.configureEach {
+    exclude(group = "com.google.android.libraries.ads.mobile.sdk", module = "ads-mobile-sdk")
+}
+- Exclude Next-Gen on Unity. The Google Mobile Ads Unity plugin version 11.7.0 or later adds the exclusion automatically, according to the post. Projects on earlier plugin versions add the Groovy rule to Assets/Plugins/Android/mainTemplate.gradle. Where that file does not exist, the post says to enable Custom Main Gradle Template under Project Settings to generate it.
+- Exclude Next-Gen on Flutter. The Google Mobile Ads Flutter plugin version 9.3.0 or later adds the exclusion automatically. The Flutter section contains no code. Version 9.3.0 was published on December 9, two days before the post, and its changelog lists the change as "Exclude GMA Next-Gen SDK when using the legacy Play Services SDK on Android."
+- Apps already on Next-Gen. No action, according to Google.
+The post sends questions to Google's Mobile Ads SDK Discord channel.
+Dates and versions
+Google's deprecation pages define the two stages. A deprecated version covers "All releases with major release N-2" and no longer receives technical support. A sunset version, N-3 or below, is one to which ads are "at risk of not serving."
+The release notes show the adapter plumbing already moving inside Next-Gen. Version 1.4.0, from August 20, let mediation adapters report third-party SDK initialisation errors, and version 1.7.0, from November 18, passes the exact winning ad size to banner mediation adapters. The Legacy release notes, which list 25.6.0 on December 14 as the latest version, describe that SDK as "in maintenance mode."
+Why it matters for app publishers
+Mediation lets an app offer each impression to several ad networks rather than one. A mediation platform does that through bidding or through a ranked waterfall, and every network in the stack needs its own adapter kept current. A change to what those adapters depend on therefore reaches every Android app that runs AdMob or Ad Manager mediation on the Legacy SDK and keeps its adapters up to date, whether or not its developer has followed the Next-Gen announcements.
+The timing is the point. In July, Google named Next-Gen the preferred Android SDK and set June 30, 2028 as the date the Legacy SDK's version 25 is sunset, with technical support ending a year earlier. The December post brings forward a practical consequence. Adapters move to Next-Gen with v2.0.0 in early 2027, months before Legacy support ends on June 30, 2027, so a Legacy app that wants adapter fixes from a third-party network during that period will be taking adapters built for the other SDK. The post does not describe what happens to a Legacy build that skips the exclusion. The Next-Gen mediation guide describes the mirror case, where leaving the Legacy SDK in a Next-Gen build produces compile errors from duplicate symbols.
+The change also closes a loop that opened with the beta. When PPC Land covered the Next-Gen SDK's early release in January, the new SDK worked without mediation or with Ad Manager as the mediation platform, other mediation platforms were not compatible, and adapters that pulled in the old SDK had to have it excluded. Eleven months later, the old SDK is the one being excluded.
+Google's adapter distribution is shifting on iOS too. In November, Google said it would stop publishing new versions of its iPhone ad SDK and its iOS mediation adapters to CocoaPods when that registry turned read-only on December 2, moving new releases to Swift Package Manager. The Android and iOS changes are separate, but both alter how adapters reach an app at build time within a few weeks of each other.
+The mediation layer itself has been contested this autumn. In November AppLovin was reported to have stopped letting publishers create new waterfall zones for its network when they mediate outside its own MAX platform, with AdMob publishers still able to use AppLovin bidding but not new waterfall lines, and the restriction was later said to cover Google Ad Manager as well. AdMob's Next-Gen documentation lists integration guides for 20 third-party ad sources, among them AppLovin, ironSource, Liftoff Monetize, Meta Audience Network, Mintegral, Moloco, Pangle and Unity Ads.
+What the post does not say
+The post gives no day for Next-Gen v2.0.0, names no adapter versions and does not say which ad networks' adapters move first. It covers only AdMob and Ad Manager mediation, and says nothing about apps that call Google demand from inside other mediation platforms. It does not say whether adapters built before v2.0.0 will keep receiving fixes for Legacy apps. The Unity plugin's changelog entry for 11.7.0 lists a Next-Gen dependency update to 1.6.0 and Swift Package Manager support but does not mention the exclusion the post attributes to that version.
+Key facts
+- Source document: "Prepare for Android mediation adapters built against GMA Next-Gen SDK", Google Ads Developer Blog, by Jason Chiu, Mobile Ads Developer Relations, published Friday, December 11, 2026.
+- Products: Google Mobile Ads (GMA) Next-Gen SDK for Android (ads-mobile-sdk); Google Mobile Ads SDK (Legacy) for Android (play-services-ads).
+- Trigger version: GMA Next-Gen SDK v2.0.0, scheduled for early 2027.
+- Who is affected: Android apps using AdMob mediation or Ad Manager mediation on the Legacy SDK.
+- Exclusion rule: group com.google.android.libraries.ads.mobile.sdk, module ads-mobile-sdk, in the app-level build.gradle.kts or build.gradle.
+- Automatic exclusion: Google Mobile Ads Unity plugin 11.7.0 or later; Google Mobile Ads Flutter plugin 9.3.0 or later (published December 9, 2026).
+- Legacy SDK dates: v24.x and v25.x deprecated June 30, 2027 and sunset June 30, 2028; v23.x sunset June 30, 2027.
+- Next-Gen SDK dates: v1.x released April 14, 2026, deprecation Q1 2028, sunset Q2 2029.
+- Latest releases at time of writing: Legacy 25.6.0 (December 14, 2026); Next-Gen 1.7.0 (November 18, 2026).
+Timeline
+- March 16, 2024: Google releases version 23.0.0 of the Android Google Mobile Ads SDK, raising the minimum API level
+- March 20, 2024: First alpha release of the GMA Next-Gen SDK, according to Google's Next-Gen deprecation timetable
+- January 2026: PPC Land covers the Next-Gen SDK beta, with banner requests up to 27% faster and a 17% smaller footprint; other mediation platforms not yet compatible
+- February 17, 2026: Legacy SDK v23.x deprecated
+- April 14, 2026: GMA Next-Gen SDK v1.x released
+- July 6, 2026: Google names Next-Gen the preferred Android SDK for AdMob and Ad Manager
+- July 12, 2026: PPC Land reports the Legacy SDK's June 30, 2027 deprecation and June 30, 2028 sunset
+- August 20, 2026: Next-Gen 1.4.0 lets mediation adapters report third-party SDK initialisation errors
+- November 16, 2026: AppLovin found blocking new waterfall zones for apps on rival mediation
+- November 18, 2026: Next-Gen 1.7.0 passes the exact winning ad size to banner mediation adapters
+- November 22, 2026: AppLovin's waterfall restriction reported to extend to Google Ad Manager
+- November 28, 2026: Google's iOS ad SDK and adapters leave CocoaPods ahead of the December 2 read-only date
+- December 9, 2026: Google Mobile Ads Flutter plugin 9.3.0 published with automatic Next-Gen exclusion for Legacy apps
+- December 11, 2026: Google says new Android mediation adapters will depend on Ne
