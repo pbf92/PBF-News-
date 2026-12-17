@@ -1,0 +1,30 @@
+URL: https://www.thekeyword.co/news/meta-muse-video-2-image-2
+TITLE: Meta Launches Muse Video 2 for 30-Second Clips With Sound
+OUTLET: https://www.thekeyword.co/
+
+Meta has released Muse Video 2 and Muse Image 2, new video and image generation models that it says will power the generative tools inside its ad products. Muse Video 2 makes clips of up to 30 seconds with sound matched to what happens on screen, and Meta named Ads Creative Studio as the place advertisers will get it. Meta announced both models on 16 December in a Meta Newsroom post.
+The models are live today in Muse, Meta's personal AI agent, and across Instagram, Edits, WhatsApp and Messenger. They are not yet live in the ad tools. Meta wrote that the models "will power" image generation in Advantage+ creative and video generation in Ads Creative Studio, and gave no date, market list or eligibility detail.
+From Muse Image to Video With Sound
+The launch is the next step in a line that started in July, when Meta brought Muse Image to Advantage+ creative. That was Meta's first in-house image model, built to replace the outside models behind its ad image tools. Muse Video 2 extends the same approach to video, with audio generated alongside the picture.
+Its destination is Ads Creative Studio, Meta's separate platform for creative strategy. It groups an advertiser's ads into creative styles, shows which ones fall below the advertiser's performance thresholds and suggests what to build next. Meta's product page says it supports single image and single video creative and is open to eligible advertisers through Ads Manager.
+With a video model inside it, the same platform that flags an underperforming video would also generate its replacement.
+What Muse Video 2 Makes
+In Muse, a person describes a video and the model generates it, starting from an image if they want a particular look. For a story longer than 30 seconds, Muse generates clips for several scenes and joins them into one video.
+A finished clip can be extended with new footage that carries forward its motion, lighting and audio. When a person asks for a new scene, a reference image or video keeps the same characters and style.
+Muse Image 2 now handles image generation and editing in Muse and Meta AI. Meta says it creates portraits, products, posters, places and illustrations with improved realism. Video edits can also be aimed at one moment: a person selects a keyframe and tells Muse what to change at that timestamp.
+The Price and the Limits
+The same models are on sale to developers through the Meta Model API and Muse Code. Meta's AI research blog lists Muse Video 2 at $0.08 per second of input and output video, and Muse Image 2 at $0.01 per image. At that rate, a full 30-second clip costs $2.40.
+Meta's developer documentation gives the specifications the announcement leaves out. Each request makes one clip of 4 to 30 seconds, with 10 seconds as the default. Output is 720p only, delivered as an MP4 at 24 frames per second with an AAC audio track, in six aspect ratios including 16:9, 9:16 and 1:1. One request can carry up to 20 reference images, five reference videos and five reference audio clips.
+The documentation also lists the model's weak points. Reference images keep a character consistent "but not always exactly," and a voice can change from one clip to the next. Music may not carry over cleanly when a clip is extended, so Meta advises replacing the music track on the joined video afterwards.
+For advertisers, the published price makes the model easy to cost against a shoot or a stock-footage edit, even before the ad-tool version arrives. The 720p ceiling and the drift between clips are the details to test first.
+Where the Models Reach Next
+On Meta's own apps, Instagram gains video effects that turn a photo into a short, styled video for Stories, and Edits gets new effects. Image creation in Meta AI chats on WhatsApp, Messenger and Instagram Direct now runs on the new image model, and Meta says more places across its apps will follow.
+Images and videos generated in Muse or Meta AI carry Content Seal, Meta's invisible watermark, which labels them as AI-generated when they are shared on Meta's apps.
+Google is on a similar path. In February it announced it was expanding Veo 3 to Ads Asset Studio, putting its own video model inside Google Ads. Meta has not yet given its own rollout date.
+Recap
+What has Meta launched?
+Meta has released Muse Video 2 and Muse Image 2, its newest video and image generation models. Muse Video 2 makes clips of up to 30 seconds with synchronised audio, and Muse Image 2 handles image generation and editing in Muse and Meta AI.
+How does Muse Video 2 work?
+A person describes a video, optionally starting from an image, and the model generates clips of 4 to 30 seconds. Clips can be extended with matching motion, lighting and audio, and reference images or videos keep characters consistent. Output is 720p at 24 frames per second.
+What changes for advertisers?
+Meta says the models will power image generation in Advantage+ creative and video generation in Ads Creative Studio, but it has not given a date. Developers can already use the models through the Meta Model API at $0.08 per second of video and $0.01 per image.
