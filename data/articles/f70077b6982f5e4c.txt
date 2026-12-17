@@ -1,0 +1,23 @@
+URL: https://arxiv.org/abs/2605.31445
+TITLE: Used Car Salesbots? Honesty and Credulity of LLMs as Bargaining Agents under Partial Information
+OUTLET: arXiv cs.AI
+
+Computer Science > Computer Science and Game Theory
+Title:Used Car Salesbots? Honesty and Credulity of LLMs as Bargaining Agents under Partial Information
+View PDF HTML (experimental)
+            Abstract:In this work we study agents in simulated bargaining scenarios, where a buyer and a seller communicate through a text channel and attempt to negotiate mutually beneficial trades, under different information regimes (complete information, information asymmetry or mutual uncertainty). We evaluate their performance w.r.t. game-theoretical solutions and further investigate their honesty (their tendency to disclose or withhold information or to mislead and deceive) as well as their credulity (their tendency to trust or distrust information provided by the other agent). We study zero-shot LLM agents with simple prompting scaffolding as well as fine-tuned agents, in order to investigate whether optimising the agents to maximise financial profits makes them stronger negotiators but also more dishonest and less trusting.
+We find that off-the-shelf LLMs all substantially deviate from game-theoretical equilibria, they attempt to "deceive" about their private information but cannot efficiently exploit information asymmetries. Fine-tuning an open 8B model on financial utility makes the agents stronger at achieving better deals but also more dishonest, highlighting the risks that optimising agents for a task can have on their safety. We release our code and a dataset of bargaining scenarios at this https URL
+Submission history
+From: Antonio Valerio Miceli Barone [view email]
+[v1] Fri, 29 May 2026 15:40:29 UTC (2,121 KB)
+[v2] Wed, 2 Dec 2026 16:48:27 UTC (2,117 KB)
+[v3] Tue, 15 Dec 2026 20:38:36 UTC (2,117 KB)
+Current browse context:
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
