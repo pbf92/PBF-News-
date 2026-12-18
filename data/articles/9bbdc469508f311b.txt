@@ -1,0 +1,75 @@
+URL: https://ppc.land/snaps-bid-ceiling-5-000-380-000-rupees-or-1-500-kuwaiti-dinars/
+TITLE: Snap's bid ceiling: $5,000, 380,000 rupees or 1,500 Kuwaiti dinars
+OUTLET: PPC Land
+
+Snap has published a maximum bid for each of 19 currencies in its Marketing API documentation, a change recorded in the Ads API changelog on December 15, 2026. The table, on the Ad Squads page, sets the highest bid an ad squad can carry at 5,000 US dollars, 4,000 pounds sterling, 380,000 Indian rupees or 1,500 Kuwaiti dinars, while the lowest allowed bid stays at 0.01 in every currency.
+In Short
+Snap's advertising API now lists a separate highest allowed bid for each of 19 currencies, from 1,500 Kuwaiti dinars to 380,000 Indian rupees, with the lowest allowed bid fixed at 0.01 everywhere. The table affects the agencies, software vendors and AI tools that set Snapchat bids by code, because the allowed range depends on the currency of each ad account. Snap has not said which limits changed on December 15, and 11 of the 19 currencies do not appear in its own list of ad account currencies.
+One line in the changelog
+The entry is short. It reads, in full: "Updated Ad Squad section - The currencies now have per currency maximum bids (micro-currency)". It names no field, no currency and no previous value. It follows two changes the same changelog recorded the previous week, which added pharmaceutical disclaimer links for approved US advertisers and capped every ad account at 1,000,000 creatives.
+Bid limits that depend on currency are not new at Snap. On September 29, 2022, the changelog recorded that Snap had "added currency aware bids, maximum value of bid_micro is now dependent on the currency of the Ad account". The principle is therefore four years old. What the December 2026 entry altered relative to the 2022 version is not stated, and the documentation shows no earlier copy of the table to compare against.
+The table
+The section is headed "Currency specific bids". Its opening sentence sets the rule: "The minimum/maximum value of bid_micro is determined by the currency attribute which is set on the Ad Account entity." A second line adds: "All values listed are in micro-currency."
+The minimum of 10,000 micro-currency equals 0.01 of each currency, by PPC Land's calculation. It is identical across all 19 rows.
+How the documentation describes the limit
+According to Snap's documentation, the bid limit runs through five linked settings, spread across four pages.
+- Ad account currency. The range is set by the currency attribute of the ad account, not by the campaign or the ad squad.
+- Micro-currency. Snap's Monetary Values page states that "1.00 in the Ad Account's currency (USD, CAD, GBP, EUR, AUD) is equal to 1,000,000 micro-currency." A bid of $1.00 travels through the API as 1000000.
+- The field. In the Ad Squad attributes table, bid_micro is marked as required and described as "Max Bid (micro-currency)". Its possible values point to the currency table for the minimum and maximum.
+- Bid strategy. For the LOWEST_COST_WITH_MAX_BID and TARGET_COST strategies, the page says to "use bid_micro to set bid". For AUTO_BID, it lists no additional setting.
+- How the bid is read. Snap's Bid Estimate page draws a line by optimization goal. With IMPRESSIONS, the bid is treated as a cost per thousand impressions, or CPM, and "bid_micro will not be exceeded." For every other goal, "bid_micro is treated as a goal, not a maximum, and can be exceeded."
+That last distinction matters for reading the table. The ceiling caps the value the field can hold. For campaigns that optimize toward swipes, installs or purchases, Snap's own wording treats that value as a target rather than a hard limit on what is paid.
+Campaigns using Smart Budgets add one more field. The Campaigns page describes auto_bid_max_bid_micro, added to the changelog on March 30, 2026, as read-only and set automatically: "the value is always set to be the max value of the underlying Ad Squads bid values."
+What the ceilings add up to
+Several of the currencies in the table are fixed against the US dollar, which makes the logic behind the figures easier to test. The UAE dirham is pegged at 3.6725 to the dollar, the Saudi riyal at 3.75 and the Qatari riyal at 3.64. At those rates, the dirham ceiling of 18,000 is worth about $4,901, the riyal ceiling of 19,000 about $5,067 and the Qatari ceiling of 18,000 about $4,945, by PPC Land's calculation. The Hong Kong dollar trades in a band of 7.75 to 7.85 per US dollar, which puts its ceiling of 39,000 between roughly $4,968 and $5,032.
+Each of those lands within about 2% of the $5,000 US ceiling. The pattern suggests the table was built by converting a dollar figure and rounding, although Snap does not say so.
+The Polish zloty breaks the pattern. Its ceiling is the same nominal 5,000 as the euro, the Swiss franc and the US dollar, even though the zloty has never traded near parity with any of the three. The Indian rupee carries the highest nominal figure, 380,000, and the Kuwaiti dinar the lowest, 1,500.
+The floors move the other way. Every currency starts at 0.01, and the Ad Squads page sets the minimum daily budget for an ad squad at a single figure: "Minimum value 5000000 across all supported currencies." That is five units, whether the unit is a dollar, a krona or a rupee. Campaign-level daily budgets and lifetime spend caps carry their own minimum, 20,000,000 micro-currency, which the Campaigns page expresses as $20.00. Ceilings now adjust for currency. Floors do not.
+Three pages, three currency lists
+Snap's documentation does not agree with itself on which currencies an advertiser can use.
+All eight currencies on the Ad Accounts page appear in the bid table. The other 11 in the bid table - AED, CHF, CNY, HKD, ILS, INR, KWD, NZD, PLN, QAR and SAR - are absent from the list of values the currency attribute accepts, by PPC Land's count. Either the bid table runs ahead of the account documentation, or the account list is out of date. Snap does not say which.
+Why this matters for marketers
+Bids written by software must fall inside the platform's ranges, and the number of programs writing them is growing. Snap opened its ads platform to third-party AI agents through a Model Context Protocol server announced on June 18, 2026, with the Marketing API as the layer that executes their requests. An agent or a bulk tool that writes bid_micro values now has a documented range per currency to check against, rather than a single rule tied to the ad account. The December 15 entry came five days after the 1,000,000-creative cap, another limit written for code rather than for people clicking through Ads Manager.
+The currency spread also tracks where Snap's users are. Its third-quarter 2026 results showed advertising revenue of $1,372.8 million, up 4.2%, with 305 million daily users in the Rest of World region against 92 million in North America. Average revenue per user in Rest of World was $1.13, against $11.07 in North America. Most of the 11 currencies outside the Ad Accounts list, among them four Gulf currencies and the rupee, are used in markets outside North America and Europe. Pricing has been moving too: in the second quarter, Snap reported that average cost per advertising impression rose about 10% year over year.
+Elsewhere, manual bid ceilings have been shrinking. Microsoft Advertising stopped accepting a Max CPC on new non-portfolio campaigns using its maximize strategies from October 1, 2026, and ChatGPT Ads preselects an automated strategy in new ad groups, leaving "Manual: Max bid" as the only documented ceiling. At Meta, value rules can lower a placement's bid by at most 90% for advertisers who lost the placement control. Snap, by contrast, still lists bid_micro as a required ad squad attribute and has now spelled out its range in 19 currencies.
+Some points remain open. The changelog does not say which values changed on December 15, or whether any existing bids now sit outside the new range. Neither the Ad Squads page nor the changelog names the error an out-of-range bid returns. Snap has not explained why the zloty ceiling matches the dollar figure, or whether the 11 currencies missing from the Ad Accounts page can be used to open an account through the API.
+Key facts
+- Platform: Snap Marketing API (Ads API)
+- Change: "Updated Ad Squad section - The currencies now have per currency maximum bids (micro-currency)"
+- Changelog date: December 15, 2026
+- Source documents: Change Log; Ad Squads, section "Currency specific bids" (no last-updated date shown); Ad Accounts; Monetary Values; Bid Estimate
+- Field: bid_micro, required, described as "Max Bid (micro-currency)"
+- Currencies in the bid table: 19
+- Minimum bid: 10,000 micro-currency (0.01) in every currency
+- Maximum bids (whole units): USD 5,000; EUR 5,000; GBP 4,000; CHF 5,000; PLN 5,000; AUD 7,000; CAD 7,000; NZD 8,000; DKK 34,000; NOK 44,000; SEK 47,000; AED 18,000; QAR 18,000; SAR 19,000; KWD 1,500; ILS 16,000; HKD 39,000; CNY 32,000; INR 380,000
+- Unit: 1.00 in the ad account's currency equals 1,000,000 micro-currency
+- Ad account currencies listed: AUD, DKK, CAD, EUR, GBP, NOK, SEK, USD
+- Earlier rule: currency-aware bids added September 29, 2022
+- Ad squad minimum daily budget: 5,000,000 micro-currency "across all supported currencies"
+Timeline
+- March 20, 2020: Snap announces the bid_strategy attribute, replacing auto_bid and target_bid
+- September 29, 2022: Snap's changelog adds currency-aware bids, making the maximum bid_micro depend on the ad account's currency
+- February 16, 2023: Reddit adds five currencies to Reddit Ads: AUD, CAD, EUR, GBP and NZD
+- June 5, 2024: Amazon DSP lets advertisers choose a transaction currency for budgeting, bidding, reporting and billing
+- February 10, 2025: Snap's MIN_ROAS bid strategy and roas_value_micro attribute are deprecated, as recorded in the changelog on May 20, 2025
+- November 12, 2025: Snap adds a Bid Recommendations endpoint for the TARGET_COST strategy
+- March 30, 2026: Snap adds the read-only auto_bid_max_bid_micro attribute to the Campaign section
+- June 18, 2026: Snap announces an MCP server that opens its ads platform to third-party AI agents
+- August 3, 2026: Snap reports second-quarter results, with average cost per ad impression up about 10%
+- August 20, 2026: Microsoft Advertising gives notice that new non-portfolio campaigns will no longer accept a Max CPC from October 1
+- August 25, 2026: Some Meta advertisers lose the placement control, with value rules capped at a 90% bid reduction
+- November 4, 2026: Snap reports third-quarter advertising revenue of $1,372.8 million, up 4.2%
+- December 8, 2026: Snap adds pharmaceutical disclaimer links for approved US advertisers to the Marketing API
+- December 10, 2026: Snap limits every ad account to 1,000,000 creatives
+- December 15, 2026: Snap's changelog records per-currency maximum bids in the Ad Squad section, covering 19 currencies
+Related PPC Land coverage
+- Snap opens its ads API to pharma fine print, three links per creative - the December 8 and 10 Marketing API changes, including the 1,000,000-creative cap per ad account.
+- Snap gains MCP server and creator AI matching across 950 million users - Snap's opening of its ads platform to third-party AI agents on top of the Marketing API.
+- Snap ad revenue gains 4% as subscriptions supply 74% of Q3 growth - Snap's third-quarter 2026 results, with regional user and revenue-per-user figures.
+- Snap ad prices gain 10% as advertising revenue rises just 9% - second-quarter 2026 results and the rise in average cost per impression.
+- Microsoft retires Max CPC as ChatGPT Ads defaults to automated bidding - two platforms moving away from manual bid ceilings in 2026.
+- Some Meta advertisers lose placement controls, with bid cuts capped at 90% - Meta's value rules as a limited substitute for placement controls.
+- Reddit introduces 5 new currencies in Reddit Ads - Reddit's 2023 addition of currencies that apply across bidding and forecasting tools.
+- Amazon DSP enables advertisers to use different currencies - Amazon DSP's 2024 currency selection for budgets, bids, reports and billing.
+Summary
+Who

@@ -1,0 +1,40 @@
+URL: https://www.eurekalert.org/news-releases/1156115
+TITLE: Future health risks: Hospital data reveal more than conventional indices capture
+OUTLET: EurekAlert!
+
+Medical indices often condense a person's pre-existing conditions into a single score. But how quickly new diagnoses appear, and across how many areas, offers additional clues about future risk, according to a study by the Complexity Science Hub (CSH).
+In short:
+- An AI model developed by the researchers identifies differences in risk among people of similar age, sex, and clinical risk score.
+- People the model flagged as higher risk had already accumulated diagnoses across more disease categories and at a faster pace in the preceding years.
+- A more accurate risk assessment can help tailor medical care more effectively.
+Two people can be the same age, have similar pre-existing conditions, and share the same clinical risk score – and yet their health can take very different paths. Spotting such differences early could help assess the risk of further illness more accurately and target medical care more effectively. This matters all the more because multimorbidity, the presence of several conditions at the same time, poses growing challenges for health systems as societies age.
+Medicine has established methods for measuring a person's disease burden. One of them is the Elixhauser Comorbidity Index, which combines various existing conditions into a single weighted score. "What it doesn't capture, for example, is the order in which conditions appeared or how quickly new ones were added," explains study author Katharina Ledebur of CSH. "Two people can have the same comorbidity score even though their medical histories differ substantially."
+To find out what additional information these disease trajectories hold, the researchers analyzed nationwide hospital data from about 7.4 million people in Austria. They developed an AI model that considers not only the diagnoses themselves, but also the order in which they occurred and the time between hospital stays.
+They then compared how well the established comorbidity index and the new model predict future illnesses and deaths. The study was published in npj Digital Medicine.
+RISK THAT ONLY APPEARS TO BE THE SAME
+The researchers compared people of similar age, sex, and risk scores calculated using the conventional index.
+The AI model nevertheless classified some of them as considerably more likely than others to develop a second, previously undocumented disease category, or to die, within the next five years. In the group the AI model rated as higher risk, 60.6 percent experienced such an event, compared with just 48.6 percent in the group with lower model risk. "Patients in the high-risk group had an event rate as high as that of people up to ten years older in the low-risk group," says Ledebur.
+"The model thus picked up differences that are not captured by the conventional comorbidity index," explains study lead Peter Klimek of CSH. The researchers then looked into what might account for these differences.
+"In the people our model assigned a higher risk, new diagnoses had already been accumulating faster in the preceding years," says Ledebur. They had more hospital stays (5.1 vs. 3.2) and almost twice as many distinct diagnoses (7.9 vs. 4.2). New disease categories also emerged considerably faster: 3.2 compared with 1.7 per year.
+ONLY SLIGHTLY BETTER AT PREDICTING MORTALITY
+The AI model also performed slightly better than the established comorbidity index at predicting deaths during hospital stays. However, the difference was very small, the authors note.
+"These types of AI models require vast amounts of data and are complex to implement. If they are only marginally better than simpler measures of risk, their use in clinical practice is not justified. For predicting how likely patients are to die within the next five years, such models offer little benefit, according to our work and other comparable studies. But if the goal is to predict exactly which diseases are likely to develop and how quickly, using these models can make considerably more sense," explains Klimek.
+The researchers also examined how well the models predicted future diseases across 130 different disease categories. "The AI model outperformed the conventional comorbidity index in 93 of them," says Ledebur. "The greatest improvements were seen in mental disorders, musculoskeletal and nervous system diseases, and metabolic disorders."
+The study is based on inpatient hospital data. Conditions treated exclusively in outpatient settings, as well as information on medications, laboratory values, and lifestyle, could not be taken into account. Including this information might further improve the predictions, the authors note.
+ABOUT THE STUDY
+The study “Sequence models reveal diagnosis accumulation pathways beyond comorbidity burden in population-scale hospital data” by K. Ledebur, M. Devetak, and P. Klimek was published in npj Digital Medicine (doi: 10.1038/s41746-026-03265-2).
+ABOUT THE COMPLEXITY SCIENCE HUB (CSH)
+The Complexity Science Hub (CSH) is Europe's research center for the study of complex systems. Drawing on large-scale data across economics, medicine, ecology, and the social sciences, CSH develops quantitative methods to understand the interconnected networks that underlie society – from financial markets and supply chains to public health and urban development. The goal is to provide a rigorous basis for navigating the challenges of an increasingly complex world.
+Members of the Complexity Science Hub are: AIT Austrian Institute of Technology, BOKU University, Central European University (CEU), IT:U Interdisciplinary Transformation University Austria, Medical University Vienna, TU Wien, TU Graz, University for Continuing Education Krems, Vetmeduni, WU Vienna and WKO.
+Journal
+npj Digital Medicine
+Method of Research
+Data/statistical analysis
+Subject of Research
+People
+Article Title
+Sequence models reveal diagnosis accumulation pathways beyond comorbidity burden in population-scale hospital data
+Article Publication Date
+14-Oct-2026
+COI Statement
+The authors declare no competing interests.

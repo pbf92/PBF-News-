@@ -1,0 +1,34 @@
+URL: https://www.makeuseof.com/i-tried-running-gta-6-on-a-pc-without-a-dedicated-graphics-card/
+TITLE: I tried running GTA 6 on a PC without a dedicated graphics card
+OUTLET: MakeUseOf
+
+For some inexplicable reason, Rockstar chose to delay the PC release of Grand Theft Auto 6.
+If you’re impatient (and also curious) like I was, you might have already tried the build, only to realize it needs a pretty beefy system to render playable frame rates. That's why I opted to try it out on two iGPUs — and the results weren’t all that terrible.
+Running GTA 6 on Linux
+A few repositories stand out, but Larp-AMD is the best
+There has been a lot of progress in getting GTA 6 to run on PCs. Almost all of the PC workarounds use the leaked Xbox GTA 6 build, using some form of recompilation and decompilation to get the game running “natively”.
+Make no mistake, though: this isn't an easy game to run, and you’ll need powerful hardware to get an acceptable frame rate. You could always turn on frame generation, but I’m not a fan, and I feel like it doesn't reflect actual performance.
+My AMD Radeon RX 9070 mostly hit a 30 FPS frame rate target at an ultrawide resolution of 3440x1440. I set FSR to Balanced and kept the graphical settings as-is, giving you an idea of what to expect from weaker hardware. It isn’t a good sign of things to come.
+To get the game running, I used a fork of Larp-AMD, which is tuned for AMD RX 6000 and newer GPUs. Unfortunately, the repository I used has been nuked since, and I can't find an alternative.
+Larp-AMD has also been served a DMCA notice and is no longer available.
+Either way, setting the game up is trivial. One thing to note is the shader compilation process, which takes a LONG time. On a 12-core, 24-thread mobile CPU (AI Max 390), this took well over 30 minutes.
+With the game ready, it was time to test it on two very different generations of iGPUs.
+Testing GTA 6 on the ROG Flow Z13
+This is the specced-down AI Max 390 variant
+The first machine I chose to test was a ROG Flow Z13 with the AI Max 390 chipset. This 12-core, 24-thread monster of a mobile CPU also packs the Radeon 8050S iGPU, which is comparable to a mobile RTX 4060 in raw performance.
+That said, it’s still an iGPU and is leagues behind a proper, dedicated card.
+This is painfully apparent when you try and run the GTA 6 unofficial PC port on it. I used a CachyOS system to test the same, at its max TDP, with the usual settings, and at 1080p.
+Even with FSR set to balanced, I barely made it to the 30 FPS cap, and there were far too many dips to keep track of. On the whole, though, the game ran somewhat okay at 1080p, mostly sticking to its 30 FPS target.
+However, any shader compilation would cause massive stutters, and this was enough to dip gameplay into the mid-20 FPS range. Barring that, it was surprisingly playable, with the cutscenes managing to go well beyond 40 FPS. Not bad at all.
+With that tested, it was time to try GTA 6 on some real, constrained hardware.
+Trying the game on a Legion Go (Gen 1)
+Not particularly playable, but the results are already quite promising
+The next machine to test this on was the Lenovo Legion Go. This is the first-generation variant, with 16GB DDR5 RAM and an 8-core, 16-thread Ryzen Z1 Extreme CPU based on the older Zen 4 architecture.
+It also comes equipped with integrated Radeon graphics, which, while capable, is nowhere near the same level as the Radeon 8050S. And it's immediately obvious when you launch the game for the first time.
+With a target resolution of 720p and some heavy FSR performance upscaling in effect, the game barely managed to break beyond 20 FPS, and the stutters were a lot worse. I reckon it has to do with the limited 16 GB RAM pool, which the iGPU craves a sizable chunk out of.
+That said, it still managed to run, and that’s promising enough for me.
+Expect the PC port to have demanding system requirements
+While this is technically not an official PC port, it’s the next best thing there is. I don’t expect Rockstar to pull off a miracle when it comes to the official PC port of GTA 6 — it’s clearly a very demanding game, and I don’t think that’s going to change at this stage.
+Expect the full, fat official release of GTA 6 on PC to want some rather demanding PC hardware. Even then, we should have some semblance of optimizations available by that time, which should (hopefully) get rid of all that stutter at the very least.
+ASUS ROG Flow Z13 Gaming Laptop
+The ROG Flow Z13 is a 13.4-inch gaming laptop with the AMD Ryzen AI Max series chipset within it. It features up to 128 GB of shared memory and a massive 40 CU iGPU that boasts mobile RTX 4060 levels of performance.
