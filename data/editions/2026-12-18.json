@@ -1,0 +1,759 @@
+{
+ "date": "2026-12-18",
+ "type": "weekday",
+ "read_minutes": 7,
+ "note": "Prop and Trading Tech desks quiet: no watchlist-firm or platform news in the fetch.",
+ "before_open": [
+  {
+   "time": "Overnight",
+   "what": "Micron and Nike fall after results; Nasdaq futures lower",
+   "detail": "Micron down despite beat-and-raise; Nike missed on China. Nasdaq closed up about 4% Thursday.",
+   "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+  },
+  {
+   "time": "6:30 AM",
+   "what": "US cash open; quad witching (options/futures expiry) today",
+   "detail": "Per market previews; the Fed calendar page lists no events for today.",
+   "url": "https://www.nacionale.com/en/articles/what-could-move-stock-market-next-micron-earnings-quad-witching-december-18"
+  },
+  {
+   "time": "7:00 AM",
+   "what": "BLS: State Employment and Unemployment (November)",
+   "detail": "Scheduled 10:00 AM ET; minor market impact. No consensus in source.",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "time": "7:00 AM",
+   "what": "BLS: Work Experience of the Population (annual, 2025)",
+   "detail": "Scheduled 10:00 AM ET; low impact.",
+   "url": "https://www.bls.gov/schedule/"
+  }
+ ],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "Nasdaq futures dip after 4% rally as Micron and Nike slide on results",
+   "why": "The AI-chip rebound pauses into a quad-witching Friday; memory stocks are selling off despite Micron's beat-and-raise.",
+   "points": [
+    "Nasdaq rose nearly 4% on 17 Dec (Reuters, AP), led by Nvidia, after Lutnick's Senate testimony.",
+    "Friday: S&P and Nasdaq futures modestly lower, Dow futures slightly higher (IBD, Reuters, AP).",
+    "Micron fell despite a beat-and-raise report; Sandisk and Western Digital also fell.",
+    "Nike missed sales estimates on a record China slump (Reuters)."
+   ],
+   "next": "US cash open 6:30 AM PT today; quad witching expiry today.",
+   "confidence": "reported",
+   "region": "US",
+   "perspectives": [],
+   "impact": "high",
+   "thread": {
+    "id": "us-jobs-fed-dec",
+    "name": "US jobs and December Fed meeting",
+    "status": "changed",
+    "day": 15
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+    },
+    {
+     "name": "AP News",
+     "url": "https://apnews.com/article/stocks-markets-rates-oil-nvidia-a75a8821396d828af35003cb0aafb3b7"
+    },
+    {
+     "name": "Investor's Business Daily",
+     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/"
+    }
+   ],
+   "desk": "markets"
+  },
+  {
+   "headline": "Republican Congress overrides Trump's veto of the Epstein records bill",
+   "why": "A rare bipartisan defeat for the president on his own side of the aisle, and it opens a likely legal fight over how much the law can force out of the Justice Department.",
+   "points": [
+    "Congress overrode the veto on 17 Dec; AP reports the bill is now law.",
+    "Reuters describes it as a quick, united rebuke of Trump by Republican lawmakers.",
+    "Also on 17 Dec the Justice Department said it may challenge the new law (Reuters, citing Blanche).",
+    "Reuters framed the day as exposing the limits of Trump's power over congressional Republicans."
+   ],
+   "next": "No date set; watch for a DOJ court challenge to the law.",
+   "confidence": "confirmed",
+   "region": "US",
+   "perspectives": [],
+   "impact": "high",
+   "thread": {
+    "id": "epstein-veto-override",
+    "name": "Epstein records law",
+    "status": "new",
+    "day": 1
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/us-justice-dept-may-challenge-new-epstein-bill-blanche-says-2026-12-17/"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "DOJ sought to question a Lutnick aide in Nvidia chip-smuggling probe, a day after Senate grilling",
+   "why": "Scrutiny of Commerce Secretary Lutnick is moving from a hearing to a possible criminal-investigation angle. That matters for Nvidia and the chip-export rules driving the AI trade.",
+   "points": [
+    "Reuters (18 Dec, sources): Justice Department sought to question a Lutnick lieutenant over a role in the Nvidia chip-smuggling probe.",
+    "17 Dec Senate hearing: Reuters and AP report bipartisan anger and Lutnick deflecting blame.",
+    "Lutnick said a chip-tracking requirement is in the works (Reuters, 17 Dec).",
+    "Nvidia led Thursday's near-4% Nasdaq rally after Lutnick's testimony (Reuters, AP)."
+   ],
+   "next": "No scheduled date found; further hearings or subpoenas not confirmed.",
+   "confidence": "reported",
+   "region": "US",
+   "perspectives": [],
+   "impact": "high",
+   "thread": {
+    "id": "nvidia-hearing",
+    "name": "Nvidia Senate scrutiny",
+    "status": "changed",
+    "day": 15
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/"
+    },
+    {
+     "name": "AP News",
+     "url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/"
+    }
+   ],
+   "desk": "world"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Pochettino: United don't need £300m to stay up, and says he will have a say on signings",
+     "why": "United are 19th and could be bottom at Christmas, so how the January window is run matters. The head coach is publicly claiming a role in recruitment while signalling a modest budget.",
+     "points": [
+      "Asked if up to £300m must be spent in January to avoid relegation, Pochettino said \"I don't believe that\", citing Tottenham spending nothing for 18 months before the 2019 Champions League final.",
+      "Asked if he has the final say on recruits: \"Of course, in the decision I'm going to be involved.\"",
+      "United are 19th; a loss at Arsenal on Sunday could leave them bottom at Christmas (Guardian).",
+      "BBC and others report he also wants January signings who can make an immediate impact; those items were not read in full."
+     ],
+     "next": "Arsenal v Man Utd, Sunday 20 December; January window opens after.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "pochettino-era",
+      "name": "Pochettino era begins",
+      "status": "changed",
+      "day": 36
+     },
+     "sources": [
+      {
+       "name": "The Guardian football",
+       "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city"
+      },
+      {
+       "name": "BBC Sport",
+       "url": "https://www.bbc.co.uk/sport/football/videos/cw07447mv01no?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "desk": "united"
+    },
+    {
+     "headline": "Cunha, De Ligt and Martinez face late fitness tests before Arsenal; Heaven available",
+     "why": "Three likely starters are doubtful for the league leaders, in a side with 32 league goals conceded in 15 games. Availability decides how much United can contest the game.",
+     "points": [
+      "Pochettino said the trio are \"all in different places\" and will be judged after training today and tomorrow.",
+      "Ayden Heaven is available after returning to full training following a concussion assessment after the Crystal Palace game.",
+      "The Manchester Evening News also lists Sesko and Yoro in an injury round-up; MEN is an Unsure source and the piece was not read.",
+      "United's last game was a 2-1 loss at Crystal Palace."
+     ],
+     "next": "Arsenal v Man Utd, Sunday 20 December; squad news after Saturday's final training.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "united-injuries",
+      "name": "United injury list",
+      "status": "changed",
+      "day": 20
+     },
+     "sources": [
+      {
+       "name": "Citi Sports Online (quoting Pochettino's press conference)",
+       "url": "https://citisportsonline.com/2026/12/pochettino-concerned-over-fitness-of-cunha-de-ligt-and-martinez-ahead-of-arsenal-clash/"
+      },
+      {
+       "name": "Manchester United official (team news)",
+       "url": "https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter"
+      }
+     ],
+     "desk": "united"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "note": "Lead stories: Epstein veto override and the Lutnick/Nvidia probe, see top.",
+   "stories": [
+    {
+     "headline": "Ukraine hits Crimean Bridge a week before US-negotiated holiday ceasefire",
+     "why": "An escalation just ahead of the planned truce tests whether the ceasefire holds and adds to the stalled-talks picture.",
+     "points": [
+      "Reuters (18 Dec): Ukraine attacked the Crimean Bridge, per a Moscow-installed official.",
+      "The attack comes about a week before the US-negotiated holiday ceasefire.",
+      "Separately, Reuters says Romania stopped multiple Russian-linked sabotage attacks (17 Dec)."
+     ],
+     "next": "Holiday ceasefire due about 25 Dec (a week from the report; exact terms not confirmed).",
+     "confidence": "reported",
+     "region": "Global",
+     "perspectives": [],
+     "impact": "medium",
+     "thread": {
+      "id": "ukraine-talks",
+      "name": "Russia–Ukraine talks",
+      "status": "changed",
+      "day": 38
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "German states back review that could lead to an AfD ban",
+     "why": "It is the first formal step in the contested route towards banning the AfD, as the party leads in Saxony-Anhalt.",
+     "points": [
+      "Reuters (18 Dec): the Bundesrat (upper house) supports a review that could lead to a ban application.",
+      "A review is not a ban; a later step and a court decision would be needed.",
+      "The AfD leads polls in Saxony-Anhalt (earlier thread)."
+     ],
+     "next": "No date for the next step found.",
+     "confidence": "reported",
+     "region": "Global",
+     "perspectives": [],
+     "impact": "medium",
+     "thread": {
+      "id": "saxony-anhalt-afd",
+      "name": "AfD leads Saxony-Anhalt",
+      "status": "changed",
+      "day": 11
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/leaders-german-states-expected-endorse-review-that-could-seek-ban-afd-2026-12-18/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Australia's net overseas migration falls for a third year to 286,000",
+     "why": "Lower migration eases pressure on housing and services and is a factor in population and growth forecasts. It is still above pre-COVID levels.",
+     "points": [
+      "ABS: NOM was 286,000 in 2025-26, down 15,000 and well below the 538,000 peak of 2022-23.",
+      "Arrivals fell 3% to 554,000, led by student visa holders; departures were 268,000.",
+      "Queensland and WA remain about double pre-COVID levels; NSW and Victoria are slightly below.",
+      "Estimates from Sept quarter 2025 are preliminary."
+     ],
+     "next": "Next ABS population release not confirmed in the source.",
+     "confidence": "official data",
+     "region": "AU",
+     "perspectives": [],
+     "impact": "medium",
+     "thread": {
+      "id": "au-migration-nom",
+      "name": "Australian net overseas migration",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "ABS",
+       "url": "https://www.abs.gov.au/media-centre/media-releases/net-overseas-migration-falls-third-year-row"
+      }
+     ],
+     "desk": "world"
+    }
+   ]
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "note": "Only two aggregator headlines (eToro CEO AI comments; an unrelated PROP oil-stock page), none on watchlist firms. A CME data-rule search found only coverage already reported in the live thread (14 Dec); nothing new from the firms.",
+   "stories": []
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "note": "All 40-odd headlines were TradingView-hosted stock/corporate news (earnings, buybacks, offerings), not TradingView, Pine Script, Quantower or AI-trading product news; a release-news search surfaced only the Pine Script release-notes page with no new dated entry.",
+   "stories": []
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Anthropic publishes 270 Claude biology conjectures and offers up to $100M to test them",
+     "why": "A frontier lab is turning agent-generated hypotheses into an open catalogue and paying outside labs to check them, the first real test of how often AI-found biology holds up. Treat the discovery framing as Anthropic's own until independent labs report.",
+     "points": [
+      "Published 17 Dec: thousands of Claude agents ran about two months over public genomic data; the open 'Claude Conjectures' catalogue holds 270 claims (Tech Times, citing Anthropic's paper).",
+      "Anthropic says preliminary lab evidence supports four; Tech Times reports its own paper says three of the four came from older, lower-performing models.",
+      "Grants of up to $120,000 cash plus $100,000 in Claude credits, one award per conjecture; Anthropic admits some will 'undoubtedly prove false' or already be known (The Verge).",
+      "Anthropic says it will begin reviewing applications in the first week of January 2027 (Tech Times)."
+     ],
+     "next": "Grant applications reviewed from the first week of January 2027; first independent replication data would be the real signal.",
+     "confidence": "claim",
+     "impact": "medium",
+     "thread": {
+      "id": "claude-conjectures",
+      "name": "Claude Conjectures biology catalogue",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.com/news/articles/cq8e00j065nro"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+      },
+      {
+       "name": "Tech Times",
+       "url": "https://www.techtimes.com/articles/332744/20261218/anthropic-posts-270-claude-biology-conjectures-only-four-have-lab-support-three-older-models.htm"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "Claude gets Quick Write dictation in any desktop app, plus 60-language dictation and live translation",
+     "why": "Anthropic is pushing voice as a main way to use Claude, and Quick Write works in other apps' text fields, not just Claude's own window. Useful if you dictate emails or notes.",
+     "points": [
+      "Quick Write is a beta for the Claude app on Mac, Windows and Linux: hold a shortcut over any text field and speak; it cleans up stumbles and can rewrite highlighted text.",
+      "Available on Free, Pro, Max and Ultra, not yet Team or Enterprise; off by default and does not work in terminals or password fields.",
+      "Dictation expands to 60 languages (from 23) and voice mode to 50 (from 15), with non-English in beta; live translation added.",
+      "Anthropic says audio is not saved or sent to it; text requests are saved and not used for training unless flagged for safety review (CNET)."
+     ],
+     "next": "No date given for Team and Enterprise plans.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "claude-quick-write",
+      "name": "Claude Quick Write and voice expansion",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "CNET",
+       "url": "https://www.cnet.com/tech/services-and-software/anthropic-adds-new-voice-writing-and-task-execution-tools-to-claude/"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "Claude Duet's product lead says commerce and payment integrations for India are being explored",
+     "why": "Anthropic wants Duet used by non-developers and small businesses and is looking at payments, as Meta's Muse agent launched in India with about 20 local brands. Early-stage talk only.",
+     "points": [
+      "Product lead Karan Ahuja told the Times of India payment (including UPI) talks are early, with no partners or timelines named.",
+      "Stripe and Shopify wallets are already integrated into Duet for eligible US users.",
+      "India is among Duet's top five markets; Duet is paid-plan only, while Meta and Google offer free access to some agent features.",
+      "Ahuja says proactive agents cost more to run than chatbots and expects costs to fall over the next few months; enterprise cost controls are in development."
+     ],
+     "next": "No dated catalyst.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "claude-duet-launch",
+      "name": "Claude Duet general availability",
+      "status": "changed",
+      "day": 8
+     },
+     "sources": [
+      {
+       "name": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/business/india-business/anthropic-eyes-commerce-payment-integrations-for-claude-duet-in-india/articleshow/136831671.cms"
+      }
+     ],
+     "desk": "ai"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "story",
+   "note": "Unconfirmed: Meta's Cyber 5 readout (cost per purchase 13% below October, CPMs up 36%) seen only via PPC Land; Meta's own post not confirmed.",
+   "stories": [
+    {
+     "headline": "Dow Jones buys ChatGPT ads for subscriber acquisition, calls them 'pretty effective'",
+     "why": "A large publisher is treating ChatGPT ads as a paid-acquisition channel judged on cost per acquisition, but measurement gaps still keep most budgets at test level. Fits treating it as a small experiment, not a core channel.",
+     "points": [
+      "Chief growth officer M. Scott Havens spoke at INMA's summit on 11 Dec; Digiday reported it on 15 Dec.",
+      "Judged on cost per order and cost per acquisition; spend described only as 'pretty healthy', start date undisclosed.",
+      "OpenAI told Digiday other publishers, including Forbes, are buying ChatGPT ads.",
+      "INMA's Gabriel Dorosz says most advertisers are at 1%-5% test budgets with mixed evidence; retention of acquired cohorts will take months to show."
+     ],
+     "next": "Cohort retention results expected over coming months; no date.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "chatgpt-ads-agents",
+      "name": "ChatGPT Ads business agents and measurement",
+      "status": "changed",
+      "day": 21
+     },
+     "sources": [
+      {
+       "name": "The Keyword (citing Digiday)",
+       "url": "https://www.thekeyword.co/news/dow-jones-chatgpt-ads-test"
+      }
+     ],
+     "desk": "business"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Burnham's ten-year plan gives faith groups a bigger role and puts the bishops' Lords seats in question",
+     "why": "The new PM's 200-page plan treats churches as formal partners in health and welfare, while replacing the Lords with an elected senate would end the 26 Lords Spiritual seats. It is the most direct church-state development in Britain in some time.",
+     "points": [
+      "Plan 'Hope for Britain' (200 pages, faith groups mentioned seven times) promises a 'far bigger role' for faith and voluntary groups, 'properly funded', in a 'partnership of equals' with government; faith groups feature in a 'Live Well' approach with the NHS.",
+      "It proposes replacing the House of Lords with an elected senate, which Burnham aims to do before 2029; the CofE has 26 Lords Spiritual seats.",
+      "Archbishop Sarah Mullally said she had 'seen none of the proposals' but that the PM recognises the importance of Christian faith; Bishop of Manchester David Walker said bishops would 'engage' with the proposals.",
+      "Conservative MPs John Glen and Rebecca Smith criticised the plan (tax and state control; no mention of family or marriage); Labour peer Marvin Rees and the Lib Dem Christian Forum's Lizzie Jewkes welcomed the long-term approach.",
+      "Reuters (18 Dec): Burnham now wants a consensual path to a 400-member Senate after a rare intervention by the King (details not yet seen)."
+     ],
+     "next": "Cross-party talks on the Senate and the Lords Spiritual; no date set. Burnham's target is before 2029.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "burnham-faith-lords-plan",
+      "name": "Burnham plan: faith role and Lords Spiritual",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/burnham-s-10-year-plan-faith-groups-should-play-far-bigger-role-in-britain-s-future"
+      },
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/us/news/article/church-leaders-respond-to-burnham-plan-to-scrap-house-of-lords"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/uk/uk-pm-burnham-wants-consensual-path-new-400-member-senate-2026-12-18/"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "Bible app use surges across Africa, but 930 languages still have no Scripture",
+     "why": "Shows how global Christianity is spreading by phone and solar audio device in places without literacy or electricity, while translation gaps and violence still limit it.",
+     "points": [
+      "YouVersion (the app's own figures) says daily use in sub-Saharan Africa rose 63% this year; Nigeria up 37%; Zimbabwe and Senegal highest engagement.",
+      "Wycliffe: 295 African languages have a full Bible, over 940 partial, nearly 930 none; Bible Society of Nigeria has full Bibles in 27 of 500+ languages.",
+      "Nigeria Bible Translation Trust says northern violence is hindering translation; attackers killed two Mushere translators last year.",
+      "Solar-powered audio Bible devices (about 55,000 distributed by one group) serve non-readers."
+     ],
+     "next": "No dated catalyst.",
+     "confidence": "claim",
+     "impact": "low",
+     "thread": {
+      "id": "africa-bible-apps",
+      "name": "Bible apps in Africa",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Christianity Today",
+       "url": "https://www.christianitytoday.com/2026/12/use-of-bible-apps-surges-in-parts-of-africa/"
+      }
+     ],
+     "desk": "faith"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Single nasal dose of psychedelic mebufotenin cut depression scores in phase 2b trial",
+     "why": "A fast-acting, short-observation psychedelic would be easier to deliver than psilocybin or esketamine, but this is still mid-stage evidence in a hard-to-treat group.",
+     "points": [
+      "JAMA RCT, double-blind, 38 sites in Australia, Europe and the US; 193 adults with treatment-resistant depression (2 to 5 failed antidepressants).",
+      "Day 29 MADRS change vs 0.3 mg control: 12 mg difference -5.3 points (95% CI -8.9 to -1.8); 8 mg -6.2 (-10.2 to -2.1).",
+      "Day 29 response 35% (8 mg), 34% (12 mg) vs 12% (control); remission 26%, 18% vs 8%.",
+      "73-85% had adverse events, 99.7% mild or moderate; about 78-85% met discharge criteria within two hours."
+     ],
+     "next": "Larger phase 3 trials and long-term safety data needed; no date given.",
+     "confidence": "reported",
+     "grade": "B",
+     "study": "Phase 2b randomised, double-blind, multicentre trial; n=193 adults with treatment-resistant depression; limits: single dose, 29-day primary endpoint, low-dose comparator rather than inert placebo (so blinding may be imperfect), long-term safety unknown. Seen via a Medical Dialogues summary, not the paper.",
+     "impact": "medium",
+     "thread": {
+      "id": "mebufotenin-nasal-jama",
+      "name": "Intranasal mebufotenin for depression",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Medical Dialogues (on JAMA)",
+       "url": "https://medicaldialogues.in/psychiatry/news/intranasal-mebufotenin-benzoate-spray-shows-promise-for-treatment-resistant-depression-jama-184675"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "New haematology criteria would put 47% of US women aged 12-49 in the iron-deficient group, up from 26%",
+     "why": "Relevant to the women's-health thread: fatigue, hair loss and restless legs may reflect low ferritin, but a wider definition does not prove everyone newly counted benefits from treatment.",
+     "points": [
+      "JAMA analysis (14 Dec) applying the American Society of Hematology's new criteria to females aged 12-49.",
+      "Prevalence rises from 26% to 47%; the biggest jump is in 12-19-year-olds (over 29 points), 18 points in 20-49s.",
+      "The ferritin cut-off drives most of the change; most affected women are not anaemic.",
+      "Authors say more research is needed on screening and treatment, especially in adolescents, and that supplements do not always reverse deficiency."
+     ],
+     "next": "Watch for guideline responses on ferritin testing; no date.",
+     "confidence": "reported",
+     "grade": "C",
+     "study": "Cross-sectional prevalence re-analysis (JAMA, Abohashem & Achebe); sample size and dataset not stated in the saved article; shows prevalence under a new definition, not outcomes or benefit of treatment. Seen via The People's Pharmacy, a secondary source.",
+     "impact": "medium",
+     "thread": {
+      "id": "iron-deficiency-ash-jama",
+      "name": "Iron deficiency under new ASH criteria",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "The People's Pharmacy (on JAMA)",
+       "url": "https://www.peoplespharmacy.com/articles/under-new-criteria-many-women-are-iron-deficient"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "Under-50s with bowel cancer mostly present with symptoms; screening from 45 lifted detection nearly fivefold",
+     "why": "Practical: bleeding, abdominal pain and bowel changes are the route to diagnosis in younger adults, who are mostly outside screening.",
+     "points": [
+      "MD Anderson, JAMA Network Open: AI-assisted review of 41,152 colorectal cancer records, 1990-2025.",
+      "94.5% of under-50s with a known route presented with symptoms or an emergency vs 84.6% of those 50+.",
+      "Screen-detected share in ages 45-49 rose from 3.5% to 16.4% after the 2021 USPSTF move to age 45.",
+      "Screen-detected cases lived longest; emergency presentations rose from 19.6% (1995) to 24.8% (2024)."
+     ],
+     "next": "No dated catalyst.",
+     "confidence": "reported",
+     "grade": "C",
+     "study": "Retrospective single-centre records review (MD Anderson), n=41,152 (16,684 in the survival analysis); AI-extracted data validated against manual review; limits: referral bias, incomplete records, association only. Seen via a press release on EurekAlert.",
+     "impact": "medium",
+     "thread": {
+      "id": "crc-young-onset-jamano",
+      "name": "Young-onset colorectal cancer symptoms and screening",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "EurekAlert (MD Anderson release)",
+       "url": "https://www.eurekalert.org/news-releases/1156519"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Circana: GTA VI is the biggest US game launch by dollars; November spend a record $7.13–7.14bn",
+     "why": "Independent tracker data confirms the launch's scale in the US, though units and revenue splits are still undisclosed, so sales claims beyond dollars remain unconfirmed.",
+     "points": [
+      "US game spending in November rose 31% year on year, beating the previous November high of $6.97bn from 2020. Outlets quote $7.13bn or $7.14bn.",
+      "GTA VI, priced at $80, was the top-grossing title on both PS5 and Xbox Series; the Ocarina of Time remake also drove growth.",
+      "Circana says Nintendo led US console sales by units and dollars, with the Switch 2 installed base 19% ahead of the original Switch at the same stage.",
+      "No unit counts or Take-Two revenue figures were published; the record is US dollars only."
+     ],
+     "next": "Circana's December data and Take-Two's next earnings report (dates not confirmed in sources).",
+     "confidence": "official data",
+     "impact": "high",
+     "thread": {
+      "id": "gta6-launch",
+      "name": "GTA VI launch",
+      "status": "changed",
+      "day": 54
+     },
+     "sources": [
+      {
+       "name": "Briefs Finance (citing Circana)",
+       "url": "https://www.briefs.co/news/rockstar-s-gta-vi-drives-us-game-spending-to-7-13-billion/"
+      },
+      {
+       "name": "shattered.io (citing VGC)",
+       "url": "https://shattered.io/gta-6-us-launch-record-7-14-billion-zero-unit-counts-circana-dec-18/"
+      }
+     ],
+     "desk": "gaming"
+    },
+    {
+     "headline": "Nexus Mods opens GTA VI hub and warns against unofficial PC ports; Rockstar still silent on PC",
+     "why": "The biggest PC modding site is preparing for an official PC release that Rockstar hasn't announced, while Take-Two pursues leak-based ports. It keeps the reported early-2027 PC window in focus.",
+     "points": [
+      "Nexus announced the hub on X on 16 December, with Vortex support and a Modathon planned for the official PC release.",
+      "Take-Two has had close to 14,000 GitHub repositories taken down over leak-based PC builds (per GTA BOOM).",
+      "Rockstar's mod guidelines ban ports to unreleased platforms, story expansions and multiplayer modding outside its Creator Platform.",
+      "Rockstar has not announced a PC version; an early 2027 window is reported only."
+     ],
+     "next": "Any Rockstar/Take-Two PC announcement; no date set.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "gta6-pc-port",
+      "name": "GTA VI PC version",
+      "status": "changed",
+      "day": 9
+     },
+     "sources": [
+      {
+       "name": "GTA BOOM",
+       "url": "https://www.gtaboom.com/nexus-mods-tells-gta-6-fans-to-skip-unofficial-pc-ports-and-wait-for-the-real-thing-7d21"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "AI scan of 9 million papers flags 740 with data that match random number generators",
+     "why": "A useful lens on how science polices itself: the flags are unverified and the rate is under 0.01%, but the method could become routine journal screening, and it is a live case of AI used to check AI-era fraud.",
+     "points": [
+      "Two groups, Blacklight and The Metascience Observatory, posted analyses on 10-11 December; not peer reviewed or fully manually verified.",
+      "Blacklight flagged 500 papers (221 in Springer Nature journals, 168 of them in Nature Communications); the Observatory flagged 410 from Europe PMC, 170 overlapping.",
+      "Flagged papers span 240+ journals; publishers including Springer Nature, PLOS, Frontiers and Taylor & Francis say they are investigating.",
+      "Generated data does not necessarily mean misconduct; the Observatory's founder manually reviewed 40 papers and estimates a false-positive rate under 0.01% of scanned papers."
+     ],
+     "next": "Publisher investigations and any retractions; no date given.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "ai-rng-data-papers-nature",
+      "name": "AI flags random-number data in papers",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Nature News",
+       "url": "https://www.nature.com/articles/d41586-026-04116-6"
+      }
+     ],
+     "desk": "expand"
+    }
+   ]
+  }
+ ],
+ "watching": [
+  {
+   "thread": "cme-nonpro-data-rule",
+   "line": "CME non-professional data rule: no firm announcements or fee changes yet."
+  },
+  {
+   "thread": "ai-selloff-nov",
+   "line": "Nasdaq jumped about 4% on 17 Dec; futures slipped this morning as Micron and Nike fell after results."
+  },
+  {
+   "thread": "gulf-tension",
+   "line": "Iran says no serious negotiation with the US is underway (Reuters, 17 Dec); oil settled up 4% on tanker attacks."
+  },
+  {
+   "thread": "tamiflu-remap-cap-lancet",
+   "line": "No change in the result; Manchester release adds 442 patients across 18 countries, critically ill only."
+  },
+  {
+   "thread": "city-of-david-royal-channel",
+   "line": "BAS adds detail: channel traced about 512 ft, dated early 8th century BCE; Siloam Dam link still provisional."
+  }
+ ],
+ "close_threads": [],
+ "expand": {
+  "headline": "AI scan of 9 million papers flags 740 with data that match random number generators",
+  "why": "A useful lens on how science polices itself: the flags are unverified and the rate is under 0.01%, but the method could become routine journal screening, and it is a live case of AI used to check AI-era fraud.",
+  "points": [
+   "Two groups, Blacklight and The Metascience Observatory, posted analyses on 10-11 December; not peer reviewed or fully manually verified.",
+   "Blacklight flagged 500 papers (221 in Springer Nature journals, 168 of them in Nature Communications); the Observatory flagged 410 from Europe PMC, 170 overlapping.",
+   "Flagged papers span 240+ journals; publishers including Springer Nature, PLOS, Frontiers and Taylor & Francis say they are investigating.",
+   "Generated data does not necessarily mean misconduct; the Observatory's founder manually reviewed 40 papers and estimates a false-positive rate under 0.01% of scanned papers."
+  ],
+  "next": "Publisher investigations and any retractions; no date given.",
+  "confidence": "reported",
+  "impact": "low",
+  "thread": {
+   "id": "ai-rng-data-papers-nature",
+   "name": "AI flags random-number data in papers",
+   "status": "new"
+  },
+  "sources": [
+   {
+    "name": "Nature News",
+    "url": "https://www.nature.com/articles/d41586-026-04116-6"
+   }
+  ],
+  "desk": "expand"
+ },
+ "generated_at": "2026-12-18T13:29:03Z",
+ "updates": [],
+ "status": {
+  "story": 8,
+  "quiet": 2,
+  "failed": 0
+ }
+}
