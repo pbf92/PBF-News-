@@ -1,0 +1,50 @@
+URL: https://mbiz.heraldcorp.com/article/10974282
+TITLE: Santa's naughty-or-nice list riddled with statistical errors, study finds
+OUTLET: 헤럴드경제
+
+Simulation of 251,226 virtual children shows Santa's list and an elf's list agreed 89 percent of the time — but only 65 percent of children flagged as naughty truly belonged to the bottom fifth. Half of those on the naughty list moved to the nice list the following year with no change in behavior.
+Fascinating science papers from around the world, read daily.
+As Christmas approaches, parents often sing "You Better Watch Out" to their children, warning that Santa Claus will skip the naughty ones when delivering gifts. Children believe Santa knows exactly who has been good and who has been bad, and they hope their names do not end up on the wrong list.
+A new study has found, however, that Santa's naughty-or-nice list is statistically full of holes. Checking the list twice barely improved its accuracy, and roughly half the children placed on the naughty list were reclassified as nice the following year — even though nothing about them had changed.
+The researchers were not, of course, examining an actual list from the North Pole. They used Santa's list as an illustrative example to explain three recurring statistical errors in medical research.
+Jonathan Bedford and Steven Gerry of the University of Oxford recently published the results of a simulation of Santa's list-making process using virtual children in the British Medical Journal. The BMJ publishes a special "Christmas issue" each year collecting studies on unusual topics; papers in the issue undergo the same external peer review as regular submissions.
+Even Santa can't see what's really in a child's heart
+The research team assumed that Santa records children's behavior throughout the year in a "behavior log."
+The log score does not perfectly capture a child's true disposition. A normally well-behaved child might throw a tantrum on the very day Santa happens to be watching, and some good deeds may go unobserved.
+To account for chance, the team assumed that only 70 percent of a log score reflects a child's actual character, while the remaining 30 percent varies with random circumstance.
+The team said three statistical mistakes are embedded in the list-making process — one at each of three stages: when the list is first drawn up, when it is checked a second time, and when it is revised the following year.
+Santa draws a cutoff line through the year's behavior scores to separate the nice children from the naughty ones. In reality, children range on a continuous spectrum from the most virtuous to the most mischievous, but the list forces each child into one of only two categories.
+With a cutoff of 50 points, a child who scores 49 receives no gift while one who scores 51 does — a difference of just two points. Yet the child who scores 51 and the one who scores 100 are both labeled "nice," despite a 49-point gap between them.
+When the team ran the numbers, splitting children evenly into nice and naughty groups caused roughly one-third of the information in the scores to disappear. The difference between a score of 51 and a score of 100 becomes invisible, making it harder to understand how a child's goodness relates to other outcomes such as academic performance or health.
+The problem worsens the further the cutoff is pushed down to identify only a small minority of naughty children — the lower the threshold, the more information is discarded.
+The same blurring of patient information happens in hospitals because of diagnostic cutoffs.
+Blood pressure above a certain level is classified as "hypertension"; a body mass index above a certain level is classified as "obesity."
+Consider a clinical trial that measures success by the share of patients whose systolic blood pressure falls below 140 mmHg: a patient whose pressure drops from 200 to 145 — a reduction of 55 points — is recorded as a failure for not crossing the threshold, while a patient who drops from 141 to 139 — a reduction of just 2 — is recorded as a success.
+According to an analysis cited by the team, applying this kind of binary split to trials in the Cochrane international clinical trial database caused an average of about 60 percent of the information to be lost.
+The team said that if Santa kept each child's raw score rather than assigning a category, gift sizes could be calibrated to those scores — much as a doctor adjusts a drug dosage to a patient's individual condition.
+Consulting an elf doesn't help much either
+After drawing up the list, Santa — worried his judgment might be biased — asks the head elf to compile a separate list from the same behavior log. When the elf's list closely resembles his own, Santa feels reassured. The research team said Santa should not have been.
+Because both lists are based on the same log, any good deeds the log missed or any tantrums it happened to capture are baked into both lists equally. The elf may interpret the records differently, but cannot correct errors in the records themselves.
+The agreement between Santa's list and the elf's list could mean both were right — but it could equally mean both were wrong in exactly the same way, for exactly the same reason.
+In a simulation of 251,226 virtual children, the lists Santa and the elf produced from the same log agreed on 89 percent of children. Yet only 65 percent of the children placed on the naughty list actually belonged to the bottom 20 percent of behavior — just 2 percentage points better than the 63 percent Santa achieved working alone.
+The results were different when Santa and the elf each observed children independently and compiled their own lists. Agreement between the two lists fell to 80 percent, but the share of children on the naughty list who truly belonged to the bottom 20 percent rose to 72 percent.
+Because Santa and the elf each caught different random mistakes by different children, combining their independent judgments allowed the errors to partially cancel each other out. The two assessors agreed less often, but the resulting list was more accurate.
+The team warned that the same misconception is becoming more common in medical research.
+When multiple research teams analyze the same large shared dataset — such as the UK Biobank, which is open to any researcher — and reach the same conclusion, the finding can appear to have been confirmed multiple times.
+But those teams are working from identical patient records, identical measurement errors, and identical missing values. Multiple AI models that perform well on the same test set may similarly fail to generalize reliably to new patients.
+The team said that to genuinely verify a result, researchers should collect new measurements or recruit a different group of participants rather than re-analyzing the same data.
+Half ended up on the nice list — without changing a thing
+The following year, Santa assigns a watchful elf to every child on the naughty list and warns them that continued misbehavior will earn them a lump of coal. If those children's behavior scores improve a year later, Santa is likely to credit the elf's supervision.
+The team found, however, that a statistical phenomenon known as regression to the mean would have pushed the scores upward even without any elf intervention.
+Among the children who scored lowest, some are genuinely troublesome — but others simply had an unusually bad run of luck that year. When scores are recorded again the following year, those who scored low tend to drift back toward the average.
+The team generated two years of scores for 400 virtual children whose underlying dispositions never changed. In the first year, 61 children — roughly the bottom sixth — were placed on the naughty list. Of those, 30 were reclassified as nice the following year and received gifts, even though nothing about them had changed at all.
+The team used patient falls in hospitals as a real-world parallel.
+If a ward experiences an unusually high number of falls one month and introduces a prevention program, then sees falls drop sharply the next month, the hospital is likely to declare the program a success and roll it out to other wards. But some of the spike in falls was simply bad luck, meaning falls might have declined the following month even without any intervention.
+The team said the effect of a fall-prevention program cannot be isolated unless it is compared against another ward that did not introduce the program over the same period.
+The team acknowledged a limitation: while the simulation assumed children's dispositions remain fixed from year to year, real children change as they grow, and that development was not captured in the model.
+Even so, the team said that to avoid all three statistical pitfalls, continuous measurements such as blood pressure readings or behavior scores should be analyzed as raw values rather than split into categories at an arbitrary threshold.
+In the section of the paper describing how findings would be communicated, the team noted: "Copies will be sent to the North Pole by the usual means."
+Reference
+DOI: 10.1136/bmj-2026-101438
+J. P. Bedford, M. Chester-Jones, P. J. Watkinson & S. Gerry, Statistical issues with Santa's annual classification of children: simulation study, BMJ 395 (2026) e101438.
+dbsdn1110@heraldcorp.com
