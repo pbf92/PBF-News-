@@ -1,0 +1,65 @@
+URL: https://ppc.land/google-ad-manager-scores-lookalike-ads-to-help-publishers-block-them/
+TITLE: Google Ad Manager scores lookalike ads to help publishers block them
+OUTLET: PPC Land
+
+Google has changed the way publishers hunt down lookalike ads in Google Ad Manager. According to the Ad Manager release notes dated December 14, 2026, uploading a picture of an ad to the Ad Review Center now returns visually similar ads "with much higher accuracy and speed," and the results are ordered by a new "Most visually similar" score. The entry is two sentences long. It carries no figures for either the accuracy or the speed, and it does not say how the score is calculated.
+In Short
+Google changed the image search in Ad Manager's Ad Review Center, the tool publishers use to inspect and block ads that ran on their sites and apps, and now sorts the results by a "Most visually similar" score. It matters to publishers who need to find every copy of an ad they do not want, especially when the only thing at hand is a picture of it. The upload rules on Google's help page, a single-ad PNG under 3MB and a 30-day window, are not part of the change, and Google has published no numbers to show how much better the matching is.
+What the release note says
+The entry sits under the "Troubleshoot" heading of the December 14 block, with the title "Improved visually similar ads search in the Ad Review Center". Its full text reads: "Uploading an image in the Ad Review Center (ARC) via the 'Search by image' feature now returns visually similar ads with much higher accuracy and speed, making it easier to spot and bulk-block unwanted creatives. Results are then sorted based on a new 'Most visually similar' score."
+Three things follow from that wording. The feature itself is not new: Search by image already existed, and the note describes an improvement to it. The stated purpose is blocking, and specifically bulk blocking, rather than reporting or analysis. And the score is described as the basis for sorting, not as a figure displayed next to each ad. Whether publishers see a number, a percentage or simply a ranked list is not stated.
+The entry was one of six new items in the December 14 block. The others changed how Ad Manager's delivery progress indicators handle frontloaded line items and blackout days, renamed codeless ad units as Auto ads, opened pricing rules to the Ad Manager API, stopped hiding report rows where a ratio such as click-through rate is zero, and gave notice that the Audience section is moving within the side menu. The same block restated two earlier announcements, among them the general availability of the REST-based Ad Manager API, which PPC Land reported on December 9.
+How image search works, according to Google
+The "Search by image" text in the release note links to Google's help page "Find ads in the Ad review center". That page presents the feature as a way to find and review image ads. Its own example is a publisher uploading a picture of a competitor's logo to find image ads that contain it.
+According to the help page, the process has four steps:
+- Sign in to Google Ad Manager and open "Brand safety", then "Ad review center".
+- Click "Search by image", which sits next to the search box.
+- Click "Choose image" and upload the image. The page sets the rule: "Your image must be a PNG file less than 3MB in size and contain only 1 ad."
+- Review the results, which come back in two groups, "Ad match" and "Visual match". From there, an ad can be blocked or its source viewed.
+The two result types mean different things. An ad match is the specific ad that was uploaded, found "based on the ad and time it served". A visual match is a result that is "visually exact or very similar to the uploaded ad" but "may or may not be an exact ad match." The page also limits ad matches: "Ad matches can be identified with an original PNG only." A cropped screenshot or a resized copy can therefore surface visual matches, but not, on that wording, an ad match.
+Time is the other constraint. "Images are available to review in the Ad review center for 30 days," the page says, adding that a creative that served 31 days ago "won't show in the search results." Coverage is not complete either: "Image search supports most ad types, but might not always return all available image ads." Google also notes that blocking an ad match does not stop the same ad from serving through a publisher's other ad sources.
+The help page describes three general sort orders for the Ad Review Center: "Most impressions", "Prioritized for review" and "Highest click-through rate". In the version available in late November it did not mention a similarity score.
+Thirteen years of looking for lookalikes
+Searching by picture is an old idea in Google's publisher tools. In a May 29, 2013 post on the AdSense blog, Google said publishers could review and block visually similar ads by uploading a screenshot or a logo, or by searching for text inside images, using Google's image search technology.
+The tool was rebuilt ten years later. In November 2023, Google launched a redesigned Ad Review Centre for AdSense, Ad Manager and AdMob, with a larger viewing area, new filters, easier bulk actions and an improved image search. In the same month, Ad Manager added beta support for manual creative review protections, which hold matching creatives back from serving until a publisher approves them, tagging them "Pending" in the Ad Review Center. That beta covered Private Auction, Marketplace Package and Open Auction inventory and had to be switched on through an account manager.
+A further layer came in November 2025, when Google introduced an AI review tool for Ad Manager publishers that studies which ads a publisher approves and rejects during manual review, then surfaces other ads it expects the publisher to dislike. At launch it only flagged ads for review. Blocking them automatically, without a person in the loop, was described as a future step.
+Google's overview page for the Ad Review Center now lists bulk actions, saved searches and alerts, a detail view with related ads, a beta for identifying the source of an image ad and a way to report cloaked ads. The December change works on one of the oldest parts of that list.
+Why publishers care about lookalikes
+The Ad Review Center is a publisher's own filter, and it sits downstream of Google's. In its 2025 Ads Safety Report, released in April 2026, Google said it had blocked or removed more than 8.3 billion ads and taken action on more than 480 million publisher pages during 2025. Those figures cover breaches of Google's own policies. Ads that comply with those policies can still be unwelcome on a particular site, because of the advertiser, the subject or simply the look of the creative, and that is where the Ad Review Center comes in.
+Broader controls exist. Ad Manager lets publishers exclude whole sensitive categories, and Google's Policy center handles the separate question of whether a publisher's own pages break the rules. But category blocks act on classes of ads, while the Ad Review Center deals with individual creatives. Google's own examples, a screenshot in 2013 and a competitor's logo on the current help page, show the usual starting point: a picture, not an ID. One advertiser can also reach a site through many versions of the same creative, in different sizes or with small edits, and each version can need its own block. A search that returns near-copies quickly, ranked by how closely they match, is aimed at exactly that clean-up job. The release note's own reference to bulk blocking points the same way.
+For publishers who treat brand safety as a manual discipline, review speed has a direct cost in staff time. It is also a question of exposure: an unwanted ad keeps serving until somebody finds and blocks every version of it. The 30-day window adds a deadline. A creative that ran more than a month ago drops out of image search entirely.
+What the release note does not say
+Google gives no accuracy or speed figures and does not describe the model behind the new matching. The note does not say whether the score is shown to users, whether the PNG, 3MB, one-ad or 30-day limits have changed, whether the AI review tool draws on the new matching, or whether the same change applies to AdSense and AdMob, whose help pages describe the same visual match feature. It names no API or reporting field for the score.
+Key facts
+- Product: Google Ad Manager, Ad Review Center (ARC), "Search by image"
+- Release note entry: "Improved visually similar ads search in the Ad Review Center", under "Troubleshoot"
+- Source: Google Ad Manager release notes, "Release notes for December 14, 2026", support.google.com/admanager/answer/179039
+- Change: image search returns visually similar ads "with much higher accuracy and speed"; results sorted by a new "Most visually similar" score
+- Figures given by Google: none for accuracy or speed
+- Help page: "Find ads in the Ad review center", support.google.com/admanager/answer/173120
+- Location in Ad Manager: "Brand safety", then "Ad review center"
+- Upload rule: "Your image must be a PNG file less than 3MB in size and contain only 1 ad."
+- Review window: 30 days
+- Result types: Ad match (original PNG only) and Visual match
+- Other sort orders on the help page: "Most impressions", "Prioritized for review", "Highest click-through rate"
+Timeline
+- May 29, 2013: Google's AdSense blog says publishers can review and block visually similar ads by uploading a screenshot or logo
+- November 2023: Google launches a redesigned Ad Review Centre for AdSense, Ad Manager and AdMob, with improved image search
+- November 2023: Ad Manager adds beta support for manual creative review protections
+- November 2025: Google introduces an AI review tool that learns from publishers' manual review decisions
+- April 2026: Google's 2025 Ads Safety Report counts more than 8.3 billion ads blocked or removed and more than 480 million publisher pages actioned
+- December 8, 2026: Google makes the REST Ad Manager API generally available and deprecates the SOAP API
+- December 14, 2026: Ad Manager release notes describe faster, more accurate image search in the Ad Review Center and a new "Most visually similar" score
+Related PPC Land coverage
+- Google launches a new Ad Review Centre in AdSense, Ad Manager, and AdMob - The November 2023 redesign that added new filters, bulk actions and an improved image search.
+- Google Ad Manager launches Beta Support for manual creative review protections - How publishers can hold creatives back from serving until they are approved in the Ad Review Center.
+- Google Ad Manager introduces AI tools for publisher brand safety and live CTV monetization - The November 2025 tool that learns from manual review decisions to flag unwanted ads.
+- Google AdSense replaces ad networks control with authorized buyers - The 2025 change that moved buyer blocking out of the Ad Review Center in AdSense.
+- Google's 2025 Ads Safety Report: Gemini blocked 8.3 billion bad ads - Google's own enforcement figures for 2025, including actions on publisher pages.
+- Google gives Ad Manager publishers until March 2028 to move off its old API - The API change restated in the same December 14 release block.
+Summary
+Who: Google, for publishers using Google Ad Manager's Ad Review Center to find and block ads.
+What: Image search in the Ad Review Center now returns visually similar ads with what Google calls much higher accuracy and speed, and sorts them by a new "Most visually similar" score. The help page sets the upload rules: a single-ad PNG under 3MB, with a 30-day review window.
+When: The change appears in the Ad Manager release notes dated December 14, 2026.
+Where: In Google Ad Manager, under "Brand safety", then "Ad review center", through the "Search by image" feature.
+Why: According to Google, the change makes it easier to spot and bulk-block unwanted creatives, a task that often starts with nothing more than a picture of the offending ad.

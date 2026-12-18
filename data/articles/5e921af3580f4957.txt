@@ -1,0 +1,20 @@
+URL: https://www.cio.com/article/4262827/scaling-ai-agents-for-the-enterprise.html
+TITLE: Scaling AI agents for the enterprise
+OUTLET: CIO
+
+Every time an employee asks AI to complete a task, they’re making a spending decision. As agents take on more autonomous work, those decisions increasingly happen without human intervention.
+For CIOs, this creates a difficult balancing act: encouraging widespread AI adoption while maintaining control over costs that now depend on how people and agents work.
+In Futurum’s survey of 1,636 technology decision makers, nearly 47% reported exceeding their AI budgets. Of those running over budget, 43% rolled the overrun into the next planning cycle.
+Rather than managing those costs after the fact, CIOs have an opportunity to build financial accountability into how AI is used. At Salesforce, we’re approaching this at three levels: individuals, teams, and the enterprise.
+Set a clear budget for every role
+At Salesforce, every role gets a monthly token budget based on what the work requires. Technical roles get more, and nontechnical roles like sales and marketing get a little less.
+A budget should never get in the way of high-impact work, so there’s a fast escalation path. A small overage needs sign-off from a skip-level manager. A larger one goes up a level and requires an ROI case.
+Make team spend visible
+Leaders manage token budgets the way they manage travel and expenses, so one person’s spike can be offset by another’s quiet month. Visibility is what makes that work. One of our teams built a report showing each person’s daily spend, model mix, and cost per million tokens, so leaders could talk about specific usage patterns instead of asking everyone to use less. After working with their heaviest users to adjust those patterns, the team’s AI usage dropped significantly.
+Slack alerts reach both the employee and the manager as spend nears the budget, and token use is a standing 1:1 topic: what’s driving the overage, and could less spend get the same result?
+The model mix is often where those conversations land. We benchmarked 15 models on 13 engineering tasks. For most routine engineering work, mid-tier models held their own against far pricier frontier models: in one blind test, a standard model was about 40% cheaper and just as accurate. Where it slipped was company-specific detail, so we keep premium models for work that depends on deep context or carries high risk.
+Get one view of every agent
+Agents add another layer of complexity. When an employee runs up a bill, a manager can ask why. When an agent does, there’s often no one to ask: each one runs across different systems, models, and data sources, and the cost arrives with no explanation attached.
+DevBar is one example of what works. We built it for our coding work, where AI spend grew fastest. It gives our leaders one organization-wide view of spend across the coding tools our engineers use (Claude, Cursor, OpenCode, and Codex), refreshed hourly, with drill-down through the org chart. What it taught us is that spend becomes manageable when someone owns it and the signal arrives while there’s still time to act. Agents need both. That’s what we’re building into the Enterprise AI Harness, a trusted layer around a company’s apps, data, and models, designed to give CIOs one place to see, govern, and control agents, whether they’re built on Salesforce or elsewhere.
+CIOs shouldn’t have to choose between accelerating AI adoption and keeping costs under control. But managing AI spend after it appears on a financial report is too late. By building cost controls into how employees and agents work, CIOs can identify unnecessary spending before it compounds and protect the investments that are delivering value. The goal isn’t to spend less on AI. It’s to give the business the confidence to invest more where it matters.
+Ready to take control of AI costs as agent adoption scales? Learn how Salesforce helps organizations build the visibility, governance, and accountability needed to manage AI agents across the enterprise.

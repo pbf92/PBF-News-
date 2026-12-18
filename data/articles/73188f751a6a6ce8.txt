@@ -1,0 +1,75 @@
+URL: https://ppc.land/google-ad-managers-audience-menu-returns-to-inventory-after-a-60-day-overlap/
+TITLE: Google Ad Manager's Audience menu returns to Inventory after a 60-day overlap
+OUTLET: PPC Land
+
+Google Ad Manager is moving the Audience section of its side navigation out of the Signals tab and into the Inventory tab, according to an entry in the "Coming soon" section of the Ad Manager release notes dated December 14, 2026. For 60 days after the change rolls out, Audience will appear in both places. After that, the only route will be Inventory, then Audience.
+On paper the change is minor. Google calls it "strictly a navigation update" and says it does not affect product functionality "or your existing audience segments." No action is required, according to the entry. Yet it undoes one piece of a side navigation redesign that reached Ad Manager publishers on May 19, 2026 and Ad Manager 360 publishers on June 2, 2026. Going by guides written for the older interface, it also puts the section back where it sat before that redesign.
+In Short
+Google is moving the Audience section in Ad Manager's side menu from Signals to Inventory, and for 60 days after the switch it will show up in both. The people who will notice are the teams that build and manage audience segments, a feature Google's help pages list as available only in Ad Manager 360. The segments themselves do not change, but Google has published no start date, and its help pages currently give two different paths to the same section.
+What the release note says
+The entry is short. It gives one reason for the move: "To better align with your inventory management workflows." It then sets out the transition. During a 60-day period "following the rollout," Audience will sit under both Inventory and Signals, so audience settings can be reached from either place. Once that period ends, Google says the section "can be accessed by clicking Inventory, then Audience."
+What the entry leaves out is the calendar. There is no rollout date, so the 60 days cannot yet be placed anywhere. The entry also does not say whether Ad Manager and Ad Manager 360 networks will get the change on the same day. They did not with the spring redesign, which arrived two weeks apart. Google's separate help page on the updated side navigation lists the new home as "Inventory (new location, late 2026)." When the release note appeared, late 2026 had 17 days left.
+The entry was one of eight in the December 14 block. Two sat under "Coming soon": this one, and the shift to begin-to-render impression counting for web display, a change that will lead Ad Manager to cut forecasts for dates on or after February 17, 2027. The same block recorded the general availability of the Ad Manager API, which came with a March 1, 2028 turndown date for the older SOAP API.
+A section that moves twice in one year
+Before 2026, publishers reached audience segments through Inventory. Publisher guides written for the older interface, from Playwire in January 2023 and Setupad in March 2023, both give the route as Inventory, then Audience, then the option to create a new segment.
+That changed with the redesign. Google's 2026 release archive records it under June 15 as "strictly an interface change" that rolled out to Ad Manager publishers on May 19 and to Ad Manager 360 publishers on June 2. Participants in the Ad Manager beta program got it starting in May 2026, according to the navigation help page. The redesign created two new top-level sections. Signals became, in Google's words, the "central hub for your data and demand settings." Brand safety gathered network-level protections and the Ad review center. Multiple Customer Management, the program through which one publisher manages ad serving for others, got its own top-level entry.
+Audience ended up in Signals. Google's help pages on audience segments now tell users to navigate to Signals, then Audience, and carry a note that reads: "This navigation is being updated in phases."
+The December 14 entry reverses that. Between the Ad Manager 360 rollout on June 2 and the release note, 195 days passed, a PPC Land calculation. If the rollout lands in late 2026, as the navigation help page indicates, the section will have moved twice in less than a year: from Inventory to Signals, and back again.
+Where Audience sits
+What the redesign moved
+Google's navigation help page lists the pages that changed location. Its table puts Audience's "old location" as Signals, which describes the current menu rather than the one before May.
+Source: Google Ad Manager Help, updated side navigation page.
+Who uses the Audience section
+Audience segments in Ad Manager are a paid capability. Google's help page on creating first-party segments carries the label "Only available in Google Ad Manager 360" and warns that Audience Solutions "might not be turned on for your network." These are the lists a publisher builds from its own first-party data: visitors who read a section a set number of times in a set period, for example. Google's example is three page views within seven days. Segments can be filled from site traffic, from pixels, or by the publisher directly.
+The same help page sets the working limits. A segment needs 100 members before line items will serve to it, and a network can hold up to 20,000 audience lists. Membership expires after a number of days the publisher chooses; Google's example uses 30.
+Audience explorer also lives inside the section. Google launched Audience Explorer in July 2021 so that Ad Manager 360 publishers could compare two first-party segments side by side, including how far they overlap.
+What stays behind in Signals is the set of controls that decide which data travels to buyers: secure signals, publisher provided signals and the settings for curation. The Curation Settings page has its own history of reshuffles; it was restructured in July 2025 when Google widened the user identifiers it shares with curation partners. Google's stated reason for the December move ties segment building to inventory management rather than to those data-sharing controls. It gives no further explanation.
+Why a menu change matters
+Menu paths are written into a lot of places: internal runbooks, training decks, onboarding guides, support tickets and the help pages themselves. A section that changes address twice within a year sends all of those out of date twice.
+The Ad Manager interface has been in motion all year. The legacy reports tool shut down on May 4, 2026, replaced by Interactive reports. The side navigation was rebuilt in May and June. The Ad Manager API reached general availability on December 8. Begin-to-render counting arrives on February 17, 2027. Set against those, the Audience move is the smallest item on the list, and the only one Google says requires nothing from publishers.
+The help pages already show the strain. The page on creating first-party segments and the page on troubleshooting segments both give the route as Signals, then Audience. The page on audience explorer gives it as Inventory, then Audience. Whether that page was updated early or was never changed after the spring redesign, Google does not say. Either way, a reader following Google's own documentation in December 2026 can be sent to two different tabs for the same feature.
+How the move works
+According to the release note and Google's help pages, the change runs in three stages:
+- Now. Audience sits under Signals. Google's segment help pages give the path as Signals, then Audience, then Audience segments.
+- Transition. From a rollout date Google has not published, Audience appears under both Inventory and Signals for 60 days.
+- After the transition. Audience is reached only by clicking Inventory, then Audience. Inside the section, the help pages describe the segment list under Audience segments, and audience explorer as a tab on an individual first-party segment.
+Google states that existing audience segments and product functionality are not affected and that no action is required. Separately, the navigation help page says users can change the order of top-level sections in the side navigation.
+What the documentation does not say
+Google gives no rollout date, does not say whether Ad Manager and Ad Manager 360 networks move together, and does not say whether bookmarked links to the Signals path will redirect once the 60 days end. It does not explain why Audience was placed in Signals in the spring, or whether any other Signals page will move.
+Key facts
+- Products: Google Ad Manager and Google Ad Manager 360
+- Entry heading: "Audience" moving from "Signals" to "Inventory" in side navigation
+- Source: What's new in Google Ad Manager, release block dated December 14, 2026, section "Coming soon"
+- Stated reason: "To better align with your inventory management workflows"
+- Transition: 60 days with Audience under both Inventory and Signals, starting at an unpublished rollout date
+- Final path: Inventory, then Audience
+- Effect stated by Google: "strictly a navigation update"; existing audience segments unaffected; no action required
+- Timing on the navigation help page: "Inventory (new location, late 2026)" (help page)
+- Earlier redesign: May 19, 2026 (Ad Manager), June 2, 2026 (Ad Manager 360), recorded under June 15 in the 2026 release notes archive
+- Audience segments availability: Ad Manager 360 only, per the help page on first-party segments
+- Segment limits: 100 members before line items serve; 20,000 audience lists per network
+Timeline
+- July 31, 2021: Google launches Audience Explorer in Ad Manager for comparing first-party segments
+- January and March 2023: Playwire and Setupad publisher guides describe the path as Inventory, then Audience
+- July 25, 2025: Google widens identifier sharing for curation partners and restructures Curation Settings
+- February 17, 2026: Google sets May 4 for the shutdown of Ad Manager's legacy reports tool
+- May 2026: Ad Manager beta program participants get the redesigned side navigation
+- May 19, 2026: Redesigned side navigation reaches Ad Manager publishers
+- June 2, 2026: Redesigned side navigation reaches Ad Manager 360 publishers; Audience sits under Signals
+- June 15, 2026: Release notes record the redesign as "strictly an interface change"
+- December 1, 2026: Ad Manager to cut forecasts for dates from February 17, 2027 ahead of begin-to-render counting
+- December 8, 2026: Ad Manager API reaches general availability; SOAP API turndown set for March 1, 2028
+- December 14, 2026: Release notes announce the Audience move from Signals to Inventory, with a 60-day transition
+- Late 2026: Timing given for the new Audience location on the navigation help page
+- February 17, 2027: Begin-to-render impression counting for web display starts
+- March 1, 2028: Ad Manager SOAP API fully turned down
+Related PPC Land coverage
+- Google Ad Manager cuts forecasts after February 17 to avoid overbooking - How the switch to begin-to-render counting, the other "Coming soon" item in the December 14 notes, reduces forecasts for guaranteed campaigns.
+- Google gives Ad Manager publishers until March 2028 to move off its old API - The general availability of the Ad Manager API and the deprecation schedule for the SOAP API.
+- Google Ad Manager's legacy reports tool to shut down May 4 - what publishers face - The staged retirement of the old Reports tool in favour of Interactive reports in 2026.
+- Google Ad Manager expands user identifier sharing for curation partners - The 2025 change that added identifiers for curation partners and reworked the Curation Settings page now housed in Signals.
+- Google launches Audience Explorer, an insights tool for first-party data - The 2021 launch of the segment comparison tool that sits inside the Audience section.
+- Understanding Publisher Provided Signals in Google Ad Manager - How publishers map first-party and contextual data to IAB taxonomies, one of the settings grouped under Signals.
+- Google Ad Manager lets publishers send the IP addresses browsers hide - A December 2026 beta for passing visitors' real IP addresses when browsers or privacy proxies mask them.
+Summary
+Who: Google, for publishers using Google Ad Manage
