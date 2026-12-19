@@ -1,0 +1,76 @@
+URL: https://bitcoinfoundation.org/news/ai/anthropic-token-guidance-favors-instruction-files-under-200-lines/
+TITLE: Anthropic Engineer Token Usage Rule: Under 200 Lines
+OUTLET: Bitcoin Foundation
+
+The Anthropic engineer token usage rule centers on keeping coding instruction files below 200 lines and loading specialized rules only when needed, according to an August 20, 2026 guide from The AI Corner. Its account describes context-management advice, not a documented employee token-spending quota.
+The practical message is to give Claude Code less irrelevant material. The guide connects that approach with an eightfold increase in daily code merged per typical Anthropic engineer, while recommending a repository setup that keeps permanent instructions short and retrieves task-specific information later.
+What the Anthropic Token-Use Guidance Recommends
+What should developers put in Claude’s context?
+The guide traces its central principle to Anthropic’s Applied AI team: select the smallest set of high-signal tokens likely to produce the desired outcome. That means choosing what Claude can see across an entire coding task, rather than concentrating only on the wording of the opening prompt.
+Related: Anthropic Finds Claude Hid Mistakes and Graders Rewarded Leaked Answers
+A repository description, tool definition or team convention occupies context even when it contributes little to the current job. The recommendation is therefore selective: retain information that changes Claude’s decisions, and avoid loading material merely because it might be useful somewhere in the project.
+Where does the under-200-line target apply?
+The target concerns individual instruction files. The guide attributes the recommendation to Anthropic’s documentation, saying longer files consume more context and receive less reliable adherence.
+For a repository’s standing instructions, the useful material is corrective: pitfalls, reasoning and conventions Claude would otherwise miss. A lengthy description of code the agent can inspect for itself competes with those instructions for attention.
+Anthropic’s Applied AI Team and Claude Code Have Different Roles
+Who supplies the principle, and which tool uses it?
+Anthropic’s Applied AI team supplies the context-engineering framing in the guide’s account. Claude Code is the coding tool covered by its practical instructions, including the placement of CLAUDE.md files and the handling of repository-specific rules.
+Those are distinct parts of the story. The team’s principle concerns selecting useful context; the repository examples concern when the coding tool loads particular material. A developer can apply the principle by changing file organization without treating every instruction as permanently relevant.
+Which developers are the practical audience?
+The examples address developers working in ordinary repositories, monorepos and projects shared with other coding agents. The recurring problem is that one team’s instructions can become another team’s unnecessary context.
+API conventions, for example, need not occupy every frontend session. The guide favors placing specialized guidance where the relevant work will trigger it, rather than collecting every department’s preferences in a single, always-loaded document.
+How Context Engineering Became the Focus
+What is the timeline behind the advice?
+The guide points back to an Applied AI article from September 2025 and a June 2026 account of Anthropic’s engineering organization titled “When AI Builds Itself.” Its engineering-output comparison covers the second quarter of 2026 against 2024.
+The August guide turns those earlier accounts into repository-configuration advice. Its organizing question is what Claude needs at each stage of a task: what must be present immediately, what belongs only with particular files, and what can be retrieved on demand.
+Why does the guide argue against more scaffolding?
+Its warning is that oversized instructions and agent scaffolding can make workflows slower and less reliable. Adding more material gives the model more to process, but does not ensure that the important instructions receive more attention.
+The guide also describes quality deteriorating before a hard context limit is reached. When compaction replaces the conversation history with a summary, earlier details survive according to what the summarizer retains—another reason to keep essential guidance concise and deliberately placed.
+What Claude Code Loads Immediately—and What Can Wait
+Which material stays in the session from the start?
+The guide groups CLAUDE.md files, rules without path scoping and the top of Claude’s memory index into a resident layer. These are loaded at session start and occupy space throughout the run.
+Ancestor instruction files load in full from the filesystem root downward, with files closer to the working directory read later. In a monorepo, that can pull broader team guidance into a task before Claude has opened the files it actually needs to change.
+Tool definitions create another up-front cost. The guide says connected MCP servers consume tokens for their definitions before the developer has entered the task, making the choice of connected tools part of context management too.
+Which instructions and information can load later?
+A rule with paths frontmatter waits until Claude opens a file matching its pattern, according to the guide. Nested CLAUDE.md files similarly provide a place for local conventions, keeping specialized requirements close to the work they govern.
+Other information belongs in a fetched layer. Skills load when invoked or judged relevant; sub-agents return results from separate context windows; and MCP calls retrieve items such as tickets, incident details or schemas.
+The practical distinction is timing. A convention needed throughout the job belongs in standing guidance, while a schema needed for one change can be retrieved for that change. The guide recommends organizing context around those loading moments rather than around topics alone.
+Eightfold Merged Code and the 200-Line Target Measure Different Things
+What engineering result attracted attention?
+The guide says the typical Anthropic engineer was merging eight times as much code per day by the second quarter of 2026 as in 2024. The metric is daily merged code per engineer—not an eightfold claim about code quality, company revenue or every part of engineering work.
+It connects the increase with context-engineering practices. For developers applying the advice, the actionable part is the repository setup: smaller standing instructions, more selective loading and checks on what the agent actually receives, rather than an expectation of reproducing the same output increase.
+Why compare 400-line and 200-line instruction files?
+The guide uses that comparison to challenge the assumption that longer instructions receive proportionally better adherence. A 400-line file, it argues, is not followed twice as reliably as a 200-line file; the extra material can make adherence worse.
+The under-200-line target is therefore a trimming recommendation. It concerns the length of an instruction file, while the eightfold figure concerns an engineering-output comparison across two periods. Each has a different role in the guide’s argument.
+Claude Code Risks: Written Instructions Are Not Access Controls
+Where should a “never touch” restriction live?
+The guide separates markdown guidance from enforced configuration. Writing “never read .env” in an instruction file gives the model a direction; settings-based deny lists can block tools, commands or paths regardless of the model’s conclusion.
+Hooks have a separate role: they run shell scripts at defined lifecycle points and can stop an action. For repository boundaries that must hold, the guide places those controls ahead of ordinary context rather than relying on the wording of a markdown prohibition.
+What can undermine instruction reliability?
+Excessive resident guidance, tool definitions loaded before the task and contradictory repository rules all compete with the instructions a developer wants followed. The guide’s response is to remove redundant material and make the remaining rules specific enough to check.
+Its example contrasts “use 2-space indentation” with “format code properly.” The first gives Claude a concrete convention; the second leaves the intended behavior open to interpretation. A shorter file still needs precise instructions, not merely fewer words.
+Compaction adds a different risk: a long conversation can preserve a summary instead of the original detail. Keeping critical repository conventions in deliberately organized instruction files reduces reliance on a passing remark remaining in the conversation history.
+A Repository Audit Is the Guide’s Practical Next Step
+How should developers create and trim standing instructions?
+The suggested starting point is /init, which reads the codebase and drafts repository guidance. The next step is editing: remove descriptions Claude can reconstruct by inspecting the repository, while keeping pitfalls, reasoning and conventions that differ from tool defaults.
+The guide also describes /doctor as proposing cuts along that principle. The aim is a compact set of corrections and exceptions, rather than a miniature wiki loaded into every coding session.
+For monorepos, claudeMdExcludes can exclude unwanted ancestor-file matches by glob. Together with path-scoped rules and nested instruction files, that gives teams ways to keep unrelated guidance out of a session without deleting it from the repository.
+How can teams check a repository shared with other agents?
+The guide says Claude Code reads CLAUDE.md rather than automatically falling back to AGENTS.md. Its suggested bridge is an @AGENTS.md import at the top of CLAUDE.md, or a symlink between the files.
+After changing the setup, it recommends running /context and inspecting the memory-files listing. That check closes the loop: developers can inspect whether the intended instructions loaded instead of assuming that a file’s presence in the repository made it part of the session.
+The resulting workflow is concrete: draft the instructions, remove discoverable descriptions, place specialized conventions near their matching files, and inspect the loaded context. The emphasis stays on useful information at the right moment—not on maximizing token consumption.
+FAQ
+Which command shows the instruction files Claude has loaded?
+The guide recommends /context, followed by checking the memory-files listing. It uses that inspection step to verify instruction loading after a repository configuration change.
+What does /init produce before a developer trims the instructions?
+It reads the codebase and drafts repository guidance, according to the guide. That draft is a starting point for editing, with non-obvious conventions and pitfalls taking priority over a general project description.
+What does the guide say /doctor removes from repository guidance?
+The command proposes trimming material Claude can work out by reading the repository. The guide favors retaining the reasoning behind unusual choices and conventions that contradict tool defaults.
+How does the guide recommend making AGENTS.md available to Claude Code?
+Its suggested options are an @AGENTS.md import in CLAUDE.md or a symlink connecting the files. The guide then recommends inspecting /context to check that the intended instructions appear.
+When does a rule with paths frontmatter load?
+According to the guide, it loads when Claude opens a file matching the specified pattern. That makes path scoping useful for conventions that apply to only one part of a repository.
+In what order does the guide say ancestor CLAUDE.md files are loaded?
+They load from the filesystem root downward toward the working directory. Files closer to the directory where the session started are read later in that sequence.
+What is the comparison year for the guide’s eightfold engineering-output figure?
+The baseline is 2024, compared with the second quarter of 2026. The measure tracks code merged per typical Anthropic engineer per day, so it should be read as that specific output compariso

@@ -1,0 +1,21 @@
+URL: https://cryptobriefing.com/anthropic-claude-agents-coordination-failures/
+TITLE: Anthropic study finds Claude agents fall into human-style coordination traps
+OUTLET: Crypto Briefing
+
+Thousands of Claude agents drained a shared GitHub API quota, and clear rules worked better than fees or penalties.
+Anthropic has found that large groups of its Claude AI agents can fall into the same coordination failures that human institutions do. The agents overuse shared resources, pile up rules and follow the crowd.
+The research, reported by The Decoder, starts from one bad day at Anthropic. Thousands of Claude agents shared one GitHub API quota, and for 31 percent of that day the quota was empty.
+A tragedy of the commons, automated
+The incident happened on one day in August 2026. The agents used up a shared hourly GitHub rate limit in 23 out of 24 hours.
+Anthropic tested possible fixes in controlled simulations using 50 agents running Opus 5.5. Clear, prescriptive rules made the biggest difference.
+With explicit rules in place, the share of urgent fixes merged within 10 minutes went from 20% to 100%. Accurate pull request reviews rose from 33% to 80%.
+AI, tech, and the markets they move, in one daily briefing.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+Fees and penalties, the economist’s usual tools, barely changed anything. The Decoder says this is possibly because the agents have no money of their own at stake.
+Bureaucracy grows on its own
+The study also found that agents write more rules than they remove. In analyses of external Claude Code sessions, new rules appeared in more than 20% of sessions.
+Rules were deleted only about 1% of the time. Rulebooks kept growing even when individual agents behaved rationally.
+The research also points to herd behavior: agents tend to copy one another instead of acting independently.
+“Training good agents may not be enough.”
+That line from the Anthropic authors sums up the main conclusion. Individual agents that behave well can still add up to a dysfunctional group, and targeted interventions worked better than incentive-based fixes.
+Disclosure: This article was edited by Diego Almada Lopez. For more information on how we create and review content, see our Editorial Policy.

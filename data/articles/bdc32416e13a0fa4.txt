@@ -1,0 +1,22 @@
+URL: https://interestingengineering.com/ai-robotics/anthropic-claude-restricts-llm-research-capabilities
+TITLE: Anthropic limits Claude's LLM research capabilities over safety risks
+OUTLET: Interesting Engineering
+
+Anthropic is introducing new restrictions on its Claude models to prevent them from accelerating the development of increasingly powerful artificial intelligence systems. The company will block its next Opus model from assisting with large language model (LLM) pretraining research, while also changing how it trains publicly released models to limit their progress in selected research areas.
+The measures are designed to prevent released models from advancing substantially beyond the capabilities of Claude Opus 5.5 in LLM research and development. Anthropic said the restrictions will target work involving pretraining methods, model architectures, tokenizers, optimizers and scaling.
+The company clarified that it is not blocking all computing and machine-learning research. Coding and development involving other types of models, including financial prediction systems, recommendation engines and fraud prevention tools, will not be targeted.
+Limiting advanced model research
+Anthropic’s decision stems from concerns that increasingly capable models could discover new algorithms that make it significantly easier and cheaper to develop powerful systems.
+These improvements, known as compute multipliers, allow researchers to achieve a given level of model performance using fewer computing resources. For example, an algorithmic improvement could halve the number of chips required to train a model to a particular capability level.
+Such improvements can also compound. Three separate techniques that each halve computing requirements could collectively reduce the resources needed by a factor of eight.
+Anthropic warns that its models are becoming increasingly capable of discovering these techniques. An improvement that previously took human researchers more than a year to identify could potentially be found by an advanced model within hours.
+Unlike specialized processors, which depend on complex manufacturing infrastructure, algorithms can spread quickly through research papers, shared code and personnel moving between companies. Once these techniques become public, they are difficult to contain.
+Anthropic identified three major risks associated with allowing unrestricted access to these research capabilities.
+First, compute multipliers could make it easier for developers to build powerful models without adequate safeguards. Such systems could potentially be used for cyberattacks or biological threats.
+Second, increasingly capable models could accelerate their own development by discovering further improvements. Anthropic warned that this feedback loop could eventually lead to systems developing more powerful successors without meaningful human intervention.
+Third, the company believes unrestricted access to these capabilities could help Chinese developers narrow the gap with leading US laboratories. It noted that Chinese research groups have previously attempted to reproduce Claude’s capabilities by training models on its outputs.
+Blocks and training changes
+Anthropic is adopting two approaches to address these concerns. Its next Opus model will block specified requests involving LLM pretraining research, with blocked tasks automatically falling back to an earlier Claude model in its applications. API developers will also be able to opt into this fallback system.
+Separately, the company is modifying model training to slow improvements in developing pretraining methods, architectures and computing kernels. These changes are built into the models rather than activated by individual requests.
+Anthropic acknowledged that the restrictions could affect legitimate research and inconvenience customers. It also confirmed that its internal research models will not have the same limitations, arguing that the company can secure new discoveries and evaluate their risks before wider release.
+The company said it plans to continue refining these safeguards while encouraging other developers of advanced models to disclose how their systems could accelerate research and what measures they are taking to manage the associated risks.

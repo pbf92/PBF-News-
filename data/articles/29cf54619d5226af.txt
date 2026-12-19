@@ -1,0 +1,70 @@
+URL: https://www.tradingview.com/script/e2PTgbLH-Sentinel-V1-1-Economic-News-Filter/
+TITLE: Sentinel V1.1 - Economic News Filter — Indicator by Reversal_Trader
+OUTLET: TradingView
+
+Sentinel V1.1 - Economic News Filter
+**OVERVIEW**
+Sentinel V1.1 is an economic event monitoring indicator designed to visualize scheduled macroeconomic announcements and their associated trading risk windows directly on the chart.
+The indicator helps traders identify periods of potential increased volatility surrounding scheduled economic releases.
+**HOW IT WORKS**
+Sentinel uses an embedded calendar of scheduled US economic announcements compiled from published release schedules provided by the Bureau of Labor Statistics (BLS), Bureau of Economic Analysis (BEA), and Federal Reserve.
+Each event is assigned a scheduled release timestamp, event name, and impact classification.
+The indicator compares event timestamps against chart time to identify upcoming announcements and calculate configurable restriction windows before and after each release.
+All event times are displayed in New York time, with automatic daylight saving time adjustments.
+**ECONOMIC EVENTS**
+The embedded calendar includes selected scheduled releases covering:
+- Consumer Price Index (CPI)
+- Producer Price Index (PPI)
+- Nonfarm Payrolls and Employment Situation
+- FOMC interest rate decisions
+- FOMC press conferences
+- Gross Domestic Product (GDP)
+- Personal Consumption Expenditures (PCE)
+- Job Openings and Labor Turnover Survey (JOLTS)
+- Employment Cost Index
+- Import and Export Price Indexes
+Impact classifications are assigned by the indicator and are not official ratings provided by the publishing agencies.
+**NEWS RESTRICTION WINDOWS**
+Users can configure the number of minutes before and after each scheduled announcement during which a news restriction warning is displayed.
+The default configuration is five minutes before and five minutes after a scheduled release.
+For example, an announcement scheduled for 8:30 AM ET creates a restriction window between 8:25 AM and 8:35 AM ET.
+These windows are informational and do not prevent order execution.
+**CHART VISUALIZATION**
+The indicator provides configurable visual elements, including:
+- Scheduled economic event markers.
+- Vertical release-time lines.
+- News restriction window shading.
+- Event names and impact classifications.
+- Historical and upcoming event visualization.
+Users can customize the appearance and visibility of these elements according to their chart preferences.
+**ECONOMIC EVENT DASHBOARD**
+The dashboard displays:
+- Current news restriction status.
+- Calendar verification and coverage status.
+- Next scheduled event.
+- Scheduled release time.
+- Countdown to the next event.
+- Active restriction expiration time.
+- Configured restriction window.
+- Upcoming listed economic events.
+The countdown updates when the chart receives new data.
+**CUSTOMIZATION**
+Available settings include event impact filters, pre-release and post-release restriction durations, advance warning periods, manual calendar entries, chart visualization options, and dashboard appearance.
+**CALENDAR COVERAGE AND LIMITATIONS**
+Version 1.1 includes selected published economic release dates for December 2026 and partial coverage of 2027.
+The embedded calendar was reviewed on December 17, 2026, with a scheduled review deadline of February 1, 2027.
+This indicator does not retrieve a live economic calendar or automatically synchronize with external news providers.
+Economic release schedules may change, be postponed, or be canceled. Unscheduled announcements and events outside the embedded calendar may not be displayed.
+Calendar warnings are provided when schedule information is missing, unverified, or expired.
+Being outside a listed restriction window does not establish that trading conditions are safe or that no economic announcements are scheduled.
+Users should independently confirm important release times with the relevant publishing agencies.
+**SOURCE CODE AND ACCESS**
+This indicator is permanently free to use.
+The source code is protected to preserve the implementation of its calendar processing, event filtering, restriction window calculations, chart object management, and dashboard logic.
+**DISCLAIMER**
+This indicator is provided for informational and educational purposes only. It does not generate trading recommendations, execute orders, or guarantee protection against market volatility.
+Users are responsible for their trading decisions and for verifying applicable economic announcements and trading restrictions.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
