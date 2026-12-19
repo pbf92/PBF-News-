@@ -1,0 +1,83 @@
+URL: https://www.tradingview.com/script/kE1nhTTj-Rearview-Previous-Day-Week-Month-Levels-CUAT/
+TITLE: Rearview - Previous Day/Week/Month Levels [CUAT] — Indicator by chanceuponatrade
+OUTLET: TradingView
+
+Rearview - Previous Day/Week/Month Levels [CUAT]
+Rearview draws the previous day, week and month highs and lows (PDH / PDL, PWH / PWL, PMH / PML) with the day open, marks the candle where each level is first taken, fades levels once they have been run, and includes a stats view that counts how often each level gets taken on the symbol you are looking at.
+Yesterday's, last week's and last month's highs and lows are some of the most watched levels on any chart. Rearview draws them correctly from completed periods and adds a record of how they have behaved.
+---
+🔍 WHY THESE PIECES WORK TOGETHER
+- The levels show where many traders are watching and where orders tend to rest.
+- The take markers and fading show which levels have already been run this period and which are still untouched.
+- The Levels view shows how far each level is from price in daily ATR.
+- The Stats view shows how often these levels were taken in the past on this symbol, so you can judge them with data instead of habit.
+---
+⭐ WHAT MAKES IT DIFFERENT
+1. Three timeframes of levels. Day lines thin, week medium, month thick, all in gold. Opens in grey.
+2. Correct periods. Days follow the symbol's own session (for example 17:00 New York for OANDA gold), and every level comes from a completed period, so nothing looks ahead or repaints.
+3. Take markers. A marker on the candle where each level is first taken in its period, by touch or by close, with an optional ATR buffer.
+4. Faded once taken. Untouched levels stand out.
+5. Distance in ATR. The Levels view shows how far each level is from price in daily ATR (+ above, - below) and whether it is Taken or Intact.
+6. Behaviour stats. The Stats view counts how often the previous high, the previous low, both or neither were taken, and how often price closed back inside after a take.
+7. Webhook-ready alerts for every level, with the level price in the JSON.
+---
+⚙️ HOW IT WORKS: CALCULATION FLOW
+1. When a day, week or month completes, its high and low are stored and drawn for the next period.
+2. The current day open is drawn, with week and month opens optional.
+3. On each bar the script checks whether price has taken a level: a trade through it (Touch) or a close beyond it (Close), plus any ATR buffer you set.
+4. The first take in each period gets a marker and the level fades.
+5. The Levels view lists each level's price, its distance from price in daily ATR and its status.
+6. The Stats view looks back over the last 250 days, 104 weeks and 36 months (as far as the chart history goes) and counts how each period behaved against the previous period's high and low.
+---
+📖 HOW TO USE IT
+Quick start
+1. Add Rearview to an intraday chart.
+2. Read which levels are Intact and how far away they are in ATR.
+3. Switch the panel to Stats to see how these levels have behaved on this symbol.
+Reading the chart
+- Gold lines: previous highs and lows (thin = day, medium = week, thick = month).
+- Grey lines: opens.
+- Faded lines: levels already taken this period.
+- Markers: the candle where a level was first taken.
+- Right-edge labels: each level's name and price.
+Reading the Stats view
+- Above previous high / below previous low / both / neither: how often each happened.
+- Closed back in: how often price closed back inside the previous range after taking a level. A high rate means breaks of these levels on this symbol often failed by the period's close. A low rate means they tended to hold.
+- Results vary by market and by how much history is loaded.
+Tuning guide
+- If wicks keep triggering takes you do not care about, switch to Close or add an ATR buffer.
+- If the chart gets crowded, turn off the month levels or the opens.
+---
+🔧 KEY SETTINGS
+- Levels: previous day, week and month high / low (on), day open (on), week open and month open (off).
+- Level counts as taken on (Touch / Close), daily ATR length (14), break buffer (0 ATR).
+- Fade levels once taken (on), colours, take markers, right-edge labels and offset (6 bars).
+- Panel view (Levels / Stats), position and text size.
+- Days / weeks / months to count (250 / 104 / 36).
+Every setting has its own tooltip in the settings window.
+---
+🔔 ALERTS
+- PDH, PDL, PWH, PWL, PMH and PML taken, plus any level taken.
+- Each sends a JSON message with the price, the level and the side of the break, ready for a webhook.
+- Detailed alert() messages (off by default): JSON with the exact level price. Create the alert with "Any alert() function call".
+---
+⚠️ IMPORTANT NOTES AND LIMITATIONS
+- Day levels show on charts below 1D, week levels below 1W and month levels below 1M.
+- In Touch mode a take can trigger during a candle, because price really did trade there. Use Close mode with "once per bar close" alerts if you only want closed candles.
+- The first, partial period on the chart is skipped.
+- The stats only cover the history loaded on your chart.
+- In our own testing on gold, previous day highs and lows were taken often and many of those breaks closed back inside the day, so a take on its own says little about direction.
+- The stats describe the recent past, not the future.
+- There are no entry rules in this tool, so there are no trade stats.
+---
+🔓 OPEN SOURCE
+Rearview is free and open source. Read the code, test it and adapt it for your own research.
+---
+📝 RELEASE NOTES
+v1.0: First release. Previous day / week / month levels and opens, take markers, fading, Levels and Stats views, and JSON alerts.
+---
+Education and research tool, not financial advice.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
