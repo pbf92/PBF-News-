@@ -1,0 +1,23 @@
+URL: https://cryptobriefing.com/gemini-helium-subagents-antigravity-game-qa/
+TITLE: Google DeepMind says 25 Gemini Helium subagents playtested a game for Gemini Neon to fix
+OUTLET: Crypto Briefing
+
+The demo in Google Antigravity shows a small, fast model finding bugs while a larger model handles the repairs.
+Google DeepMind put 25 AI agents to work as a game QA team, and none of them asked for overtime. In a post from Google DeepMind, the lab said twenty-five Gemini Helium subagents tested a game and reported bugs for Gemini Neon to fix.
+The demo ran inside Google Antigravity. It was also the debut of Gemini Helium, a model built for fast, high-volume agent work rather than heavy reasoning.
+How the setup worked
+The 25 Helium subagents did the playtesting and quality assurance and flagged problems as they found them. Gemini Neon, the larger model, took those reports and wrote the fixes.
+Google DeepMind revealed the test on December 18, 2026. Google pitches Helium for speed and efficiency in parallel subagent workflows, with complex tasks sent up to bigger models like Neon.
+The numbers behind Helium
+Helium offers four thinking levels, from Low to Extra High, and supports parallel tool calls in Antigravity. That means it can take several actions at once instead of waiting its turn.
+On the SWE-sweep benchmark, Helium reached an 18.9% success rate in bug discovery and fixing at the Extra High level. Its predecessor, Gemini Hydrogen, scored 13.5%.
+AI, tech, and the markets they move, in one daily briefing.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+Pricing runs from $1.50 to $7.50 per million input/output tokens. Google claims Helium uses over 40% fewer output tokens than Hydrogen.
+The model is available across Google services, including the Gemini API and Google AI Studio.
+Why it matters
+Antigravity added /swarm multi-agent orchestration when Gemini 4 Carbon launched in November 2026. The Helium demo shows that swarm tooling running with a cheap model as most of the agents.
+The pitch to developers is about cost. If small models can handle repetitive testing at lower token prices, teams can run many agents in parallel and save the pricier models for the hard fixes.
+An 18.9% success rate still means most attempts on that benchmark fail. That is why the split in roles matters: Google positions Helium as the bug finder, and the fix goes to a larger model.
+Source: @GoogleDeepMind on X
+Disclosure: This article was edited by Diego Almada Lopez. For more information on how we create and review content, see our Editorial Policy.

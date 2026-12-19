@@ -1,0 +1,31 @@
+URL: https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models/
+TITLE: Google, OpenAI and Meta release new AI models
+OUTLET: SiliconANGLE
+
+Google, OpenAI and Meta release new AI models
+Three of the artificial intelligence market’s leading players today released new models that set performance records in their respective categories.
+Gemini Helium is a midrange, general-purpose AI from Google LLC. OpenAI Group PBC, in turn, introduced a model called GPT‑Live‑1.2 that can ingest video footage and generate prompt responses at the same time. The new algorithm lineup is rounded out by Meta Platforms Inc.’s Muse Glimmer 1.5, which is designed to run on consumer desktops.
+Gemini Helium
+Google’s newest large language model is geared towards use cases that require a balance of output quality and cost-efficiency. Gemini Helium can, for example, power a swarm of bug detection agents. Developers can use a pricier, more capable frontier model to coordinate those agents’ work.
+Google says that Gemini Helium can perform some coding tasks up to 30% more cost-efficiently than its previous midrange LLM. The cost reduction partly stems from the fact that the model makes fewer unnecessary code changes, which avoids the associated token consumption. Google measured a more than 50% reduction in “unrequested actions” during internal tests along with fewer file reads.
+“Beyond single-file edits, Helium supports multi-step engineering workflows like debugging, root-cause investigation, SQL and API tasks, and multi-tool deliverables, batching tool calls in parallel with structured tool and schema outputs,” Koray Kavukcuoglu, the senior vice president of Google DeepMind and Google’s Chief AI Architect, wrote in a blog post.
+Gemini Helium is also better at automating non-technical tasks. It scored 52% on the AutomationBench v1.5 benchmark, which measures LLMs’ ability to perform business tasks that span multiple applications. That score put it ahead of not only Google’s previous midrange LLM but also GPT-6.1 Terra, Claude Sonnet 5.5 and several unspecified “larger frontier models.”
+The application programming interface through which developers can access Gemini Helium is receiving a new “minimal thinking level.” According to Google, the setting trades off some output quality for faster response times and lower inference costs. The mode will enable the LLM to efficiently complete tasks that developers historically automated with entry-level models.
+GPT‑Live‑1.2
+OpenAI today switched ChatGPT’s voice mode to a new model called GPT‑Live‑1.2. It’s better at understanding verbal instructions than the company’s previous audio processing algorithm. In practice, that means GPT‑Live‑1.2 can distinguish prompts even when the user is in a noisy environment or multiple people are speaking.
+The model’s flagship feature is not its improved accuracy, but rather a capability OpenAI calls full-duplex video. It enables GPT‑Live‑1.2 to watch video footage and generate synthetic speech at the same time. For example, the model could observe a user’s interactions with an application via a screen sharing tool and generate real-time navigation tips. OpenAI says that GPT‑Live‑1.2 tied or outperformed rival models across four popular video AI benchmarks.
+The LLM is available via not only ChatGPT but also OpenAI’s API. Developers can use it to build real-time applications such as customer service assistants.
+Muse Glimmer 1.5
+Meta’s new model is the only one of the three announced today that is shipping under an open-source license. Muse Glimmer 1.5 is likely also the smallest: it features only 30 billion parameters. That makes it compact enough to run on consumer-grade personal computers.
+Muse Glimmer 1.5 is available in a standard edition and two quantized flavors, which use compression to reduce hardware usage. The latter editions can process prompts with 1 million tokens using 32 gigawatts of RAM.
+Users can further shrink the model’s hardware footprint with a set of supporting tools that Meta open-sourced in conjunction. The first, muse-inference, is a software engine that enables Muse Glimmer 1.5 to make more efficient use of consumer graphics cards. Meta also released a set of DFlash-2 drafters. Those are lightweight AI models that can offload some tasks from Muse Glimmer 1.5 to reduce hardware overhead.
+Muse Glimmer 1.5 offers many of the same features as frontier models. It can process prompts that contain videos, generate code and automate multi-step business tasks. The model has multiple modes that offer different trade-offs between output quality, speed and hardware usage.
+Meta compared Muse Glimmer 1.5 against four similarly-sized models using 18 different AI benchmarks. It scored higher than the competition on all but one test. The company stated in a blog post that Muse Glimmer 1.5 provides “best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU.”
+Image: OpenAI
+A message from John Furrier, co-founder of SiliconANGLE:
+Support our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network, where technology leaders connect, share intelligence and create opportunities.
+- 15M+ viewers of theCUBE videos, powering conversations across AI, cloud, cybersecurity and more
+- 11.4k+ theCUBE alumni — Connect with more than 11,400 tech and business leaders shaping the future through a unique trusted-based network
+Are you an AWS customer? Support SiliconANGLE financially by buying your AWS services from our Marketplace portal page and links: https://siliconangle.com/aws-marketplace/
+About SiliconANGLE Media
+Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals. Our new proprietary theCUBE AI Video Cloud is breaking ground in audience interaction, leveraging theCUBEai.com neural network to help technology companies make data-driven decisions and stay at the forefront of industry conversations.

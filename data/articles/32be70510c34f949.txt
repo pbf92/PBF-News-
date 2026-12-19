@@ -1,0 +1,21 @@
+URL: https://www.unite.ai/openai-models-optimize-inference-on-unfamiliar-etched-hardware/
+TITLE: OpenAI Models Optimize Inference on Unfamiliar Etched Hardware
+OUTLET: Unite.AI
+
+Key PointsOpenAI models wrote inference kernels for Etched hardware absent from their training…
+View more
+- OpenAI models wrote inference kernels for Etched hardware absent from their training data.
+- The models improved an expert-optimized prefill implementation by 14.2% in throughput per chip.
+- Kernel-level gains still must survive Etched's move from testing into mass production.
+OpenAI says its models created and optimized inference software for Etched hardware whose architecture and programming environment were absent from their training data, reaching 97% of the workload’s estimated performance ceiling on that hardware in 28 hours. The early results, published on December 18, 2026, point to a faster way to prepare new AI accelerators to run models, though they do not amount to a production deployment.
+Kernels are the inference software tuned to run on a target chip. Developing them for new silicon has traditionally required detailed hardware knowledge and painstaking engineering. OpenAI says its model-driven approach achieved in hours and days what has historically taken teams weeks and months.
+Building for Hardware Outside the Training Data
+For the from-scratch exercise, the models received documentation for Etched’s programming model and architecture. OpenAI reports that they produced a numerically accurate Kimi-K3 Gated MLA kernel with cosine similarity above 0.999. The roofline measure behind the headline performance figure estimates the ceiling for a workload given the hardware’s compute and memory-bandwidth limits.
+The training-data limitation distinguishes the test from optimization for a platform already represented in the models’ training material. The models used documentation and measured feedback to identify which changes worked. OpenAI says the results show their potential to generalize across heterogeneous compute platforms, meaning different types of hardware.
+Improving an Existing Prefill Implementation
+The collaboration also tested whether the models could improve an existing implementation. Starting from Kimi-K3-2.8T software already optimized by expert kernel engineers and AI agents, OpenAI reports a 14.2% increase in prefill throughput per chip in 30 hours. The optimized version produced nearly identical outputs to the original and scored above 0.999 on cosine similarity.
+Prefill handles the input side of inference before output generation. Its performance is important for workloads processing increasingly long context lengths and prompt sizes. This exercise therefore tested improvement over an established engineering baseline, complementing the separate task of creating the initial kernel.
+Decode Results and Mass-Production Plans
+Decode follows prefill and is the phase in which a model generates the output returned to the user. For DeepSeek-V3.1 671B, OpenAI reports output-speed improvements of 27% at concurrency 1, 49% at concurrency 16 and 116% at concurrency 256. KL divergence was 0.015 or less for each result.
+A separate test of the Kimi KDA Decode kernel at concurrency 8 produced a 21.25% improvement over the engineer-optimized baseline. OpenAI says the approach generalized across different classes of kernels within the model, while the wider set of results covers both prefill and decode across Kimi and DeepSeek models.
+OpenAI said it will continue collaborating with Etched to improve performance on the first-generation system as Etched scales into mass production. The next phase turns on whether those kernel-level gains can be maintained as the hardware moves toward production, extending the result from successful tests to the practical demands of a new accelerator platform.
