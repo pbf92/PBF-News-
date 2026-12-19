@@ -1,0 +1,474 @@
+{
+ "date": "2026-12-19",
+ "type": "weekend",
+ "read_minutes": 4,
+ "note": "Headline fetch was late; desks leaned on web search.",
+ "before_open": [],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "Anthropic closes above $2tn for the first time; joins Nasdaq-100 on 21 Dec",
+   "why": "The IPO thread's feared supply overhang has given way to a record run, with index-fund buying due on Monday. A volatile, momentum-driven stock is now a large index weight, which matters if you hold QQQ-style funds.",
+   "points": [
+    "Shares rose more than 12% on Fri 18 Dec to $155.07, a market value above $2tn per the NY Post; WION put it nearer $1.9tn, so figures vary by outlet",
+    "Up about 48% since the 19 Nov debut close; only two down days since 25 Nov (NY Post)",
+    "Nasdaq-100 inclusion is effective 21 Dec; index funds must buy around then (24/7 Wall St.), though Barron's argues inclusion won't spark a further rally",
+    "Q3 revenue of nearly $17bn against $9.9bn compute costs; revenue per compute dollar fell from $2.08 to $1.72 (TradingView, citing IPO materials)"
+   ],
+   "next": "Nasdaq-100 inclusion effective Mon 21 Dec; lockup releases staged through a 180-day period",
+   "confidence": "reported",
+   "impact": "medium",
+   "thread": {
+    "id": "anthropic-ipo",
+    "name": "Anthropic IPO",
+    "status": "changed",
+    "day": 35
+   },
+   "sources": [
+    {
+     "name": "New York Post",
+     "url": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/"
+    },
+    {
+     "name": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/18/anthropic-climbs-4-to-a-record-high-as-index-funds-get-ready-to-buy-ahead-of-its-nasdaq-100-debut-its-up-48-in-a-month/"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://www.tradingview.com/news/gurufocus:d1f2a58d2094b:0-anthropic-takes-on-openai-ahead-of-nasdaq-100-debut/"
+    }
+   ],
+   "desk": "ai"
+  },
+  {
+   "headline": "Trump says he wants Fed's Cook out as Hassett prepares White House report",
+   "why": "Pressure on a sitting Fed governor bears on central-bank independence and rate expectations heading into 2027.",
+   "points": [
+    "Hassett said Trump will review the White House report on Cook 'soon' (Reuters, 18 Dec).",
+    "Trump said he wants Cook out, per Reuters.",
+    "Earlier (14 Dec) Hassett said there is no DOJ criminal probe of Cook (Kitco/newswire)."
+   ],
+   "next": "Trump's review of the report; date not given.",
+   "confidence": "reported",
+   "region": "US",
+   "impact": "medium",
+   "thread": {
+    "id": "cook-fed-removal",
+    "name": "Trump push to remove Fed's Cook",
+    "status": "new",
+    "day": 1
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/us/trump-review-white-house-report-feds-cook-soon-hassett-says-2026-12-18/"
+    },
+    {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-14/feds-cook-not-under-doj-investigation-white-house-economic-adviser"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "19th-placed United visit league leaders Arsenal on Sunday with four fitness doubts",
+   "why": "The weekend's one fixture that matters: a defence that has conceded 32 league goals in 15 games meets the table-topping side, with key defenders in doubt.",
+   "points": [
+    "United are 19th; Arsenal are first (The Short Fuse preview).",
+    "Per the Manchester Evening News via Yahoo: Cunha, De Ligt, Heaven and Lisandro Martinez were all doubts.",
+    "Pochettino said Heaven is fit and training normally after a clash of heads with Maguire (no concussion). The other three are being assessed day by day.",
+    "Cunha was pictured in training at Carrington; there was no sign of De Ligt or Martinez (Evening Standard).",
+    "Pochettino said: 'We are completely capable of going there and winning.'"
+   ],
+   "next": "Arsenal v Manchester United at the Emirates, Sunday 20 Dec (kick-off time not confirmed in my sources).",
+   "confidence": "reported",
+   "impact": "high",
+   "thread": {
+    "id": "united-injuries",
+    "name": "United injury list",
+    "status": "changed",
+    "day": 21
+   },
+   "sources": [
+    {
+     "name": "London Evening Standard",
+     "url": "https://www.standard.co.uk/sport/football/man-utd-injury-latest-cunha-pochettino-arsenal-fc-b1309605.html"
+    },
+    {
+     "name": "Yahoo Sports (citing MEN)",
+     "url": "https://sports.yahoo.com/soccer/articles/man-utd-four-injury-issues-213000430.html"
+    },
+    {
+     "name": "The Short Fuse (SB Nation)",
+     "url": "https://theshortfuse.sbnation.com/premier-league/38051/arsenal-vs-manchester-united-preview-injuries-suspensions-and-predicted-lineups-saliba-saka-rice"
+    }
+   ],
+   "desk": "united"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "quiet",
+   "note": "Lead story: see top. Pochettino's January comments cut as a repeat of Friday's edition.",
+   "stories": []
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "note": "Light edition; Houthi strike claims on Saudi energy sites left out (Houthi claim only).",
+   "stories": [
+    {
+     "headline": "First state sues DOJ over Epstein records after Congress overrides Trump veto",
+     "why": "The override was a rare bipartisan defeat for the president, and a Republican-led state's lawsuit opens the legal fight over how much the law can force out of the Justice Department.",
+     "points": [
+      "Reuters reports a Republican-led state is the first to sue the DOJ over Epstein records after the veto override (18 Dec).",
+      "Reuters separately reports the DOJ watchdog will probe whether it can police its own lawyers.",
+      "Details of the suit were not in the saved text; only the headline was seen."
+     ],
+     "next": "Court filings and any DOJ response; no dated hearing seen.",
+     "confidence": "reported",
+     "region": "US",
+     "impact": "medium",
+     "thread": {
+      "id": "epstein-veto-override",
+      "name": "Epstein records law",
+      "status": "changed",
+      "day": 2
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/government/republican-led-state-becomes-first-sue-doj-over-epstein-after-trump-veto-2026-12-18/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Drones hit three Black Sea ships, Romania says, as holiday truce approaches",
+     "why": "An escalation in commercial shipping just before the planned holiday ceasefire tests whether the truce holds, and keeps Ukraine talks stalled.",
+     "points": [
+      "Romania says three Black Sea vessels were struck by drones on 18 Dec (Reuters).",
+      "Romania is searching for the missing captain of a cargo ship hit by a drone.",
+      "Separately, Ukraine opened a broader set of EU accession negotiating areas on 18 Dec (AP).",
+      "Reuters says Russian-held Crimea, Kherson and Zaporizhzhia had power cuts the same day."
+     ],
+     "next": "Holiday truce period over Christmas/New Year; watch for violations and any Black Sea shipping incidents.",
+     "confidence": "reported",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "ukraine-talks",
+      "name": "Russia–Ukraine talks",
+      "status": "changed",
+      "day": 39
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/"
+      },
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/eu-ukraine-membership-accession-talks-1b958276a53b2865b253668e6a3a11d8"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Wall Street closes higher a third day, first winning week in three, despite Micron",
+     "why": "The AI-chip rebound held into quad-witching Friday even as Micron's results weighed on semiconductors; sets the tone for the pre-Christmas week.",
+     "points": [
+      "US stocks rose for a third straight day, AP says, ending the first winning week in three.",
+      "Reuters says Micron's warning weighed on chips while megacaps and financials offset it.",
+      "Global stocks rose over 1% and the yen briefly strengthened after a BoJ rate hike (Reuters)."
+     ],
+     "next": "US markets reopen Monday 21 Dec, 6:30 AM PT.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "us-jobs-fed-dec",
+      "name": "US jobs and December Fed meeting",
+      "status": "changed",
+      "day": 16
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+      },
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/stocks-markets-rates-oil-nvidia-a75a8821396d828af35003cb0aafb3b7"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+      }
+     ],
+     "desk": "world"
+    }
+   ]
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "note": "No firm announcements or Discord posts in the inbox (latest ~00:42 UTC 19 Dec); only aggregator items (BoJ/yen, Coinbase perps), none about a watchlist firm. Two searches found nothing new on CME data or watchlist rule changes beyond coverage from 14 Dec. Unconfirmed: aggregator-only prop industry chatter, no firm source.",
+   "stories": []
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "note": "Nothing from TradingView blog, Quantower or Pine Script feeds. The 'Trading tech search' items are mostly equity, dividend and analyst-target filings with no trading-technology angle. The SEC rescinding Reg NMS Rules 611 and 610(e) is equities market structure, not futures or tooling, so it is left out.",
+   "stories": []
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "quiet",
+   "note": "Lead story: see top. Weekend cut: TechCrunch's pacing-vs-valuation analysis and the Alpöge proof apology.",
+   "stories": []
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "quiet",
+   "note": "Quiet for the weekend. Unconfirmed: Ad Age and Axios headlines say Meta's Muse will use AI conversations to inform ads on Facebook and Instagram; no article text saved and one search could not confirm it. Will revisit on Monday. Most other items are Meta legal/fine follow-ups already in live threads; PPC Land source failed to fetch.",
+   "stories": []
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Ex-priest Chris Brain jailed for 16 years over Nine O'Clock Service abuse",
+     "why": "A cult-like Church of England worship experiment of the 1980s-90s ends in a conviction, and the diocese has admitted women were not listened to. It adds to the run of UK church abuse accountability stories.",
+     "points": [
+      "Brain, 69, was sentenced at Inner London Crown Court on 18 Dec to 16 years for one rape and 21 indecent assaults on 11 women.",
+      "He led the Sheffield rave-worship Nine O'Clock Service (up to 600 young attenders); the judge said the jury 'saw through' his attempt to present himself as a philosophical priest.",
+      "He was convicted of 17 further indecent assaults in August 2025 and cleared of 15 counts in the same trial.",
+      "The Bishops of Sheffield and Doncaster apologised and said an independent safeguarding review has been commissioned."
+     ],
+     "next": "Independent safeguarding review into the Diocese of Sheffield (commissioned; no date given).",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "chris-brain-nosc",
+      "name": "Chris Brain / Nine O'Clock Service",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/chris-brain-sentenced-16-years-sexual-offences"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "Was Bethlehem a 'little town'? Joan Taylor argues water system points to a city",
+     "why": "A Christmas-week reassessment of the carol's picture of Jesus's birthplace. Useful as a clean case of separating archaeological evidence from inference.",
+     "points": [
+      "Writing in Biblical Archaeology Review (Winter 2025), Joan E. Taylor argues Bethlehem was a strategic site from the Iron Age and not clearly a mere village in Jesus's day.",
+      "Josephus calls it a 'city' (polis), not a 'village' (kome); Taylor suggests it shrank after the Bar-Kokhba Revolt (132-135 CE).",
+      "Key evidence: the Lower Aqueduct, probably Hasmonean (164-63 BCE), runs through Bethlehem, including a rock-cut tunnel of nearly 700 feet.",
+      "Most ancient remains lie under the modern city, so excavation is very limited; the size claim is an inference."
+     ],
+     "next": "No dated catalyst; read as a seasonal piece.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "bethlehem-size-taylor",
+      "name": "Size of ancient Bethlehem",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Biblical Archaeology Society",
+       "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/o-little-town-of-bethlehem/"
+      }
+     ],
+     "desk": "faith"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "note": "Weekend cut: ATSN-101 gene-therapy 3-year follow-up (small trial).",
+   "stories": [
+    {
+     "headline": "FDA approves Novo's weekly semaglutide-cagrilintide shot, branded Glemway",
+     "why": "First obesity drug to add an amylin-pathway agent to a GLP-1, and priced for cash buyers from January. Relevant if you follow GLP-1 options.",
+     "points": [
+      "Approved in the US this week; Novo plans launch in early January 2027.",
+      "Once-weekly injection combining semaglutide (Ozempic/Wegovy) with cagrilintide.",
+      "Fierce Pharma and Novo Nordisk's own release confirm the approval."
+     ],
+     "next": "US launch in early January 2027.",
+     "confidence": "confirmed",
+     "grade": "B",
+     "study": "Regulatory approval news, not a new study; grade is provisional as the pivotal trial data were not reviewed here",
+     "impact": "medium",
+     "thread": {
+      "id": "novo-glemway-approval",
+      "name": "Novo Glemway approval",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "STAT News (Pharmalittle)",
+       "url": "https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss"
+      },
+      {
+       "name": "Fierce Pharma",
+       "url": "https://www.fiercepharma.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity"
+      },
+      {
+       "name": "Novo Nordisk",
+       "url": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Analyst estimate: GTA 6 at 61.8m copies and $5.4bn in under a month, PS5 76.5% of revenue",
+     "why": "The best picture so far of how big GTA 6 has become, and how PlayStation-heavy. It is a third-party estimate, not a Rockstar or Take-Two figure.",
+     "points": [
+      "Alinea Analytics estimates 61.8m copies and over $5.4bn since the 19 Nov launch, per its year-in-review report.",
+      "Estimated split: about $4.13bn on PS5 (76.5%) and $1.27bn on Xbox Series X|S.",
+      "Alinea says it reached 60m in 21 days; Take-Two's reported milestones put GTA V at 869 days.",
+      "Separately, CNBC attributed to Rockstar 32.5m pre-release units and $3.79bn day-one retail sales. That is a single sourcing chain with no digital/physical or regional breakdown."
+     ],
+     "next": "Take-Two's next earnings report is the first official full-quarter figure; I saw no date in the inbox.",
+     "confidence": "claim",
+     "impact": "medium",
+     "thread": {
+      "id": "gta6-launch",
+      "name": "GTA VI launch",
+      "status": "changed",
+      "day": 55
+     },
+     "sources": [
+      {
+       "name": "Wolf's Gaming Blog (citing Alinea Analytics)",
+       "url": "https://wolfsgamingblog.com/2026/12/18/gta-6-sales-61-million-5-billion-revenue/"
+      },
+      {
+       "name": "Shattered (citing CNBC/Rockstar)",
+       "url": "https://shattered.io/gta-6-32-5-million-units-3-79-billion-day-one-zelnick-dec-18/"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "A stalled migration out of Africa? Stone tools in Oman hint at a lost Homo sapiens group",
+     "why": "A window on the earlier, failed waves of modern humans out of Africa that left no trace in living people's DNA, and how climate may have ended them.",
+     "points": [
+      "A Science study dates Nubian Levallois tools in Dhofar, southern Oman, to roughly 109,000-95,000 years ago using optically stimulated luminescence.",
+      "The technique emerged in the Nile Valley about 150,000 years ago; plant remains show Arabia was grassy then, though probably drier than today.",
+      "Lead author Jeffrey Rose says the toolmakers were a population that 'stalled'; Ceri Shipton notes dryness may have driven them out.",
+      "Whether they migrated from Africa is debated; no genetic evidence links them to people alive now."
+     ],
+     "next": "No dated catalyst.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "arabia-nubian-levallois",
+      "name": "Arabia stalled migration tools",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Nature News",
+       "url": "https://www.nature.com/articles/d41586-026-04162-0"
+      }
+     ],
+     "desk": "expand"
+    }
+   ]
+  }
+ ],
+ "watching": [
+  {
+   "thread": "cme-nonpro-data-rule",
+   "line": "CME's tighter non-professional definition applies from 1 Mar 2027; coverage still says no watchlist firm has stated its response."
+  },
+  {
+   "thread": "wilcox-exit",
+   "line": "No change in the inbox; JJ Gabriel's reported seven-figure Real Madrid package is paywalled aggregator reporting, unconfirmed by a core source."
+  },
+  {
+   "thread": "nvidia-hearing",
+   "line": "Reuters reports DOJ sought to question a Lutnick aide over the Nvidia chip-smuggling probe."
+  },
+  {
+   "thread": "meta-muse-commerce",
+   "line": "Possible Muse ad-data policy change (Ad Age, Axios) awaiting confirmation; Ads Manager still has no Muse reporting as of last check."
+  },
+  {
+   "thread": "gta6-pc-port",
+   "line": "Kotaku says unofficial PC ports built from the Cyberleek Xbox build now run near PS5 level, some at 60fps. Rockstar has announced no PC version."
+  }
+ ],
+ "close_threads": [],
+ "expand": {
+  "headline": "A stalled migration out of Africa? Stone tools in Oman hint at a lost Homo sapiens group",
+  "why": "A window on the earlier, failed waves of modern humans out of Africa that left no trace in living people's DNA, and how climate may have ended them.",
+  "points": [
+   "A Science study dates Nubian Levallois tools in Dhofar, southern Oman, to roughly 109,000-95,000 years ago using optically stimulated luminescence.",
+   "The technique emerged in the Nile Valley about 150,000 years ago; plant remains show Arabia was grassy then, though probably drier than today.",
+   "Lead author Jeffrey Rose says the toolmakers were a population that 'stalled'; Ceri Shipton notes dryness may have driven them out.",
+   "Whether they migrated from Africa is debated; no genetic evidence links them to people alive now."
+  ],
+  "next": "No dated catalyst.",
+  "confidence": "reported",
+  "impact": "low",
+  "thread": {
+   "id": "arabia-nubian-levallois",
+   "name": "Arabia stalled migration tools",
+   "status": "new"
+  },
+  "sources": [
+   {
+    "name": "Nature News",
+    "url": "https://www.nature.com/articles/d41586-026-04162-0"
+   }
+  ],
+  "desk": "expand"
+ },
+ "generated_at": "2026-12-19T14:05:35Z",
+ "updates": [],
+ "status": {
+  "story": 5,
+  "quiet": 5,
+  "failed": 0
+ }
+}
