@@ -1,0 +1,19 @@
+URL: https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556
+TITLE: ‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’
+OUTLET: Gizmodo
+
+Anthropic is withholding more and more things. Two days ago, we learned that Anthropic was sitting on some kind of secret Werner Herzog interview, and now, in a move critics are calling “misanthropic” and “straight out of 1984,” Anthropic has come out and stated that it will block users of the next version of its Claude Opus AI model from using it for certain aspects of model pre-training.
+ We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can…
+— Sam McCandlish (@Sam_McCandlish) December 19, 2026
+According to an X post by Anthropic Responsible Scaling Officer Sam McCandlish, “I don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too.”
+When prompted about AI research that involves one of the blocked areas of pre-training, Anthropic’s blog post about the change says the model will downgrade itself to a weaker model, and will not hide the fact that it has done so. In June, when Anthropic added a similar safeguard to the Fable 5 model, it didn’t disclose the downgrade, and let the user think it was fulfilling the prompt as requested, even as it sabotaged its own work. Anthropic apologized after some backlash.
+Especially at issue now are compute multipliers—algorithms for maximizing computational efficiency in the early training stage of a model. In effect, these are ways of writing instructions that, when applied, necessitate fewer of those precious, precious GPUs to reach a given outcome. Anthropic CEO Dario Amodei became very publicly preoccupied with compute multipliers around 2023, and they’ve become crucial in keeping the frontier models at OpenAI and Anthropic ahead of the competition.
+“A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability,” McCandlis writes. Elsewhere in the post, he notes that compute multipliers are, “hard to keep under wraps,” and says he doesn’t “want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control.” And naturally, he says he doesn’t want “authoritarian governments such as China’s” to “close the gap with democracies,” all because Claude helped them find compute multipliers.
+Still, AI people are livid. Some are melodramatically canceling their Claude subscriptions as part of a trend dubbed “Declaude” on social media.
+ BREAKING: Calls to “declaude” spread across the AI community after Anthropic restricts Claude’s ability to help develop new AI models.
+— Polymarket (@Polymarket) December 19, 2026
+Open models researcher and advocate Nathan Lambert wrote on Saturday, “Anthropic believes that they can be trusted with these ideas and others cannot,” and says the company is acting under the assumption that suppressing the proliferation of dangerous knowledge should be a priority for all frontier labs.
+ How incredibly fortunate for @AnthropicAI that the researchers at Google who invented the Transformer in 2017 didn't share your concerns about the dangers of scientific discoveries spreading.
+You have built a multibillion-dollar company on the back of decades of openly published… https://t.co/xU0CbnRRDY
+— Mark Kretschmann (@mark_k) December 19, 2026
+“This goes against how science has been used for all of its history, as a process of building and testing ideas across diverse groups, in order to find biases and misconceptions,” according to Lambert.

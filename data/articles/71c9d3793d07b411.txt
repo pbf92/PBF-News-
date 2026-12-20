@@ -1,0 +1,51 @@
+URL: https://explainx.ai/blog/mit-no-claude-license-mitnc-anthropic-excluded-github-hacker-news-december-2026
+TITLE: MIT + NO CLAUDE License (MITNC-1.0) Explained
+OUTLET: explainx.ai
+
+MIT + NO CLAUDE (MITNC-1.0) is a custom license, published on GitHub on December 19, 2026, that gives everyone MIT-style rights except Anthropic. The repository, the-shop/mitnc, passed 2,000 stars in its first day and its Hacker News thread reached 1,689 points and about 410 comments. It is a protest license: it exists because of a policy Anthropic announced on December 18, and its legal force is untested.
+This post covers what the license says, the policy behind it, how to apply it, its limits, and what developers argued about.
+What the license says
+The README describes MITNC-1.0 as granting MIT-style permissions to copy, modify, merge, publish, distribute, sublicense and sell software, research, prose, benchmarks and other work. It then excludes "Anthropic, PBC" from any rights whatsoever. The excluded group is defined broadly in the LICENSE file:
+- Anthropic, PBC, its successors and assigns, and any entity under common control (affiliates, defined by more than 50% voting interest or the power to direct management).
+- Any officer, employee, contractor or agent acting for Anthropic or its affiliates.
+- Any crawler, scraper, training pipeline, evaluation harness, model, product or automated system run by Anthropic, naming Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot and anthropic-ai, plus any internal research model.
+The excluded uses are listed at length: accessing, copying, crawling, indexing, training on, pretraining on, fine-tuning on, distilling from, evaluating or benchmarking on, and generating synthetic data from the work, "for any purpose whatsoever", including safety or alignment evaluation. The license also reserves text-and-data-mining rights, citing Article 4(3) of EU Directive 2019/790, and has a flow-down clause: any redistribution or derivative, including trained weights, datasets or benchmarks derived from the work, must keep the exclusion, and any purported license to an excluded party is void.
+The copyright line in the template reads "Copyright (c) 2026 The Shop". The README does not name individual authors.
+Why it exists: Anthropic's December 18 announcement
+The README points to Anthropic's post Expanding our safeguards on AI research, written by Responsible Scaling Officer Sam McCandlish. The post says that starting with the next Opus model, Anthropic will block research on LLM pretraining: pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes. It also says that since launching Claude Fable 5.2 it has made training changes meant to slow how fast each released model improves at LLM research and development.
+Details from the post that matter for reading the license's claim:
+- Anthropic says it is not blocking all AI research. Coding and machine-learning work on non-LLM models, such as fraud detection, is not targeted, though the post admits some legitimate work may be flagged.
+- Blocks will be visible, and blocked work falls back to an earlier Claude model in Anthropic's apps; API developers can opt in.
+- The post says Anthropic's internal research models do not have these limits, and explains why: when its own models help find a compute multiplier it can guard it and slow down; when a released model helps someone else, it cannot.
+- It says the delay of its next major pretraining run is at least six weeks and that it is testing a 14-day wait before using new frontier models on capabilities research.
+The README's summary, that Anthropic will "block public users from conducting LLM pretraining research" and "cap released models' AI R&D capabilities" while keeping internal models uncapped, matches the post's main points. It does leave out Anthropic's stated reasons (compute multipliers, spread of dangerous models, and the China gap) and its note that blocks are not a judgment on anyone's work. The license authors' objection, in the README's words, is that public builders "should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D".
+We covered the policy itself in Anthropic blocks pretraining research on the next Opus and the consumer backlash in the Dump Claude campaign, claimed vs verified. Earlier context: Dario Amodei on pace and the six-week pretraining delay and Anthropic's "pacing, not pausing" line around Fable 5.2. The policy debate around it is in David Sacks on Anthropic and regulatory capture.
+How to apply it
+The README's steps are short:
+- Copy the LICENSE file into the repository root and replace "The Shop" in the copyright line with your own name.
+- Set package metadata. The valid custom SPDX identifier is LicenseRef-MITNC-1.0; bare MITNC-1.0 fails SPDX validators. For npm use "license": "SEE LICENSE IN LICENSE", for Cargo use license-file = "LICENSE" and remove any license key, and for Python (PEP 639) use license = "LicenseRef-MITNC-1.0" with license-files = ["LICENSE"].
+- Optionally add a README badge.
+- Optionally, on self-hosted sites and docs, disallow ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot and anthropic-ai in robots.txt. The README notes robots.txt does not govern GitHub-hosted repositories.
+The README's own caveats: the license is source-available, not open source under the OSI definition, so GitHub shows it as "Other"; apply it only to work you are free to relicense; do not strip upstream notices; it is not legal advice.
+What the license cannot do
+- Dependencies. If your project includes MIT, Apache or GPL code, you keep their notices and terms. You cannot strip an upstream license and add an exclusion that the upstream author did not agree to.
+- Procurement. Many companies allow only OSI-approved licenses. A custom license can block adoption by teams that have nothing to do with Anthropic.
+- Enforcement. Copyright licenses are enforced through lawsuits, and this one has not been tested. Whether training a model on licensed text is a use that a license can bar, or is covered by fair use or text-and-data-mining exceptions, is being argued in other cases and varies by country. The license's EU opt-out clause is the most concrete hook, since an Article 4(3) reservation is a recognised mechanism in EU law.
+- Crawlers. A robots.txt entry is a request. Blocking at the server is the only technical block, and none of this stops a person from reading your code and writing their own version.
+What developers are saying on Hacker News
+The thread is large and mixed. These points are commenters' reports and opinions, not verified facts.
+- Skeptics on enforcement. User Thrymr said it is probably not enforceable in any realistic way but is a clear statement of intent. User ranger_danger argued AI labs were already not abiding by licenses, so adoption would change nothing. feverzsj predicted a US judge would call training fair use.
+- "Why only Anthropic?" Fnoord asked why OpenAI is allowed and Anthropic is not, and holistio asked how Anthropic is worse than OpenAI, Google or open-weight labs. starkeeper said it should cover other labs too. splix argued a named-company exclusion is easy to work around through service providers.
+- License design. gkbrk called it the worst kind of non-open-source license, with the downsides of a proprietary one and none of the benefits. ksec compared it to Douglas Crockford's "Good, not Evil" clause and said such licenses can exist as statements rather than tools. pydry suggested a GPL-style license forcing weight release would work better.
+- Agents and licensing. jrflo opened a long sub-thread (about 39 replies) asking whether licenses matter when an agent can read a repo and write a fresh implementation, and how different the new code must be to escape the license.
+- Practical questions. londons_explore asked whether members of the public may work on MITNC code using Claude, a gap in the text. kislakiruben wondered whether Claude would simply stop reading a repo with this license.
+The thread also contains jokes and political jabs, which we leave out.
+What to do if you maintain a repo
+- Decide your goal. A protest, a legal opt-out and a real technical block are three different things; this license serves the first and maybe part of the second.
+- Check that you own the code. For contributor-written code you may need agreement before relicensing.
+- Check your dependencies and your company's license policy before changing anything.
+- If you want a clearer legal opt-out for AI training, read the license text with a lawyer before you rely on it.
+- If you use Claude for work on LLM pretraining and are affected by the new blocks, Anthropic says blocked work falls back to an earlier Claude model and that blocks are visible.
+If you want a structured way to teach your team about using Claude responsibly at work, the Claude for Work training covers it.
+Why it matters
+The license is a small text with a large audience. It shows how fast a policy change at one lab turns into a licensing campaign: Anthropic posted on December 18, the repository appeared on December 19, and the license was trending the same day. Whether it spreads, gets forked into versions that name other labs, or fades will show how much developers want a legal tool for choosing who can use their work. For now it is a statement with a defined legal text behind it, not a settled right.

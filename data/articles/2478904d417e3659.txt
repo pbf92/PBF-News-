@@ -1,0 +1,40 @@
+URL: https://www.ibtimes.com.au/anthropic-claude-block-llm-pretraining-research-1881212
+TITLE: Anthropic Locks Down Claude As US AI Lead Over China Shrinks To 6-12 Months, Sparking A 'DeClaude' Backlash
+OUTLET: International Business Times Australia
+
+SAN FRANCISCO — Anthropic will stop its Claude AI models from helping with a core part of building large language models. The company says it is trying to slow China's progress and the overall pace of AI development. The move has angered researchers and developers who call it an attempt to hoard scientific knowledge.
+The company said that starting with its next Opus model, it will block research on pretraining, the first stage of building large language models (LLMs). Co-founder Sam McCandlish, Anthropic's responsible scaling officer, announced the change on Dec. 18.
+Anthropic also disclosed a second, quieter change. Since launching Claude Fable 5.2, it has adjusted how it trains publicly released models to slow how quickly each new model improves at LLM research and development. The company said both measures are meant to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.
+What will be blocked
+The restrictions are broad. Under the new policy, the blocks cover pretraining data, tokenizers, model architectures, optimizers and scaling at all model sizes.
+Anthropic said other technical work will not be affected. Coding and machine-learning work on models other than LLMs is not targeted. Examples include financial models, recommendation systems and fraud-prevention tools. The company also said that most reinforcement learning (RL) and kernel work won't be blocked on our next Opus model.
+The company said users will know when the rule applies. "The blocks will be visible," McCandlish wrote. In Anthropic's apps, blocked work will fall back to an earlier Claude model automatically, and API developers can opt in to the same fallback.
+The rules apply worldwide. They cover users regardless of nationality, but Anthropic's internal research models are exempt.
+The China argument
+Anthropic framed the decision mainly as a national security issue. In its announcement, the company wrote that "The most powerful AI should be built in democracies, where there are checks on government power."
+McCandlish said the U.S. lead is narrower than many assume. He wrote that "US labs are rarely more than six to 12 months ahead of the best Chinese models". He said that edge depends on both chips and algorithms, and that limiting the spread of algorithms matters alongside chip export controls.
+The key concern is what Anthropic calls compute multipliers, algorithms that let developers get the same results with less computing power. In practice, that means a company could build a comparable model with fewer or less advanced chips. If China can find those efficiency gains, it could partly make up for its limited access to advanced American semiconductors, weakening U.S. chip export controls.
+McCandlish warned that such ideas are easy to spread. He wrote: "But compute multipliers are ideas. They can be found in cheap experiments".
+The company also pointed to a specific threat. Anthropic said Chinese labs have tried to catch up by training models on Claude's answers, a technique known as distillation.
+Anthropic also raised safety concerns beyond China. According to Korean press accounts of the announcement, McCandlish said Anthropic does not want Claude used to build dangerous models that lack safeguards, or "to feed an intelligence explosion that humans can't control".
+Slowing itself down too
+Anthropic presented the restrictions as part of a broader effort that also applies to its own work. McCandlish wrote, "We delayed our next major pretraining run by at least six weeks". He added that "we're testing a 14-day waiting period before we use new frontier models on capabilities research".
+The announcement follows months of calls from CEO Dario Amodei to slow the pace of AI development. In September, Amodei urged AI companies to slow down amid growing concern about "superintelligent" systems, and OpenAI CEO Sam Altman and Elon Musk, who owns xAI, quickly said they agreed.
+'Misanthropic': The backlash
+The reaction from parts of the AI community was swift and largely negative.
+Much of the criticism focused on the double standard. McCandlish acknowledged that "Our internal research models do not have these limits," and wrote that he would explain the reasons.
+Prominent researchers objected sharply. Meta's chief AI scientist Yann LeCun called the policy "misanthropic" in a post on X, according to Gizmodo. Another account said it was "straight out of 1984."
+Nathan Lambert, a researcher who works on open models, argued that the policy reflects a belief that only Anthropic can be trusted with these ideas. He wrote that "This goes against how science has been used for all of its history."
+Some users said they would leave. Under the hashtag #DeClaude, developers, researchers and AI investors said they were canceling their Claude subscriptions and moving to rival models, a day after the announcement.
+Industry leaders joined the criticism. Musk and Hugging Face CEO Clement Delangue called the policy overly broad and hypocritical, pointing out that Anthropic's internal models face no such restrictions.
+In South Korea, coverage raised concerns about effects closer to home. Ajou Business Daily reported that critics fear the restrictions could also limit research by U.S. startups and independent researchers, and that the exemption for Anthropic's own work has raised concerns about monopoly and concentrated power.
+The backlash comes on top of earlier trust problems. Gizmodo noted that Anthropic had previously apologized after users protested an undisclosed downgrade to its Fable 5 model.
+A pattern of tightening restrictions
+The pretraining block is the latest in a series of limits Anthropic has placed on its own products in December.
+Earlier this month, Anthropic barred the use of Claude to create or improve techniques for breaking encryption currently in use. That safeguard covers Claude Opus 5.5, Fable 5.2 and Mythos 5.2.
+The company has also faced friction with the U.S. government this year. In June, the Commerce Department ordered Anthropic to restrict access to its Claude Fable 5 and Mythos 5 models under export controls, then lifted the order on June 30. Anthropic also kept its most capable cybersecurity model, Claude Mythos Preview, from public release in April, saying it was too dangerous to release.
+What comes next
+The pretraining restrictions take effect with Anthropic's next Opus model, for which no release date has been announced. The company said it is still working to make the blocks more accurate.
+The policy is a major test of how far a leading AI company can restrict its own products without losing customers to rivals. Supporters say limiting the spread of efficiency breakthroughs is necessary to protect the U.S. lead. Critics say it locks valuable scientific knowledge inside a few powerful companies.
+How that balance plays out may depend on whether other U.S. labs follow Anthropic's lead, or whether users simply move to competitors that do not impose similar restrictions.
+© Copyright 2026 IBTimes AU. All rights reserved.
