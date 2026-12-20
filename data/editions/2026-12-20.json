@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-20",
+ "type": "weekend",
+ "read_minutes": 2,
+ "note": "Light Sunday edition. Week ahead: Christmas Eve early-close time is from search titles only and CME futures hours were not confirmed.",
+ "before_open": [],
+ "week_ahead": [
+  {
+   "when": "Mon 21 – Thu 24 Dec",
+   "what": "No BLS releases scheduled (December calendar shows none for these days); Fed calendar page lists no events.",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "when": "Thu 24 Dec 10:00 AM",
+   "what": "NYSE and Nasdaq early close for Christmas Eve (1:00 PM ET = 10:00 AM PT); check CME for futures hours",
+   "url": "https://www.financecalendar.com/stock-market-holidays/"
+  },
+  {
+   "when": "Fri 25 Dec",
+   "what": "Christmas Day: US markets closed; BLS lists it as a holiday",
+   "url": "https://www.bls.gov/schedule/"
+  }
+ ],
+ "top": [
+  {
+   "headline": "Anthropic to block Claude pretraining research from next Opus; developer backlash grows",
+   "why": "If you use Claude for LLM or training-adjacent work, it will start refusing and falling back to an older model. It also shows a frontier lab limiting its own public models' AI-research skill while exempting its internal ones.",
+   "points": [
+    "Announced 18 Dec by co-founder Sam McCandlish: from the next Opus, Claude blocks pretraining research (data, tokenizers, architectures, optimizers, scaling), at any model size.",
+    "Since Fable 5.2, Anthropic has also adjusted training of public models to slow their improvement at LLM R&D; the aim is to stay near Opus 5.5 level in this area.",
+    "Non-LLM ML, general coding and most RL/kernel work are not targeted; blocks are visible and fall back to an earlier Claude model. Anthropic's internal research models are exempt.",
+    "TechCrunch cited one engineer's tally of 374 posts on X, Hacker News and Reddit: 291 against, 8 for. Hugging Face's Clement Delangue and Epic's Tim Sweeney called it anti-competitive; Nvidia's AI account said on 20 Dec it was confused by the rationale."
+   ],
+   "next": "Takes effect with the next Opus release (no date given); Anthropic says it would prefer legislation with 60-90 day waiting periods for all frontier developers.",
+   "confidence": "confirmed",
+   "impact": "high",
+   "thread": {
+    "id": "claude-ai-research-blocks",
+    "name": "Claude AI-research safeguards",
+    "status": "new",
+    "day": 1
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+    }
+   ],
+   "desk": "ai"
+  },
+  {
+   "headline": "US Senate blocks defence policy bill but renews FISA surveillance powers",
+   "why": "The annual defence authorisation bill almost always passes, so a failed Senate vote is a rare break; the FISA renewal settles a separate surveillance deadline.",
+   "points": [
+    "Reported 20 Dec 2026 (Reuters): the Senate voted against advancing the roughly $1.15tn defence policy bill.",
+    "In the same session it approved renewal of FISA surveillance powers.",
+    "Vote tallies circulating (56-42 and 73-25) come from an aggregator and are not yet confirmed from a primary source.",
+    "Who blocked the bill, and why, was not in the reporting seen; no partisan reading is offered here."
+   ],
+   "next": "Senate return after the Christmas recess; no date confirmed in the sources I saw.",
+   "confidence": "reported",
+   "region": "US",
+   "impact": "medium",
+   "sources": [
+    {
+     "name": "Reuters via CNBC",
+     "url": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html"
+    },
+    {
+     "name": "Reuters via US News",
+     "url": "https://www.usnews.com/news/politics/articles/2026-12-20/us-senate-blocks-defense-policy-bill-approves-fisa-renewal"
+    }
+   ],
+   "desk": "world",
+   "thread": {
+    "id": "ndaa-fisa-dec",
+    "name": "Defence bill and FISA renewal",
+    "status": "new",
+    "day": 1
+   }
+  },
+  {
+   "headline": "Meta's Muse 'Interests' will feed AI chat summaries to Facebook and Instagram ad targeting",
+   "why": "Muse chats become an ad-targeting signal, which could improve relevance for advertisers but depends on how many users leave it on. No Muse reporting in Ads Manager yet, so there is nothing to optimise against.",
+   "points": [
+    "Meta introduced the opt-in Interests connector on 18 Dec; it shares a summary of interests and shopping preferences, not transcripts, and will reach most regions in the coming days.",
+    "Meta says it will not use Muse data for ad personalisation before 31 Mar 2027.",
+    "On by default for new Muse users who already have other Meta profiles; existing users opt in. It also draws on older chats, and turning it off may not remove data already collected.",
+    "Excludes religion, sexual orientation and political views. Meta's AI chief says no ads inside Muse planned for now, but subscriptions and commerce are being explored."
+   ],
+   "next": "Personalisation use of Muse data cannot start before 31 Mar 2027.",
+   "confidence": "reported",
+   "impact": "medium",
+   "thread": {
+    "id": "meta-muse-commerce",
+    "name": "Meta Muse agentic shopping",
+    "status": "changed",
+    "day": 32
+   },
+   "sources": [
+    {
+     "name": "BigGo Finance (citing Axios)",
+     "url": "https://finance.biggo.com/news/139432c9-984e-438c-a044-c307ddb8c3ef"
+    },
+    {
+     "name": "TechJuice",
+     "url": "https://www.techjuice.pk/meta-may-use-muse-ai-conversations-to-target-ads-on-facebook-and-instagram/"
+    },
+    {
+     "name": "KarloBag",
+     "url": "https://karlobag.eu/en/technology/meta-links-its-muse-ai-agent-with-facebook-and-instagram-as-interests-brings-per-gmy7j/"
+    }
+   ],
+   "desk": "business"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "quiet",
+   "note": "Arsenal v Man Utd kicks off 8:30 AM PT today at the Emirates (previewed in yesterday's edition: Yoro, Sesko, Ugarte, Baleba out per NBC Sports). No new confirmed United news.",
+   "stories": []
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "quiet",
+   "note": "Lead story: see top.",
+   "stories": []
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "note": "Checked: only aggregator tip-offs (Crypto.com/Supreme Court, futures seasonality, AI-trader opinion), none about watchlist firms; a search found no new firm-sourced rule changes.",
+   "stories": []
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "note": "Checked: TradingView-hosted items were generic crypto/market news and user scripts; no TradingView, Pine Script or Quantower product news found.",
+   "stories": []
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "quiet",
+   "note": "Lead story: see top.",
+   "stories": []
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "quiet",
+   "note": "Lead story: see top.",
+   "stories": []
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Nigeria's DSS arrests seven over Plateau State massacres of Christian communities",
+     "why": "The Plateau attacks have moved from condemnation to prosecution. Arrests of a named alleged leader and deputy are the first concrete accountability step, though who the suspects belong to is unconfirmed.",
+     "points": [
+      "DSS says seven people held, including alleged leader Jibrin Wada and deputy Adamu Hussaini",
+      "Three Beretta rifles and 200+ rounds of 5.56mm ammunition recovered 9-11 December",
+      "Attacks hit about a dozen mostly Christian communities: at least 134 killed, 1,000+ buildings burnt",
+      "Affiliation unconfirmed: DSS did not answer EWTN; unverified reports allege Fulani militia links"
+     ],
+     "next": "DSS investigation into sponsors continues; no charge date announced",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "nigeria-plateau-attacks",
+      "name": "Nigeria Plateau attacks",
+      "status": "changed",
+      "day": 14
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/us/news/article/arrests-made-in-connection-with-plateau-state-attacks-on-nigerian-christian-communities"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "Cardinal Pizzaballa makes Christmas pastoral visit to Gaza's only Catholic parish",
+     "why": "A rare senior church visit to a besieged Christian community, with Sunday Mass today. It shows how the Gaza church is sustaining a small parish under hardship.",
+     "points": [
+      "Latin Patriarch of Jerusalem arrived at Holy Family Church, welcomed by Fr Gabriel Romanelli",
+      "The parish has sheltered hundreds of displaced people throughout the conflict",
+      "Sunday Mass includes First Communion and Confirmation for parish children",
+      "Thousands displaced in tents; hypothermia reported amid heavy winter rain"
+     ],
+     "next": "Sunday Mass at Holy Family, 20 December",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "pizzaballa-gaza-christmas-visit",
+      "name": "Pizzaballa Gaza Christmas visit",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/cardinal-s-visit-brings-hope-to-people-of-gaza"
+      }
+     ],
+     "desk": "faith"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "quiet",
+   "note": "Checked: this week's strongest items (statin 30-year follow-up, Tamiflu in ICU flu, iron deficiency in women) are already live threads with no new development. The Lancet Psychiatry antidepressant review is from mid-November, so not new.",
+   "stories": []
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "quiet",
+   "note": "Checked: Iran's reported GTA 6 ban (Iran International, JPost, Ynet) is a low-impact footnote and didn't clear the Sunday bar; nothing else new.",
+   "stories": []
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "quiet",
+   "note": "Only item was Nature's Attenborough 100th birthday song, a novelty rather than a discovery. Live superconductivity thread unchanged.",
+   "stories": []
+  }
+ ],
+ "watching": [
+  {
+   "thread": "anthropic-ipo",
+   "line": "ANT joins the Nasdaq-100 on Monday 21 Dec (Nasdaq fast-entry rule, confirmed per CNBC; JPMorgan est. $12.7B of index-fund inflows). QQQ holders pick up more ANT exposure."
+  },
+  {
+   "thread": "ukraine-talks",
+   "line": "No new development in Sunday headlines; planned holiday ceasefire still to be tested after the Black Sea ship attacks (Romania blames Russia)."
+  },
+  {
+   "thread": "yemen-saudi-houthi",
+   "line": "Houthis claim hits on Jazan power stations (19 Dec) and the coalition says a drone struck a gas company in Jeddah (20 Dec); risk premium persists."
+  },
+  {
+   "thread": "cme-nonpro-data-rule",
+   "line": "No watchlist firm has responded to CME's non-professional data rule; no change found."
+  },
+  {
+   "thread": "pochettino-era",
+   "line": "United 19th and could be bottom at Christmas; BBC Sport says January signings need a 'mentality for a relegation battle'. Nothing new confirmed."
+  }
+ ],
+ "close_threads": [],
+ "expand": null,
+ "generated_at": "2026-12-20T13:58:36Z",
+ "updates": [],
+ "status": {
+  "story": 1,
+  "quiet": 9,
+  "failed": 0
+ }
+}
