@@ -1,0 +1,62 @@
+URL: https://ppc.land/amazons-alexa-ad-guide-draws-the-echo-show-video-line-at-15-seconds/
+TITLE: Amazon's Alexa ad guide draws the Echo Show video line at 15 seconds
+OUTLET: PPC Land
+
+On December 18, 2026, Amazon Ads published a Support Center page titled Create an Alexa campaign, a setup guide for ads that appear on the home screens of Alexa-enabled Echo Show devices, with a UK edition carrying the same text. The page sets 15 seconds as the dividing line for video on the device, rules out targeting by page or topic, warns that outside brand safety and viewability filters have only "limited support," and lists 10 countries where Alexa inventory can be bought through private auction deals.
+Both editions were last modified at 19:52 UTC on December 18, 2026, three seconds apart. The guide sits in the Support Center under Building campaigns, Create a campaign, Display, Video, and Audio campaigns and Setup guides: Display, where it joins seven other entries, among them separate guides for Fire tablet and Twitch campaigns. Its summary line reads: "Learn how to create campaigns that display on Alexa-enabled Echo Show devices." A notice at the top sets the scope: "This page only lists settings specific to creating an ad campaign for Alexa." Everything else, from audience selection to bidding, is left to Amazon's general guides for DVA+, the display, video and audio buying product that Amazon began rolling out in place of Amazon DSP in September.
+In Short
+Amazon has published instructions for building ad campaigns that show on the screens of its Echo Show smart displays, covering image ads, product ads and short videos. The page matters to brands and agencies buying Amazon's device screens in the US and UK, because it fixes what can and cannot be done there: video ads in one of the formats stop at 15 seconds, ads cannot be aimed by page or content topic, and outside verification firms have only limited reach. If you buy Echo Show ads, the guide now records the exact settings, menus and review times that Amazon expects.
+What Amazon calls an Alexa campaign
+The definition is short. "An Alexa campaign is an advertising experience that shows ads on Echo Show devices," the page states. "Ads appear as cards that rotate alongside suggested content on the home screen, reaching customers during ambient moments at home." That is the screen an Echo Show cycles through when nobody is asking it anything: weather, recipes, news, and, between them, sponsored cards.
+Three ad types are listed - Display, Online Video and Audio - with Display split into two creative formats, and the guide explains only the first two types. Audio ads "are also available on Alexa-enabled devices," according to the page, but "This article doesn't cover Audio ads," and readers are sent to a separate guide on guaranteed streaming and audio campaigns.
+ABC and REC are grouped on the page as Display, described as "Component-based image ads that appear on Echo Show devices." Component-based means the advertiser, or Amazon, supplies separate pieces - a headline, a logo, an image, a product listing - and the system assembles them to fit each screen. REC is the version built from items sold on Amazon, identified by their product codes, known as ASINs. ABC is the version for advertisers who supply their own material and want to send people somewhere other than an Amazon product page.
+Fifteen seconds, two meanings
+The same number does two different jobs in the guide. For online video, it is a ceiling. For asset-based ads, it is the point at which autoplay stops.
+The ABC passage reads: "Videos 15 seconds or shorter autoplay full-screen on the Echo Show screen. Videos longer than 15 seconds display as a static ad with a click-to-video experience. In both cases, customers can click through to view the full video with sound and navigate to your landing page." A long video is therefore not rejected in that format; it waits behind a still image until someone taps it or asks Alexa to play it.
+Online video gets no such fallback. Amazon's separate specification page for the format is blunter than the guide: "Videos longer than 15 seconds will not deliver on Alexa. This is shorter than the standard OLV limit." The same specification describes a format that "plays your video muted in an inline window" and expands to full screen with sound only when a customer interacts by voice or touch.
+Amazon's asset-based specification page for Alexa allows videos of 6 seconds to 3 minutes, with 60 seconds or less recommended. When Amazon announced silent autoplay video for Alexa+ Echo Show devices on September 30, 2026, the upper limit was 120 seconds, according to TechRepublic's report of the announcement. The help page does not give an upper limit at all.
+In practical terms, a standard 30-second television spot cannot run as an online video ad on an Echo Show. On the home screen, the guide leaves it only the asset-based route, where it sits behind a static card until someone chooses to play it.
+The setup, step by step
+The guide splits the build into three tabs - Campaign, Ad group and Ads - followed by activation. Its opening line states the structure: "To advertise with DVA+ campaigns, you need to create a campaign, associate ad groups with the campaign, and assign ads to each ad group." Each tab lists only the fields unique to Alexa; Amazon's standard settings also apply.
+Campaign
+According to Amazon, four settings are specific to Alexa at the campaign level:
+- Media type: Display for component-based ads (ABC or REC), or Online Video for OLV ads, with the note that "Alexa OLV supports ads up to 15 seconds long."
+- Goal: Awareness "To expose your brand or products to potential customers," Consideration "To drive potential customers to your store or website," or Conversion "To drive conversions." The KPI is chosen "from the available options that best match your campaign strategy." Amazon's DVA+ primer, updated November 19, lists 15 KPIs across those three goals.
+- Budget and delivery: a budget amount, start and end dates, and an optional flight name.
+- Frequency: "Add a frequency group based on your campaign goals," with a link to Amazon's frequency group guide.
+Ad group
+At the ad group level, the page lists these settings:
+- Media type: Display for ABC or REC, Online Video for OLV, and "Device: All devices (recommended)."
+- Inventory: "Inventory type: Alexa." The page adds that Alexa campaigns can also be activated "through Private Auction deals via standalone deals or inventory groups," for both video and display, in the United States, the United Kingdom, Germany, France, Italy, Spain, Brazil, Mexico, India and Japan.
+- Targeting: audience targeting is configured "as needed," with more options under Add targeting. For online video, the video player size must be set to Any or, if specific sizes are chosen, include Large and Unknown, and "the out-stream video ad format" must be selected.
+- Verification: "Third-party pre-bid brand safety and viewability filters (such as IAS, DoubleVerify, and Oracle) have limited support on Alexa."
+- A note rules out contextual targeting, meaning ads chosen by the page or programme around them: "Contextual targeting isn't available for Alexa campaigns."
+- Delivery: "Ad group budget: Automate budget allocation (recommended)." Fees tied to the chosen audience appear here, and an optional frequency cap limits "the number of times a customer sees your ad."
+Ads
+The ad type follows the ad group: component-based ads (ABC or REC) for Display, or Standard Video ads for Online Video. According to Amazon, creating the ad takes nine steps:
+- In the navigation side menu, the advertiser clicks Campaigns.
+- At the top of the Campaigns page, the advertiser clicks the DVA+ tab.
+- In the Campaigns page side menu, the advertiser clicks Ads, then Create ad.
+- The campaign and ad group are selected.
+- The advertiser clicks Display or Video and selects the template for the Alexa ad.
+- Creative assets are uploaded, where applicable, against the Alexa ad specifications.
+- A click-through URL is entered for the landing page.
+- Third-party tracking URLs are added, optionally.
+- The advertiser clicks Save.
+Each ad then goes through review "to make sure it meets our policies and any legal restrictions," according to the page. "The process may take up to 12 hours to complete. For high traffic events, the review may take longer." Activation takes four steps: Campaigns in the side menu, the DVA+ tab, the toggle in the Active column for each ad group, and finally the toggle next to the campaign name.
+Amazon's own screen, filed as third-party inventory
+One line in the Ads tab stands out. "For component-based ads (ABC or REC), select the Third-party native inventory checkbox and select Use Responsive Sizing in creative settings to deliver on Alexa," the page states.
+Echo Show is Amazon hardware running Amazon software, yet the checkbox that unlocks it carries a third-party label. Amazon's general guide to component-based ads, last updated September 21, 2026, explains what that label brings with it. Size-specific images, which "display exactly as you designed them," cannot reach third-party native inventory, according to that guide, and custom HTML "isn't supported for placements on third-party native inventory." Read together, the two pages mean that an ad built from fixed-size images, rather than responsive ones, will not appear on an Echo Show.
+The asset-based specification page sets out the same constraint in its own words. It names four creative settings that decide whether an ad can run on the Alexa home screen: responsive sizing, because "Alexa Home Screen ads aren't in the list of individual ad sizes"; a native display with video setting for video ads; an image of at least 1920 x 1080 pixels; and an empty Additional HTML field. It also notes that, on managed service campaigns, Amazon's account team configures those settings.
+Where the ads can run
+The help page lists no countries of its own beyond the 10 private auction markets. It sends readers to Amazon's Ads on Alexa specification page "For creative specs and country availability by ad type." That page splits availability by format and by buying method.
+Source: Amazon, Ads on Alexa specification page, as of December 18, 2026.
+Canada appears in all three self-service lists for the Echo Show home screen formats but not among the 10 private auction markets in the new guide. The online video specification page goes further than the overview, listing 21 locales, adding Belgium, the Netherlands, Poland, Sweden, Turkey, Egypt, Saudi Arabia, the UAE, Australia and Singapore. The two Amazon pages do not reconcile that difference.
+The last three rows of the table - Sponsored Products in Alexa+ shopping conversations, Sponsored Tiles in entertainment conversations, and Brand Moments - are conversational formats. None of them appears in the new guide, which deals only with the home screen.
+From a default checkbox to an inventory type
+In Amazon's launch notes, Alexa has usually arrived as a default: a supply source switched on for buyers unless they turned it off. The new guide reflects a different arrangement, in which Alexa is selected as an inventory type inside an ad group.
+The February 2026 launch note described two deal types, one for online video and one for REC display on the Alexa home screen, and said advertisers had previously been able to reach the inventory only through open auction buying. The guide repeats the same 10 countries.
+The specification page has not caught up with the console. It still describes REC as "Enabled by default on eligible display line items" and refers to Amazon DSP throughout, while the help page uses ad groups and the DVA+ tab. Amazon put its four-step DVA+ campaign builder into closed beta in the US on September 29, and its documentation has been moving across in stages since.
+One template, three devices
+The Alexa guide is the third device-specific page in the same section to follow a common layout, and the differences between them show how far Amazon's rewrite has reached.
+The Fire tablet and Twitch pages both open their setup sections with an 
