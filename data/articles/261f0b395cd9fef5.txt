@@ -1,0 +1,16 @@
+URL: https://timesofindia.indiatimes.com/technology/tech-news/google-releases-gemini-decision-2-an-ai-model-that-answers-hundreds-of-yes/no-questions-in-milliseconds/articleshow/136898168.cms
+TITLE: Google releases Gemini Decision 2, an AI model that answers hundreds of yes/no questions in milliseconds
+OUTLET: The Times of India
+
+Google
+ has released Gemini Decision 2, an AI model that reads text, images, audio, video or PDFs and returns probability scores for hundreds of yes/no, multiple-choice or rating questions in one go. The company says it is faster and more accurate than 
+Gemini
+ Decision 1. It also now shares the top spot on the Artificial Analysis Decision Index with a score of 79, up 13 points. The price is unchanged at $0.10 per million input tokens, and output tokens are free.
+Responses are quicker too, with end-to-end API latency down to 120-170 milliseconds. One request can carry up to 1,000 questions over 256K tokens of input, which is enough for long contracts or call transcripts.
+Regular Gemini models write replies one word at a time, which keeps them flexible but slower. A decision model skips the writing and hands back scores directly, so it suits repetitive checks at scale. The Gemini Decisions API went live last month, and since then teams inside and outside Google have used it to score more than 30 billion decisions.
+YouTube and Google Shopping are already using Gemini Decision 2
+Inside the company, the model is replacing custom classifiers and slower generative checks. 
+YouTube uses it to judge content quality signals for its recommendation system. The Google Shopping team uses it to pick reliable, competitively priced offers over listings with high shipping fees.
+In one demo, Gemini Decision 2 scanned 100 PDF agreements in under a second and flagged the three that were missing vendor signatures. Early testers score customer calls straight from the audio recordings, with no separate speech-to-text step. 
+They also use it to grade how severe an issue is in photos and videos.
+Gemini Decision 2 is available now through the Gemini Decisions API in Google AI Studio, which has a free tier for prototyping. It is also in public preview in Gemini for business. Each request bills the shared input once, however many questions it carries.
