@@ -1,0 +1,28 @@
+URL: https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/
+TITLE: Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here
+OUTLET: 9to5Mac
+
+Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6 today with a focus on coding and design. Sonnet 5.6 is now the default model for free Claude users, and it outscored the previous Opus model on a coding test.
+How Claude Opus 5.6 and Sonnet 5.6 compare at coding
+Anthropic last upgraded both models in September, releasing Claude Opus 5.5 and Claude Sonnet 5.5 about a week apart.
+Sonnet sits between Haiku and Opus in Anthropic’s Claude lineup. For developers, Sonnet costs half as much per token as Opus.
+So how does today’s Sonnet compare to September’s Opus?
+On FrontierCode 2.0, which tests how well AI models can make code changes that are ready to merge without a human editing them, Sonnet 5.6 scored 52.1%. That’s up from 42.2% for Sonnet 5.5 and ahead of Opus 5.5 at 47.3%.
+Opus 5.6 tops the list at 57.6%.
+It’s a slightly different story on Terminal-Bench 4.1, which tests how well AI models work from the command line. Opus improved from 69.2% to 73%, while Sonnet slipped from 68.8% to 67.9%. You can dig into the results in Anthropic’s system card.
+As for what that looks like in practice, Anthropic gave both versions of Opus 10 minutes to build a virtual computer that could run a Linux desktop in a browser tab. Opus 5.5 said it needed more time. Opus 5.6 pulled it off three out of five times.
+Given 12 hours, both succeeded. The difference then was how long it took to boot up. Just 35 seconds for the Opus 5.6 version compared to two minutes for the Opus 5.5 version.
+For app developers, Anthropic has an interesting demo of Sonnet 5.6 comparing an app to the original design and changing the code to match. Some of the differences are as small as two pixels.
+In our testing, Sonnet 5.6 fixed 34% more design bugs than Sonnet 5.5.
+Claude 3D Builds
+In recent weeks, Anthropic has made it possible to use Claude to create your own Mac apps and iPhone widgets. Next up? Objects you can actually 3D print.
+With Claude 3D Builds, a new type of Claude artifact, you can describe what you want to make, ask Claude to make changes, then export the 3D model for printing.
+Anthropic also put both versions of Opus to work in Blender animating the Golden Gate Bridge from dawn to night. The catch? Claude had to use a mouse and keyboard for this one. No coding tools allowed.
+Pricing and availability
+Claude Opus 5.6 and Sonnet 5.6 are available today on all paid Claude plans. Sonnet 5.6 is now the default on the free plan.
+Both models are also rolling out to Claude Duet, which recently joined Claude on CarPlay. Earlier this month, Anthropic released its first Claude app for Apple Watch, complete with a model picker.
+API pricing is unchanged at $4 per million input tokens and $20 per million output tokens for Opus, and $2 and $10, respectively, for Sonnet.
+If you use Claude Code, however, Anthropic says Sonnet 5.6 costs about 10% more to use at the default settings because it brings in more tools to check its work.
+Finally, Anthropic is increasing usage limits for the holidays. Eligible paid accounts get up to twice the usual usage through January 3 at 4 p.m. PT.
+You can read Anthropic’s full announcement and watch the side-by-side demos here.
+Do more with your Apple products

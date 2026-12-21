@@ -1,0 +1,40 @@
+URL: https://clashreport.com/world/articles/anthropic-debuts-claude-opus-5-6-and-sonnet-5-6-with-ai-research-limits-ujwd45lxm4
+TITLE: Claude Opus 5.6 and Sonnet 5.6 Launch With Anthropic AI Limits
+OUTLET: ClashReport
+
+- Anthropic described Claude Opus 5.6 and Sonnet 5.6 as “smarter models for everyday coding and professional work.”
+- Opus 5.6 adds safeguards against advanced AI research, cryptanalysis and visual misuse, while Sonnet 5.6 omits the AI R&D block.
+- Model IDs and Amazon Bedrock strings appeared hours earlier in Claude Code build 2.1.354, matching five prior Opus launches.
+Anthropic debuted Claude Opus 5.6 and Claude Sonnet 5.6 on Monday, calling them “smarter models for everyday coding and professional work,” The Verge reported. The rollout puts Anthropic’s new restrictions on AI pretraining research into production.
+What’s New in Claude Opus 5.6 and Sonnet 5.6
+In its official launch thread, Anthropic described the pair as “two much more intelligent models for coding, analysis, and design.” It called Opus 5.6 a substantial improvement on Opus 5.5, particularly in vision and spatial awareness.
+Anthropic’s announcement said Opus 5.6 is also more conscientious than Opus 5.5, reading sources deeply and checking its work more carefully. The vision gains make it much better at simulations, visualizations, 3D models and reading dense charts.
+Those gains also carry over to computer use, where Claude operates a mouse and keyboard. In a jigsaw puzzle test with the same time limit, Opus 5.6 finished all five runs in 13 to 17 minutes, while Opus 5.5 finished none.
+Sonnet 5.6 shows greatly improved intelligence compared with Sonnet 5.5 and is more dependable for high-volume work, Anthropic said. Early testers found its responses clearer, and on a mock slide deck it made all 1,048 requested edits, while Sonnet 5.5 missed 44. Anthropic made Sonnet 5.6 the default model on its Free plan. In an external tester’s audit of 540 pages of company documents, it found 94% of planted errors, compared with 65% for Sonnet 5.5.
+Benchmarks Put Opus 5.6 Ahead of GPT-6.3 Astra
+Opus 5.6 scored 65 on the AA Intelligence Index v5.1, ahead of GPT-6.3 Astra at 61 and up from 55 for Opus 5.5. Sonnet 5.6 scored 59, up from 52 for Sonnet 5.5.
+On FrontierCode 2.0 agentic coding, Opus 5.6 reached 57.6% and Sonnet 5.6 reached 52.1%, compared with 44.1% for GPT-6.3 Astra. Opus 5.6 also scored 2,219 Elo on the Harvey LAB 2.0 legal benchmark, ahead of Astra at 1,996 and Opus 5.5 at 2,031.
+On BenchCAD 2.1 visual reasoning with tools, Opus 5.6 scored 91.4% and Sonnet 5.6 scored 82.0%, compared with 65.3% for Opus 5.5. On RoboDojo Sim robotics, Opus 5.6 scored 82.2%, ahead of Astra at 75.5%.
+Gemini 4 Neon led the business workflows test, AutomationBench 1.5, with 71.0%, ahead of Opus 5.6 at 63.0% and Opus 5.5 at 27.0%. Sonnet 5.6 improved on Sonnet 5.5 in most rows, though it slipped slightly on Terminal-Bench 4.1, scoring 67.9% against 68.8%.
+Same Token Prices and Holiday Usage Boost
+Both models are available on all platforms, including Amazon Web Services, Google Cloud and Microsoft Foundry, at the same prices as their predecessors. Opus 5.6 costs $4 per million input tokens and $20 per million output tokens, while Sonnet 5.6 costs $2 and $10.
+Anthropic said Opus 5.6 beats Opus 5.5 at default effort, at a similar or lower cost per task. For the holidays, it is raising usage limits by up to 2x for eligible paid plans from Dec. 21 until Jan. 3. Fast mode for Opus 5.6 runs up to 2.5 times faster on Google Cloud, at double the price.
+Claude Code Build 2.1.354 Telegraphed the Rollout
+TestingCatalog spotted claude-opus-5-6 and claude-sonnet-5-6 in Claude Code build 2.1.354 earlier Monday, Crypto Briefing reported. The prior build, 2.1.353, held no references to either model. An npm check by FourWeekMBA found Amazon Bedrock and Google Cloud strings among nine additions.
+New AI Research and Cryptanalysis Safeguards
+Alongside existing biology and cyber limits, Anthropic added measures covering cryptanalysis, harmful images and advanced AI research. The safeguards cover a narrow slice of AI research, namely LLM pretraining, rather than everyday coding or machine learning. Flagged requests are usually redirected to an earlier model.
+The pretraining classifier applies only to Opus 5.6, rerouting flagged requests to Opus 5.5, and Anthropic estimates it affects fewer than 0.1% of sessions. Sonnet 5.6 does not have this classifier, though both models are trained to limit what they know about pretraining research.
+Anthropic also said it delayed Opus 5.6’s release to strengthen biology safeguards. The cryptography limits follow weaknesses that Anthropic and OpenAI researchers found in some encryption algorithms. Anthropic said it warned the U.S. government months ago, as firms face pressure to upgrade encryption against AI hacks.
+Security teams and life scientists can apply for exemptions through Anthropic’s verification programs. Anthropic said it would rather start with conservative safeguards and narrow them as false positives fall.
+Also read: Anthropic Draws Nvidia, Musk and ‘MIT + NO CLAUDE’ Backlash Over AI Block
+Industry Pushback Over Internal Exemptions
+Co-founder Sam McCandlish previewed the policy Friday during Anthropic’s move to block LLM pretraining research. He argued that limiting what Claude knows slows uncontrolled self-improvement.
+External limits do not apply to Anthropic’s internal models, fueling backlash from Nvidia, Elon Musk and open-source developers. IBM AI engineer Tejas Kumar wrote that exempting internal copies leaves users with “trust us.”
+The launch landed the day Anthropic joined the Nasdaq-100 Index after crossing a $2 trillion market cap. Anthropic also updated Claude’s constitution on Monday.
+Also read: Anthropic Joins Nasdaq-100 Index in Annual Reconstitution as CoreWeave Exits
+Why It Matters
+Shipping Opus 5.6 with built-in AI research limits tests whether developers accept capability ceilings on a flagship model. Exempting Sonnet 5.6 suggests Anthropic is protecting everyday coding use while containing frontier research risks.
+The gains sharpen the commercial race, with Opus 5.6 leading GPT-6.3 Astra on most published tests at unchanged prices. Making Sonnet 5.6 the free default raises the baseline for non-paying users.
+The rollout also deepens a Silicon Valley rift over who controls frontier AI research. As Anthropic enters the Nasdaq-100 at a $2 trillion valuation, rivals are watching whether guardrails double as competitive moats.
+Kamer Kurunç
+Kamer Kurunç is the Editor-in-Chief of Clash Report and has led the outlet for four years. Kamer sets the site's editorial direction and writes and edits coverage across the World and Defense sections, with a focus on the Russia-Ukraine war, NATO, Israel and Iran, Türkiye, North Korea and nuclear weapons. Kamer has written more than 1,100 articles for Clash Report.

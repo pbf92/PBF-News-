@@ -1,0 +1,20 @@
+URL: https://hackread.com/apple-fake-meta-muse-apps-steal-facebook-sessions/
+TITLE: Apple Approved Fake Meta Muse Apps That Could Steal Facebook Sessions
+OUTLET: Hackread
+
+Press play to start listening
+Cybersecurity researcher Hussein Saleh has flagged five fake iOS apps using Meta’s Muse name that can steal Facebook sessions even if users complete two-factor authentication (2FA).
+These apps appear as normal AI or advertising tools when Apple reviews them. But their operators can later replace their screens with a Facebook login page, which can be done remotely without releasing a new App Store update.
+Muse was launched on September 8, 2026, as an AI agent powered by Meta’s Muse Spark model. Unlike a basic chatbot, it can send emails, book trips, fill forms, lower bills, and pay for items across iOS, Android, and muse.ai, with options for free access or subscription plans.
+Saleh has reported similar apps before. In November 2026, 19 fake Meta Ads Manager apps appeared on Apple’s App Store, which were removed by Apple on December 2 after Saleh reported them on December 1.
+Later, the company also confirmed that nine had changed their behavior after approval, calling the operator behavior “highly adversarial.” Saleh had reported the same technique to Apple in July 2025, but the company closed his report without identifying a security issue.
+His latest research reveals a new wave of fake apps hitting Apple users. He calls them the Muse Apps because instead of posing as Meta Ads Manager (because the phrase gets detected by Apple now), these impersonate Muse.
+How the fake apps work
+Saleh identified five apps: Muse Agent – Advertisers, Agen AI – Profit Tracker, Business Manager Pilot AI, Muse: AI Agent – AI Assistant, and Muse Ai Prompt Helper: Agent. Apple also removed two other fake apps, Campaign Ads Manager AI and Ads Suite Manage, on December 17.
+These five apps connect to the same server, support-url.fly.dev, which can send instructions that replace an app’s normal screen with a Facebook login page. The apps check the server for these instructions, so the change does not require an app update.
+Saleh also found a website where users can register, add apps and control what appears on their screens, indicating that the server could be a service used to manage several apps.
+Why 2FA does not stop the theft
+The apps open Facebook’s real login page inside their own browser, and users enter their password and 2FA code as usual,l after which the problem starts. Facebook creates a session that keeps the user signed in. The app can capture this session information from its browser, and attackers can then use it to access the account without entering the password or 2FA code again.
+Saleh couldn’t confirm where the stolen session details are sent because part of the network traffic was encrypted. However, he did find another app using the same server that had switched to a Facebook login screen.
+This issue should be concerning for all because a stolen session could give attackers a lot of power. They can gain access to Facebook Pages, advertising accounts, and budgets, as well as linked Instagram and WhatsApp accounts.
+So, anyone who used one of these apps should delete it immediately. Also, they need to change their Facebook password from a trusted device and sign out of other active sessions.
