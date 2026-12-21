@@ -1,0 +1,17 @@
+URL: https://www.xda-developers.com/developers-strike-back-at-anthropic-with-mit-no-claude-a-license-banning-it-from-using-their-code/
+TITLE: Developers strike back at Anthropic with MIT + NO CLAUDE, a license banning it from using their code
+OUTLET: XDA
+
+Summary
+- MIT + NO CLAUDE grants MIT-style rights while excluding Anthropic and reserving text-and-data-mining rights.
+- Anthropic’s proposed safeguards on pretraining advice, justified by safety concerns, prompted community backlash.
+- Its impact is uncertain; Claude may respect licenses, but the move also serves as a protest against Anthropic.
+A little while ago, we covered a blog post on the Anthropic website stating that future Claude Opus models would have safeguards preventing people from asking how to pretrain an LLM. Its justification was that it wanted to prevent knowledge of compute multipliers (CMs) from reaching the public and rival countries, which it said would cause malicious AI actions to rise.
+However, the community didn't really buy it. Watching the company at the top of the AI chain deny others the ability to build competitor products for the sake of public safety did not go down well. Now, the community has created the unofficial MIT + NO CLAUDE license, which lets you use code just as you would under a normal MIT license; that is, unless you're Anthropic.
+MIT + NO CLAUDE surgically removes Anthropic from the popular license
+It's unclear how effective it'll actually be, but it is still a voice for developers
+Over on GitHub, the community has announced the release of MIT + NO CLAUDE version 1.0 (MITNC-1.0 for short). The concept is simple: you can use the code just as if it were covered by a regular MIT license, unless you're a particular LLM company:
+                        MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).
+Because this MIT-style license excludes a company, it can't become an official OSI-approved Open Source license. However, it still works as a source-available license, so developers are free to use it for their own projects if they please.
+A developer on GitHub argues that it was unfair for Anthropic to build an AI using public code for training, only to bar the very people who 'donated' their code from using the results. So, MIT + NO CLAUDE takes back the permissions, and it already has over 15,000 GitHub stars in just two days.
+Will it actually stop Anthropic, though? Well, it's kind of weird. The obvious answer is to say "No," because actually enforcing it against web scrapers is notoriously difficult. However, as people on the r/ClaudeAI subreddit point out, Claude is respectful of licenses, so there's a slim chance it may actually respect an MIT + NO CLAUDE license if it sees one. At any rate, even if the license does nothing to stop Anthropic or its LLMs, it's still a way for developers to show their distaste for the AI company.
