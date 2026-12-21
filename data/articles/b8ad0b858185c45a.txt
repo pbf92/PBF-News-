@@ -1,0 +1,27 @@
+URL: https://www.thekeyword.co/news/google-cloud-post-fewer-clicks
+TITLE: Google Deletes Cloud Post Saying Fewer People Click Through
+OUTLET: https://www.thekeyword.co/
+
+Google has removed a Google Cloud blog post that told site owners “far fewer people click through to see the source” when AI answer engines respond to a question. The post, titled “Make your website AI-crawler ready with Cloud CDN”, went up on the Google Cloud blog on 15 December and was taken down on 20 December. Its address now loads the blog’s navigation with no article, and the post no longer appears in the feed for the blog’s Networking section.
+The line came in the post’s opening, which argued that the old arrangement between websites and search crawlers is ending. “For twenty-five years, the contract between websites and crawlers was simple,” the post said, describing a bot that indexes a page and “hands a human ten blue links to click.” It went on: “That contract is breaking.”
+A Product Post, Not a Search Announcement
+Search Engine Journal reported that the post was written by Cloud CDN group product manager Vinod Muralidhar and enterprise customer engineer Mike Hansen. It was written to sell infrastructure. It showed site owners how to spot AI crawlers at the network edge and serve them a Markdown copy of each page, using Google Cloud’s load balancing, storage and content delivery products. The Keyword covers that guidance in a separate article on the Markdown plan.
+The click line was the reason the post gave for doing that work. If AI crawlers cannot read a page, it said, “your product or your content doesn’t make it into the response. There’s no ranking penalty to notice. You’re just absent.”
+The closing paragraph made the same point. It warned that a site serving people and AI crawlers the same page risks losing “the audience that rarely clicks through and may not mention you at all.”
+What Google Search Has Said About Clicks
+The sentence does not match Google’s public account of search traffic. In an August 2025 post on Google’s blog, Google cited its own data to say that “total organic click volume from Google Search to websites has been relatively stable year-over-year.” It added that it was sending “slightly more quality clicks to websites than a year ago,” and described third-party reports of steep traffic declines as inaccurate.
+The two statements do not cover the same ground. The Cloud post was describing AI answer engines in general, including assistants Google does not run, and it gave no figure for the claim. Its own advice kept Google out of scope: Googlebot, it said, should keep receiving normal HTML, because AI Overviews draw on the same crawl as Search.
+Google has not restated or corrected the sentence anywhere. It removed the page. Search Engine Roundtable, which reported the post on 20 December under a headline saying Google had confirmed the point, later added that Google had taken it down.
+Sites Can Now Measure It Themselves
+Site owners no longer have to choose between the two accounts. Since 1 December, Search Console has reported AI Overviews clicks and click-through rate alongside the impressions it already showed. A week earlier, Google added a page to Search Central on how AI Overviews choose citations, which ties a page’s eligibility to the same ranking systems as web results.
+Publishers have been making the reduced-clicks argument for most of the year. In July, The Wall Street Journal reported that executives at USA Today, People Inc., Reuters and Reddit had discussed blocking Google’s crawler as AI answers resolved more queries on the results page.
+What the removed post adds is not data. It shows that a Google team selling tools for AI crawlers built its pitch on the assumption that clicks are falling, while Google Search continues to describe click volume as stable.
+Quarterly figures
+Google’s ad revenue by quarter, 2003 to 2026 / Google Search ad revenue by quarter / YouTube ad revenue by quarter
+Recap
+What did the removed Google Cloud post say about clicks?
+The post, published on 15 December, said AI answer engines ingest page content, summarise it and give the user one answer, and that “far fewer people click through to see the source.” Google removed it on 20 December.
+Why did Google Cloud publish the post?
+It was a product post by Cloud CDN staff. It showed site owners how to detect AI crawlers at the network edge and serve them a Markdown copy of each page using Google Cloud services, and it used the fall in clicks as the reason to do so.
+What does the removal change for site owners and SEOs?
+Nothing in Google Search has changed. Google’s public position remains that organic click volume is relatively stable, and Search Console now reports clicks from AI Overviews and AI Mode, so sites can measure their own AI traffic directly.

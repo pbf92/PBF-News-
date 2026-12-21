@@ -1,0 +1,31 @@
+URL: https://www.thekeyword.co/news/google-cloud-markdown-ai-crawlers
+TITLE: Google Cloud Pulls Its Guide to Serving AI Crawlers Markdown
+OUTLET: https://www.thekeyword.co/
+
+Google Cloud has removed a guide that told site owners to publish a Markdown version of every page and an llms.txt file, and to serve that Markdown to AI crawlers in place of HTML. The post, “Make your website AI-crawler ready with Cloud CDN”, ran on the Google Cloud blog from 15 December until 20 December. Search Engine Journal reported that Cloud CDN staff Vinod Muralidhar and Mike Hansen wrote it, and the text survives in an archived copy of the post.
+Google Search tells sites they need none of it to appear in Google. Both can hold, because the guide was written for crawlers Google does not run.
+What the Guide Told Sites to Build
+The guide split the work into three stages: generate, identify and deliver. Generation happens ahead of time, at build time, on each publish or on a scheduled crawl of the sitemap, so production servers stay out of the request. The guide warned that using an AI model to convert messy layouts risks altering facts such as prices. The output lands in Cloud Storage as one Markdown file per page, an llms.txt index and, optionally, a full-text llms-full.txt file.
+Identification decides who is asking. The guide ranked three signals. The User-Agent header “is the easiest to check and covers most well-behaved crawlers, but anyone can set it.” Published IP ranges from AI model providers can confirm it. A request header asking for text/markdown is “a clean long-term option, though few crawlers send it today.” Googlebot, the guide said, should keep receiving normal HTML, since AI Overviews draw on the same crawl.
+Delivery means either separate addresses such as /page.md, listed in llms.txt, or the page’s normal address. The guide said separate addresses are simpler but “same-URL serving reaches more crawlers today,” provided the cache keeps the human and bot versions apart. It pointed to the AI Content Optimizer, an open-source Terraform module that sets the whole pattern up on Google Cloud.
+The Case It Made
+The guide gave three reasons. Many AI crawlers do not run JavaScript, so single-page apps reach them empty. Generic parsers can “drop tables, garble pricing and specs,” and every bot request costs data transfer and, on a server-rendered site, computing time.
+Its size example was a template-heavy product page that “can run 150 KB as an HTML document,” against “about 2 KB” for the same content as clean Markdown. Both are uncompressed, and the guide said compression narrows the gap.
+It did not claim more citations. “There’s no public evidence yet that a Markdown version changes how often AI answers cite a page,” the guide said, and the case for the pattern “rests on controlling how your content is represented and what bot traffic costs you.” It described llms.txt the same way: little public evidence that it changes how AI systems treat a site, “but it costs almost nothing to publish.”
+Google Search Says Sites Do Not Need It
+Google Search’s AI optimization guide lists llms.txt files under things sites can ignore. “You don’t need to create new machine readable files, AI text files, markup, or Markdown to appear in Google Search (including its generative AI capabilities), as Google Search itself doesn’t use them,” it says.
+Search Engine Journal has reported that Google Search Advocate John Mueller called converting pages to Markdown for bots “such a stupid idea” in February.
+The Cloud guide made no claim about how Google ranks pages. It was advice for other companies’ crawlers, which Search’s guidance does not cover.
+Cloudflare Already Sells a Version
+Cloudflare’s Markdown for Agents feature converts a page’s HTML to Markdown on the fly when a client sends a request header asking for text/markdown, and site owners switch it on through a dashboard or API setting on a supported plan. Earlier this month, Cloudflare also moved to share page data with AI services by default.
+The same post also claimed that far fewer people click through to sources from AI answers, a line covered in The Keyword’s article on the deleted post.
+The steps the guide suggested for the first week need no cloud contract. Request an important page with a known bot User-Agent to see what a crawler receives, and publish a hand-written llms.txt, which the guide said “takes about an afternoon.” Its evidence covers bandwidth and parser control, and none of it shows AI answers citing a site more often.
+Quarterly figures
+Google’s ad revenue by quarter, 2003 to 2026 / Google Search ad revenue by quarter / YouTube ad revenue by quarter
+Recap
+What did Google Cloud’s removed guide recommend?
+It told site owners to publish a pre-rendered Markdown version of each page and an llms.txt index, detect AI crawlers at the network edge, and serve them the Markdown in place of HTML. Google Cloud published it on 15 December and removed it on 20 December.
+How would the setup have worked on Google Cloud?
+Markdown is generated ahead of time into Cloud Storage, AI crawlers are identified at the edge with Service Extensions, and Cloud CDN serves the files. Googlebot keeps receiving normal HTML. An open-source Terraform module, the AI Content Optimizer, implements the pattern.
+Do sites need Markdown pages or llms.txt for Google?
+No. Google Search’s AI optimization guide says sites do not need Markdown, AI text files or new machine-readable files to appear in Google Search, including its AI features. The Cloud guide itself said there is no public evidence that Markdown changes how often AI answers cite a page.
