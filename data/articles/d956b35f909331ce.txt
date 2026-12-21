@@ -1,0 +1,73 @@
+URL: https://ppc.land/is-it-just-us-google-analytics-now-checks-with-google-trends/
+TITLE: Is it just us? Google Analytics now checks with Google Trends
+OUTLET: PPC Land
+
+Google today said that Ask Advisor, the AI chat assistant inside Google Analytics, can now draw on Google Trends, putting public data on search demand next to a website's own traffic figures. The announcement on Google's Keyword blog, published on December 21, 2026, is aimed at one of the oldest questions in web analytics: when visits fall, is the site at fault, or are fewer people searching?
+The post is only a few sentences long. It names no author, sets out no method and gives no figures. The capability was also visible before today: Google's own help page already listed Google Trends among the things Ask Advisor could be asked about when PPC Land examined it on December 9.
+In Short
+Google Analytics has a chat assistant called Ask Advisor, and Google says it can now look at Google Trends to see whether people are searching more or less for the things a business sells. That matters to anyone who has watched their traffic drop and wondered whether their site was the problem or the whole market had slowed down. The feature is in beta for properties set to English, and because Google Trends shows relative interest rather than numbers of searches, its answers are a clue to the cause and not proof.
+What Google announced
+"When your website's traffic spikes or dips, you might wonder: 'Is it just us, or is the whole market moving?'" the post begins. According to Google, "Ask Advisor in Google Analytics now integrates Search interest metrics from Google Trends directly into your chat."
+Two sample questions follow. The first is "Did overall Google Search interest in my category slow down while my organic traffic dropped?" The second is "How has Google Search interest for our top product category changed vs. last year?" Google adds a third use that looks forward instead of back: "You can also ask about rising 30-day search trends in your industry to guide your next content or campaign move."
+Availability gets one line. "Ask Advisor is available in beta for English-language properties," the post says, before pointing to the Help Center.
+Until now, making this comparison typically meant opening Google Trends in a separate tab, picking search terms that stood in for a category, and setting the resulting chart beside an Analytics report. The integration moves that step into the chat. It also hands a decision to the software. Someone has to choose which terms or topics represent "my category," and the post does not say how Ask Advisor makes that choice or whether it shows the terms it picked.
+What the help page already said
+Google's help page for Ask Advisor carries a Google Trends row in its table of example questions. The stated purpose is to "Analyze search interest and emerging trends to understand market demand and identify opportunities for growth." Its examples go slightly further than today's post, asking for a state-by-state view of the United States and a comparison with a site's landing pages.
+There is a small but telling difference in the first row. The help page asks whether traffic fell because demand fell. Today's post asks only whether the two happened at the same time. The second wording is the safer one, since two lines moving together do not show that one caused the other.
+How it works, according to Google
+Google describes no separate setting or setup step for Google Trends. The help page gives the following route to Ask Advisor itself:
+- The Analytics property must have English as its selected language, and the account must be eligible. Google says it plans to add other languages, without giving dates.
+- Ask Advisor opens from an icon in the top-right corner of the property.
+- It can also be opened by clicking the Google Analytics search box and selecting Ask Advisor.
+- A third route starts from a chart: hovering over a supported chart card brings up the Ask Advisor icon, along with suggested questions.
+- The question is then typed into the chat. Some answers take a moment to prepare, according to Google.
+The icon is not available while a report is being customized. Google also warns that Ask Advisor "may have some capability limitations and make mistakes."
+What Google Trends measures, and what it doesn't
+Much depends on the data being added. Google Trends does not publish the number of searches for a term. It takes a sample of searches, divides each data point by all searches in the same place and period, and scales the result from 0 to 100. A score of 100 marks the peak for that term in the chosen window. It is an index, not search volume.
+This has a practical effect on the answers. Because the score is a share of all searching, a category's line can fall even when the number of searches for it holds steady, provided that searching overall has grown. An Analytics report counts sessions and users. A Trends chart shows relative attention. The two can be compared by direction, but a 10% fall in one is not the same as a 10% fall in the other.
+Google itself draws a limit around the tool. "Google Trends is not a scientific poll and shouldn't be confused with polling data," its Trends FAQ says. Terms searched by very few people are filtered out and show as zero, which could leave small or specialist businesses with little to compare against.
+Consistency is another question. An October study by ExpressVPN ran the same worldwide queries from the United States, Japan and India and found that weekly scores were identical in 39.9% of checks over one year. Many of the mismatches were a single point, and the study covered 102 queries, too few for broad conclusions. Still, it suggests small movements in a Trends score deserve little weight.
+Searches are not visits
+For marketers and publishers, the more important gap lies between searching and clicking. Google Trends records interest in a subject. It does not record whether anyone left Google's results page.
+That distinction has grown sharper with AI-written answers in search. In a randomized study of 1,065 US participants, outbound organic clicks were 39.8% lower when an AI Overview appeared than when it was hidden. A site in that position could see steady search interest and falling traffic at once. Would Ask Advisor report that the market is healthy and the site is losing ground? Google's post does not mention AI Overviews or AI Mode, its conversational search product, as possible explanations for such a gap.
+Part of the missing evidence sits elsewhere in Analytics. Since December 10, properties linked to Search Console have had access to a report on impressions and clicks from AI Overviews and AI Mode, with data going back to May 18, 2026. Those figures are not combined with sessions or key events, and today's post does not say whether Ask Advisor can bring them into an answer about falling traffic.
+Why it matters for marketing teams
+A traffic drop usually ends in a decision about money. If demand has fallen across a category, extra spending on search ads may be chasing a smaller pool of people. If demand is steady, attention turns to rankings, site faults, pricing or competitors. The new questions are meant to separate those two cases quickly, and they arrive as teams close their 2026 reports and settle 2027 budgets.
+There is also the matter of who supplies the explanation. Google runs the search engine, publishes the demand index, owns the analytics product and sells the ads that may follow. None of that shows the answers are skewed. It does mean that a business asking "is it just us?" receives the site data, the market data and the interpretation from one company.
+Ask Advisor has been gathering data sources since it began. Google launched it in beta on May 20, 2026, merging Ads Advisor and Analytics Advisor into one agentic AI product that could use Google Ads and Analytics data together. In August, Google said it would let users compare campaign results with anonymised averages from similar businesses. Peer averages show how rivals perform; Trends shows how much the public is searching. Together they offer two different ways to answer the same question.
+Where the data rules stand
+Google's documentation has not fully caught up with the feature. The help page says that "Generated responses related to Google Analytics data rely only on information from within that specific Google Analytics property." That wording covers Analytics data and leaves room for Trends. A separate page, How Ask Advisor in Google Analytics uses data, was stricter in mid-December, describing the information as "sourced exclusively from within that specific Google Analytics property," with no mention of Google Trends.
+The same page says prompts and answers are "not used for training, fine-tuning, or evaluation of AI models," and that chat logs are "stored for 55 days and then deleted."
+Google has not said which countries or types of search the Trends figures cover, whether answers display the underlying chart, or when the integration first went live.
+Key facts
+- Product: Ask Advisor in Google Analytics (Beta)
+- Change: Search interest metrics from Google Trends available in the chat
+- Source: "Spot market shifts faster with Google Trends in Ask Advisor," Google Keyword blog, December 21, 2026, no named author
+- Availability: beta, English-language properties; no dates for other languages
+- Uses named by Google: checking a traffic drop against category interest, year-over-year category comparison, rising 30-day industry trends
+- Trends scale: 0 to 100, relative, based on a sample of searches
+- Chat log retention: 55 days
+- Documentation: Ask Advisor in Google Analytics (Beta), How Ask Advisor in Google Analytics uses data and FAQ about Google Trends data
+Timeline
+- May 20, 2026: Google launches Ask Advisor in beta, merging Ads Advisor and Analytics Advisor
+- July 4, 2026: PPC Land reports a randomized study linking AI Overviews to 39.8% fewer outbound organic clicks
+- August 10, 2026: Google announces peer benchmarking through Ask Advisor
+- October 21, 2026: ExpressVPN publishes its study of Google Trends score consistency
+- December 8, 2026: Google promotes Ask Advisor for year-end reviews, without mentioning Trends
+- December 9, 2026: PPC Land reports that the help page lists Google Trends questions
+- December 10, 2026: Google Analytics adds a report on AI Overviews and AI Mode clicks
+- December 21, 2026: Google announces the Google Trends integration in Ask Advisor
+Related PPC Land coverage
+- Google Analytics gives Ask Advisor a year-end job, not a new feature - the December 8 post and the help page that already listed Google Trends questions.
+- Google's Ask Advisor unifies ads, analytics, and commerce in one AI agent - the May 2026 launch of the assistant.
+- Google Ads gains AI dashboards built from text prompts - the August 2026 announcement that included peer benchmarking.
+- Google Analytics shows AI search clicks, but not what visitors did next - what the December report on AI search does and does not cover.
+- Google Trends scores differ by IP in 60% of weekly checks, ExpressVPN finds - a test of how stable Trends scores are across locations.
+- Google Trends will retire its classic Explore page on a date it hasn't set - the changes under way on the Google Trends website itself.
+- AI Overviews cut publisher clicks 39.8% in first randomized study - why steady search interest does not guarantee steady traffic.
+Summary
+Who: Google, addressing marketers, analysts and site owners who use Google Analytics on English-language properties.
+What: Ask Advisor, the AI assistant in Google Analytics, can use Google Trends search interest data to help show whether a change in traffic matches a change in demand across a category.
+When: Google announced the integration today, December 21, 2026. Google Trends questions were already listed on the help page earlier in December.
+Where: Inside the Ask Advisor chat in Google Analytics, in beta, for properties set to English.
+Why: Google presents it as a way to tell a problem on one site from a shift in the whole market
