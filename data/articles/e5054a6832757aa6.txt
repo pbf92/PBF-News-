@@ -1,0 +1,23 @@
+URL: https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/
+TITLE: OpenAI’s latest GPT-Ada model makes chip design, physics advances
+OUTLET: SiliconANGLE
+
+OpenAI’s latest GPT-Ada model makes chip design, physics advances
+OpenAI Group PBC today introduced GPT-Ada, a frontier model that can perform complex tasks such as designing chips and steering robots.
+The algorithm is available through a new program called Voyager. It will give a limited group of companies and researchers access to OpenAI’s best large language models. According to the company, “many” of the technologies available to Voyager participants will eventually find their way into its publicly available services.
+OpenAI evaluated GPT-Ada’s chip engineering capabilities by asking it to design a set of central processing unit cores. The designs all used the RISC-V instruction set architecture, or ISA. An ISA is a kind of internal programming language that a CPU uses to express computations.
+After GPT-Ada generated the designs, OpenAI compared them to a reference CPU core. The company’s simulations indicate the designs are five times faster on average. That’s more than double the performance uplift achieved by GPT-6.3 Astra, OpenAI’s most advanced commercially available LLM.
+GPT-Ada is also better than its predecessor at coding. An OpenAI engineer asked the model to build a JavaScript engine, a software program that servers use to run JavaScript programs. GPT-Ada generated an engine comprising 375,000 lines of code based on a single prompt. The engine passed nearly all quality tests that OpenAI created to grade the project.
+Writing developer tooling isn’t the only software engineering task that GPT-Ada can speed up. OpenAI used the model to generate a video game and cut an open-source LLM’s hardware usage by 72%. In another internal project, GPT-Ada helped boost the throughput of the GPT-6.3 Astra implementation that powers the company’s Codex coding assistant.
+In the long term, OpenAI sees participants in its Voyager program using GPT-Ada to speed up scientific research.
+Many scientific initiatives rely on robots to automate tasks such as mixing chemical compounds. OpenAI has developed a benchmark to measure how well its models can control such robots. According to the company, GPT-Ada outperforms its earlier LLMs on the benchmark and supports a broader range of automation use cases. The company estimates that its Voyager program will “soon” enable researchers to “design and carry out experiments from start to finish.”
+GPT-Ada already has at least two scientific achievements under its belt. According to OpenAI, a group of physicists used the model to discover a new way of studying the universe’s expansion. In another project, it helped a researcher develop a more efficient approach to simulating elementary particles.
+OpenAI plans to make additional models available through its Voyager program over time. According to the company, some of the AI capabilities set to be delivered through the initiative will be unique to specific customers.
+Image: OpenAI
+A message from John Furrier, co-founder of SiliconANGLE:
+Support our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network, where technology leaders connect, share intelligence and create opportunities.
+- 15M+ viewers of theCUBE videos, powering conversations across AI, cloud, cybersecurity and more
+- 11.4k+ theCUBE alumni — Connect with more than 11,400 tech and business leaders shaping the future through a unique trusted-based network
+Are you an AWS customer? Support SiliconANGLE financially by buying your AWS services from our Marketplace portal page and links: https://siliconangle.com/aws-marketplace/
+About SiliconANGLE Media
+Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals. Our new proprietary theCUBE AI Video Cloud is breaking ground in audience interaction, leveraging theCUBEai.com neural network to help technology companies make data-driven decisions and stay at the forefront of industry conversations.
