@@ -1,0 +1,13 @@
+URL: https://tech.yahoo.com/ai/claude/articles/anthropic-posts-claudes-research-quantum-211930650.html
+TITLE: Anthropic Posts Claude's Research on Quantum-Proofing Bitcoin and Zcash
+OUTLET: Yahoo Tech
+
+Anthropic quietly posted a public GitHub repo of 222 Claude-written cryptography notes on Tuesday, two of which dig into post-quantum upgrades for Bitcoin and Zcash. ZEC surged ~18% in an hour to ~$714 as one line from the Zcash note spread across X:
+What's the Scoop?
+- The drop: The repo went up Tuesday morning with no blog post or announcement. Its readme frames the contents as "rough notes and working ideas," and Anthropic isn't accepting issues or pull requests. Most of the notes cover other topics, from post-quantum signatures to public key encryption.
+- Zcash's note: Note 000012 uses Tachyon, Zcash's proposed next-generation design, as a real world stress test for replacing elliptic curves with hash- and lattice-based cryptography. It opens by calling Zcash "perhaps the most sophisticated cryptography ever deployed," though it says outright that it isn't proposing anything for Zcash.
+- On costs: The findings are more sobering than the rally. A hidden amount fits in 32 bytes with curves but needs 594 bytes in the note's lattice version, and its own final proofs run 60 kB to 84 kB versus 17.7 kB for Tachyon's today. And none of its four leading designs yet comes with a full privacy proof or a proven level of quantum security.
+- Bitcoin's note: Note 000011 reviews the post-quantum design that Antoine Poinsot and nine co-authors posted earlier this month, which pairs everyday P-521 keys with SHRINCS backups. It flags risks like frozen payment channels, and estimates a block would fit just over 300 payments through stateless backups, versus ~4,700 Taproot payments today.
+- Already a step behind: Both notes miss recent changes. The Bitcoin authors reworked their plan into Waystone on Dec. 17th, dropping the Tripwire rule that Note 000011 argues wallets could sidestep anyway. And Note 000012 doesn't mention NU8, which brought post-quantum transparent addresses to Zcash last week, or the post-quantum Ironwood pool Zcash Labs is targeting for January.
+- Zooming out: This is Anthropic's second cryptography release in a month to ripple through crypto, after the lattice attack research it published in late November. The market read this one as a Zcash endorsement, but the notes are closer to a free, unusually deep peer review, flaws and costs included. Expect Bitcoin and Zcash developers to pick through them in the days ahead.
+Sponsored: Need a ZEC wallet? Use our Zcash wallet of choice: Vizor. Learn more at vizor.cash.

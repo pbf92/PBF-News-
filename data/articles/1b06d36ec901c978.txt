@@ -1,0 +1,62 @@
+URL: https://ppc.land/a-house-bill-offers-nist-25m-to-check-ages-without-prying/
+TITLE: A House bill offers NIST $25m to check ages without prying
+OUTLET: PPC Land
+
+Representative April McClain Delaney, a Maryland Democrat, on December 17, 2026 introduced a bill that would put the US government's measurement and standards agency to work on a narrow technical question: how can a website learn that a visitor is old enough without learning who the visitor is? The Privacy Standards for Online Safety Act, H.R. 11558, would have the National Institute of Standards and Technology (NIST) support research and testing, set up a task force and report to Congress. It would authorize $5 million a year for five years.
+The bill was referred the same day to the House Committee on Science, Space, and Technology, according to the official bill status record. No cosponsors are listed. The 119th Congress ends on January 3, 2027, 17 days after the bill arrived, and any bill not passed by both chambers by then lapses.
+In Short
+A member of Congress has proposed that NIST help develop ways to check someone's age online without exposing their identity. It matters because age checks are spreading through US state laws, and the sites, apps and ad platforms that rely on them handle very sensitive data. Nothing changes for now: the bill sets no rules for companies, and it will expire within days unless it is introduced again in the new Congress.
+What the bill would do
+The text is short. It adds one subsection to section 504 of the Cybersecurity Enhancement Act of 2014, the part of US law that already directs NIST's work on digital identity.
+According to the bill, the NIST director "shall support research and testing for the development of measures, including voluntary, consensus-based technical standards, best practices, guidelines, frameworks, methodologies, procedures, and processes, for privacy protective methods that are commercially reasonable and technically feasible to enable age verification and assurance for online platforms, digital services, and applications." Services that use artificial intelligence are expressly included.
+Two words in that passage carry separate meanings. Verification usually means checking age against an authoritative record such as a passport. Age assurance is the wider term, and it also covers estimates, such as software that guesses an age from a face. By naming both, the bill reaches document checks and selfie checks alike.
+The word "voluntary" matters just as much. Nothing in the text orders a website to check anyone's age, sets a minimum age for any service or creates a penalty. Children, parents and advertising are not mentioned at all.
+Authorizing money is not the same as providing it. The $5 million a year is a ceiling that Congress would still have to fund through separate spending bills.
+How the process would work
+According to the bill, the work would run through these stages.
+- NIST supports research and testing on privacy-protective ways to verify or estimate age.
+- The director gathers input from "private, public, and academic stakeholders" and considers whether a lasting public-private effort is feasible to develop voluntary standards for "the function and outputs of age verification methods that preserve individual privacy."
+- The director sets up a task force. It advises on the research, supports technical standards and implementation guidelines, and offers technical help to public bodies, including state governments, that are introducing digital identification.
+- Within one year of the task force being established, the director reports to the House Science and Energy and Commerce committees and the Senate Commerce Committee, listing any standards or guidelines supported.
+- The whole subsection "shall terminate on December 31, 2032."
+The task force must also "not prescribe or otherwise require the use of specific information or communications technology products or services." Near-identical wording already sits in section 504, where it limits NIST's guidance on digital identity. The effect is to keep the agency from naming a winner among competing vendors.
+Who would sit on the task force
+NIST would seek members from seven groups:
+- relevant federal agencies;
+- standards development organizations;
+- online platforms, digital services and apps, including third-party age-check businesses;
+- researchers and technical experts working on privacy-preserving age verification;
+- academic, civil society, nonprofit and advocacy groups, including organizations representing workers;
+- experts in digital forensics, cryptography, digital identification and secure content delivery;
+- private and public bodies that are implementing digital identification.
+Advertisers and advertising technology firms are not named. They could enter only through the broader categories.
+NIST already tests the selfie part
+The agency would not start from zero. NIST runs a continuing evaluation of software that estimates age from face photos, with results last updated on December 8, 2026. It measures accuracy and speed. Whether a method preserves privacy is a different question, and the one this bill puts at the center.
+Accuracy still has limits. In NIST's first report on facial age estimation under the current program, in May 2024, the best algorithm was off by an average of 3.08 years on a dataset where the best result a decade earlier had been 4.27 years. An error of that size matters little for a 40-year-old. For someone of 17, it can decide whether the door opens.
+Section 504, rewritten in 2022, already tells the agency to research digital identity, including work to "improve privacy protection in identity management systems." The new subsection would point that mission at age specifically.
+The privacy problem behind the bill
+Checking age online often means handing over something valuable: a driver's license, a passport scan, a live image of a face. Those records can leak. Discord disclosed in October 2025 that a breach at a vendor handling age appeals may have exposed ID photos and selfies of about 70,000 users. In September 2026, journalists found a dark web marketplace selling access to scans of about 160 million US and Canadian driver's licenses, reportedly taken from an ID verification service.
+Alternatives exist. In a double-blind design, a third party checks the age and passes only a token to the site, so the site learns "old enough" and nothing else. Another approach, the zero-knowledge proof, uses cryptography to confirm a fact without disclosing the record behind it. Google said in July 2025 that its version, announced with Germany's Sparkasse savings banks, would let people prove they are over 18 without revealing who they are.
+Turning such ideas into dependable products has been harder. When files for the European Union's own age-check app were released in July 2026, they treated the zero-knowledge feature as a recommendation and an experiment, not a finished part of the system. The UK privacy regulator's review of 14 age-check providers, published on December 8, found that 13 had measures to collect and keep only what they needed, yet it still issued 167 recommendations. That principle is known as data minimisation.
+H.R. 11558 does not favor any of these methods. Nor does it define "privacy protective" or "age verification," which leaves NIST and the task force to work out how much privacy is enough.
+State laws are not waiting
+Rules on the ground are moving faster than any federal standard. California's Digital Age Assurance Act takes effect on January 1, 2027 and requires operating system providers to collect age information at device setup and send an age-bracket signal to app developers. Texas requirements for app stores took effect on June 4, 2026, and Apple answers them partly through Declared Age Range, a tool that gives an app an age band instead of a birthdate.
+Vermont's age-check rule, also due on January 1, tells companies to delete the personal data immediately after the check and keep only the age range. New York took another route, with accuracy limits and annual certification by an accredited third party for each method a platform offers. That certification leans on international standards, ISO/IEC 27566 and IEEE 2089.1. So standards for age checks do exist. The bill would add a federal reference point centered on privacy.
+Washington has been moving as well. The KIDS Act, H.R. 7757, passed the House in June and would require platforms carrying sexual material harmful to minors to "adopt and utilize commercially available technology verification measures" one year after enactment. It bars using the resulting data beyond what is "strictly necessary." Its separate online safety section says it does not require age verification. That bill would create a duty in one corner of the internet; McClain Delaney's would supply technical guidance for all of it, without a duty.
+Why it matters for marketing
+Age is becoming a signal that travels through advertising systems, and it decides what may be shown and how. Google in May 2026 announced a new age treatment tag for its publisher and app advertising tools. It replaces two older settings and adds a separate teen category. More reliable age signals would affect which audiences can receive personalized ads.
+The data available today is weak. A July 2026 report from the Coalition for Innovative Media Measurement put the accuracy of data on whether children are present in a household at 42%. It estimated that $590,000 of a $1 million campaign is wasted when accuracy is 41%.
+Better age checks do not automatically mean better targeting, however. A privacy-preserving system is built to withhold information, and regulators increasingly insist that age data stay out of marketing. In February 2026, the Federal Trade Commission said it would not enforce parts of the children's privacy rule known as COPPA against operators that collect data only to determine age, provided they use it for nothing else and delete it promptly.
+Voluntary NIST documents can also acquire legal weight. Tennessee's privacy law gives companies a defense in court if their written policy reasonably conforms to the NIST Privacy Framework, and a revision published on December 8 started a two-year clock for updating those policies. A state could treat a NIST guideline on age checks the same way, although H.R. 11558 does not ask any state to do so.
+What happens next
+Very little, in this Congress. The House held its final day of votes on December 21 and is in recess until January 3, according to USA Today. The committee has taken no recorded action on the bill.
+A new version would need a new number. McClain Delaney won re-election in November and could file one. The political setting would differ too, since Democrats, McClain Delaney's party, take control of the House in January. The dates in the bill suggest a longer horizon: its first funding year, fiscal 2028, begins on October 1, 2027.
+Children's media is familiar ground for the sponsor. She founded the Washington office of Common Sense Media, a nonprofit focused on children and media, and later held a senior post at the National Telecommunications and Information Administration. At a conference in February 2026 she said of social media platforms, according to Broadband Breakfast: "There must be some type of liability or some sort of penalty, or it's never going to change." H.R. 11558 contains neither.
+The text leaves open when the task force would have to be in place, how large it would be and whether its recommendations would be published beyond the report to Congress.
+Key facts
+- Bill: Privacy Standards for Online Safety Act, H.R. 11558, 119th Congress, 2nd session
+- Official title: "To require the National Institute of Standards and Technology to facilitate privacy-preserving age verification technology, and for other purposes."
+- Sponsor: Rep. April McClain Delaney (D, MD-6); no cosponsors listed
+- Introduced: December 17, 2026
+- Committee: House Committee on Science, Space, and Technology
+- Law amended: Section 504 of the Cybersecurity Enhancement Act of 2014 (15 U.S

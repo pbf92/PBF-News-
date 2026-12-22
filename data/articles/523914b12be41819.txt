@@ -1,0 +1,80 @@
+URL: https://ppc.land/google-to-ai-agents-hands-off-dv360-use-the-service-entrance/
+TITLE: Google to AI agents: hands off DV360, use the service entrance
+OUTLET: PPC Land
+
+Google will change its Platforms program policies in January 2027 to prohibit what it calls "unauthorized autonomous browser access," according to a service announcement sent to Display & Video 360 customers. Software that logs in to the ad-buying tool and works the screen the way a person would, by reading tables, pressing buttons and changing campaigns, will need Google's express permission. The notice is signed "The DV360 Team" and carries no date of its own. It gives the month the rule changes, but no day.
+The rule reaches further than AI. Google's list also takes in cloud virtual machines and custom scripts, the unglamorous automation that agencies have been running for years.
+In Short
+From January 2027, Google will not let AI agents, automated browsers or scripts operate the DV360 website unless it has expressly allowed them. That matters to agencies, advertisers and software vendors that use bots to pull reports or edit campaigns by clicking through the screen, because breaking platform policy can cost an account. Automation itself is still allowed, but it has to go through Google's official programming interfaces or another integration Google has authorized.
+What the notice says
+The core of the announcement is one long sentence. "Specifically, you must not use any autonomous browser environments, AI agents, agentic browsers, or other tools to programmatically scrape, access, collect, interact with, or modify Google's user interfaces, accounts, campaigns, inventory, or advertising-related data across Google's platform products, except as expressly permitted by Google," according to the notice.
+Three parts of that wording do most of the work.
+The first is the list of tools. An agentic browser is a web browser with an AI assistant built in, able to visit pages and complete tasks inside accounts where the user is already signed in. A computer use agent does something similar by looking at the screen, then moving the cursor and typing. Both fit the description. So does anything else, since the sentence ends its list with "or other tools."
+The second is the list of actions. Changing a budget is covered, but so is simply looking: "access" and "collect" stand alongside "modify." An agent that only downloads a report each morning would therefore fall within the text, as would one that scrapes inventory data and never touches a campaign.
+The third is the exception. Everything turns on "except as expressly permitted by Google." Silence does not amount to permission under that wording.
+Google gives its reasons in a single line. The update is meant "to protect the ads ecosystem from harmful activities and ensure the security, auditability, and stability of our platforms," according to the notice. Auditability is the telling word. When an agent works inside a person's signed-in session, the platform can struggle to tell which of the two made a change.
+Which products are covered
+The notice is addressed to DV360 users, yet the policy being changed is shared. It applies across the products Google sells to large advertisers, agencies and publishers. The Decoder reported on December 18 that the same change affects people who automate the Google Ad Manager web interface, the tool publishers use to sell ad space.
+Source: Platforms program policies. The user descriptions are PPC Land's.
+Google Ads, the self-service product most small businesses know, is absent from the policy's product list. The footer of the notice muddies this slightly, describing the message as an update about "important changes to your Google Ads account." Nothing in the body of the announcement extends the rule to Google Ads.
+What changes in the rulebook
+The section being rewritten is headed "Prohibited activity." At present it contains seven rules, covering matters such as cookies on Google's domains, fake clicks, malware and ads that imitate system warnings. None mentions AI, bots that operate the interface, or browsers that act on their own.
+The closest existing line is a general one. "You must not engage in practices that circumvent or interfere with Google's advertising systems and processes, or make attempts to do so," the policy states. The January text replaces inference with a named ban.
+The policy page was last updated on August 5, 2025, and Google's public list of upcoming policy changes did not show the January revision on December 22. The previous broad rewrite went differently. Google posted that one on December 18, 2024, with a full preview of the new text, ahead of a February 16, 2025 start. It opened the way for IP addresses to be used in ad targeting, particularly on connected TVs.
+How the move works, according to Google
+The announcement describes the transition in broad strokes:
+- Who is affected. Customers who "currently rely on third-party AI agents, cloud virtual machines, or custom scripts to automatically navigate and execute actions directly on the web user interface (UI) for Display & Video 360."
+- What is required. Those customers "will need to transition these workflows."
+- Where the work goes. Google encourages "transitioning supported workflows to official Google Marketing Platform APIs, Google Ad Manager APIs, or other authorized integrations."
+- When. January 2027, with no grace period mentioned.
+An API, or application programming interface, is a direct line between two pieces of software. No screen is involved. Each request is tied to a registered project and an approved login, so Google can see who asked for what, limit the volume and shut off a single offender.
+The word "supported" deserves attention. It concedes that some tasks people automate on screen may have no equivalent elsewhere, and the notice does not list which ones.
+What the official route offers
+DV360's interface for programmers has just been refreshed. Version 5 left beta on December 11, adding lookalike audiences to individual line items, the units that hold a campaign's targeting and budget. It does not do everything alone: managing audiences built from customer lists has moved to a separate Google service, the Data Manager API.
+Limits apply as well. Google's quota page sets these ceilings:
+Source: Google, page updated December 11, 2026.
+There is a lower-tech option for bulk edits, too. DV360 accepts Structured Data Files, spreadsheets that create or change many campaigns at once, and since May it has taken partial files that carry only the columns being changed. The notice does not mention them.
+Publishers face a second migration on top of this one. The newer Ad Manager API became generally available on December 8, and Google will shut down the older version on March 1, 2028. New clients are blocked from the old one from February 1, 2027.
+Google keeps narrowing the doors
+This is the third such move in roughly four months.
+On August 31, Google banned what it calls programmatic proxies from the Google Ads API. These are middleman services, including some servers built on the Model Context Protocol, a common standard for connecting AI assistants to other software. Each integration now has to connect through its own Google Cloud project.
+Then came office software. From February 1, 2027, outside agents such as Claude or ChatGPT will have to use Google's own servers or command-line tool to reach Gmail, Drive and Calendar, or live with free-tier limits.
+Read together, the three rules leave agents in business but on Google's terms: identified, metered and revocable. There is a commercial side to that as well. Google offers its own assistant inside DV360, Ads Advisor, which diagnoses rejected ads and builds reports from plain-language requests. The announcement names third-party agents as needing to move and says nothing about Google's own.
+Other platforms have drawn lines in different places. Amazon's seller agreement has since March 4 required AI agents to identify themselves and to stop when told. Meta went the other way in April, when it opened ad accounts to Claude and ChatGPT through official connectors that can create and edit campaigns.
+Why it matters for marketers
+Screen-driving agents spread because they are easy. An API project needs a developer, credentials and maintenance, whereas a browser agent needs a login and an instruction. In October, OpenAI's Chrome extension gained the ability to control open tabs and fill in forms. A media planner could point a tool like that at DV360 without anyone in the technology team knowing.
+That ease is now a liability. Under the existing policy, the sanction falls on the account, not on the bot or the company that built it. For an agency, one employee's shortcut could put a client's advertising at risk.
+The burden will not land evenly. Large agencies and established software vendors tend to have API integrations already. Smaller teams, which adopted browser automation precisely because they had no engineers, have the longer road and only weeks to travel it.
+Several points remain open. Google has not published the final policy wording, said how permission is requested, explained how it will detect automated sessions, or addressed whether accessibility software and simple browser macros count as "other tools."
+Key facts
+- Policy: Platforms program policies, called "Platform Program Policies" in the notice
+- Section changing: "Prohibited activity"
+- Effective: January 2027, day not specified
+- Announcement: Undated service announcement to customers, signed "The DV360 Team," copyright 2026 Google LLC
+- Products under the policy: Authorized Buyers, Campaign Manager 360, Google Ad Manager 360, Google Ad Manager, Search Ads 360, Display & Video 360
+- Prohibited without permission: Autonomous browser environments, AI agents, agentic browsers and other tools that programmatically "scrape, access, collect, interact with, or modify" interfaces, accounts, campaigns, inventory or ad data
+- Supported alternatives: Google Marketing Platform APIs, Google Ad Manager APIs, other authorized integrations
+- Existing penalty: Suspension or termination of the account or particular ads
+- Current policy last updated: August 5, 2025
+Timeline
+- December 18, 2024: Google previews a rewrite of its platforms program policies
+- February 16, 2025: The rewritten policies take effect
+- August 5, 2025: Date of the last update shown on the policy page
+- March 4, 2026: Amazon's agent rules for sellers take effect
+- April 29, 2026: Meta opens ad accounts to outside AI agents through official connectors
+- August 31, 2026: Google bans programmatic proxies from the Google Ads API
+- October 15, 2026: ChatGPT's Chrome extension gains control of open tabs
+- November 24, 2026: Google sets new access rules for AI agents in Workspace
+- December 8, 2026: Google makes its new Ad Manager API generally available
+- December 11, 2026: DV360 API version 5 leaves beta
+- December 18, 2026: The Decoder reports the coming ban for Google Ad Manager users
+- January 2027: Updated "Prohibited activity" section scheduled to apply
+- February 1, 2027: Workspace enforcement for outside agents scheduled to begin
+- March 1, 2028: Older Ad Manager API scheduled to shut down
+Related PPC Land coverage
+- Google bans programmatic proxies from Ads API access: The August 31 developer policy that requires each Google Ads integration to connect directly.
+- Google forces outside AI agents onto its Workspace servers from February 1: How Google will limit and charge for agent access to Gmail, Drive and Calendar.
+- Google's DV360 API v5 exits beta with lookalike targeting for line items: What the newest version of the official DV360 interface can and cannot do.
+- Google gives Ad Manager publishers until March 2028 to move off its old API: The shutdown schedule facing publishers with older integrations.
+- Google Ads MCP server gains 4 write tools, still can't change budgets: The limits Google places on its own open-source connection between AI assistants and Google Ads.
+- Meta opens its ad system to Claude and ChatGPT with new AI connectors: Meta's offi

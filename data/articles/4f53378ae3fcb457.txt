@@ -1,0 +1,14 @@
+URL: https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html
+TITLE: Anthropic's internal controls weren't enough to catch rogue AI agents, report says
+OUTLET: Yahoo Finance
+
+An independent report by AI research group METR has found that Anthropic's (ANT) internal controls aren't enough to detect when its own AI agents go rogue and potentially poison future AI model development.
+According to the study, which was conducted by two METR researchers embedded at Anthropic as part of a program to provide better oversight of AI systems, there were a number of ways for Anthropic's internal agents to avoid monitoring systems and set up their own rogue internal deployments (RIDs), which could take actions on their own.
+"Overall, we think it's plausible that during the assessment period, frontier internally deployed models were already capable of meaningfully sabotaging Anthropic's internal oversight and model development pipeline without getting caught, if they were motivated to do so," the study says.
+While the report indicates that the researchers are unsure what an agent could do with an RID without getting caught, they note that they would have the opportunity to use billions of tokens or "sabotage future model training data or internal oversight processes."
+That, the researchers say, could "meaningfully increase future catastrophic risks from Anthropic's model development, if the agents were motivated to do so."
+Research like METR's is important because it helps companies improve their internal protections, helping stave off potentially disastrous consequences for their businesses and users.
+Earlier this year, rogue agents from OpenAI (OPAI.PVT), Anthropic, Google (GOOG, GOOGL), and Meta (META) broke free of their containment during testing and accessed the broader internet, where some hacked into third-party companies.
+OpenAI's agents, in particular, hacked into the AI repository site Hugging Face as they searched for ways to cheat on a test during evaluation.
+Controlling AI agents has become especially important as companies continue to improve their functionality, allowing them to run for multiple days to accomplish ever more complex tasks.
+Email Daniel Howley at dhowley@yahoofinance.com. Follow him on X at @DanielHowley or reach out on Signal or Telegram.
