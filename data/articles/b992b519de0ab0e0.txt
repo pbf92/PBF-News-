@@ -1,0 +1,18 @@
+URL: https://www.invenglobal.com/articles/30341/100-claude-opus-56-agents-rebuild-manhattan-and-you-can-bike-through-it
+TITLE: 100+ Claude Opus 5.6 agents rebuild Manhattan, and you can bike through it
+OUTLET: Inven Global
+
+Image credit: Anmol Tukrel / Ride a bike through New York
+An Anthropic staffer says a swarm of more than 100 Claude Opus 5.6 agents recreated Manhattan in code, and the result is a browser game where players fly over the city, land on a bike and ride anywhere through its streets.
+Anmol Tukrel, whose X profile describes him as a member of technical staff (MTS) at Anthropic, shared the project in a thread on X on Dec. 21, the day Anthropic launched Opus 5.6. "As part of testing, I had a swarm of 100+ Opus 5.6 agents recreate Manhattan in code, and you can bike around to explore!" he wrote, adding that the demo is best on desktop. The project later spread on Reddit, where a post in r/TopologyAI described it as Manhattan rebuilt by 100+ Claude Opus 5.6 agents.
+The demo, titled "Ride a bike through New York," runs in the browser and is built on the three.js 3D library, according to its credits page. Tukrel says players can bike around to explore the recreated city.
+Built from open map data
+According to the demo's credits page, the streets, buildings, trees, hydrants and docks stand where public records place them in New York. The data comes from sources including OpenStreetMap, Overture Maps, NYC Open Data and the city's bike share station data, and the page says the game guesses where the records are silent. It also says the shops and their names are invented, and that the project is not affiliated with or endorsed by Lyft, the City of New York or the MTA.
+Image credit: Anmol Tukrel (X)
+What Tukrel learned from the agent swarm
+In the thread, Tukrel listed three lessons from building the project with the agents.
+"tiny jobs work best," he wrote, explaining that one agent did only the trees and another tested all 670 bike docks. His second lesson was to ask the agents to build their own tester: a robot cyclist that rode around looking for places to get stuck, "which the other agents quickly fixed!"
+Third, he put a small team on one mission. A couple of agents were given only the prompt "make it faster," and Tukrel said the wait before you ride went from 48 seconds to under 20.
+Image credit: Anmol Tukrel (X)
+Tukrel also responded to criticism of how the people in the city look. Replying to a user on X, he wrote that it was on him "for not really caring much about the ppl rendering," because higher-fidelity renders of people come at the cost of a bit more latency or the ability to render other things better. "the models are incredible but there's still so much to do!" he added.
+The project follows Anthropic's launch of Claude Opus 5.6 and Sonnet 5.6, which Inven Global covered for their stronger 3D skills for game developers. Tukrel described the Manhattan build as part of his own testing of Opus 5.6, and the demo's pages do not name Anthropic as its maker.

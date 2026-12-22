@@ -1,0 +1,15 @@
+URL: https://www.howtogeek.com/claude-opus-and-sonnet-56-free-benefit/
+TITLE: Claude gets smarter as Opus and Sonnet hit version 5.6, free users benefit too
+OUTLET: How-To Geek
+
+Anthropic is pushing Claude beyond a chatbot, with its latest models gaining stronger coding, reasoning, and 3D design capabilities. The release of Opus 5.6 and Sonnet 5.6 builds on the company's push to unleash AI's power not just for answering questions but also for building and editing real projects.
+Both models were announced on December 21, along with a major upgrade for non-subscribers of Claude. The updates offer improved and more precise professional abilities. Opus 5.6 is much more powerful than Opus 5.5 regarding visual understanding, spatial relationships, and self-corrections, Anthropic says. Sonnet 5.6 is also significantly smarter and more reliable in heavy use cases.
+But the improvements are not only in the benchmark numbers. Opus 5.6 can simulate, build front-end interfaces, draw complex charts, and generate 3D models. Sonnet 5.6, meanwhile, is more capable of handling heavier workloads and is better at everyday productivity. Anthropic also reports improvements in its ability to identify problems in visual designs and technical documents.
+Claude gets better at building things
+3D design is becoming part of the package
+One interesting addition is Claude 3D Builds, a new artifact type that allows users to generate and refine 3D models using natural-language prompts. That'll make AI-assisted 3D printing, product prototyping, and the likes more approachable without requiring everyone to master professional modeling tools.
+Coding performance gets a huge boost, too. Sonnet 5.6 scored 52.1% on FrontierCode 2.0, beating the previous Opus 5.5 model's 47.3%. Opus 5.6 reached 57.6%, putting both new models ahead of their immediate predecessors.
+The pricing story is just as important. Both models retain their existing API rates: $4 per million input tokens and $20 per million output tokens for Opus, compared with $2 and $10 for Sonnet. Free Claude users also now default to Sonnet 5.6.
+The update also introduces new safety guardrails. According to Anthropic, both models have better safeguards around biological research, cybersecurity, and cryptography. Opus 5.6 also limits some tasks involving advanced AI research, including training large language models. Some requests might be routed to older models rather than the new ones.
+That said, there’s a minor annoyance for cost-conscious developers. The API prices are the same, but running Sonnet 5.6 in Claude Code at default settings will cost roughly 10% more because of extra tools it uses to verify its work. Anthropic says it can reduce these costs for users by turning down a model's effort setting.
+Both models are available on Claude's paid plans, while free users get Sonnet 5.6 as their default. Anthropic is also running a holiday promotion on its paid subscription plans that will allow eligible subscribers to double their standard usage limits through January 3.
