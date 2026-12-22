@@ -1,0 +1,39 @@
+URL: https://www.techtimes.com/articles/332852/20261222/shopify-launches-shell-ai-app-builder-terms-leave-merchants-responsible.htm
+TITLE: Shopify Launches Shell AI App Builder; Terms Leave Merchants Responsible
+OUTLET: Tech Times
+
+Shopify on Monday launched Shell, an experimental app in which AI agents build software on a merchant's live store data, letting owners create store pages, business apps and automations by describing them. Changes are drafted for review by default, but Shopify's terms hold merchants responsible for material they create with its tools, so the person approving an agent's work has a real stake in checking it.
+Shell is included with every Shopify plan and runs on Mac and the web. It is the first release from Shopify Labs, the company's incubator for early products, and Shopify warns users to "Expect fast updates and sharp edges."
+Shell Agents Build Apps, Pages and Scheduled Tasks
+Merchants describe what they need, and Sidekick, Shopify's AI assistant, works with other agents to build it. They can create custom apps on live data, add store pages, reshape the Products, Orders and Customers pages and run work on a schedule. Shell can also connect outside tools merchants use.
+Chief Executive Tobi Lütke, who presented Shell as a preview, called it "an agentic harness for your business" and said it is still very early. A harness is the software around an AI model that connects it to data and tools and limits what it may do.
+Shopify's demonstration uses a sneaker shop called Lace Lab, with a release of 420 sneaker pairs at $160, one per customer, a waitlist and stock shown by size. It is a company demo, not a test of how Shell performs for a working business.
+Drafts and Permissions Limit What Agents Can Change
+Sidekick and other agents stage changes in a draft by default, which a person can review, apply or discard before anything goes live. Live changes can pause for approval, and users can save or remove those approvals in settings.
+That wording leaves room. "By default" and "can pause" do not say that every live action waits for a person, and Shopify's launch pages do not spell out how a saved approval or a scheduled task behaves. Before saving any approval, merchants should find out what it will let agents do without asking again.
+Agents work within each user's Shopify permissions, while sensitive actions such as payment verification and banking stay limited to store owners. For a store with staff, that makes a permissions review worthwhile: an agent working for an employee with broad access has broad reach too. These are Shopify's stated controls, not independently tested results.
+Who Is Responsible if Shell Agents Break Something?
+Under Shopify's terms, start with the merchant. The Terms of Service, updated Oct. 20, make users responsible for their materials, including material created with Shopify's services and tools. The same terms broadly exclude Shopify's liability for damages, to the extent the law allows.
+They also say Shopify makes no promise that "Beta Services" will function and disclaims liability for harm from them. The terms describe those services as pre-release features offered on a trial basis. Shopify's Shell announcement and product page call the app early but do not say whether it falls under that clause. Shopify Support does not yet cover Labs products; help and feedback go through Sidekick inside Shell.
+Customer-Written Text Poses Injection Risk to Store Agents
+Stores take in words written by outsiders, such as customer messages and supplier documents. Language models do not inherently separate instructions from data, so text planted in such content can be treated as a command, an attack known as indirect prompt injection. Britain's National Cyber Security Centre warned in December 2025 that prompt injection may never be totally mitigated, and advised limiting what a model can do while it handles outsiders' content.
+Security company ARMO, which sells monitoring tools for AI agents, reported in August that no public advisory had described such a flaw in Sidekick, but argued that the empty record does not show the risk is absent. That analysis predates Shell and is not a finding about it. ARMO also cautioned that human approval alone is not enough.
+Practical steps follow: connect only the outside tools a task needs, keep staff permissions narrow, read each draft for changes nobody requested and be slow to save approvals.
+Shell Stores Still Run on Shopify Checkout
+Each Shell business is a Shopify store, sharing products, orders and customers with the Shopify admin. Shoppers pay through Shopify checkout, with payouts going to a bank account or Shopify Balance, and US merchants can set up payments inside Shell. Shopify also lists starting blueprints for services, memberships, digital products and courses.
+Shell Widens App Building Beyond Shopify Admin
+Sidekick can already generate apps outside Shell. Those apps work only inside the admin, cannot reach themes or checkout, require a desktop browser and a Basic, Grow, Advanced or Plus plan, and fall under hourly and weekly limits shared across a store. Shopify advises testing them thoroughly because they can change customer-facing data.
+On Oct. 1, Shopify introduced Canvas, where Sidekick edits theme files, checks its code and reviews screenshots before returning work. Shell's launch pages do not say whether its agents run the same checking loop.
+Shopify Has Not Published Shell Usage Limits
+Every plan includes Shell, but neither the announcement nor the product page says how much agent work that covers. Nor do they name the AI models involved.
+Computing cost is a live issue. On Nov. 3, Chief Financial Officer Jeff Hoffmeister attributed a subscription margin squeeze mainly to added AI spending on Sidekick. That gross margin was about 79%, compared with about 82% a year earlier. From the second quarter to the third, total Sidekick costs fell 18% and cost per conversation dropped 28% while conversations rose 14%. What Shell will do to those costs is unknown.
+A mobile version is planned for January. Until usage limits and approval behavior are clearer, a cautious way to start is with a task whose draft is easy to check and easy to discard.
+Frequently Asked Questions
+Can Shell change my live store without my approval?
+Shopify says changes are drafted by default and live changes can pause for approval. It does not say that every live action must, so check your approval settings.
+Does Shell cost extra?
+No separate price is listed; Shell comes with every Shopify plan. The amount of agent work included has not been published.
+Can a customer's message hijack a store's AI agent?
+It is a recognized risk for language models that read outside content. Shopify does not describe a specific defense on the Shell product page, so merchants should not assume drafts and permissions remove the risk.
+Do I need coding skills to use Shell?
+Shopify pitches Shell at merchants whether or not they code. Judging whether an app does what it should still takes testing.

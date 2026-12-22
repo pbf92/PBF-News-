@@ -1,0 +1,30 @@
+URL: https://www.computerworld.com/article/4264391/anthropics-claude-5-6-models-may-quietly-switch-to-older-versions.html
+TITLE: Anthropic’s Claude 5.6 models may quietly switch to older versions
+OUTLET: Computerworld
+
+Anthropic has launched Claude Opus 5.6 and Claude Sonnet 5.6 with safeguards that will decline some sensitive requests or pass them to older, less capable models, even when customers have chosen the new ones.
+The safeguards cover cybersecurity, biology, cryptography and, on Opus 5.6, research into pretraining large language models, the company said in a blog post.
+“We would rather start too strict, and narrow the safeguards as we reduce false positives over time, than risk harm from our models being misused,” the post said.
+The models are available through Anthropic’s own platform and apps, Amazon Web Services, Google Cloud and Microsoft Foundry at the same token prices as their predecessors, the company said. Opus 5.6 costs $4 per million input tokens and $20 per million output tokens, while Sonnet 5.6 costs $2 and $10.
+Opus 5.6 scored 57.6% on the FrontierCode 2.0 coding benchmark, ahead of 46.2% for Google’s Gemini 4 Neon and 44.1% for OpenAI’s GPT-6.3 Astra, according to Anthropic’s figures. Gemini 4 Neon led on AutomationBench, a business workflow benchmark, with 71% to Opus 5.6’s 63%, the same figures showed.
+In testing, the safeguards were triggered in under 0.5% of sessions each for cybersecurity and biology, and under 0.1% each for cryptanalysis and pretraining, according to a diagram in the post. Those figures cover Claude and Claude Code sessions, and “rates may vary for specialized products,” it added.
+A refusal that looks like success
+The safeguards rely on classifiers, which Anthropic describes as automated screening systems. In most cases, a potentially harmful query is redirected to a less capable model and the user is notified, the post said.
+The switch happens automatically in Anthropic’s apps, but developers using the API have to enable it, according to the post.
+If they do not, a declined API request carries a refusal marker but still returns a normal HTTP 200 status, according to Anthropic’s developer documentation. As a result, “error handlers and automatic retries don’t catch it,” the documentation said.
+That matters even at low trigger rates, said Charlie Dai, VP and principal analyst at Forrester.
+“Even below 0.5%, model substitution creates governance risks in regulated and agentic workflows,” Dai said, adding that “low frequency does not necessarily imply low business impact.”
+Security teams feel it most
+The cybersecurity classifiers are the same as those on Opus 5.5 and Sonnet 5.5, Anthropic said. They flag most work such as malware analysis, red teaming and penetration testing, while secure software development should be unaffected, according to the post.
+The trigger rates are low enough to ignore for drafting and most coding, said Sanchit Vir Gogia, chief analyst at Greyhound Research. “But an average hides the teams it hits hardest,” he said, pointing to the flagging of most cybersecurity work.
+Separate classifiers will redirect most research on cryptography, number theory, complexity theory and quantum algorithms to Opus 5.5 or Sonnet 5.5, Anthropic said. Routine cryptography engineering “should work as usual,” it added. The company recently barred customers from using Claude to break widely used cryptography.
+Biology requests blocked on Opus 5.6 go to Opus 5, and those blocked on Sonnet 5.6 go to Sonnet 5.5, the post said.
+Same token price, different bill
+Unchanged token prices do not mean the cost of each task stays the same, Anthropic’s figures showed. At medium effort on FrontierCode 2.0, Sonnet 5.6 cost $0.59 against $0.37 for Sonnet 5.5, although its score rose to 47% from 15%. Opus 5.6 scored 56% to Opus 5.5’s 31% at a lower cost, the company said.
+“Paying more is worthwhile where the new model passes work the old one kept failing, and waste where the old one already passed,” Gogia said.
+Dai advised enterprises to measure “cost per successful task” rather than rely on token prices alone.
+What enterprises should do
+Anthropic’s documentation advises developers to configure fallback on each request and log both refusals and fallback responses. Applications that turn off Claude’s “thinking” feature will also need changes, because both models return an error for such requests, the launch post said.
+Approval processes need to change too, according to Gogia. “Validation must cover both models, the audit trail must show which one answered, and a named person must own the fallback setting,” he said, particularly where an agent acts alone.
+In contracts, CIOs should negotiate “explicit model availability, substitution transparency, auditability, and service commitments,” Dai said.
+Gogia suggested also seeking notice of new restricted categories, human review of mistaken refusals and release from committed spending if a contracted workload is no longer served. A second supplier helps only if it will accept the work the first one declines, he added.

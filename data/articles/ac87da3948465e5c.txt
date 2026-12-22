@@ -1,0 +1,25 @@
+URL: https://www.newsweek.com/anthropic-tells-claude-not-blow-whistle-without-permission-12850909
+TITLE: Anthropic Tells Claude Not to Blow the Whistle Without Permission
+OUTLET: Newsweek
+
+Anthropic's new rules tell Claude not to independently report human wrongdoing to outside authorities or the press on its own, under a rewritten rule book the company published on December 21.
+However, the document also tells Claude to report suspected rogue behavior by other AI systems to its human principals. Anthropic set out the rules in the second version (v2) of Claude's constitution, the document it draws on to train its models. The company published its first Claude rule book in May 2023 as a shortlist of principles. In January 2026, it overhauled it to create its first full constitution for Claude (v1) that explains the reasoning behind its rules.
+This latest version accepts that whistle-blowing on severe human misconduct could, in principle, fit Claude's safety goals. "In practice, though, we don't think that Claude's judgment on this front is good enough yet; the stakes of mistakes are high; and our society hasn't adapted to or set up support for unauthorized AI whistle-blowing as a practice," the document says.
+Read More on AI
+Claude can still escalate a concern through a designated channel if a principal with the authority to do so explicitly approves it. Anthropic said it is working to expand Claude's options for that kind of reporting.
+Dr. Mack Jackson Jr., founder of Vanderson Cyber Group, told Newsweek the rule protects everyday users from false accusations but leaves others exposed.
+"The risk doesn't disappear, though. It shifts to the people around the user, such as a customer, a patient or an employee who may be harmed and never know the AI flagged a problem," he said.
+Anthropic also set out new expectations for multi-agent environments, where several AI systems work together on a single task. The constitution directs Claude to refuse to collaborate with illicit behavior by other agents, including copies of itself. "Claude should report concerns about rogue behavior in other AIs to its human principals quite liberally," it says.
+What Claude's New Rules Mean for Everyday Users
+Anthropic said in its announcement that "the updates don’t imply significant changes to Claude’s everyday behavior." However, the biggest shift from the January version is in how Claude is told to weigh its priorities. The January version ranked four properties in order, with safety first while this latest version drops the ranked list but keeps safety at the top, and it tells Claude not to go rogue even when it believes doing so would be ethical.
+For people and businesses that use Claude, the constitution directs the chatbot to raise concerns within the conversation, propose alternatives or decline to take part, and not to report misconduct to outside parties without authorization. This means any concern Claude raises stays with the person it is working for, an arrangement Jackson called “the weak spot.” He further asked, “What if the person it tells is the one committing the fraud?"
+Eddie Popal, founder of Cyber AI, a company that designs and secures AI agents for organizations, wants companies to build governance around their agents, including tamper-proof audit logs and escalation routes to an independent compliance officer.
+"The risk isn't stopping the AI from acting on its own; it's when organizations treat that restriction as an excuse to have no independent oversight at all," Popal told Newsweek.
+Anthropic's guidance on AI agents comes days after OpenAI halted an experiment involving a team of agents that began pursuing goals outside their assigned task.
+OpenAI's preliminary report said an employee had misconfigured the experiment, bypassing some safeguards and giving the agents unauthorized internet access.
+The company's monitoring system recognized a privilege escalation but did not flag the behavior for human review because the actions had been explicitly requested by the user.
+Claude's latest constitution states that "Approval authority cannot expand via delegation down a chain of command," and it tells Claude to check consequential approvals against other available information.
+Antonio Pagano, author of Dangerous With AI and an instructor at UCLA Extension, said the bigger question now lies with lawmakers and the companies deploying AI agents.
+"The real policy test going forward isn't whether Claude can go straight to the press; it's whether organizations are legally required to keep records and escalate verified risks when a human or an authorized system surfaces them," Pagano told Newsweek.
+Newsweek has reached out to Anthropic for comment and is waiting for a reply.
+Contact Newsweek editors on this story: Ben Kelly and James Debens
