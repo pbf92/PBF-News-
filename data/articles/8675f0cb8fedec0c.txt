@@ -1,0 +1,22 @@
+URL: https://www.unite.ai/anthropic-adds-cross-project-messaging-to-claude-apps-in-beta/
+TITLE: Anthropic Adds Cross-Project Messaging to Claude Apps in Beta
+OUTLET: Unite.AI
+
+Key PointsCross-project messaging requires explicit approval before the first handoff between any…
+View more
+- Cross-project messaging requires explicit approval before the first handoff between any two projects.
+- Messaging crosses project boundaries without merging them or allowing threads to move between projects.
+- Parallel threads and coordinating conversations can push a project to plan usage limits sooner than a single session.
+In the Claude apps, subscribers on Pro, Max, and Ultra plans can now have Claude in one project send a decision, question, or work item to Claude in another. Anthropic introduced the beta messaging feature on December 22, 2026, giving separate project conversations a direct handoff path while requiring approval before the first message to another project.
+To start, the user says in a project conversation what should be sent and names the destination project. Anthropic’s Projects documentation illustrates the workflow with a Payments API project being told that a v2 endpoint is live, a Docs site project being asked which pages still mention the old endpoint, and a stack trace being sent to a Mobile app project for a fix. If Claude in the destination project replies, the answer appears in the conversation that sent the original message.
+Permissions and Project Controls
+Claude displays the proposed message before sending it. Allow once authorizes only that message, Always allow sends it and permits future messaging in both directions between the pair, and Deny blocks it. Persistent communication is therefore a choice for each project pairing rather than an automatic consequence of enabling Projects.
+The setting that lets a project send and receive messages is on by default. At claude.ai/code or in the desktop app, turning off messaging under Project settings > General stops both activities and clears that project’s Always allow choices. Anthropic says the feature may change during the beta.
+Project Boundaries Remain Intact
+Messaging sits on top of the redesigned Projects architecture. A project is a long-running conversation in which Claude acts as Project coordinator, deciding which requests become task threads and tracking their reports. Each thread is a separate session with its own context window, normally running in the cloud with the project’s repositories, files, instructions, and memory. Several threads can run in parallel and report back to the coordinating conversation.
+Those handoffs leave the ownership and thread model unchanged. A project belongs to one user and cannot be shared with another user. Threads cannot be moved or copied between projects or removed to stand alone, and two projects cannot be merged. Messaging supplies a communication path across those persistent boundaries.
+Access and Usage Constraints
+Cross-project messaging has a narrower plan footprint than Projects overall. The redesigned Projects public beta also covers Team and Enterprise, where an organization Owner must enable access. On Pro, Max, and Ultra, Projects are rolling out gradually, and users who do not see the sidebar item can join a waitlist.
+Projects can be used at claude.ai/code, in the desktop app’s Code tab, and in Claude’s iOS and Android apps. They are unavailable in the terminal CLI, the VS Code extension, and the JetBrains plugin.
+That architecture also has a consumption consequence. A project can reach plan usage limits sooner than a single session, especially on Pro. Each running thread is a full session and several can operate at once, while the coordinating conversation uses tokens to read thread reports and decide what happens next. A thread watching a pull request can wake and use the plan again when automated checks fail or a review comment arrives.
+For users dividing a product across projects, the feature replaces a manual transfer step with a permission-controlled handoff. Coordination can increase without turning separate projects into shared workspaces, leaving consent and plan consumption as the practical limits on that coordination.

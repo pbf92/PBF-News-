@@ -1,0 +1,43 @@
+URL: https://qz.com/things-to-know-about-what-claude-opus-5-6-and-sonnet-5-6-limit
+TITLE: Anthropic's Claude 5.6 models limit more work, and critics object
+OUTLET: qz.com
+
+Anthropic's Claude Opus 5.6 now blocks pretraining research, and rivals object
+Anthropic's safeguards cover pretraining, cryptography, biology, and cyber work, with the fallback to older models, verified-team access, and rivals' criticism
+Anthropic released two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6, on Dec. 21. Both cost the same as the versions they replace. The company said Opus 5.6 excels at coding, writing, legal and healthcare work, and at turning user prompts into simulations and visualizations. It said Sonnet 5.6, the cheaper of the two, beats OpenAI's most advanced offering at coding. Anthropic also made Sonnet 5.6 the default model on the Free plan of claude.ai.
+The release came with wider safeguards on cybersecurity, biology, cryptography research, and AI pretraining. Anthropic said the new measures build on its existing biology and cyber protections. They add limits on cryptanalysis and advanced AI research and development, and protections against misuse in visual outputs.
+Here is what the new models will now refuse to help with, and why that has drawn criticism.
+Opus 5.6 blocks help with AI pretraining research
+Claude Opus 5.6 now refuses to help with research on pretraining AI models. The restriction does not apply to Claude Sonnet 5.6. Anthropic said its pretraining classifier covers pretraining data, tokenizers, architectures, optimizers, and scaling. The company estimated that the classifier triggers in fewer than 0.1% of sessions.
+Sam McCandlish, an Anthropic cofounder, announced the AI research safeguards in a Dec. 18 blog post. "AI is becoming better at finding algorithms that make AI more powerful," McCandlish wrote. "When such algorithms are discovered, they're hard to keep under wraps. I don't want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can't control."
+Anthropic said fast AI development could outpace safety mechanisms and risk a loss of human control. The company also said widely usable models could be used to train systems that lack guardrails. It added that authoritarian states could close the capability gap with democracies, which it said must stay ahead.
+Emily Dalton Smith, who leads Anthropic's safeguards product team, told Bloomberg that using Claude without safeguards to build more powerful AI faster "could put many people at risk."
+Critics see a move against rivals
+Scores of AI researchers and executives criticized Anthropic's restrictions over the weekend of Dec. 19 and 20, and several called them a ploy to throttle rivals' AI development, according to Bloomberg. Since the announcement, critics have widely argued that the limits amount to intentionally kneecapping competitors, according to The Verge.
+SpaceX CEO Elon Musk, whose AI company competes with Anthropic, and Hugging Face CEO Clément Delangue both criticized the decision to block pretraining research on social media, according to CNBC. CNBC reported that the two men argued the block could have far-reaching and harmful consequences.
+"In the past, the blast radius of these 'safeguards' has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic," Musk wrote in a post on X $TWTR. "Pretty much anything in the future that uses software will also use AI, so this policy risks negatively affecting anyone doing technology development if not carefully managed."
+McCandlish acknowledged the resistance in an Anthropic blog post. "We expect this approach to be unpopular, and we know it's already frustrated some of our customers. But we think it's the right thing to do for safety, and an important way to reduce the risks of accelerating AI development," he wrote.
+Anthropic's own models are exempt
+Anthropic said the new external limits on Claude Opus 5.6 and Sonnet 5.6 do not apply to its own internal models.
+Tejas Kumar, an AI engineer at IBM $IBM, examined Anthropic's reasoning in a blog post. He argued that if Anthropic is not restricting itself, "what's left of the exemption is 'trust us'." Kumar also wrote that there were "6 months between 'we secretly made your answers worse' and 'trust us with the only unrestricted copy'."
+Anthropic said it has delayed its own next major pretraining run by at least six weeks. The company said it is also piloting a voluntary delay before deploying new models internally. Anthropic said AI research and development should be slowed both inside and outside frontier companies, and that it supports policies that apply to every frontier developer.
+Biology safeguards extend to Sonnet
+Anthropic has applied biology safeguards to its most capable models since it released Claude Opus 4 in May 2025. It added broader biology safeguards in June. With Sonnet 5.6, the company said, those protections cover a Sonnet model for the first time.
+Anthropic said Sonnet 5.6 builds on the safeguards in Sonnet 5.5 and adds expanded biology coverage. The company said Opus 5.6 also expands the biology coverage of Opus 5.5's safeguards.
+When the biology safeguards block a request, the work goes to an older model. Opus 5.6 sends it to Opus 5, and Sonnet 5.6 sends it to Sonnet 5.5, Anthropic said when it announced the two models.
+Anthropic said it held back the general release of Opus 5.6 so it could strengthen its biology protections. In the fall, the company decided those safeguards needed to improve before the model could be released, and it delayed public deployment.
+Strict at first, with harmless requests caught
+Anthropic said the new safeguards on Claude Opus 5.6 and Sonnet 5.6 are deliberately conservative for now and may block some harmless or valuable work. In its announcement of the two models, the company said it chose to start strict and narrow the safeguards as false positives fall, rather than risk harm from misuse.
+Anthropic made a similar point on its Sonnet product page. It said it begins with broader safeguards as its models become more capable, so some work will be affected, and that it expects to refine them as it learns more.
+Anthropic plans to gradually loosen the safeguards, as it did with Claude Fable 5, according to The Verge. On Dec. 8, Anthropic said it would keep refining its safeguards so they do not inadvertently flag permitted work.
+Flagged requests go to older models
+When the new safeguards flag a request to Claude Opus 5.6 or Sonnet 5.6, the request is usually not refused outright. In most cases, Anthropic said in its release announcement, an earlier model handles it instead. The safeguards cover biology, cybersecurity, cryptography, and research into pretraining large language models.
+Anthropic's product pages describe the same fallback for each model line. A flagged Opus request may be answered by a previous Opus model, and a flagged Sonnet request may be answered by a previous Sonnet model, the company said.
+Anthropic said Opus 5.5 and Sonnet 5.5 can still be used with the classifiers they already have.
+Verified teams can get adjusted safeguards
+Anthropic said teams working in cybersecurity or the life sciences can apply to its verification programs for adjusted safeguards on Claude Opus 5.6 and Sonnet 5.6. The company said its cryptography safeguards still apply to those teams.
+For security work, Anthropic said it simplified the application and sped up the review for the Defense Access tier of its Cyber Verification Program. The company said the cybersecurity classifiers for that tier cut false positives by at least 60%.
+Models trained to know less in some areas
+Anthropic said both Opus 5.6 and Sonnet 5.6 were trained to limit their knowledge of pretraining research, AI architectures, and kernel writing. As a result, the company said, neither model is a meaningful advance on Opus 5.5 in those areas.
+McCandlish said in a blog post that these training changes differ from safeguards that react to particular requests. He wrote that "training changes aren't triggered by certain requests. They're part of the model itself and slow how quickly Claude improves in these areas by limiting what it knows. They don't target how it acts."
+In the same post, McCandlish acknowledged that Anthropic had launched a safeguard in June that weakened some of Claude's answers without telling users. "We don't train Claude to sabotage work, hide its abilities, or mislead people. Some people suspect otherwise, and that's partly our fault: in June, we launched a safeguard that weakened Claude's responses without telling users when it affected their requests," McCandlish wrote.
