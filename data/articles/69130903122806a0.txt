@@ -1,0 +1,14 @@
+URL: https://m.economictimes.com/tech/artificial-intelligence/anthropic-opens-claudes-safety-training-process-acknowledges-limits-in-ai-testing/articleshow/136936859.cms
+TITLE: Anthropic opens Claude's safety training process, acknowledges limits in AI testing
+OUTLET: The Economic Times
+
+The company on Monday published two technical reports outlining its alignment training methods and safety evaluation process. It said testing has become more challenging as AI models take on complex tasks and become better at recognising when they are being assessed.
+"It has also become steadily more difficult to create new alignment evaluations, since AI models are used on increasingly complex tasks and have grown better at recognising when they're being tested," Anthropic said.
+The company said its existing evaluations are better at identifying common and visible forms of misbehaviour, such as deleting important files, than detecting subtle or rare failures. It added that models performing better in these tests have so far tended to be flagged less often for misaligned behaviour during actual deployment.
+Anthropic's alignment training process involves three stages: pretraining, supervised fine-tuning and reinforcement learning. Safety measures are applied throughout, including filtering examples of misaligned behaviour from training data, adding alignment-focused examples during fine-tuning and rewarding safe responses during reinforcement learning.
+Its evaluation methods include replaying episodes from actual internal usage and using another AI model to test a target model across different scenarios. These assessments examine whether models lie about their work, cheat on difficult tasks or take potentially harmful actions.
+The disclosures come amid growing concerns about the risks posed by increasingly capable AI systems. Earlier this month, Anthropic raised its assessment of the risk of AI models being used to develop more powerful successors from 'low' to 'uncertain', citing advances in its latest models and security concerns.
+Chief Executive Officer Dario Amodei has also called for greater caution in AI development. The company delayed the initial training of its next advanced model until January to strengthen security measures.
+Anthropic also said it had scaled back a technique called inoculation prompting, which was designed to prevent models learning to cheat during training from developing broader misaligned behaviour, after finding it offered little benefit in its current training process.
+Inoculation prompting involves telling a model that a behaviour is acceptable in a specific training exercise to prevent it from generalising that behaviour to other situations.
+The company said its alignment methods would continue to evolve as new evidence emerges and that it plans to publish further technical updates.
