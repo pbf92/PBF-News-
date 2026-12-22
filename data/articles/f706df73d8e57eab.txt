@@ -1,0 +1,31 @@
+URL: https://www.tweaktown.com/news/115405/epic-exec-uses-ai-to-create-virtual-maldives-city-with-11000-buildings-over-the-weekend-following-gta-6-comments/index.html
+TITLE: Epic exec uses AI to create virtual Maldives city with 11,000 buildings over the weekend following GTA 6 comments
+OUTLET: TweakTown
+
+Epic's chief content officer uses AI to create a massive proof-of-concept world with procedurally-generated code, and developers are responding in interesting ways to the tech.
+Go ad-free with SupporterSee plans and prices
+Epic Games exec Daniel Vogel caught flack by implying that AI could create a game like GTA 6. Using OpenAI's GPT-Ada model, Vogel created a virtual rendition of the Maldives with over 11,000 buildings, 881,000 instanced objects, and people roaming the streets and driving cars. The procedurally-generated code is ultra-lightweight, clocking in at just below 25MB--an apparent size marvel--and apparently was made over the weekend.
+"All meshes, textures, and materials for the environment (excluding characters) are code and generated at load time, taking up only 24.36 Mbyte, including the skybox!" Vogel said in the lengthy post, which is worth reading in its entirety to get an idea of what kinds of things developers are using AI to experiment and create with.
+"Everything being code has been a boon for iteration and GPT-Ada is a beast for making large scale changes to the entire world, meshes, and materials this way."
+At face value, the video footage isn't all that exciting to consumers. But it's the implications and possibilities of what the footage represents that really hold the key to understanding what's going on here. Below is a layman's understanding of how this tech is being used based on some quick research.
+Basically, Ada built a game world with procedural generation, which reconstructs content from instructions in the code itself.
+It's not just asset generation, though Epic is indeed using it to generate 3D assets/animations as well as explorable digital environments. This footage highlights that GPT-Ada is also being used to construct programmable game worlds that can be modified on-the-fly with prompts.
+In this scenario, game assets aren't traditionally stored and compressed like existing games; instead, the assets are created and generated from algorithms and mathematical functions, pre-existing asset libraries like Houdini, SpeedTree, or proprietary first-party asset libraries, and shrunken-down source data from developers.
+This combination of asset creation and delivery could reduce file sizes for the end-user, reducing friction and cost for consumers.
+The biggest implication here is that developers can not only create massive procedurally-generated game worlds with lightweight code, but also make key changes to those worlds in real time. This is a big part of what takes games so long to make--the iteration process.
+This could help save developers a lot of time when making new games, or, in the more likely scenario, allow the games to become more complex and detailed as creators fill that extra time they may have unlocked with even more quality work.
+It's also being built with Unreal Engine 5.9, complete with MetaHuman integration, showing cross-compatibility between the tools at a time when the technology is starting to really be explored by developers--at least more publicly.
+"I started this project on Friday as a way to experiment with how far I can take the concept of 'everything is code' for environment art...turns out very very far with GPT-Ada.
+"My mind is blown, and after having had access for a couple of weeks I still have no idea where the boundaries of this model are. Turns out the biggest limit thus far is me not dreaming big enough!"
+Another transformative aspect to this tech could lead to a much less frictional way to access games and content.
+With this setup, gamers wouldn't just download a bunch of compressed assets in a 100GB+ package; instead, users would download the code, algorithms, parameters, and procedural seeds necessary to generate them.
+The elephant in the room, though, is the cost of the computational power to actually run this. But gamers aren't meant to actually run this code--it's powered by OpenAI's server racks. Other trade-offs include potentially longer loading times and the possibility that some of the more highly-detailed assets may lose fidelity.
+It's still early days for how AI will shape game development, but these experiments are undoubtedly going on en masse behind the scenes as developers seek to find new ways to improve efficiency, push the boundaries of gaming, and to help better stabilize the industry with a potential reduction in all-around costs.
+Story Q&A
+Powered by TweakBot
+Go beyond this story with answers to follow-up questions, drawing on TweakTown’s wider coverage to bring you additional facts, insights and context.
+Why isn’t the reported size of Daniel Vogel’s Maldives environment directly comparable to a full game download?
+How did building the Maldives environment as code let GPT-Ada help developers revise the world rather than just generate individual assets?
+How quickly did Daniel Vogel claim AI agents could build a GTA 6-scale game compared with Rockstar's development timeline?
+Got another question? Ask TweakBot.
+This technology still carries a significant social stigma due to the role it has played in helping facilitate a global macro-economic environment where tens of thousands of tech workers have been laid off. Gamers are also pushing back against AI, and it seems that more transparency with greater context is needed to help audiences understand where gaming is going--and where it already is.
