@@ -1,0 +1,16 @@
+URL: https://wersm.com/claude-saved-logins-sign-in-websites/
+TITLE: Claude’s Saved Logins Let It Sign In to Websites
+OUTLET: WeRSM
+
+Claude’s new Saved Logins feature lets the assistant sign in to websites and continue browser tasks without asking users to enter a password each time. Anthropic’s help documentation explains that users can choose per-site approval or allow future sign-ins, a change that pushes AI assistance into authenticated accounts.
+Two ways to grant access
+The default, “Ask every time,” requires approval with a passkey whenever Claude needs the saved login. Users can instead choose “Always allow” for an individual site, letting Claude sign in without asking each time. Anthropic says scheduled tasks can use an Always allow login after the user approves its first use.
+Saved logins are available in the United States for supported Claude browser experiences. Anthropic says the password goes to the site’s sign-in page rather than the chat, and password fields are hidden from Claude. But the company also notes an important limit: the cloud browser runs on Anthropic’s servers, and after signing in, Claude can see and interact with the site. The company can also see the site and username associated with a saved login.
+Convenience changes the permission question
+The feature is more than a shortcut around repetitive sign-ins. It changes the boundary between an assistant that recommends an action and one that can take it inside a user’s account. That distinction matters for shopping, travel, work services and any task involving personal or financial information.
+Anthropic’s documentation distinguishes the protections behind the two settings. Ask every time logins are locked with a user passkey, while Always allow uses an encryption key held by Anthropic. The company says users can manage or remove saved logins in settings, but removing a saved credential does not necessarily end a browser session already signed in to a site.
+Those details make the permission choice consequential. A per-site approval prompt keeps the user involved at the moment of access; Always allow trades that checkpoint for convenience, including in some scheduled tasks. Users should consider what an account contains and what actions Claude might perform before granting ongoing access.
+AI agents meet the logged-in web
+For AI companies, authenticated browsing is a practical hurdle: an agent cannot complete many useful tasks if it stops at every login screen. Saved credentials make more workflows possible, but they also place identity, session management and permission controls at the center of agent design.
+For businesses, this signals that some customer interactions may increasingly be carried out by delegated AI rather than a person navigating every page. That raises questions about how services identify automated activity and how account holders review actions taken on their behalf.
+Claude’s Saved Logins feature makes the trade-off unusually visible: more capable agents need access, and the scope and duration of that access become part of the product experience, not a background security setting.
