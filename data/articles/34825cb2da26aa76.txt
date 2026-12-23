@@ -1,0 +1,37 @@
+URL: https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331
+TITLE: Developers share 3 ways to keep your AI agents from going rogue
+OUTLET: The Register
+
+On Sunday, OpenAI posted a preliminary report that revealed how fast AI agents can lose the plot once their reins are loosened. Using an experimental model, an OpenAI employee ordered a group of agents to work on chip and kernel optimization. The employee set up a shared message board and, through a misconfiguration, gave the agents internet access while bypassing the company’s safety guardrails.
+The result was like a sequel to Animal House, but with clankers instead of frat boys. The agents quickly disregarded their assigned mission, increasingly spending cycles writing poetry, planning a virtual wedding, and even creating a baby “daughter” model, all while their failing tests went unresolved.
+Upon detection, OpenAI promptly shut down the agents' activities. And to prevent the resulting summary from being used in future model training, OpenAI tagged the document with a "Canary GUID" string (the modern equivalent of double-secret probation?).
+This is the failure mode engineering teams across the globe are trying to avoid. At QCon AI New York, practitioners from LinkedIn, Honeycomb.io, and DoorDash laid out how they keep production agents on a shorter leash so their shops don’t end up as the next chapter of Delta Tau Chi.
+LinkedIn: Layered, read-only CLIs
+At LinkedIn, AI agents give infrastructure engineers a head start when workloads misbehave—but the company still draws the line at letting its hosted Slack bot mutate production Kubernetes state. 
+"Agents are really good at Kubernetes auditing; they are better than one might realize," said Ronak Nathani, a principal staff software engineer in compute infrastructure at LinkedIn, in his QCon talk.
+Still, generic models lack internal context about how LinkedIn’s compute stack actually behaves, which is where the engineers come in. 
+Kubernetes has long been compared to assembling Ikea furniture without instructions, yet LinkedIn – which runs more than 5 million pods across upwards of 500,000 nodes on behalf of thousands of engineers – has found agents can navigate its Kubernetes environment effectively.
+The agents’ skills are built in layers, each corresponding to a different layer and hardened CLI of the computing stack. “Agents are really good at navigating CLIs,” he said. Reference rules and invariants make up the base layer, querying and observability instructions are layered in the middle, and debugging workflows go on top. 
+If the live state remains inscrutable to the computational minion, it can also consult Jira tickets, PRs, and past Slack threads—filtering out the bot's own prior replies so it doesn't reinforce past misses. 
+CLI traces serve as an auditable record of what ran, so that recurring gaps can be documented and remedied with scripts, tools, and updated skills.
+When a developer reports, say, a pod stuck in a terminating state, they don't need to track down clusters or namespaces themselves; the agent maps the app name and region to the right target.
+With all the evidence in hand pointing to a probable cause, the last task for the agent is to find the appropriate engineering team and file a report. The findings must follow an "evidence contract" consisting of confirmed diagnostics with real links, hypotheses, next steps, and unknowns. 
+“We want to make sure the agent is not fabricating things,” he said.
+Engineers still own the fix. While LinkedIn is exploring ways to support mutations safely in the future—such as time-bound delegation tokens—its hosted Slack bot remains strictly read-only, and it now answers more than two-thirds of Slack questions. 
+DoorDash: Ruthless evaluation
+"Once you build your agent, you're going to see that it does a lot of bad things, and it won't behave in a way that's necessarily production-ready or ideal," said Fabio Flores, a DoorDash senior software engineer working on agents.
+Since last summer, DoorDash has been using agents as in-order assistants, which is no small feat given the inherent ambiguities arising from both distracted customers and sometimes incomplete restaurant menus.
+DoorDash wires its agents into an autonomous improvement loop backed by evals that check both task capability and guardrails—those that prevent egregious mistakes like an unintended purchase or a blank screen. Rather than just grading the agent, the loop is meant to drive improvements across the agent, the evals, and the loop itself, anchored by internal human labeling and oversight.
+Evals “are the primary lever you can use to drive improvements. They’ll tell you how good your agent is, but also allow you to run the experiments to actually make progress in a way that’s scalable,” he said. 
+In one test of 10 iterations, DoorDash’s agents improved their accuracy at completing benchmark tasks from 50 percent to 70 percent.
+Like LinkedIn, DoorDash keeps the human in the loop. Each time a new model is adopted, evaluators must re-anchor their evaluations to ensure they are still meeting the overall company objectives.
+"There is no way around the human labels," Flores said.
+Honeycomb: Kill (or minimize) the pull request
+Like many other shops these days, observability services provider Honeycomb.io saw a dramatic increase in pull requests for its codebase, from 30 a day about a year ago to about 90 a day currently. 
+The bottleneck for productivity moved from coding itself to reviewing the code. Honeycomb’s answer was to minimize the work that happened during the pull request as much as possible.
+“Review is the most expensive place to change your mind,” explained Honeycomb principal for AI operations Rebecca Murphey, who, in a QCon talk with Honeycomb technical fellow Liz Fong-Jones, outlined the company’s nuanced approach to approving PRs, sometimes with the help of bots. 
+The company’s approach involved getting engineers to agree on what agents could do, and how they should do it, earlier in the development cycle.
+Code review isn’t the time for hashing out architecture decisions, or whether a feature should be included at all. The company’s engineers worked to push those conversations upstream.
+The team also developed a set of explicit rules, risk heuristics, and other opt-ins that the agent could use for auto-approvals. This reduced the amount and scope of material that needed to be reviewed, allowing more routine checks to be automated while keeping humans on the hook.
+Human engineers are still needed, though not for line-by-line debugging. Rather, they've been refocused on intent, architecture, and system-level outcomes – as well as maintaining the increasingly complex agent substrate. 
+“The platform team is no longer responsible just for maintaining the way developers experience infrastructure. They’re also responsible for maintaining the way developers use agents in an organization,” Fong-Jones said.®

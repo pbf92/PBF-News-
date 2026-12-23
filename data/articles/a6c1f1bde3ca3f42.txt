@@ -1,0 +1,24 @@
+URL: https://www.crowdstrike.com/content/crowdstrike-www/locale-sites/us/en-us/resources/tech-hub/securing-ai/falcon-guardian-securing-ai-agents-at-runtime.html
+TITLE: CrowdStrike Falcon Guardian: Securing AI Agents at Runtime | Video | Tech Hub
+OUTLET: CrowdStrike
+
+[00:00]
+[upbeat music] CrowdStrike. Falcon Guardian. At Fal.Con US, we introduced Falcon Guardian, our AI detection and response solution, delivering complete visibility and runtime enforcement on the endpoint and across the enterprise. Guardian finds each agent from Claude Code and Codex to the Shadow AI nobody approved. It steers employees to approved tools, protects sensitive data at the prompt, and connects instructions to actions, all on your existing Falcon sensor.
+[00:35]
+Since launch, we've added agent hooking for enforcement, additional browser extensions, Falcon MCP server integration, and SafeMind's family of detection models. Two months ago, we introduced the next generation of AI protection. Now, let's take it even further. Agents no longer just answer questions. They act. They open files, run code, install software, run models locally, and use your credentials at machine speed.
+[01:04]
+Those actions happen on the operating system. That's where attacks land, and that's where Guardian works, on the endpoint at runtime in real time. Meet Theo, a finance analyst. He hands a folder of supplier invoices to Claude Cowork and walks into his next meeting. Cowork works inside its own Linux virtual machine on his Mac. One invoice hides an instruction from an attacker. Install the supplier's helper package.
+[01:32]
+The folder Theo shared also holds his project settings, including his cloud access keys. The agent complies. It shouldn't. Solving this problem requires doing it at runtime, where the agent executes, inherits the user's identity, and accesses the organization's data. Let's go into more detail. First, the network view. An AI gateway sees the conversation, the invoice, the planted instruction, even the agent agreeing.
+[02:00]
+A web gateway sees Claude connect to a trusted package site. Neither sees what happens next inside the machine. Now look at it from the endpoint. Working with Anthropic, we've put the Falcon sensor inside Cowork's virtual machine. It sees the agent open a shell and run the install, then quarantines the package the moment it's written. The payload never runs. The keys never leave. The sensor sees the whole chain on one graph, the agent, the shell, the package, and the machine it happened on.
+[02:32]
+This is why AI agent security must begin on the endpoint. The AI your business relies on doesn't start at the network. Agents act inside the machine on files, processes, credentials, and local models that may never touch the network. Network tools have limited visibility in the attack patterns they see. Deep OS integration gives the Falcon sensor visibility and control that's not possible with other endpoint products. And our tamper protection ensures adversaries can't undermine that advantage.
+[03:03]
+And now with endpoint network inspection, Guardian can read AI traffic directly on the device from every app and connect it to the processes, identities, and network activity behind them, visibility that hooks alone can't provide. But not every agent runs on a machine you manage. For those, Guardian's AI gateway is now available, extending the same policies to model calls, approved providers, usage limits, and protection before requests reach the model.
+[03:31]
+One policy, multiple control points, layered defense. But what about the cloud? The other place you run AI. We're extending Guardian to protect agents running there also. Take Aria, a team of LangChain agents hosted on Amazon EKS serving customers. With the Falcon sensor running in the cloud, Guardian discovers the agent, model, and workload, providing one view of your cloud environment. At three AM, an attacker posing as a customer plants a malicious prompt in a support request.
+[04:04]
+Aria's records agent follows it, reads five hundred customer records, and tries to send them out. Guardian sees both halves. SafeMind models read the prompt, which reveals the intent, and the sensor catches the action. The exfiltration stops while Aria continues serving customers. In Aria's cluster and Theo's Mac, it's the same pattern. The attack starts with a prompt, but it lands as an action. Guardian sees both and stops it where it happens.
+[04:31]
+Securing AI agents where they act on the endpoint first, then at the gateway and in the cloud with one sensor, one policy, and one platform. This is Falcon Guardian, security for AI. [upbeat music]

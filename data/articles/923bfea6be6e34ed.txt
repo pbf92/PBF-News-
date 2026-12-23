@@ -1,0 +1,19 @@
+URL: https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/
+TITLE: OpenAI is dropping Intel Mac support for ChatGPT and Codex next month
+OUTLET: 9to5Mac
+
+OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month. Here are the details.
+Existing installations won’t be disabled
+As spotted by MacMagazine, the ChatGPT release notes from December 18 include an important notice for Intel Mac users:
+Support for Intel-based Macs ends January 15, 2027
+On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec), and the Codex IDE extension on Intel-based Macs. Existing installations will not be disabled.
+The note adds that users who have an Apple silicon-based Mac but are running an Intel version of ChatGPT or Codex “can install the native version on the same Mac.”
+In an accompanying support article, OpenAI says that despite dropping official support, it may still release updated builds after the cutoff date, though it will no longer “guarantee compatibility or fixes.”
+If you have an Apple silicon Mac, here’s OpenAI’s official guide to checking which version of the ChatGPT app you’re running:
+- In Finder, select the ChatGPT app.
+- Go to File > Get Info.
+- Check Kind. If you see Application (Intel), install the Apple silicon version. If you see Application (Apple silicon), you already have the native version.
+The company also offers the following guidance for developers running automated Codex jobs:
+If you use codex exec in scripts or continuous integration, check the machine that runs each job. It may be different from the Mac you use for development.
+Move jobs that run on Intel-based Macs to an Apple silicon Mac or a compatible Linux runner. Run each job on the new machine and check that it finishes successfully before you switch over.
+To learn more about the change, including what to do if you manage Macs for your organization, follow this link.

@@ -1,0 +1,65 @@
+URL: https://ppc.land/analytics-debugger-drops-free-app-licenses-and-its-founder-says-sorry/
+TITLE: Analytics Debugger drops free app licenses, and its founder says sorry
+OUTLET: PPC Land
+
+David Vallejo, the founder of Analytics Debugger, today switched off community license access to Analytics Debugger for Apps, a desktop program that shows what tracking data iOS and Android apps send. Licenses already in use are affected too, according to a LinkedIn post by Vallejo published on the evening of December 23, 2026.
+In Short
+The maker of a tool used to check tracking inside mobile apps has ended the licenses that let people use it without paying. That matters to analysts, developers and agencies who test app data only now and then, because their existing licenses no longer work. If you want to keep using the app, the plan on its website costs €6 per license per month before tax.
+Already done, and no excuses
+The change had already happened when it was made public. "I've just disabled community license access to Analytics Debugger for Apps, which means existing community licenses will no longer work," according to Vallejo. The post mentions no grace period and no transfer to another plan.
+It does contain an apology, more than once. "Believe it or not, this is a decision I feel genuinely bad about," Vallejo wrote, adding that the news would disappoint people "who have supported and relied on the tool over the years".
+What is missing is a reason, and that is deliberate. "I'm not going to make excuses or try to justify the decision. I just want to be honest with you and say that I'm genuinely sorry it has come to this," according to the post. Complaints are welcome, Vallejo said, including from anyone who feels like "telling me off".
+What a license costs now
+The product page describes the software as a paid app and lists a single monthly plan. It already showed no free tier earlier on December 23, before the post appeared. The price per license falls as a customer buys more, and the lower rate applies to every license held, not only the additional ones.
+Prices per license: Analytics Debugger. Example bills are PPC Land calculations, before tax.
+Each license can be activated on one computer, according to the product page. Installers for Windows and macOS are included, taxes are added at checkout, and the subscription can be canceled at any time. No annual plan is listed.
+That last detail is where the first visible complaint landed. One commenter, a web application developer, called it "totally fair to charge" but asked for something "between €6/month and free". The commenter would pay €6 a year personally to avoid asking a manager for approval, but not €6 a month for a tool needed "maybe 30 days a year in total".
+The sum is small. The paperwork, for an employee in a large company, may not be.
+From free tool to paid app
+The software grew out of a tool Vallejo built for internal use. In a January 2024 blog post, the app was described as free for everyone who stayed subscribed to a newsletter. Users created an account and then a license at no cost. Sponsorship was optional: sponsors avoided the reminder screens and the delays placed on certain features.
+The same post carried a caveat. Vallejo wrote that it was unclear how long the arrangement would last.
+Traces of the older model were still online this month. The project's community page said on December 7 that members could use its debugging tools at no cost, with Pro licenses for the app offered to sponsors as an extra. The company's tools page, by contrast, labels version 2.0.0 of the app "Paid".
+This is the awkward end of freemium, the model in which free users are meant to lead to paying ones. A large software company can carry the free side for years. For a small specialist business, every free user is also someone who may need support.
+Why checking an app is harder than checking a website
+On a website, anyone can open the browser's own tools and watch tracking requests leave the page. Google also offers a free browser extension for its tags, and merged two versions of Tag Assistant into one in January 2025.
+Apps are more closed. Their analytics usually run through a tracking SDK, a block of outside code built into the app, and an outsider has no simple window onto it. Analytics Debugger for Apps displays that activity on a computer as it happens. It covers Firebase Analytics, Google Analytics 4, Adobe Analytics and Snowplow, with a layout for each, according to the product page.
+For marketers, the stakes are practical. If an app records a purchase twice, or not at all, the error flows into campaign reports and can mislead the automated bidding that relies on them.
+Google has a free option for its own product. DebugView, part of Firebase, shows events from a development device in near real time, once debug mode has been switched on with a command on Android or a launch setting in Apple's Xcode. Without it, events are generally grouped and uploaded about once an hour, according to Google's documentation. DebugView does not cover Adobe Analytics or Snowplow.
+Manual checking is possible as well, though it is not gentle. A Google guide from December 2024 set out a four-stage process for confirming consent settings in Android apps by reading technical logs. More recently, Google published instructions that let AI coding agents add Analytics to iOS and Android apps, which makes tracking quicker to install. Someone still has to confirm that it works.
+One developer, many tools
+Vallejo's work reaches further than this one app. In March 2025 the developer released a free library that stores ad click IDs from Google, Facebook, TikTok and Microsoft. Vallejo was also credited with the service behind a consent-reading tool published by Stape in September 2024. Last month, Vallejo documented how Google's tag holds each visitor's country and region inside the page.
+The post names only Analytics Debugger for Apps. The company's separate browser extension, which covers more than 60 analytics vendors, was labeled free on its homepage on December 17. Several smaller code libraries are listed as open source.
+The post does not say how many people held community licenses, whether sponsors are affected, or whether a cheaper or annual plan is being considered.
+Key facts
+- Product: Analytics Debugger for Apps, version 2.0.0 on the company's tools page
+- Company: Analytics Debugger S.L.U.
+- Change: community license access disabled, existing community licenses included
+- Announced: December 23, 2026, in a LinkedIn post by founder David Vallejo, later edited
+- Price: €6 per license per month, €5.50 from five licenses, €5 from ten, before tax
+- License limit: one computer per license
+- Runs on: Windows and macOS
+- Inspects: iOS and Android apps using Firebase Analytics, Google Analytics 4, Adobe Analytics or Snowplow
+- Product page: Analytics Debugger for Apps
+Timeline
+- January 2, 2024: Vallejo describes the app debugger as free for newsletter subscribers, with optional sponsorship
+- September 8, 2024: Stape's consent parser is published, built on a service credited to Vallejo
+- December 25, 2024: Google publishes a guide to checking consent settings in Android apps
+- January 2, 2025: PPC Land reports that Google has merged its Tag Assistant tools into one extension
+- March 2025: Vallejo releases a library for storing ad click IDs
+- November 10, 2026: Vallejo documents the location data held by Google's tag
+- November 10, 2026: Firebase introduces Analytics instructions for AI coding agents
+- December 7, 2026: The project's community page still offers members its debugging tools at no cost
+- December 23, 2026: Community license access to Analytics Debugger for Apps is disabled
+Related PPC Land coverage
+- Google tag already knows each visitor's country and leaves it on the page: Vallejo's findings on location data inside Google's tag.
+- Google teaches AI coding agents to wire Analytics into iOS and Android apps: The Firebase instructions that let coding assistants set up app tracking.
+- New client-side library for tracking ad click IDs launched: Vallejo's free code for keeping click IDs from several ad platforms.
+- Google unifies Tag Assistant tools after user feedback: How Google's free website tag checker became a single extension.
+- New Google technical guide shows how to validate app privacy consent settings: The manual route to checking consent in Android apps.
+- New Consent Parser Tool simplifies Data Consent Management: Stape's tool for reading consent choices, built on Vallejo's work.
+Summary
+- Who: David Vallejo, founder of Analytics Debugger, and the people who used the app on community licenses.
+- What: Community license access to Analytics Debugger for Apps was disabled, leaving a paid plan from €6 per license per month.
+- When: December 23, 2026, with immediate effect.
+- Where: Announced on LinkedIn; it applies to the Windows and macOS program that inspects iOS and Android apps.
+- Why: Vallejo gave no reason and declined to justify the decision. It matters because app tracking is harder to check than website tracking, and errors carry through to campaign reports.
