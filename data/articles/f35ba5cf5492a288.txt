@@ -1,0 +1,61 @@
+URL: https://ppc.land/google-ads-lets-advertisers-bin-its-ai-written-copy-in-bulk/
+TITLE: Google Ads lets advertisers bin its AI-written copy in bulk
+OUTLET: PPC Land
+
+Google Ads has published instructions for removing the ad assets its own AI creates from several campaigns at once, using the Associations report, according to a Google Ads help page titled "Remove Google AI-generated assets". The page carries no date. PPC News Feed reported it on December 22, 2026, crediting Hana Kobzová with the find.
+In Short
+Google Ads has a documented way to tick several AI-generated headlines, descriptions or other automated assets in one report and remove them together. It matters to anyone running Search or Performance Max campaigns, because Google's systems can write ad text that the advertiser never typed, and other Google instructions describe deleting it one line at a time. The clean-up gets shorter, but the new page does not say whether a removed asset is gone for good, and another Google help page still says bulk removal is not possible inside Google Ads.
+What the page allows
+Assets are the pieces from which Google assembles an ad: headlines, descriptions, links, images and so on. Some are supplied by the advertiser. Others are produced by Google, either written by its AI from landing pages and existing ads or generated automatically as so-called dynamic assets.
+The help page covers both kinds. "You can use bulk removal when you want to clean up your asset reports," it says. "If you find multiple system-generated assets or dynamic assets that don't align with your goals, you can select them all and remove them in one step." The action applies to Search and Performance Max campaigns.
+Google lists three benefits. The first is time, since removing assets together helps avoid "repetitive 'find and delete' actions." The second is reach across a campaign: "You can remove assets at the campaign level, rather than per ad, helping to reduce the chance that the asset serves in an ad that you missed." The third is brand control.
+That second point is the most consequential. According to Google, "If you remove an asset from one ad, it won't show up in other ads within the same campaign." A headline rejected in one place is therefore rejected across the whole campaign.
+There is a further effect on landing pages. "When you remove an asset, it can also help prevent serving as a final URL expansion," the page says. Final URL expansion lets Google send a click to a different page on the advertiser's site from the one the advertiser chose. The wording is cautious: removal "can also help," which falls short of a guarantee.
+How bulk removal works, in four steps
+Two conditions apply first. According to Google, an account needs an active Search or Performance Max campaign, and there must be Google AI-generated or dynamic assets in its Associations report. The documented sequence is:
+- "Go to the Associations report within the Assets menu."
+- "Find the Google AI-generated assets or dynamic assets that you want to remove."
+- "Check the checkbox next to the status button for each asset you want to select."
+- "Select Remove to apply this action to all selected assets."
+Dynamic assets and AI-generated assets can be selected in the same batch. The page mentions no maximum number of assets per action.
+Google's own pages disagree
+Is this new? That depends on which Google page is consulted.
+In June, PPC Land covered a rewritten help document on AI Max reporting which said bulk removal of these text assets could not be done in the Google Ads interface. That sentence was still live on December 22, 2026. "While it isn't possible to remove Google customized text assets in bulk within Google Ads, this option is available when using the Google Ads API and Google Ads Editor," the reporting page states.
+A separate page, on turning text customization on or off, says something else. It tells advertisers they can "view and remove customized text assets in bulk by going to Assets in the Campaigns menu, filtering the view by Added by: Google AI, selecting the checkbox next to the asset, and selecting Remove."
+The two statements cannot both be right. A bulk route inside the interface is therefore described in two places and denied in a third. What the undated page adds is a dedicated set of instructions, the Associations report as the location, and explicit coverage of dynamic assets and Performance Max.
+All four pages as they read on December 22, 2026.
+Is a removed asset gone for good?
+The new page does not say. Another help page does, at least for AI-written text. "When a Google customized text asset is removed, it is permanently removed," according to Google's page on text customization in Performance Max. For Search ads, advertisers deleting a single asset are asked to acknowledge that the removal is permanent.
+Whether the bulk route shows the same warning is not stated, nor is whether Google's AI may later write a near-identical line. The page also gives no launch date, does not list which asset types count as dynamic, and does not mention generated images or video.
+Removing an asset is different from switching off text customization, the setting that lets Google's AI write the copy. When that setting is disabled in Performance Max, according to Google, "assets will be reported as 'Removed' and no longer serve." For accounts running custom experiments, Google says text assets must be removed in the base campaign, not in the treatment campaign, and that the removal carries over if the Sync setting is on.
+Why it matters for marketers
+Much of this machine-made creative now arrives by default. Automatically created assets, the earlier name for text customization, do not count towards the limit of 15 headlines and four descriptions in a responsive search ad. The setting is on by default in Performance Max. In Search, campaigns already using it were moved from September 1 to AI Max, Google's bundle of AI features for Search, with text customization switched on.
+Images have followed. Since December 4, Google has taken pictures from landing pages by default for newly created Performance Max campaigns, even where the account-level setting for dynamic images is off.
+Google offers controls that act earlier. In February, it opened text guidelines to advertisers worldwide, allowing up to 25 excluded terms and 40 messaging restrictions per campaign. Those rules shape what the AI writes. Bulk removal deals with what it has already written, and it still depends on somebody opening the report and reading the copy.
+For an agency with dozens of campaigns, or a company in a regulated sector where one wrong claim is a compliance matter, deleting by the batch removes a repetitive chore. Deciding which lines should go remains the advertiser's job.
+Key facts
+- Source document: Remove Google AI-generated assets, Google Ads Help, no publication or update date shown
+- Reported: December 22, 2026, by PPC News Feed, crediting Hana Kobzová
+- Campaign types: Search and Performance Max
+- Location in Google Ads: Assets menu, Associations report
+- Assets covered: Google AI-generated (also called system-generated) assets and dynamic assets
+- Scope of a removal: all ads within the same campaign
+- Label for AI-written text in asset reports: "Google AI" in the "Added by" column
+- Other bulk routes named by Google: Google Ads API and Google Ads Editor
+Timeline
+- February 26, 2026: Google opens its text guidelines beta to advertisers worldwide
+- June 23, 2026: Google revises its AI Max reporting page, which says bulk removal is not possible in the interface
+- September 1, 2026: Search campaigns using automatically created assets start moving to AI Max
+- December 4, 2026: Image extraction becomes the default for new Performance Max campaigns
+- December 22, 2026: PPC News Feed reports the help page on bulk removal, while Google's AI Max reporting page still says it is not possible within Google Ads
+Related PPC Land coverage
+- Google quietly rewrites AI Max reporting docs - DSA deadline moves to 2027: How Google's June revision described asset reports and the limits on removing AI-written text.
+- Google Ads broad match campaigns face AI Max auto-upgrade on September 1: Which Search campaigns were converted and which settings were switched on.
+- Google turns on PMax image extraction by default from December 4: Why the account-level image setting stopped protecting new campaigns.
+- Google's text guidelines beta goes global for AI Max and Performance Max: The limits advertisers can place on AI-written copy before it runs.
+Summary
+Who: Google Ads, and advertisers running Search and Performance Max campaigns. Hana Kobzová spotted the page.
+What: Instructions for selecting several AI-generated and dynamic assets and removing them in one action, with each removal applying across the campaign.
+When: The help page is undated. It was reported on December 22, 2026.
+Where: In the Associations report, within the Assets menu of Google Ads.
+Why: Google says the feature saves time and helps advertisers make sure assets match their brand. It arrives as more ad text and images are generated by default.

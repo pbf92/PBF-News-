@@ -1,0 +1,17 @@
+URL: https://primexbt.com/news/zcash-jumps-25-and-bitcoin-reclaims-47500-after-anthropic-publishes-claudes-post/
+TITLE: Zcash jumps 25% and Bitcoin reclaims $47,500 after Anthropic publishes Claude's post-quantum research notes
+OUTLET: PrimeXBT
+
+Zcash surged and Bitcoin posted a smaller gain after Anthropic published cryptography research notes covering both networks. The Bitcoin note points to potential problems in a proposed quantum security upgrade and suggests fixes.
+Zcash's ZEC token jumped 25% on Tuesday after Anthropic published a repository of cryptography research notes with entries for Zcash and Bitcoin. The company described them as rough notes and working ideas meant to advance the discussion of cryptography.
+ZEC spiked from around $600 to as high as $750 shortly after the research surfaced. Bitcoin saw a smaller 5% gain to reclaim the $47,500 level.
+For Zcash, Claude built 12 experimental ledger versions using different cryptographic techniques to assess privacy and scaling under post-quantum schemes. The note says much of that functionality could be retained, but several privacy and security trade-offs still had to be worked out.
+What Claude found in the Bitcoin proposal
+The Bitcoin note reviews a design that developer Antoine Poinsot and nine collaborators posted on Dec. 7. The design proposes a new kind of output with an everyday script using small P-521 signatures and a permanent post-quantum backup script.
+Among the potential problems is a loophole that would let wallets keep using quantum-vulnerable signatures after their planned phase-out. The Dec. 7 design also had a rule called the Tripwire that would have disabled the P-521 scripts under a set condition. The note says of an opt-out from that rule: "So as long as hybrids are permanent, the Tripwire is in effect optional."
+The note also warns that backup keys can spend coins from the first day. If a hardware wallet checked the everyday script and trusted a connected computer for the backup, a compromised computer could take the coins.
+Developers have already revised the design
+Bitcoin Core developer Pieter Wuille posted a revised proposal called Waystone on Dec. 17, removing the Tripwire and the expectation that P-521 scripts would be disabled. Post-quantum backups remain possible under Waystone but are not required, so Bitcoin Magazine says the note's points on backups, payment channels and block space bear on the new version.
+On block space, the note calculates that a block holds 4,728 payments made with today's Taproot outputs, against 321 through stateless SHRINCS post-quantum backups. It says letting one signature serve many inputs would make a 20-input backup spend 90% smaller, but that saving must be built into the first rules or prepared for in the first wallets, because a later soft fork cannot make an existing script cheaper.
+Sources: Anthropic, The Block, Bitcoin Magazine
+Trading involves risk.
