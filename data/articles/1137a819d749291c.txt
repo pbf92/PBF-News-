@@ -1,0 +1,28 @@
+URL: https://www.thekeyword.co/news/magnite-variable-take-rate
+TITLE: Magnite Starts Varying Its Fee on Each DV+ Ad Impression
+OUTLET: www.thekeyword.co
+
+Magnite is changing the fee it keeps on individual ad impressions sold through DV+, its programmatic platform, so that more bids clear the price floors publishers set. The company described the feature, which it calls Variable Take Rate (VTR), in a Magnite blog post on 21 December, together with early results from a test against a control group.
+A take rate is the share of each transaction that a supply-side platform keeps for itself. With VTR, Magnite can take less on a single impression when a smaller cut would let a bid win, while the publisher’s average take rate across the month stays within a monthly limit set for that publisher.
+How the Fee Changes on Each Impression
+Magnite starts from a gap in how auctions work. Two bids at the same price, it says, “may have different chances of winning because platform fees can affect whether each clears the publisher’s floor.” A bid that sits just above the floor before fees can fall just below it after them, and the impression goes unsold or goes to another buyer.
+VTR adjusts the fee on those impressions. Machine learning decides when to do so, using historical data and conditions in the live auction. Magnite says buyers can compete for inventory “without raising their bid CPMs,” the price paid per thousand impressions, and that “the resulting CPMs remain unchanged.”
+The limit is set on the month, not on the impression. Adjustments stay “within the publisher’s aggregate monthly take rate limit,” according to the post. It does not say how far the fee can move on any one impression, or whether it rises on some impressions to balance the ones where it falls.
+What Magnite’s Test Found
+Magnite compared publishers with VTR switched on against a randomised control group where it was off. Among the publishers in the test, the company says, VTR “was associated with” 21% higher publisher net revenue and a 25% higher fill rate, the share of available impressions that sold. Buyers won 6% more often on inventory where VTR was enabled.
+These are Magnite’s own figures from a test it ran on its own platform. The post does not give the number of publishers or impressions involved, the dates of the test, or how much the average take rate changed. Fill rose faster than net revenue, which implies publishers sold more impressions at a slightly lower average return on each.
+No independent account of the results has been published. The blog post is the only public description of the feature, and it does not say whether publishers can opt out.
+Magnite’s Case Against Google
+Auction rules are ground Magnite has already taken to court. On 16 September 2025 it filed a lawsuit against Google in the US District Court for the Eastern District of Virginia, seeking damages after an April 2025 ruling found Google had “willfully engaged in a series of anticompetitive acts” in the ad exchange and ad server markets. The complaint describes a scheme to lock publishers into Google’s ad server and favour Google’s own exchange.
+The ruling Magnite relied on came from the US Justice Department’s antitrust suit over Google’s ad tech, which The Keyword covered when Google set out its defence in September 2024. In the same September 2025 announcement, Magnite’s chief executive, Michael Barrett, described the company’s goal as “a transparent marketplace that efficiently connects” publishers to buyers. VTR is now a fee that changes impression by impression, and Magnite has published the mechanism and the monthly limit but not the size of the adjustments.
+What Changes for Buyers and Publishers
+For advertisers buying DV+ inventory, a bid that used to lose on fee arithmetic can now win at the same CPM. Nothing in the post suggests buyers need to change how they bid.
+For publishers, the trade is more sold impressions for a fee that now moves with each auction. The monthly limit caps the average, so publishers comparing VTR with a flat fee will need Magnite’s reporting on how their own take rate moved across the month.
+Magnite has been widening the demand it brings to publishers. In November, The Information reported that Magnite and PubMatic had become the first supply-side platforms selling ChatGPT ads to buyers.
+Recap
+What is Magnite’s Variable Take Rate?
+Variable Take Rate (VTR) is a DV+ feature that changes the fee Magnite keeps on individual ad impressions. Magnite described it in a blog post on 21 December.
+How does Variable Take Rate work?
+Machine learning, using historical data and live auction conditions, lowers Magnite’s cut on an impression when that helps a bid clear the publisher’s price floor. Buyers’ CPMs stay the same, and the publisher’s take rate stays within an aggregate monthly limit.
+What does it change for publishers and buyers?
+In Magnite’s test against a control group, publishers saw 21% higher net revenue and 25% higher fill rate, and buyers won 6% more often. Magnite has not said how far the fee can move on a single impression.

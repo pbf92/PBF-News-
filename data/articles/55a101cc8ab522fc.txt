@@ -1,0 +1,37 @@
+URL: https://www.jpost.com/opinion/article-919098
+TITLE: What Anthropic’s Claude can’t tell your doctor – opinion
+OUTLET: The Jerusalem Post
+
+When a surgeon tells a patient that a cancerous tumor can be removed, the natural question is, “How soon?”
+A group of melanoma researchers wondered whether there was such a thing as “too soon.”
+In a randomized trial of 313 people with advanced, operable melanoma, both groups were scheduled for surgery and 18 doses of the immunotherapy drug pembrolizumab (Keytruda). One group would get all 18 doses after surgery. The other would get three before and 15 afterward.
+Moving those three doses mattered. At two years, an estimated 72% of patients who started the drug before surgery were alive without a major setback, compared with 49% of those who had surgery first. Setbacks included a recurrence or tumor growth that made surgery impossible.
+Why might timing matter? When surgeons remove a tumor, some of the immune cells that recognize the cancer go with it. The researchers’ idea was that administering the drug while the tumor was still there might let those cells multiply and help fight cancer elsewhere in the body.
+Imagine a virtual T cell (a white blood cell) that predicts perfectly how an immune cell will respond to the drug. If surgery comes first, the cell we modeled might be in a pathology lab when the patient gets her first dose.
+If we start with a virtual T cell, we might ask, “How will this cell respond to the drug?” If we start with the patient sitting across from her surgeon, we might ask, “Should we give her the drug before we operate?”
+As a founder, I worry about how easily the tools we build and the data we have can end up dictating the scientific questions we pursue. That’s why I encourage my team to ask: “Which questions should we answer?” before asking: “Which questions can we answer?”
+The distinction becomes even more important as AI makes answering the latter extraordinarily fast.
+Five words in Claude Conjectures
+Anthropic recently published Claude Conjectures – hundreds of ideas that its scientists developed with AI. One raises two questions. Do human cells stitch RNA fragments back together after a viral infection? Could that help explain why some people develop autoimmune diseases?
+We can test the first in a lab. To answer the second, we need to follow people over time.
+I’m excited about how fast the lab work can go. We can predict the effect of a genetic change in a virtual cell, test it in real cells, and try again. In a separate experiment on protein production, robots tested over 36,000 mixtures in six rounds. AI used each round’s results to design the next.
+However, it is deeply misleading to suggest we can solve human biology in the lab alone. We could perfect our model of that T cell and never think to change the surgery date.
+Anthropic suggests that the pace of biological discovery may soon depend mainly on how capable AI becomes. In clinical medicine, I think far more hangs on five words that appear in the same statement. AI will accelerate discovery “if given sufficient biological data.”
+Sufficient for what?
+In medicine, we need enough of the right biological data. What counts as the right data depends entirely on the question we set out to answer.
+One public database has six million cells from just 409 patients across 96 treatment regimens. A million cells from one patient still give us just one person’s experience of treatment.
+Doubling enrollment in a trial can give us a better estimate of five-year survival. It won’t let us observe five years of someone’s life in two and a half.
+Medicine’s missing memory
+In May, an OpenAI model disproved a decades-old conjecture in my field, combinatorial geometry. It’s a tough time to be a mathematician. I’ve read plenty of proofs and thought, “I wish I’d thought of that.” I’m still getting used to feeling that way about a machine.
+Mathematics has a long memory. The model drew on number theory to solve a geometry problem. As Mikael Dolsten, Charles H. Jones, and I wrote in Drug Discovery Today’s “Medicine’s missing memory: what AI’s mathematical breakthrough reveals about biomedicine,” we struggle to keep even one patient’s story intact. We may know the day her cancer returned yet have no record of what her immune system was doing when treatment began.
+Consider aging. It’s fascinating to ask which cells age fastest. I want to know why some people reach 100 and still live independently. The blood sample I’d most like to see from a healthy centenarian might be the one she gave at 40.
+I’d compare her blood tests from 40 to 100 with those of people who looked much like her at 40 but began losing their independence at 75. What changed first?
+Researchers found certain gut bacteria unusually common in Japanese centenarians. In the lab, a molecule those bacteria produce inhibited C. difficile, which causes serious intestinal infections. Could it prevent infections in older adults? To find out, we have to go back to people.
+From patients to the lab and back
+That brings me back to melanoma. After three doses and surgery, who still needs the other 15?
+I’d compare blood and tumor samples from patients who relapsed and those who stayed cancer-free. Did different T cells multiply after the first dose? Can those cells kill the patient’s own cancer cells in the lab? The answers could guide a randomized trial to test whether some patients can safely stop early. Every unexpected relapse should send us back to the lab with a better question.
+Studying how immune cells work together across tissues and over time is the essence of systems immunology. At Immunai, we’re building virtual patients – computer models that learn from these histories to estimate how someone might fare under different treatment plans.
+Five years from now, a scientist may have a new idea about why a drug that failed in a trial seemed to help a few patients. What would it be worth to start testing that idea the same afternoon?
+That’s the opportunity I see in collecting a million blood and tissue samples across clinical trials. With patients’ consent, we could track molecular changes in the same people before, during, and after treatment and link those changes to doses, side effects, quality of life, and survival.
+We can always run a better algorithm on yesterday’s data. We can never go back and draw blood the morning before a patient’s first dose.
+Noam Solomon is a mathematician and the co-founder and CEO of Immunai.

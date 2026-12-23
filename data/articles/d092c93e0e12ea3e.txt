@@ -1,0 +1,33 @@
+URL: https://www.techtimes.com/articles/332923/20261223/github-pulls-unofficial-gta-6-pc-port-vodka-developers-move-own-server.htm
+TITLE: GitHub Pulls Unofficial GTA 6 PC Port VODKA; Developers Move to Own Server
+OUTLET: Tech Times
+
+GitHub has disabled VODKA, an unofficial layer for running a leaked Grand Theft Auto VI console build on Windows, along with its entire network of 2,441 repositories, after a copyright notice from Take-Two Interactive that the platform published Tuesday, Dec. 22. The developers have moved to their own server, so the takedown reaches GitHub's copies but not the project itself.
+GitHub says it processed the notice as an allegation of secondary copyright infringement, meaning a claim that a project helps others infringe. Take-Two also alleges that the projects bypass technical protections, but GitHub's note does not address that claim. The silence is not a finding either way. VODKA's creators say they do not distribute the game itself.
+One Notice Reached Every Fork Without Listing Each One
+A fork is a user's linked copy of a repository. GitHub does not disable forks automatically. When a network exceeds 100 repositories, it may disable all of them if the complainant swears that, based on a representative sample, all or most forks infringe to the same extent as the parent. GitHub says that happened here. Its note names no parent repository.
+The filing consists of eight letters covering nine repositories: VODKA, vodka-rdna, VIMP, VI-Engine, FasterMP, AmericasM, ReVIved-MP, furrVI-launcher and ViceM-Project. Six of the eight letters say the activity now extends to unauthorized multiplayer frameworks, not only single-player ports.
+Take-Two Rejects "Bring Your Own Files" Defense
+Take-Two says Xbox and PlayStation 5 builds of the game were obtained and distributed without authorization starting around Nov. 20, the day after the console launch, and that the named projects help turn them into an unauthorized PC version. Against VODKA, it points to the first line of a source file that it says names GTA VI as the target of the project's patches.
+VODKA's creators say they do not distribute the game dump; users must supply their own files. Take-Two calls that approach "intentionally misleading," arguing that the files in question are the leaked builds. These are allegations. No ruling on them was found.
+Why Can Leaked Xbox Code Run on Windows PCs?
+The Xbox Series X uses an AMD x86-64 processor, the same instruction set found in many gaming PCs, so some console code can run directly. What Windows lacks is the console's system software. A compatibility layer rewrites the services the game expects, somewhat as Wine does for Windows programs on Linux, while the console's graphics programs must be converted before they draw correctly.
+That conversion is a weak point. According to a fan-run port tracker, early community builds have shown missing lighting, and busy city scenes can miss frame-rate targets that menus meet. These observations cover the ports generally, not tests of VODKA.
+Modders have used AI tools, including Anthropic's Claude, to help write port code, TweakTown reported.
+Counter-Notice Could Restore Code but Invite Lawsuit
+Repository owners can contest a removal. After a counter-notice, the copyright owner has 10 to 14 days to show GitHub it has filed a court action; otherwise GitHub restores the content. Talkesport reported no public sign of one having been filed.
+Take-Two has been here before. In 2021, developers of re3 and reVC, reverse-engineered versions of GTA III and Vice City, got their code restored through counter-notices. Take-Two then sued them. The claims against the four named defendants were dismissed with prejudice in April 2023, and no settlement terms were disclosed. Those projects involved different code and facts, so the case does not predict what would happen to VODKA.
+VODKA's New Server Sits Outside GitHub's Process
+Developer SKUZA said the team was setting up a self-hosted Git server, and Talkesport reported later Tuesday that it was online with version 0.9.0 listed. Moving puts the code beyond GitHub's takedown procedure, though not beyond copyright law.
+The removal is the latest in a campaign that began days after the leak. A Nov. 24 notice took down a port called Leonida along with 3,007 repositories, and more waves followed, including notices on Dec. 1 and 3 and another on Dec. 15. Notebookcheck reports a running total of more than 19,400 repositories. Forks are included, so that is not 19,400 separate projects.
+Pressure has also gone beyond GitHub: two developers on another port, Whiplash, quit after cease-and-desist letters.
+Fake GTA 6 PC Downloads Carry Password Stealers
+For players, the immediate danger is what they might install while looking for a replacement. Security firm Huntress reported on Dec. 10 that three apparently unrelated malware campaigns were posing as GTA 6 PC ports or emulators, including on GitHub, with password and cryptocurrency wallet theft among the aims. SKUZA separately warned on Dec. 20 that sites posing as VODKA were spreading malware.
+Rockstar sells GTA VI for PlayStation 5 and Xbox Series X|S and has announced no PC version or date. GamesBeat, citing unnamed sources, has reported a planned PC release in early 2027, specifically the first quarter. Neither Rockstar nor Take-Two has confirmed it.
+Frequently Asked Questions
+Is there an official GTA 6 PC download?
+No. Any site or repository offering one is not an official Rockstar release, and security researchers have found malware in some.
+Does removing GitHub forks delete VODKA everywhere?
+No. The action covers repositories on GitHub. Copies on other servers or on users' computers are outside it, though they are not thereby lawful.
+Did GitHub decide VODKA broke the law?
+No. GitHub processed a copyright notice. Whether the projects infringe is a question for a court, and the owners can file a counter-notice.
