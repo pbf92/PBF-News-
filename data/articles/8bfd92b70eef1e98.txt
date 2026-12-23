@@ -1,0 +1,23 @@
+URL: https://cryptobriefing.com/anthropic-claude-5-6-math-restrictions-encryption/
+TITLE: Anthropic’s new Claude models restrict math queries over encryption concerns
+OUTLET: Crypto Briefing
+
+Claude Opus 5.6 and Sonnet 5.6 route risky math, biology and pretraining requests to older models, and mathematicians are not happy.
+Anthropic released its most capable public AI models on Monday, then restricted some of what they can do. Claude Opus 5.6 and Claude Sonnet 5.6 came with what the company calls “conservative” safeguards in fields it considers risky, including biology and mathematics, The Verge reported.
+Math is on the list because modern cryptography is built on it. Anthropic worries its models could be used to break the encryption that helps secure the internet.
+What the safeguards actually do
+The models launched on December 21, 2026. Anthropic pitches them as upgrades for coding, analysis and design work, and pricing is the same as for the 5.5 versions.
+The catch is a set of classifiers. These are automated filters that flag a query as high-risk before the new model answers it.
+Flagged requests are not refused outright. They are rerouted to the previous generation, Opus 5.5 or Sonnet 5.5.
+The redirect is triggered in three areas: biology, cryptography and large language model pretraining. Pretraining is the expensive first stage of building a new AI model, and Anthropic has blocked Claude from helping with it.
+AI, tech, and the markets they move, in one daily briefing.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+The pretraining safeguard applies only to Opus 5.6. It reportedly reroutes an estimated less than 0.1% of total sessions.
+On biology, Anthropic rates Opus 5.6 as compliant with its CB-2 biology risk threshold.
+Mathematicians push back
+Critics say the filters catch legitimate academic work. Research in number theory, algebraic geometry and complexity theory can reportedly trip the classifiers.
+Anthropic has acknowledged that the classifiers are intentionally broad. The company says it plans to refine them over time so they interfere less with benign academic work.
+Why this matters beyond the math department
+Anthropic’s system card explicitly cites concerns that advanced math capabilities could open new approaches to breaking cryptographic codes. The company also held the models back from general release until it had built enough safeguards.
+Anthropic has not said its models can break encryption today. It has said it would rather not find out the hard way.
+Disclosure: This article was edited by Diego Almada Lopez. For more information on how we create and review content, see our Editorial Policy.

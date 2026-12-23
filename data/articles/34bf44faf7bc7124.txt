@@ -1,0 +1,67 @@
+URL: https://ppc.land/when-one-youtube-creator-drives-70-of-sales-google-calls-it-a-risk/
+TITLE: When one YouTube creator drives 70% of sales, Google calls it a risk
+OUTLET: PPC Land
+
+Google has documented a Merchant Center report that groups a retailer's YouTube affiliate results by product category instead of by individual item, and names the point at which dependence on one creator becomes a problem: more than 70% of a category's sales. The report is described in a Merchant Center Help article titled "About top tagged product categories report", which carries no publication date and was live on December 22, 2026. According to Google, it "organizes your YouTube affiliate performance by category rather than individual items."
+In Short
+Google has a report that shows shops which types of products YouTube creators are promoting for them, and which types actually sell. It matters to any brand paying creators commission through YouTube Shopping, because a list of thousands of single products can hide the fact that one creator, or one category, is carrying the results. Merchants can read creators, videos, sales, commission and clicks per category in one table, although Google does not say which countries or accounts have it.
+What the report counts
+The YouTube Shopping affiliate program pays creators a commission when viewers buy items the creators have featured. Creators do this through product tagging, which attaches an item from a shop's catalog to a video, a Short or a live stream. Until a sale happens, the merchant owes no commission, which is the usual affiliate arrangement.
+Merchant Center's Analytics tab already ranked creators, videos and products. Google's general help article on YouTube affiliate analytics, as it read in November, described those three lists and made no mention of product categories. The category report adds a fourth angle. It "combines your YouTube Shopping sales, creator tags, and viewer engagement data on your Analytics tab," according to Google.
+Ten metrics are listed. The definitions below are Google's own.
+Two of those lines deserve a second look. Gross sales includes "cart cross-sells", so the figure beside a category is money driven by tags in that category, not necessarily money spent on products from it. A viewer who clicks a tagged lipstick and also buys a hairdryer could lift the total credited to beauty. And conversion rate here is measured from clicks on a tag to orders, not from video views, which makes it a test of the shop's page and price more than of the video's reach.
+How the report is opened
+According to Google, the path inside Merchant Center has four steps:
+- Go to Marketing in the navigation panel.
+- Select YouTube affiliate.
+- Open the Analytics tab.
+- In the "Top tagged product categories" card, choose the option to view all tagged product categories.
+The categories are not drawn up by YouTube. They are "based on the product categories or product type [product_type] defined in your catalog," according to the help article. Product type is an optional field in the product feed, the file that tells Google what a shop sells, and retailers fill it with their own labels, such as "Home > Women > Dresses > Maxi Dresses". A shop with untidy labels will therefore get an untidy report.
+The three thresholds
+Google attaches numbers to three situations in which it says the report is useful.
+At 1.0%, a category gets one order for every 100 clicks on its product tags. Google gives no source for any of the three figures, and does not present them as averages from the affiliate program.
+The report also comes with prompts. Google describes "real-time, contextual cards that automatically highlight high-potential gaps such as categories with high conversion rates but lack creator participation, and recommend targeted campaigns to drive performance." Whether the 70%, 60-day and 1.0% marks are what trigger those cards is left unsaid.
+Google's proposed remedies tend to involve more activity on YouTube. For a category that leans on one creator, the article speaks of "allowing you to diversify your creator base with flat fee deals", meaning payment agreed in advance rather than a share of sales. For weak spots elsewhere, it mentions sending out product samples, or reviewing "pricing and landing pages to reduce funnel drop-off." The flat fee suggestion shifts the risk: a commission is owed only when something sells, while a fixed payment is owed either way.
+Where the page and the table part ways
+Some of the promised uses are hard to match to the listed columns. Google says merchants can discover "whether short or long-form video content drives the most sales for your categories." Yet the table defines a single content count that adds Shorts, long-form videos and live streams together, and none of the ten metrics is split by format.
+The zero-tag use case raises a similar question. According to the article, the report shows "top product categories with creator tags for the defined time period." A category with no tags would not obviously belong on that list, and Google does not explain how it would appear. Also missing are the countries covered, any minimum sales volume, how often the data refreshes and how long after a click a sale still counts.
+A test version for developers
+The same breakdown exists for companies that pull their data through software. Google's Merchant API guide to YouTube affiliate performance, last updated on December 14, 2026, lists a view called youtube_product_category_tagged_stats_view. It returns creator and video counts, gross and net sales, commissions, views, clicks, impressions, orders and conversion rate for each product type.
+Of the nine YouTube views in that guide, it is the only one still in alpha, Google's label for an early release. "Features and functionality are subject to change, and may be updated or discontinued," the guide states. Access requires a Merchant Center account that takes part in the affiliate program and a login with the "Performance and insights" role. The help article does not apply the alpha label to the report inside Merchant Center.
+Why it matters for marketers
+The number of creators a merchant might have to track has grown fast. In March, YouTube cut the entry bar for the affiliate program from more than 10,000 subscribers to 500, when it ran in 12 countries. By September, the company counted more than 1.3 million creators and set a target of 35 countries by the end of December. YouTube's own eligibility page listed 26 countries and regions on December 20.
+Reporting has been catching up. On August 24, Google moved YouTube affiliate clicks out of the "Organic" total in Merchant Center, giving them a traffic value of their own and warning of a one-time drop in organic figures. That change showed merchants how much traffic creators send. The category report addresses what the traffic is for.
+It also lands on the opposite side of a tool creators already have. In November, YouTube said Studio would suggest products for affiliate creators to tag, with estimated commission rates attached. Creators are steered towards products; merchants are shown which categories lack creators. In both cases, Google holds the data on each side of the deal and suggests the next one. A merchant comparing YouTube with other sales channels would still need its own order records, since every figure in the report comes from Google's count.
+Key facts
+- Report name: Top tagged product categories report
+- Product: Google Merchant Center, YouTube affiliate section, Analytics tab
+- Program: YouTube Shopping affiliate program
+- Source document: "About top tagged product categories report", Google Merchant Center Help, undated, live on December 22, 2026
+- Metrics: Ten, from creators who tagged to conversion rate
+- Thresholds named: Over 70% of a category's sales from one creator; zero creator tags in 60 days; conversion rate below 1.0%
+- Category source: Product categories or product type [product_type] in the merchant's catalog
+- API equivalent: youtube_product_category_tagged_stats_view, alpha, v1alpha endpoint, in a guide last updated December 14, 2026
+- Countries and launch date: Not stated
+Timeline
+- March 27, 2026 - YouTube opens the Shopping affiliate program to creators with 500 subscribers, in 12 countries
+- June 18, 2026 - Mexico and Argentina join through Mercado Libre, taking the program to 14 countries
+- August 6, 2026 - The United Kingdom becomes the 15th market, with six retailers
+- August 24, 2026 - Merchant Center separates YouTube affiliate clicks from organic traffic
+- September 23, 2026 - YouTube sets a target of 35 affiliate countries by year-end and cites more than 1.3 million creators
+- November 6, 2026 - YouTube says Studio will suggest products for affiliate creators to tag
+- December 14, 2026 - Google's Merchant API guide, listing the category view in alpha, is last updated
+- December 22, 2026 - The help article on the top tagged product categories report is live, without a publication date
+Related PPC Land coverage
+- Google Merchant Center organic traffic drops in August 24 reporting change - How YouTube affiliate clicks were given their own traffic value.
+- YouTube Studio now suggests products for affiliate creators to tag - The creator-side shelf of recommended products and estimated commissions.
+- YouTube creators in 35 markets to earn shopping commissions by year-end - The expansion target and enrolment figures given in September.
+- YouTube Shopping commission payouts double as enrolment tops 1.3M - YouTube's claim that creator payouts doubled in a year, without a base figure.
+- YouTube opens Shopping affiliate program to creators with 500 subscribers - The March change that widened the pool of eligible creators.
+- YouTube Shopping affiliate program gains Mercado Libre, reaches 14 countries - The program's arrival in Mexico and Argentina.
+- YouTube opens Shopping affiliate program to UK creators with six retailers - The British launch and its first merchants.
+Summary
+Who: Google, and the merchants that pay creators commission through the YouTube Shopping affiliate program.
+What: A Merchant Center report that groups YouTube affiliate results by product category, with ten metrics and prompts about gaps such as strong-selling categories that few creators promote.
+When: The help article is undated and was live on December 22, 2026. Google gives no launch date for the report.
+Where: In Merchant Center, under Marketing, YouTube affiliate, Analytics. No countries are named.
+Why: Google says the report simplifies tracking across thousands of items and exposes weak points, among them categories where one creator accounts for more than 70% of sales. For marketers, it shows where creator spending is concentrated, using figures counted by Google.

@@ -1,0 +1,66 @@
+URL: https://ppc.land/recruiters-can-ignore-this-eu-hiring-ai-it-still-decides-watchdog-says/
+TITLE: Recruiters can ignore this EU hiring AI. It still decides, watchdog says
+OUTLET: PPC Land
+
+The European Commission has built an artificial intelligence tool that reads CVs, scores them and ranks the people behind them. Recruiters may overrule the ranking or skip it altogether. That does not make the choice a human one, according to an exit report by the European Data Protection Supervisor (EDPS), dated December 21, 2026 and published a day later.
+The EDPS polices the EU's own institutions on both data protection and AI. Its 74-page report closes a nine-month trial run of an "AI regulatory sandbox", a supervised setting in which a developer and a regulator work through the rules before a system goes live. The system was the Job Matching Application, or JMA, developed by the Commission's human resources and digital services departments.
+In Short
+The EU's privacy watchdog tested a Commission hiring tool and concluded that choosing whom to interview with its help counts as a decision made by a machine, even though recruiters are free to ignore the scores. That matters to anyone who applies for a job at the Commission, and to any company that calls its scoring software a mere aid while nobody checks the people at the bottom of the list. The Commission may still use the tool, but it has to show that nothing less intrusive works as well, set a minimum number of applications in advance, and give rejected candidates a real review by a person.
+Why an optional ranking still counts as a decision
+EU privacy law restricts decisions taken by software alone when they seriously affect someone. For EU institutions the rule sits in Article 24 of Regulation (EU) 2018/1725, the counterpart of Article 22 of the General Data Protection Regulation (GDPR), which covers companies.
+The Commission described its tool as an aid. The JMA "is designed to support, rather than replace, human assessment, and its use is optional", the report says. Recruiters can open every application, with or without the scores.
+The EDPS looked at what would happen in practice. Recruiters could in theory read everything, but "it is highly unlikely that they will do so", according to the report. Nor would an internal policy ordering them to do so solve the problem, because it would defeat the purpose of a tool meant to sort through large volumes. "Using the JMA would, in that sense, nearly always imply that at least one application will not be reviewed manually," the regulator wrote.
+So the unread candidate settles the matter. For that person, no human was involved at all. The consequence is serious enough to trigger the law, because not being invited "effectively denies that person an employment opportunity and places them at a serious disadvantage compared with higher-ranked applicants".
+This was not a fight. The Commission itself acknowledged that the interview decision is automated decision-making in the legal sense.
+How the tool scores a CV
+According to the report, matching works in five steps:
+- Requirements are extracted. The system pulls job requirements from the vacancy notice or job description. The recruiter can edit them, add new ones and give each a weight.
+- CVs are read and indexed. Text is extracted from CVs and motivation letters, then turned into numbers so that the system can search by meaning instead of exact words.
+- A first score sets an approximate ranking. This "semantic score" is a weighted average of how closely the CV matches each requirement. The relevant CV passages are highlighted on screen.
+- A second score is added for some candidates only. A large language model scores those who appear to match best, from 0 to 100, with a written justification for each requirement.
+- The recruiter picks from the list. Selected names go onto a list of people who could be interviewed.
+Recruiters are instructed to give priority to the language model's score. The model comes from an outside supplier, which the report does not name, and its inner workings are closed, so the Commission cannot retrain it.
+Three legal routes, one of them open
+A decision made solely by software is prohibited unless one of three exceptions applies. The EDPS went through each.
+The third route comes with a warning. "It is not sufficient to indicate that the volume of applications is too high," the report states. Instead, the Commission should define, document and communicate in advance an objective threshold, tied to the number of applications, below which the tool cannot be used. The report suggests no figure.
+It also recommends something sturdier: a formal Commission decision covering all categories of staff, with procedures, thresholds and safeguards. That would open the second route.
+What a rejected candidate is owed
+General statements about AI will not do. The vacancy's privacy notice should explain each step of the scoring, and say plainly that "not all applications, especially those with a low semantic or LLM score, will be reviewed by a recruiter".
+Candidates who then ask why they were turned down are entitled to more. The recommended reply has five parts:
+- the list of skills drawn from the vacancy or added by recruiters
+- the order of importance given to those skills
+- the personal data used to assess them
+- both scores the candidate received
+- a reminder of the right to human review, to give their point of view and to contest the outcome
+The algorithm and the exact weightings can stay private. That follows a line set by the EU's top court in February 2025, which Germany's highest civil court applied to SCHUFA credit scores in October.
+Human review has to be more than a signature. The right "requires a genuine and substantive human review", according to the report, and the Commission has to clarify who carries it out, whether that person can change the result, and whether the check goes further than confirming that the score was calculated correctly. The UK regulator took a similar position on December 9.
+Twin CVs, one difference
+How can anyone tell whether a score is biased when no one knows the "right" score for a CV? The Commission's answer was to create sets of near-identical CVs in which only the signals of one characteristic change, such as a name suggesting a man or a woman. Consistent gaps between the scores point to bias. The EDPS found this method, known as counterfactual testing, "acceptable".
+It has limits. Changing a candidate's age also changes years of experience or creates career gaps, which makes the cause of a lower score hard to isolate. Test data were another headache. Fully artificial CVs proved difficult to make realistic, so the Commission anonymised real ones and added invented details.
+Only the language model's score was tested for bias. The semantic score, which produces the first ranking, was not, and the EDPS says it should be tested too or its exclusion justified. Combinations of characteristics must also be tested before the system is put into service. The report describes the method in detail but publishes no bias results.
+Nor is one clean test enough. When a supplier updates or withdraws a model, earlier results may no longer hold and testing has to be repeated. The regulator's conclusion applies well beyond hiring: whoever builds a product on someone else's AI model remains responsible for the finished system, even when the supplier holds the key information.
+What this means for advertisers and ad tech
+The findings bind no private company. They are preliminary advice to one EU institution, and the report says it is neither a certification nor an audit. Still, the reasoning addresses a question that marketing teams face too: when does a score become the decision?
+Recruitment advertising is the closest case. The EU AI Act lists as high-risk any AI used for recruitment or selection, "in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates". Targeted job ads therefore share a legal category with the Commission's CV tool. Meta already limits targeting for employment campaigns under its special ad category.
+A second finding cuts the other way. The Commission may later use the JMA for headhunting, meaning it would pick people from existing talent pools and invite them to apply. That choice is also made solely by software, the EDPS concluded, yet it falls outside the restriction. Vacancies are public, anyone can apply, and those invited get no advantage afterwards. In other words, the software's choice of whom to approach was treated more lightly than its choice of whom to turn away. The report does not discuss advertising, and any parallel with audience selection is PPC Land's own reading. Consent would be the legal basis for using personal data in headhunting, the EDPS agreed.
+The report lands as other authorities close in on the same point. France's CNIL said on December 11 that a score can itself be the decision, even when another company delivers the outcome. The European Data Protection Board, which brings together national regulators, has chosen automated candidate screening as its joint enforcement topic for 2027. That exercise falls under the GDPR, which covers private employers.
+The Commission is no stranger to its watchdog either. In December 2024 the EDPS reprimanded it for targeting ads on X using sensitive personal data.
+A rulebook still being written
+Much of the trial took place without the documents meant to guide it. The high-risk rules were pushed back to December 2, 2027 by a July 2026 amendment, and the technical standards that explain how to comply are mostly drafts.
+The last item left a gap. Organisations deploying certain high-risk systems must assess the effect on people's rights before first use, a duty separate from the privacy-focused data protection impact assessment. The Commission produced two drafts but could not finish. National regulators are practising as well: the Dutch authority's own trial of these assessments attracted 25 sign-ups for 10 planned places.
+"Sandboxing the sandbox"
+The EDPS was testing itself too. EU countries must set up AI sandboxes, but for the EDPS it is optional, and it has not yet decided whether to open a permanent one.
+"This pilot was a learning exercise - in the best sense of the term, we were 'sandboxing the sandbox'," Wojciech Wiewiórowski, the Supervisor, said in a press release. "The EU's approach to AI must lead by example, proving that innovation and the protection of fundamental rights can go hand in hand."
+The bill for one system on five topics was considerable.
+Even so, the regulator says it could not judge whether the JMA as a whole complies with either law. Its overall verdict was that compliance with the AI Act "is feasible and can be achieved in practice, ideally by introducing safeguards from the very beginning". A general guide to human oversight measures will follow, and voluntary follow-up work with the Commission runs until May 31, 2027.
+The report does not say when the JMA will enter regular use, how many applications it would handle, or how the language model performed in the bias tests.
+Key facts
+- Document: The EDPS AI Regulatory Sandbox Pilot Project - Exit Report: Regulatory learnings and preliminary recommendations, 74 pages, dated December 21, 2026
+- Press release: EDPS publishes first Exit Report on AI regulatory sandbox pilot project, December 22, 2026
+- Reference number: AIRSPP-2025-08
+- System: Job Matching Application (JMA)
+- Developer and future user: European Commission, Directorates-General for Human Resources and Security (DG HR) and for Digital Services (DG DIGIT)
+- AI Act classification: high-risk, Article 6(2) and Annex III, point 4(a); transparency duties under Article 50 also apply
+- Five topics covered: bias, risk management, human oversight, fundamental rights impact assessment, selected data protection aspects
+- Laws applied: Regulation (EU) 2024/1689 (AI Act), as amended by Regulation (EU) 2026/1744; Regulation (EU) 2018/1725 (data protection rules for EU institutions)
+- Legal status: preliminary guidance reflecting the syste
