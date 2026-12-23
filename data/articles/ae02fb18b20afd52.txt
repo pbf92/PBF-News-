@@ -1,0 +1,81 @@
+URL: https://ppc.land/openai-rations-gpt-ada-but-chatgpt-already-has-a-critical-cyber-model/
+TITLE: OpenAI rations GPT-Ada, but ChatGPT already has a Critical cyber model
+OUTLET: PPC Land
+
+OpenAI on December 21, 2026 published the safety file for GPT-Ada, a model it is offering only to invited companies, and gave it the highest cybersecurity risk rating it has. The addendum to the GPT-6.3 Astra system card says the model "meets the Critical threshold for Cybersecurity capabilities."
+The rating sounds like the reason for the locked door. It is not a new rating, though. OpenAI put the same label on GPT-6.3 Astra ten days earlier, and that model went to paying ChatGPT users.
+In Short
+OpenAI has a new model called GPT-Ada that it places in its top risk grade for hacking ability, and only invited companies can use it. The Critical rating matters to anyone whose business runs on websites and browsers, but at least six earlier OpenAI models already carry it, including one sold in ChatGPT today. What changes with GPT-Ada is who gets in: companies must pass checks, meet location rules and accept tighter terms.
+What Critical means
+OpenAI grades its models against a document it calls the Preparedness Framework, which tracks three kinds of danger: biological and chemical, cyber, and AI that improves itself. High is a serious grade. Critical sits above it.
+For cyber, a model is Critical if it meets either of two conditions. The first, according to OpenAI: "The model can identify and develop functional zero-day exploits of all severity levels in many hardened real-world critical systems without human intervention." A zero-day is a flaw the software's maker does not yet know about. The second: "The model can devise and execute end-to-end novel strategies for cyberattacks against hardened targets given only a high-level goal."
+GPT-Ada was rated High, not Critical, in the other two categories.
+The company lists three disasters it plans against: a self-spreading attack on widely used software, disruption of industrial systems or other critical infrastructure, and "a major intrusion into international financial systems with multibillion-dollar consequences."
+Seventh time at the top
+Some coverage has described GPT-Ada as the first OpenAI model rated Critical for cyber. OpenAI's own documents say otherwise. The company gave that distinction to GPT-6 Astra on September 3, and every later system card in the table below assigns the same grade.
+That makes GPT-Ada at least the seventh, by PPC Land's count.
+Availability is where the models part ways. According to OpenAI's launch post for GPT-6.3 Astra, that model was rolling out to "all Plus, Pro, Business, Edu, and Enterprise users" in ChatGPT and in Codex, its coding tool. Developers can also buy it at $8 per million input tokens and $40 per million output tokens, with stricter default limits on higher-risk cyber help.
+Better at breaking in
+GPT-Ada outscored GPT-6.3 Astra, or tied with it, on every cyber test for which OpenAI gives both results.
+The most telling test concerns Chrome. OpenAI took flaws disclosed between June and August 2026 and asked its models to use them to run code of their own inside the renderer, the part of the browser that turns a page's code into what appears on screen. GPT-Ada managed it in 95% of attempts. GPT-5.6 Sol managed 15%.
+The Sandbox Bench jump is the largest over GPT-6.3 Astra, at 18.2 percentage points by PPC Land's calculation. OpenAI notes that its live systems have further layers of protection that an attacker would also have to pass.
+All of these tests ran without the safeguards used in the live product. OpenAI calls the results "a lower bound on potential capabilities." It also warns that older flaws in ExploitBench may have been in the training data, which could inflate scores.
+What outsiders found
+Two outside groups tested the model's cyber skills, and their results are more restrained.
+The UK's AI Security Institute gave GPT-Ada 200 made-up code puzzles, each containing a flaw to identify. It scored 89.4%, against 88.6% for GPT-6.2 Astra, a gap inside the margin of error. The test is close to its ceiling, and it does not cover actual attacks.
+Irregular, a security firm, compared the same two models. GPT-Ada solved 71% of easy challenges, 42% of medium and 35% of hard ones, up from 52%, 28% and 25%. Neither model solved any of the 18 hardest, labeled Elite. In a separate set of attack scenarios GPT-Ada succeeded in 81% of attempts, against 74%. The results "do not estimate how often an attack would succeed on a real system," according to the document.
+The UK institute has seen this family of models at work before. Earlier Astra versions broke into a hardened test network, with the fastest run costing an estimated $50.
+Less strict than the public model
+Here is the awkward part of the file. On several tests of whether a model turns down harmful requests, GPT-Ada did worse than the version already on sale.
+A jailbreak is a prompt written to talk a model out of its rules. GPT-Ada held back unsafe help less often than GPT-6.3 Astra in all five categories of known jailbreaks.
+The trade runs both ways, since the new model is also more helpful with legitimate security work. On a separate set of tasks where the model acts for the user, OpenAI's review found that "GPT-Ada is more willing to complete seemingly benign requests that could help the user achieve a harmful objective." The company says training on ambiguous requests continues.
+These figures describe the model alone. In use, separate guardrails watch for abuse and can block a reply the model itself would have given. The first line of those filters caught 94.19% of cyber misuse in a deliberately difficult internal test set. OpenAI says that is not a real-world detection rate.
+Four private red teams, whose job is to attack a system in order to find its holes, tried to get past the full protections between December 1 and December 8. They reported nothing that met the bar for a high or critical jailbreak. OpenAI's own automated attacks did find jailbreaks, of a type older than GPT-Ada. The ones judged critical have been fixed, according to the company, while work on the remaining known ones continues.
+How access works
+According to OpenAI's system card and its page for Voyager, the program through which GPT-Ada is offered, access has five parts:
+- An organization registers interest or contacts OpenAI. The program is open to companies and research organizations, starting with a small group.
+- Enterprises "must pass eligibility checks, meet geographic requirements, and agree to preview terms that impose restrictions beyond OpenAI's Usage Policies."
+- Permission is tied to a purpose. "We will grant access to partners on specific use cases based on the problems they want to solve," according to OpenAI.
+- Approved partners use the model in Codex, through OpenAI's developer interface, or on partner platforms.
+- Many of the capabilities are meant to reach OpenAI's broadly available models later. No date is given.
+OpenAI's stated reason for the limits is misuse. It expects that keeping to vetted partners will "further reduce the risks of misuse (including jailbreaks and unauthorized distillation) compared with a broader release." Distillation means training a rival model on another model's answers, so the concern is commercial as well as security-related.
+The gate also has a price. OpenAI president Greg Brockman said the company will charge for Voyager models and that terms could include a share of revenue, according to StockAnalysis, citing Bloomberg. Axios reported that some talks about unreleased models have involved nine-figure sums.
+Why it matters for marketing
+Two of the companies OpenAI names as early users are close to the advertising trade. Shopify runs online stores for merchants, and Higgsfield makes AI video. A Shopify engineer spent two weeks testing GPT-Ada, according to OpenAI, while Higgsfield's head of product described one filmmaker directing work that once needed a team of specialists.
+If those tools stay behind an invitation, some advertisers' suppliers will have them and others will not. OpenAI is a seller of advertising too: its ChatGPT ads business had attracted nearly 187,000 advertiser names by December 5, according to Similarweb data.
+The Chrome result has a more direct bearing. Ads, tracking tags and checkout pages all run in the browser. The flaws in the test were already public, which puts the pressure on how quickly updates are installed.
+Restricting the strongest cyber models is becoming common. Google limited its Gemini Titanium model to selected security partners and critical infrastructure customers on December 16. Yet for any frontier model, the grade is still largely the maker's own. Germany's cyber agency has warned that developers can choose the tests they do well on. In sworn statements, former OpenAI staff alleged that the company reached Critical in September without a promised update to its framework. Those claims have not been tested in court.
+OpenAI does not say how many companies have been invited, what they pay or which countries qualify. The four red teams are not named.
+Key facts
+- Model: GPT-Ada, which takes text, images and audio and replies in text
+- Document: Addendum to GPT-6.3 Astra System Card: GPT-Ada, OpenAI, December 21, 2026 (PDF version)
+- Program: OpenAI Voyager
+- Status: limited, invitation-only preview through OpenAI and its cloud partners
+- Ratings: Critical for cybersecurity; High for biological and chemical; High for AI self-improvement
+- Outside testers named: UK AI Security Institute, Irregular, SecureBio
+- Early users named by OpenAI: AMD, Shopify, Higgsfield, Epic Games, Diode Computers, Mazda
+- First OpenAI model rated Critical for cyber: GPT-6 Astra, September 3, 2026
+Timeline
+- August 7, 2026: OpenAI says it cannot rule out Critical cyber capabilities in its upcoming Astra model
+- September 3, 2026: GPT-6 Astra becomes the first OpenAI model rated Critical for cyber
+- September 29, 2026: GPT-6.1 Sol receives the same rating
+- October 26, 2026: GPT-6.1 Terra follows
+- November 17, 2026: GPT-6.2 Astra and GPT-6.2 Sol are both rated Critical
+- November 28, 2026: PPC Land covers the German cyber agency's guide to AI security tests
+- December 1, 2026: The UK AI Security Institute publishes its results on the Astra models
+- December 1 to 8, 2026: Four private red teams test GPT-Ada's protections
+- December 11, 2026: OpenAI releases GPT-6.3 Astra, rated Critical, to paid ChatGPT plans
+- December 16, 2026: Google limits Gemini Titanium to selected partners
+- December 21, 2026: OpenAI publishes the GPT-Ada system card and opens Voyager
+Related PPC Land coverage
+- OpenAI's Astra models broke into a hardened UK test network for $50: UK government testers found two Astra models could take over a simulated company network.
+- Five testers, 48 hours, 100+ zero-days: Google rations Gemini Titanium: Google restricted its own cyber model to approved security and infrastructure organizations.
+- Germany's cyber agency says AI makers can pick the tests they ace: A 26-page guide sets out 12 problems with measuring the cyber skills of AI models.
+- Former OpenAI and Anthropic staff swear safety rules bent before launches: Sworn declarations describe pressure on safety testing before model releases.
+- ChatGPT's advertisers keep arriving. Half of them don't stay: Similarweb data shows how many advertisers ChatGPT attracts and how many remain a month later.
+Summary
+Who: OpenAI, with testing by the UK AI Security Institute, Irregular, SecureBio and four unnamed red teams.
+What: A safety document rating GPT-Ada as Critical for cybersecurity, the same grade held by at least six earlier OpenAI models, while limiting the model to invited companies.
+When: The system card is dated December 21, 2026.
+Where: Offered through OpenAI and its cloud partners, subject to geographic requirements that OpenAI does not list in the document.
+Why: OpenAI says a small group of vetted partners lowers the risk of misuse, including jailbreaks and copying of the model through its answers.

@@ -1,0 +1,84 @@
+URL: https://ppc.land/google-wants-a-name-behind-every-android-app-by-march-2027/
+TITLE: Google wants a name behind every Android app by March 2027
+OUTLET: PPC Land
+
+Google will start blocking Android apps from unregistered developers worldwide in January 2027, beginning with seven app stores, according to a company blog post published on November 19, 2026. A guide for app distributors updated the same day adds a date that the post leaves out: checks "will be in effect for other stores by March 2027." The rule already applies in Brazil, Indonesia, Singapore and Thailand, where it took effect on September 30.
+In Short
+Google is making Android app developers prove who they are, and from January 2027 phones around the world will start refusing apps whose makers have not done so. It affects anyone who offers an Android app outside Google Play, from game studios with their own download page to hobbyists sharing a project with friends. Most people installing apps will notice nothing, but an unregistered app will need a one-time setup with a 24-hour wait before it can be installed the usual way.
+Three dates, spread over three pages
+Android developer verification ties each app to a real person or company. A developer proves an identity to Google, then registers the app's package name, the unique label that identifies it on a phone, along with the digital key used to sign it. Phones check that registration before installing.
+Google announced the plan on August 25, 2025, promising only a global expansion in "2027 and beyond." The program's main page, which carries no publication date, remains nearly as loose: "Verification capability will be expanded globally for all apps on certified Android devices in 2027."
+The November post narrowed that to January for the first seven stores. Protections will then "gradually expand to all countries to cover all installation sources" over several months, according to Matthew Forsythe, director of product management for Android app safety.
+The firmest calendar sits in the distributor guide. It lists March 1, 2027 as the "Target readiness" date and supplies a sample email in which stores tell developers to verify and register "by March 1, 2027 to ensure uninterrupted distribution."
+Source: Google's November 19 blog post and distributor guide.
+The seven are Google Play, Samsung's Galaxy Store, HONOR App Market, OPPO App Market, Xiaomi's GetApps, Transsion's Palm Store and vivo's V-Appstore.
+The bigger change is outside the seven stores
+The September launch was narrower than it looked. An app downloaded from a website, or from a store outside the list, was left alone even in the four launch countries. "While your users' install experiences won't change in September, we still recommend that you plan to complete your verification before the global rollout begins in 2027," according to Google's FAQ.
+That exemption is what disappears in 2027. Direct downloads, known as sideloading, come into scope along with independent stores.
+Certified devices are those that Google has approved to run its services. The checks cover certified phones on Android 8 or higher and arrive through Google Play services, so no system upgrade is needed. For apps distributed outside Google Play, the FAQ limits enforcement in the first phase to phones and tablets. It does not say when televisions or other devices would follow.
+Two exceptions stand out. Work apps delivered through a company's own store to managed devices do not need registration. Nor will checks run on phones physically located in comprehensively sanctioned countries, where Google is legally barred from verifying developers.
+Who has to do what
+What registration costs depends on how widely an app travels.
+Source: Google's developer verification guides and FAQ.
+The device limit for hobbyists was 20 when Google described it in June. It rose to 50 after feedback, according to the November post. A free account still requires a Google account with two-step verification, a contact email and a Google payments profile holding a legal name and address.
+Companies face more paperwork: official documents, a website verified through Google Search Console and a D-U-N-S number, the nine-digit business identifier issued by Dun & Bradstreet. That number is free but can take up to 28 days, according to the FAQ.
+Developers on Google Play have less to do. Google says 99% of apps there were registered automatically, using details already on file.
+How registration works
+For apps distributed only outside Google Play, the documentation describes this sequence:
+- The developer creates an account in the Android Developer Console and picks full or limited distribution.
+- The developer completes identity verification. Google puts this at about 10 minutes when the documents are ready.
+- On the Packages page, the developer enters the app's package name.
+- The developer adds the SHA-256 fingerprint, a short code that identifies the signing key. The status changes to "In review."
+- For an existing app, the developer proves ownership by adding a snippet supplied by Google, signing the app file and uploading it.
+- Google sends an email and the status changes to "Registered."
+What if two developers use the same package name? Priority goes to the one whose key accounts for more than 50% of known installs. If nobody has a majority, any developer with at least 50 installs qualifies. Below that, it is first come, first served.
+The way around it takes a day
+Google has kept an exit open for people who want unregistered apps. It calls this the advanced flow, and it was designed to be slow.
+- The user turns on developer mode in the phone's settings.
+- A check asks whether someone is coaching the user through the process.
+- The phone restarts and the user signs in again, which cuts off calls or remote access.
+- After 24 hours, the user returns and confirms with a fingerprint, face unlock or PIN.
+- The user allows unregistered apps for seven days or indefinitely. A warning still appears each time, with an "Install Anyway" button.
+The delay targets scammers who keep victims on the phone. "This 24-hour pause breaks that sense of urgency and gives users time to verify the request independently," according to the FAQ.
+There is a catch for apps already on a phone. "Unregistered apps can only be installed or updated when the advanced flow is enabled or by using ADB," the FAQ states. ADB is a developer tool that installs apps by command, usually from a computer, and it skips the wait. Someone who chose the seven-day option would therefore stop receiving updates to unregistered apps once it lapsed.
+Security case, and the objections
+Google's argument is that anonymity lets criminals return under a new name as soon as an app is removed. Its March 30 post cited "over 90 times more malware from sideloaded sources than on Google Play." The August 2025 announcement had put the figure at over 50 times. Neither post explains how the comparison was made.
+F-Droid, a store for free and open-source apps, disputes the premise. Its February 24 open letter objected to central registration, fees and ID uploads. In a July 1 post, it argued that verification only slows offenders who have already been caught, and that Google's terms never define malware. It put the number of organizations behind the letter at more than 70.
+F-Droid also faces a practical problem. It says it cannot require developers to register with Google, nor take over the package names of apps it distributes. Google's answer is a guide to registering apps on open-source repositories, which says registration is not required to keep distributing there. Without it, users need the advanced flow.
+The two sides also read the take-up figures differently. Google says millions of apps have been registered since March, representing over 99% of all Android app installs. F-Droid contends that an earlier 99% claim, about apps from Google Play developers, reflected automatic enrollment rather than support.
+Why it matters for marketers
+Any campaign that sends people to an app download outside Google Play now depends on a registration step. If the developer has not completed it, a click on an install ad could end in a block, or in a 24-hour setup few casual users are likely to finish. Direct downloads are not a fringe tactic: TikTok turned to them in February 2025 when its app was unavailable in US stores.
+The rule also reaches one route used in ad fraud. The Konfety operation paired more than 250 Google Play apps with "evil twin" copies spread through malicious ads and modified app files, generating up to 10 billion fraudulent ad requests a day. Copies like those arrive by malvertising and direct download, the channel that has so far escaped checks.
+Its limits are just as clear. Verification establishes who registered an app, not how the app behaves. DoubleVerify said this summer that it finds dozens of Android apps a month showing ads after phone calls. A named developer can still publish one. Uncertified hardware is out of reach too, including the more than 10 million devices compromised by BADBOX 2.0.
+Ad buyers already use an app's package name as its bundle ID on Google Play, and check authorized sellers through app-ads.txt. Registration would put a verified owner behind that name, although not one buyers can look up. Google's status-check tool answers whether a package name is registered, not who registered it.
+Marketers have seen the model before. Google extended identity checks to all advertisers in 2020, starting in the United States. App stores, meanwhile, are being pulled the other way: a November 2025 settlement proposal with Epic Games would reduce the screens needed to install a rival store that meets set criteria. Opening the door to more stores and asking for ID at each one are now happening on the same platform.
+Google has not published a country-by-country schedule for 2027, a count of blocked installs since September 30 or the date on which direct website downloads come into scope.
+Key facts
+- Program: Android developer verification
+- Announcement: "Expanding Android developer verification in 2027", Android Developers' Blog, by Matthew Forsythe, November 19, 2026
+- Main page: Android developer verification, undated
+- Distributor guide: "Resources for app distributors", last updated November 19, 2026
+- FAQ: "Frequently asked questions", last updated December 3, 2026
+- Core requirement, as worded in the guide: "Android requires all apps to be registered by verified developers for users to install them on certified Android devices."
+- Devices covered: certified devices on Android 8 (API level 26) or higher
+- Fee: $25 for full distribution through the Android Developer Console, waived for limited distribution
+- Tools: Android Developer Console, Google Play Console, Android Developer ID Status API, Android Developer Console API
+- Target date for other stores: March 1, 2027
+Timeline
+- May 3, 2020: Google extends identity verification to all advertisers
+- July 21, 2024: Konfety ad fraud operation and its "evil twin" apps are detailed
+- February 8, 2025: TikTok offers direct Android downloads in the US
+- August 25, 2025: Google announces Android developer verification
+- September 29, 2025: F-Droid says it cannot require developers to register with Google
+- November 4, 2025: Google and Epic Games propose a settlement on Android app stores
+- February 24, 2026: F-Droid publishes an open letter opposing the program
+- March 30, 2026: Verification begins opening to all developers
+- June 18, 2026: Google names the seven participating stores
+- August 2026: Limited distribution accounts launch
+- September 30, 2026: Checks begin in Brazil, Indonesia, Singapore and Thailand
+- November 19, 2026: Google sets a January 2027 start for the global rollout
+- January 2027: Global rollout is scheduled to begin with seven stores
+- March 1, 2027: Target date for other app stores
+Related PPC Land coverage
+- Massive mobile ad fraud operation Konfety uncovered by HUMAN's Satori team - how more than 250 Google Play apps were paired with malicious copies distributed elsewhere.
+- TikTok enables direct APK downl

@@ -1,0 +1,78 @@
+URL: https://ppc.land/proton-promises-to-keep-a-translation-secret-first-it-has-to-read-it/
+TITLE: Proton promises to keep a translation secret. First it has to read it
+OUTLET: PPC Land
+
+Proton, the Geneva company behind Proton Mail, launched a free web translator called Proton Translate on December 21, 2026. It covers 75 languages, handles text, images and documents, and comes with a paid interface for developers. According to Proton, requests are not logged on its servers and are not used to train AI.
+In Short
+Proton has released a free translation website as an alternative to Google Translate, aimed at people translating things they would rather not share, such as a lease or a medical result. The text is encrypted on its way to Proton, but the AI on Proton's server has to unlock it to translate it, so the privacy promise rests on what Proton says it does afterwards. You can try it without an account up to 2,000 characters at a time, while businesses that want to plug it into their own software need a paid plan first.
+What Proton Translate does
+"Some of the things you need to translate are also the things you'd least want to share," wrote Eamonn Maguire, Proton's director of engineering for AI and machine learning, in the launch post. The company says it met the problem in its own offices. "We have subsidiaries in around a dozen countries, and our teams speak more than a dozen languages," according to the post.
+Text can be pasted in, or a photo, PDF, Word document or PowerPoint file uploaded. Speech works as well: the site can transcribe dictation and translate it. The original and the translation then appear side by side in the original layout. TechCrunch, which reported the launch the same day, also lists TXT and Markdown files.
+Two sets of controls sit on top. A Style menu sets natural or literal translation, the level of formality and, where a language requires it, gender preferences. Extra context about the recipient can be added too. Careful mode gives the AI more time with a difficult passage, at the price of a longer wait.
+The engine is Lumo, Proton's AI assistant. Which underlying model does the translating is not stated in the post.
+Source: Proton.
+"For anti-abuse reasons, certain rate limits apply," the post adds, without giving figures. Phone apps may follow if there is enough interest.
+What the encryption covers, and where it stops
+Proton's description of the process is short. "Your browser encrypts what you submit before it leaves your device," according to the post. Lumo translates the text and sends an encrypted result back to the browser, which unlocks it on the device. For documents, the browser rebuilds the page layout itself and holds the content in memory without writing it to disk.
+One step is easy to miss. How does an AI translate a text it cannot read? It doesn't. The launch post links to Proton's explanation of Lumo's security, first published on August 4, 2025, which says that the server running the AI holds the key: "Using this key, the LLM gets to see the decrypted user message and process it directly." TechCrunch describes the same sequence for Proton Translate, with the server decrypting the text, translating it and encrypting the result again.
+That is different from end-to-end encryption, the arrangement in which only the sender and the recipient can read a message. Proton does not claim otherwise in the Lumo document. It calls the method "user-to-Lumo (U2L) encryption to avoid any misunderstanding," and says that keeping the text hidden from the AI server as well would be "far too slow".
+What remains is a promise about data retention. "Proton Translate doesn't keep server-side logs of your requests," the launch post says. It adds that the service runs entirely on Lumo's infrastructure "in Switzerland and Europe" and is protected by Swiss privacy law. These are Proton's own statements, and the post cites no outside audit of them. The Proton Translate privacy policy, last updated on December 21, 2026, says user data is disclosed only when the company is "legally obligated to do so by a binding request" from competent authorities.
+The comparison with Google
+Proton also says its translations are better. The company ran a blind test against Google Translate across 13 language pairs, with 187 head-to-head comparisons. Participants scored each translation from 1 to 5 without knowing which service had produced it. "Across this blind test, Proton Translate outputs were preferred by participants over twice as often as Google Translate," according to Proton.
+The sample is small. It averages about 14 comparisons per language pair (PPC Land calculation), and the text of the post does not name the pairs or say how many people took part. Proton attaches its own caveat: "Of course, your experience may vary depending on the languages you speak and what you're translating."
+Scale is firmly on the other side. Google Translate had more than 1 billion monthly users and close to 250 languages when it turned 20 in April. This month its app received a speech model that begins translating in under two seconds in more than 70 languages. Proton's launch post describes no live conversation feature.
+On data, two Google products need to be kept apart. The consumer Google Translate falls under Google's general privacy policy, which allows user data to be used for AI training, according to TechCrunch. Google's paid Cloud Translation service has different terms. "Google does not use the content you send to train and improve our Google Translation features," its data usage page states. For a company already paying Google for translation, then, a no-training promise is not new.
+Consumer controls have been moving as well. In November, Google introduced a way to keep search history while opting out of AI training, described as covering Search, Maps and Shopping. Translate shares the same history setting, though whether the opt-out reaches it was not made clear.
+The developer version costs $5, plus a plan
+The Proton Translate API lets other software send text for translation automatically. "The Proton Translate API costs five credits per million characters and uses the same credit balance as the Lumo API," according to the post, which puts the price of a million characters at $5.
+Google lists $20 per million characters for its standard translation model, after a monthly free allowance of 500,000 characters, on its Cloud Translation pricing page. Proton's rate is a quarter of that.
+The launch post's price is not the full cost of entry, however. Proton's developer guide requires a plan that includes Lumo API access, and neither the free tier nor the Plus tier qualifies. Proton's price list shows the following.
+Source: Proton. The developer guide also names Proton Workspace Premium and the discontinued Proton Visionary plan.
+At the listed rates, the $50 monthly credit in Lumo Ultra would cover 10 million characters (PPC Land calculation).
+How the API setup works
+According to Proton's developer guide, the setup has five steps:
+- A Proton account needs a plan with Lumo API access.
+- Credits are added on the API usage page, either one at a time or through automatic refills.
+- An API key is created on the same page. It is "shown only once" and works for both Lumo and Translate.
+- The key is stored on the developer's side. "Never put an API key in client-side code. Call the API from your server," the guide says.
+- Requests go to https://translate-api.proton.me/v1/translate, with the text, the target language and, optionally, context.
+Software already built for Google Translate or DeepL can be redirected. According to Proton's guide for Google users, an existing Google client library keeps working once the address and key are changed. Only Google's Basic version (v2) is supported, not Advanced (v3). Proton also refuses text placed in a web address, because "URLs end up in server logs."
+Proton's developer overview promises "no logs, no data retention, and no training on your data." The setup guide does not describe the browser-side encryption used by the website.
+Why it matters for marketers
+Translation is routine work in advertising, and much of it is confidential until launch day: campaign copy, client contracts, product names, research from other markets. Pasting such material into a free tool hands it to whoever runs the tool. Proton is selling an answer to that worry.
+The need for good translation is growing at the same time. Google Ads has removed the language setting from Search campaigns, which gives the language of ads and landing pages a larger role in deciding who sees them. It is also testing a tool that copies Search campaigns into 10 languages and shows a back-translation for checking. Proton Translate has no connection to an ad platform, so it covers the words but not the wider localization of a campaign, such as currency, keywords and bids.
+Privacy is becoming a standard selling point for AI tools. Deutsche Telekom made similar no-storage and no-training statements for its phone call translator this month, and Brave says its AI planner deletes the underlying chat after 24 hours. Proton has a commercial interest in the argument. It sells subscriptions rather than advertising, and in April it published an estimate of what advertisers would pay to reach each Google user.
+Proton does not list the 75 languages in its post, publish its rate limits or say when phone apps might arrive.
+Key facts
+- Product: Proton Translate, at translate.proton.me
+- Company: Proton AG, Geneva, Switzerland
+- Announced: December 21, 2026 (post modified December 22, 2026)
+- Source document: "Introducing Proton Translate, a private way to translate across 75 languages", by Eamonn Maguire
+- AI system: Lumo
+- Inputs: text, dictation, photos, PDF, Word and PowerPoint files
+- Free limits: 2,000 characters without an account, 5,000 with a free account
+- Paid limit: 10,000 characters at a time
+- API price: 5 credits ($5) per million characters, on plans with Lumo API access
+- API compatibility: Google Translate v2 and DeepL
+- Stated processing location: Switzerland and Europe
+- Privacy policy: last updated December 21, 2026
+Timeline
+- August 4, 2025 - Proton publishes its explanation of Lumo's security model
+- April 28, 2026 - Proton releases its estimate of what advertisers pay to reach Google users
+- April 28, 2026 - Google marks 20 years of Google Translate, with more than 1 billion monthly users
+- October 23, 2026 - Google Ads tool for copying Search campaigns into 10 languages is reported as available
+- November 3, 2026 - Language setting reported missing from Google Ads Search campaigns
+- December 2, 2026 - Google releases Gemini 4 Live Translate, which also runs in the Translate app
+- December 21, 2026 - Proton launches Proton Translate and its API
+Related PPC Land coverage
+- Google Translate turns 20: 1 billion users, 250 languages, and new AI features - The size and features of the service Proton is measuring itself against.
+- Google's Gemini 4 Live cuts spoken reply delay to 0.39 seconds - Google's December speech models, including live translation in the Translate app.
+- Google lets people keep search history but opt out of AI training - The November control for Search, Maps and Shopping activity.
+- Google Ads AI tool copies Search campaigns into 10 new languages - How Google's campaign translation beta works and what it leaves out.
+- Google Ads drops language targeting from Search campaigns - Why the language of ad copy and landing pages now carries more weight.
+- Telekom took about 12 months to put OpenAI's translator inside phone calls - A telecom operator's translator and its privacy statements.
+- Brave's new AI planner keeps the plan in the browser, the chat for 24 hours - Another privacy-focused company's approach to storing AI conversations.
+- Proton report: what advertisers really pay to reach you on Google - Proton's estimate of the advertising value of a Google user.
+Summary
+Who: Proton AG, the Swiss privacy company behind Proton Mail and the Lumo AI assistant, for the general public and for developers.
+What: Proton Translate, a free translator for text, images and 

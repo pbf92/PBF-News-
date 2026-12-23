@@ -1,0 +1,44 @@
+URL: https://www.eurekalert.org/news-releases/1157122
+TITLE: A pilot analysis weighs the reach of air pollution alerts against potential health gains in China
+OUTLET: EurekAlert!
+
+At a fixed warning threshold, alerts covered a smaller share of unsafe person-days under the tighter air quality
+standard in a pilot analysis for China. An Analysis published in Health Data Science on August 25, 2026, by
+Pengfei Li, Jingyi Wu, Yongkang Yang and Tao Xue examines this problem using 2023 data for China. The
+team used cardiovascular mortality associated with short-term fine particulate matter exposure to compare the
+potential health gains from different warning thresholds with the share of unsafe person-days covered by alerts.
+“Tightening the daily PM2.5 standard is a critical step toward cleaner air, yet if public warning thresholds
+remain unchanged, alerts will cover a shrinking share of unsafe days and preventable health risks,” says the
+leading author [Pengfei Li, National Institute of Health Data Science, Peking University]. “Our pilot analysis
+offers a quantitative way to weigh potential health gains against public disruption, showing why warning
+thresholds should be recalibrated alongside stricter standards to better protect cardiovascular health.”
+Two thresholds matter in this comparison. The paper considered daily average PM2.5 standards of 75 and 60
+micrograms per cubic metre. Exposure above the applicable standard counted as unsafe in the model, while a
+warning for heavy or more severe pollution was triggered above 150 micrograms per cubic metre. Tightening
+the standard expands the set of days considered unsafe, including days when concentrations still fall below the
+warning threshold.
+The team applied a well-developed health impact assessment model on a common grid covering China. The
+model was used to estimate deaths attributable to exposures above each standard. The researchers measured
+disruption as the share of unsafe person-days covered by a warning. They measured potential benefit as the
+share of attributable cardiovascular deaths that warnings might avert.
+Under the older standard, alerts for heavy or more severe pollution covered 8.6% of unsafe person-days and
+were estimated to avert 32.1% of cardiovascular deaths attributable to exposure above that standard. Under
+the tighter standard, the corresponding figures were 5.4% and 21.7%. Each pair refers to the exposures
+defined as unsafe under its own standard. The study did not measure deaths prevented after alerts were
+issued.
+Giving the two percentages equal weight and taking their difference yielded a candidate warning threshold of
+about 90 micrograms per cubic metre under the newer standard. This result depends on how disruption is
+weighed against health gains and on how people respond to a warning. The pilot assumed warnings would
+produce a protective effect and did not provide a detailed analysis of uncertainty, sensitivity or robustness.
+Different weights could yield a different threshold.
+The authors identify further questions for real-world warning systems. The relationship between concentration
+and health effects can be nonlinear. Co-occurring pollutants complicate the task of separating their effects, and
+health outcomes can lag behind exposure. The authors call for modelling these factors, studying protective
+behaviour and checking predictions against outcomes such as hospital admissions before settling on
+thresholds for specific health outcomes.
+“China’s updated air quality standards reflect a sustained commitment to curbing pollution-related health
+burdens, particularly as extreme events such as dust storms and wildfires make acute pollution spikes
+increasingly consequential,” The corresponding author Tao Xue added. “Moving forward, validating warning
+models against real-world clinical data, such as hospital admissions, while accounting for co-occurring
+pollutants, lagged effects, and how people actually act on alerts will be essential for building truly healthoriented early warning systems.”
+Disclaimer: AAAS and EurekAlert! are not responsible for the accuracy of news releases posted to EurekAlert! by contributing institutions or for the use of any information through the EurekAlert system.

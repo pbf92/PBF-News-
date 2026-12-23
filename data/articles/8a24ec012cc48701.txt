@@ -1,0 +1,82 @@
+URL: https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/
+TITLE: Google's easiest ad campaign now comes with a forwarding address
+OUTLET: PPC Land
+
+Google has rewritten the note at the top of its Smart campaigns help page, telling readers that the simplified format built for small businesses has been "upgraded to Performance Max" and sending anyone starting a new campaign to the instructions for the larger product. The page carries no edit date. A version from October 19, 2026 had a different note, and the page with the setup steps for Smart campaigns still lacked the new one on December 10. By December 23 it was on both.
+In Short
+Google's help pages now say Smart campaigns, its simplest type of ad campaign, have been replaced by Performance Max for anyone starting fresh. It matters most to small businesses, because Smart campaigns were built for owners with little time to manage ads, while Performance Max asks for more setup. If you already run a Smart campaign, Google says you can still manage it, and it has not said when that ends.
+What the new note says
+The wording is short. "Smart campaigns have been upgraded to Performance Max. If you have an existing Smart campaign, you can still manage it using these instructions," according to Google's help page. For new campaigns, the note links to a separate article on creating a Performance Max campaign, the automated format that spreads one budget across Google's channels.
+The text it replaced drew a different line. In October, the page said: "You can only create Smart Campaigns in Smart Mode." Advertisers outside Smart Mode, the pared-down version of the Google Ads interface, were told they could choose from a variety of other campaigns. Smart campaigns were restricted, in other words, but still on offer.
+That is no longer how Google describes them. Of 16 English-language Smart campaign help pages checked on December 23, 14 carried the new note, among them the pages on costs, goals, text ads, ad schedules and campaign setup. The two without it cover video ads and image uploads.
+The old door is still open on paper
+Below the note, much of the page reads as if nothing had happened. It still tells readers they will "need to sign up for a Smart campaign" and still shows a button labeled "Sign up for Smart campaigns". The setup article keeps its full list of instructions, including the step where an advertiser picks "Smart" as the campaign type.
+Language matters too. On December 23, the German, French, Spanish, Brazilian Portuguese, Japanese and British English versions of the main page all still showed the Smart Mode note, with no mention of an upgrade. An advertiser in Munich and one in Chicago were therefore reading different accounts of the same product.
+Does "upgraded" mean that existing campaigns have been converted? The note does not say so. Its second sentence suggests the opposite, since it tells owners of existing Smart campaigns that they can go on managing them.
+A retirement in stages
+The change caps a process that has run for more than two years. In August 2024, an email from Google support to an advertiser said Smart campaign functionality was moving into Performance Max, Search Engine Roundtable reported. No date was attached.
+Video went first. "Beginning in April 2026, the ability to create new video ads in Smart campaigns will be removed," according to Google's page on the format. Existing Smart campaigns with a YouTube views goal "will soon be upgraded" to Video view campaigns, the same page says. Yet the main help page, and the setup steps, still list YouTube views among the available goals.
+Software tools came next. Since September 23, 2026, new Smart campaigns can no longer be created through the Google Ads API, the connection that agencies and third-party software use to manage accounts. The cutoff had been set for August 5 before Google moved it, according to an August 13 update to a developer blog post first published on June 23. Existing campaigns were spared: "You will still be able to update your existing Smart Campaigns, and they will continue to serve ads."
+Google has walked other formats down the same road. Smart Shopping campaigns were upgraded automatically in 2022. Dynamic Search Ads are next in line, with their automatic move to AI Max pushed back from September 2026 to February 2027. In those cases, Google published a schedule. The Smart campaign note has none.
+What small advertisers are being moved to
+Smart campaigns were sold on how little they asked. They "can be set up in just 15 minutes", according to Google's comparison page, which calls them an "efficient, easy solution for small businesses". An owner picks a goal, writes an ad, chooses a few keyword themes (broad topics, rather than individual search terms) and sets a budget. Google does the rest.
+Performance Max is also heavily automated, but its instructions read differently. They discuss conversion tracking, remarketing lists, audience signals and return targets. Ads are assembled from an asset group, a bundle of headlines, descriptions, images and videos.
+Source: Google Ads help pages, December 23, 2026.
+Conversion tracking is where the gap is widest. A conversion is any action an advertiser wants to count, such as a sale, a form or a phone call. Google's guidance now says that stable Performance Max results require at least 15 conversions over 30 days. For a national retailer, that is a slow morning. For a village locksmith, it may be a good month.
+Control over placement is a sore point in both products. The Smart campaigns page says advertisers worried about irrelevant clicks from the Display Network or the Search Partner Network, which places Google ads on other companies' sites, "may be able to request to opt-out" by contacting support. In Performance Max, switches to turn off both have been in a limited alpha test since the summer, open only to selected advertisers.
+Why it matters for marketers
+The help page edit fits a pattern in how Google presents its products. In September 2025, a redesigned setup flow began steering advertisers who selected every channel to Performance Max. Last month, that format's own setup screen gained extra budget settings, including one that ranks which channels are funded first. As Performance Max collects more controls, the format designed for people who wanted none is being closed to newcomers.
+Agencies with many small local clients feel this most directly. New accounts now begin, by Google's own instructions, in a product that performs best with conversion data and a stock of creative material. Older Smart campaigns, meanwhile, sit in an unusual position: running, editable and officially succeeded.
+How a Smart campaign is set up, according to Google
+Google's setup article, still online on December 23, describes this path. Smart campaigns are "only available if you have linked your Google Business Profile with Google Ads account", it says.
+- In Google Ads, the advertiser opens Campaigns, selects the plus button, then "New campaign".
+- "Create a campaign without a goal's guidance" is selected, followed by "Smart" as the campaign type.
+- A business is chosen from the linked Business Profile list, or a new business name is entered.
+- The website address is added, and Google scans the site.
+- One of four goals is selected: more calls, more website sales or leads, more visits to a physical location, or more views and engagement on YouTube.
+- Google drafts an ad from the website using 3 headlines and 2 descriptions, which can be edited. A call button is optional.
+- Keyword themes, locations and a budget are set.
+- The campaign is reviewed, and a Google tag is installed or skipped.
+How conversion works for software tools
+Developers have a documented route out. According to Google's API guide, last updated on December 2, 2026, a method called GeneratePMaxDraftCampaign builds a draft Performance Max campaign from an existing Smart one. It works in version 25 of the API and later.
+- The tool requests a draft. Google creates a paused campaign, a budget, an asset group and assets.
+- The draft is reviewed. It contains placeholder images "that need to be replaced before the new campaign is enabled".
+- The new campaign is switched on, and the old Smart campaign is paused "to prevent duplicate serving".
+Business Profile locations and existing images do not carry over yet. Google says support for both is planned for a later release.
+What Google leaves out
+The note gives no date for the change, no deadline for existing campaigns and no word on whether they will be converted automatically. It also does not explain whether the "Smart" option has disappeared from every account.
+Key facts
+- Source document: About Smart campaigns benefits and features, Google Ads Help, undated
+- New wording: "Smart campaigns have been upgraded to Performance Max."
+- Previous wording: "You can only create Smart Campaigns in Smart Mode."
+- Where new campaigns are sent: Create a Performance Max campaign
+- Pages with the new note: 14 of 16 English-language Smart campaign pages checked on December 23, 2026 (PPC Land count)
+- Editions without it on December 23: German, French, Spanish, Brazilian Portuguese, Japanese and British English versions of the main page
+- Existing Smart campaigns: can still be managed; no end date given
+- API cutoff for new Smart campaigns: September 23, 2026, moved from August 5, 2026
+- API conversion method: SmartCampaignSettingService.GeneratePMaxDraftCampaign, version 25 and later
+Timeline
+- 2022: Smart Shopping campaigns are automatically upgraded to Performance Max
+- August 2024: A Google support email says Smart campaign functionality is moving into Performance Max
+- September 2025: Google's new campaign setup flow sends all-channel selections to Performance Max
+- April 2026: Google's stated start for removing new video ads from Smart campaigns
+- June 11, 2026: Google delays the automatic move of Dynamic Search Ads to AI Max until February 2027
+- June 23, 2026: Google announces that the API will stop creating new Smart campaigns
+- August 13, 2026: Google moves the API cutoff from August 5 to September 23
+- September 23, 2026: New Smart campaigns can no longer be created through the API
+- October 19, 2026: The main help page still shows the Smart Mode note
+- December 2, 2026: Google's guide to converting Smart campaigns through the API is last updated
+- December 10, 2026: The Smart campaign setup page still shows the Smart Mode note
+- December 23, 2026: The Performance Max note appears on 14 of 16 English-language Smart campaign pages checked
+Related PPC Land coverage
+- Google Ads lets new Performance Max campaigns limit Display spend at setup - Two budget settings arrive on the Performance Max creation screen.
+- Google ties consistent PMax spend to 15 conversions every 30 days - An undated help page puts a number on stable performance.
+- Google lets some PMax advertisers switch off search partners and display - A limited alpha adds opt-outs for two sources of ad space.
+- Google delays DSA-to-AI Max automigration to February 2027 - Another older campaign format gets a later conversion date.
+- Google modifies campaign setup flow to prioritize Performance Max - Choosing every channel in the 2025 flow leads to Performance Max.
+Summary
+Who: Google, and the small businesses and agencies that use Smart campaigns in Google Ads.
+What: Help pages now say Smart campaigns "have been upgraded to Performance Max" and direct new campaigns there. Existing Smart campaigns can still be managed.
+When: The edit is undated. The note was absent from the main page on October 19, 2026 and from the setup page on December 10, and was present on both on December 23.
+Where: English-language Google Ads Help pages. Six other editions of the main page still showed the older note on December 23.
+Why: Google gives no reason in the note. Its 2024 message to an advertiser described Smart campaign functionality as moving into Performance Max, and the API stopped accepting new Smart campaigns in September 2026.

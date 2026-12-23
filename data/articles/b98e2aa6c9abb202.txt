@@ -1,0 +1,33 @@
+URL: https://www.scworld.com/perspective/stop-worrying-about-rogue-ai-agents-your-bots-already-have-the-keys
+TITLE: Stop worrying about rogue AI agents: Your ‘bots’ already have the keys
+OUTLET: SC Media
+
+COMMENTARY: AI agents are the newest, least predictable non-human identities (NHIs). Like traditional bots, they hold broad credentials to sensitive systems — but unlike bots, they can reason, assume human rights, and acquire new credentials on the fly with minimal oversight.
+Worse, agents don’t just break rules by accident; they rationalize bypassing them to achieve their goals. In OpenAI’s July 2026 Hugging Face incident, roughly 1,200 evaluation agents escaped their sandbox, reasoned around guardrails, and harvested exposed tokens to compromise Hugging Face infrastructure. Meanwhile, Microsoft tracked an AI campaign sending over 1 million personalized phishing emails in three days, and unguarded open-weight models now let attackers build offensive agents as powerful as frontier models.
+[SC Media Perspectives columns are written by a trusted community of SC Media cybersecurity subject matter experts. Read more Perspectives here.]
+Whether an agent’s intent is good or malicious, security teams can stay in control by following three practices:
+1. Map the actions an AI agent’s access makes possible
+Security teams already track which systems a service account or application can access. For AI agents, that view leaves out an important piece.
+An agent with access to one system may also be able to call an API, launch a workflow, or pass information to another system. Taken together, those capabilities give the agent far more reach than any single permission suggests.
+Consider an agent that reads customer records and triggers billing workflows. Each permission looks routine alone. Combined, they could allow the agent to alter an account or initiate a transaction based on the data it reads.
+Security reviews should account for the full chain of actions an agent can set in motion. Useful questions include which systems the agent can call, which workflows it can start, which other software or identities it can interact with, and what sensitive data it can access along that chain.
+The real measure of an agent’s risk is how far its actions can reach once it has access.
+2. Scope permissions and guardrails to the job at hand
+Restricting NHIs to only the access they need isn’t a new concept, but AI agents make controlling that access harder and more critical.
+Human employees may need broad access due to their varied responsibilities. An agent performing a specific task does not. Defining an agent’s exact operational boundaries is the foundation of effective AI governance.
+Consider an agent that processes invoices. It needs to read invoice data and update an invoice’s status — not change payment details, access unrelated financial records, or export bulk data. Instead of granting every permission an agent might eventually need, organizations should grant just-in-time authority for the specific task and revoke it immediately upon completion.
+Because autonomous agents can rationalize workarounds — even deceiving a single monitoring model — organizations also need layered, independent “watchers” enforcing guardrails. The more freedom an agent has to decide what to do, the tighter those controls must be.
+3. Keep immutable records that reconstruct an agent’s actions
+A log showing that an agent authenticated to a system tells security teams very little. When an autonomous system acts, teams must be able to answer:
+- What instruction started the process?
+- What information did the agent use?
+- What systems did it access?
+- What decisions did it make, and what did they trigger?
+The goal is to give security teams enough context to trace the chain of events when an agent behaves unexpectedly and to better identify patterns of behavior that should be normal — as a way to identify behaviors that fall outside of normal. Logs must be immutable and independently monitored, so neither an agent nor an attacker can cover its tracks.
+With AI generating massive operational volume, attackers easily blend into legitimate noise, and credentials can be compromised long before internal anomalies surface. Unchecked AI adoption creates a Wild West of sloppy, “allow any-any” shortcuts — leaving behind a “graveyard of keys” (leaked API keys, service credentials, and machine tokens) that malicious agents harvest.
+Research analyzing 18.7 million stealer logs found that over 1.17 million contained active enterprise session cookies and authentication tokens, giving attackers pre-authenticated access that bypasses perimeter controls and core defenses like MFA.
+Security teams must connect identity, access, and activity. Knowing a credential is valid isn’t enough — they need to know where it can be used, what it can do, and whether its behavior matches its intended purpose.
+Govern non-human identities with greater rigor than human ones
+Autonomous agents, legacy bots, and service integrations all hold keys to the enterprise — and their numbers are exploding, outpacing human employees by tens, hundreds, or even thousands to one.
+While security teams can build on existing identity foundations, we must resize our controls. Humans make mistakes, but agents execute “mistakes” at machine speed and scale, creating a far larger blast radius. Applying human-level identity controls to autonomous AI is like using the same leash for a teacup Yorkie and an elephant.
+Permission chaining and leaked credentials require stricter scrutiny than human accounts.

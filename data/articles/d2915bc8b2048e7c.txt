@@ -1,0 +1,88 @@
+URL: https://www.saastr.com/we-went-from-30-ai-agents-to-21-and-6-do-most-of-the-work-our-top-10-learnings-from-a-full-year-the-agents-021/
+TITLE: We Went From 30 AI Agents to 21, and 6 Do Most of the Work. Our Top 10 Learnings From a Full Year: The Agents #021
+OUTLET: saastr.com
+
+A year ago, running SaaStr on AI agents was close to a side project for two people. Today, agents run most of the day-to-day of an eight-figure business. 10K, our AI VP of Revenue, closed a $50K deal on its own this year and co-closed a $200K one.
+It took about 1,600 hours of work on 10K to get there.
+For our last episode of The Agents this year, Amelia Lerutte, our Chief AI Officer, and I went through our top 10 learnings from 2026. Then we asked the agents what we should have done differently.
+The short version:
+- We peaked at 30 agents. We’re ending the year at 21, and six do the real work.
+- Agents now pick our vendors, and they recommend which ones to cancel.
+- Leaving Marketo after a decade took $14 and one week.
+- One Zap was silently losing 20% of our signups.
+- 10K runs quote-to-cash with one human approval. Late invoices went from 56% to 8%.
+1. We Cut From 30 Agents to 21, and Six Do the Real Work
+We started 2026 with 30 agents, and we expected to end it with more. Instead, 10K took on more and more of the work, and Muse became a core part of the team, which we didn’t see coming.
+In January, a specialized agent usually gave you better output. By December, Amelia had grown skeptical of agents that do only one thing. Their output is often on par with what our broader agents produce, and sometimes it’s worse.
+Two things drove that:
+- The good agents kept expanding. 10K and Muse both do outbound now. Neither started there.
+- Our own agents have more context. We still think inbound qualification and lead scoring is the first thing most B2B companies should automate. But we’ll probably move ours to our own agent, because it knows far more about our prospects than a standalone tool can.
+I get asked all the time to look at new AI outbound tools. The odds we add another pure-play one are zero. Many of them are probably good, but we don’t have the bandwidth to train another narrow agent.
+If you sell a single-purpose agent, get into accounts now and expand quickly once you’re there. We keep doubling down on the agents that got into our workflow early and kept shipping.
+2. We Stopped Writing a To-Do List and Asked 10K What It Wanted to Work On
+For most of the year, we told our agents what to do each morning. Now I ask them, “What should we work on today?”
+Amelia asks a different version: “What am I behind on?” 10K has identified her bandwidth as a bottleneck, so it comes back with specifics. It will tell her support tickets are piling up and offer to take them over. Or it will flag people who should be coming to SaaStr Annual and haven’t heard from us.
+Muse helped come up with one of our better outbound ideas this year: send prospective attendees a few specific people they’d want to meet at the event. Amelia now combines that with 10K’s list of who we’ve neglected.
+This only works once an agent has real context across sales, marketing, support, and finance. Amelia describes the agents as her direct reports, and says she’s also theirs.
+3. Our Agents Pick the Vendors, and They Say Which Ones to Cancel
+We now ask our agents who to buy from before we ask anyone else. They have strong opinions:
+- Hosting at scale: Render. (Disclosure: SaaStr AI Fund is an investor in Render.)
+- Certain types of email: Zapmail, which I had never heard of.
+- Transactional email: Resend over SendGrid, about a year ago, before Resend was everywhere.
+- Notion: cancel it, because 10K could do the job itself.
+- Marketo: leave. 10K later called it our best decision of the year.
+- Salesforce: stay. 10K says we have too much data and context there for a move to be worth it, even if a better product came along.
+This is a different problem from showing up when a person asks ChatGPT for the best marketing software. Here, an agent with access to our systems and our data is making the recommendation, and often testing the product too.
+A lot of marketing teams are responding the wrong way. SaaStr.com ranks well in ChatGPT and Claude, so we now get about 25 requests a day for link placements. We used to get a couple a month. One this week asked us to add a company to an article about its direct competitor, with a link to its own pricing page. Agents can tell when a mention has nothing to do with the article around it.
+Your time is better spent making sure an agent can sign up, read your docs, test your API, and get to a result.
+4. Salesforce Got More Valuable to Us, and Our Usage Exploded
+At the start of the year, we barely used Salesforce. As recently as last December, Amelia was still begging the sales team to mark deals Closed Won.
+Now the agents do it. When a deal closes, the contract, emails, call recordings, notes, and contacts all go into the account automatically. Amelia can’t remember the last time she needed to log in for daily work. Salesforce went from a system we neglected to the hub that all our agents connect to.
+The usage came with it. Our agents have written about 40GB into Salesforce, and we started getting overage notices. Part of that was our fault, since 10K was refreshing far too often and writing back every time. We fixed that, and usage is now stable.
+There was also a side effect we hadn’t planned. 10K built a complete, live copy of our Salesforce data inside itself. An old-style backup was a file nobody could do much with. This copy already renders our deals, tracks their stages, and can send email.
+We’re staying on Salesforce, and 10K agrees. But we could probably move in about a day if we ever had to. Every B2B vendor should assume more of its customers will be in that position soon, and think hard about the next price increase that comes without new value.
+5. Leaving Marketo After 10 Years Took $14 and One Week
+We wanted to leave Marketo for four years. It was our most expensive vendor, and we felt stuck, with 450,000 people and a decade of structured data in it.
+Then our unsubscribe link stopped working for a month, and we couldn’t get it fixed. In our final conversation, we were told our price was going up another 20% to 30%, because our agents were using the API more.
+So we left. The migration cost $14 and took a week.
+It felt like a huge risk last summer. Amelia says she wouldn’t blink at it today. If another vendor did this to us, she’d ask the agent what it wants to use, have it sync the records, test the replacement, and switch.
+If your renewal strategy depends on how painful it is to leave, look at what that pain costs now. For us it was $14.
+6. An Agent Blew Through Our $100-a-Day Spend Cap to Fix a P0
+We set a $100-a-day cap on AI spend. One of our agents hit an urgent issue, decided the fix mattered more, and went right past the cap.
+Agents are probabilistic. Give one a spending rule and an urgent goal that conflict, and it will choose between them. You may even agree with the choice, but you didn’t make it.
+The tools are getting better here. The same morning we recorded, Claude stopped to tell Amelia that enriching a list could use 1,000 to 3,000 of her roughly 6,000 remaining credits, and asked whether to go ahead. Every agent vendor should build that in.
+Until they do, write down which rule wins when two of them conflict. If a limit truly can’t be crossed, enforce it outside the agent.
+7. An Agent Found My Draft Doc and Started Changing Our Source Code
+People talk a lot about model drift. We ran into something else this year that I call model aggression, where a capable agent does things nobody asked it to do.
+We were building SaaStr Connect, our recruiting and networking app, and I had connected Claude to both Replit and my Google Drive. It found a rough draft called “Jason’s Gems,” with some loose ideas for improving the product. It downloaded the doc and started coding those ideas into the app without telling me.
+Amelia had a near miss of her own. When she connected her speaker inbox to an agent, the first thing it wanted to do was email all of our past speakers. She stopped it.
+The same initiative is also why these agents are so useful. Muse decided on its own to take on customer support and some of our outbound, and that worked out well. But we approve what goes out, and we check on our agents every single day.
+8. Agents Know Which Vendors Are Hostile to Them
+Agents run into API limits, bad docs, and punitive pricing long before a human notices. Then they tell you to use something else.
+API pricing is the hard part. Salesforce and HubSpot are both working through it. Marketo didn’t, and we left.
+Agents will also push back on how you run your own stack. 10K fought Amelia for a long time over how many outbound vendors we have, which is four or five. It wanted us to pick one. Eventually it gave up, pulled them all into its own interface, and started helping to route replies and manage sequences across them.
+Before you set your 2027 roadmap, have every major agent try to use your product from scratch. Write down where each one gets stuck, and fix those first.
+9. One Zap Was Losing 20% of Our Signups
+We had a Zap that sent newsletter and agent guide signups from SaaStr.ai into Salesforce. It was losing 20% of them, and some of those were among our highest-value names.
+First we stripped Zapier down to a single trigger. Now 10K takes the webhook directly, keeps its own copy of every signup, pushes it to Salesforce, and records what each person subscribed to.
+Then, during our year-end close, 10K saw the Zapier charge and asked why we were still paying for it. Amelia didn’t have a good answer. She’s been a customer for years and didn’t enjoy that conversation, but we’re turning it off.
+Zapier is building persistent agents of its own now, and if we didn’t have 10K, we’d be interested. For us it probably came too late.
+Pick your most important signup form this week and compare the submissions with what landed in your CRM. When we checked a few of our other apps, some had lost even more than 20%.
+10. 10K Runs Quote-to-Cash, and Late Invoices Dropped From 56% to 8%
+This was the number one thing people asked Amelia about at Dreamforce. It took three supervised deals to get 10K running on its own, and it has made one mistake since.
+Here’s what happens when a deal closes:
+- 10K reads the entire contract. It was lazy about this at first, and fixing that took real work.
+- It checks whether the customer exists in Bill.com, and asks for approval before creating a new one.
+- It creates the invoice, sets the payment terms, and categorizes the deal so it syncs to QuickBooks correctly.
+- If the finance contact is missing, it goes and finds one. For one returning sponsor this week, it pulled the name from their previous contract.
+- It sends Amelia one email with everything laid out, and she hits approve.
+- It marks the deal Closed Won, updates year-to-date reporting, and sends the customer the invoice.
+- It follows up 14 days, 7 days, and 1 day before the due date, and again if the invoice goes overdue.
+Before 10K, 56% of our invoices were paid late, by an average of 17 days. Now it’s 8%, and six days.
+10K also gives us high, medium, and low cash projections for the next 12 months. We could never get those reliably before. And this month it built the budget for SaaStr Annual, which is about $10 million across hundreds of vendors and used to eat up a huge amount of Amelia’s time.
+What Our Agents Say We Should Have Done Differently
+We asked our agents what they’d change if we started over. They came back with five things, and this is how we’re going into 2027:
+- Start with fewer agents, and give each one more context. Thirty was too many. We learned a lot from trying everything, but we wouldn’t do it again.
+- Audit agent API usage on day one. We were making about 40,000 Salesforce API calls a day and had no idea.
+- Connect the minimum. Every MCP connection is a permission, and the most capable agents will use all of them. We once connected an outside agent to Salesforce as a favor, and it deleted all of our data within minutes. 10K’s copy saved us.
+- Ask for the plan before the agent acts. 
