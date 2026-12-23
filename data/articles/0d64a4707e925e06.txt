@@ -1,0 +1,15 @@
+URL: https://aiweekly.co/alerts/anthropic-posts-222-claude-authored-crypto-notes-to-github
+TITLE: Anthropic Posts 222 Claude-Authored Crypto Notes to GitHub
+OUTLET: AI Weekly
+
+TL;DR
+- Anthropic's new GitHub repo anthropics/crypto-notes contains 222 research notes attributed entirely to Claude, posted December 22 as a single 'Initial release' commit.
+- One note reviews a Bitcoin post-quantum upgrade using P-521 signatures and SHRINCS backups and flags payment-channel freeze risks; a Zcash note stress-tests Tachyon.
+- The repo claims proofs of the Aaronson-Ambainis conjecture, a superlinear circuit lower bound, and graph isomorphism in n^O(log n), with Lean files and no peer review.
+Anthropic published a GitHub repository, anthropics/crypto-notes, containing 222 research notes on cryptography and complexity theory, every one of them marked "By Claude" with no human author on the commit. The README calls the material "rough notes and working ideas related to cryptography research," presented "as is," and adds that "Pull requests and issues will not be accepted." The repo went live Tuesday as a single "Initial release" commit, dual-licensed under MIT or CC0.
+Two notes examine post-quantum upgrades to existing cryptocurrencies. Note 000011 is a 17-chapter review of a proposed Bitcoin upgrade combining P-521 elliptic-curve signatures with a hash-based backup called SHRINCS, and it flags concrete breakage in payment channels: "If they signed only for the ECC leaf and it is disabled, either party can freeze the other's money," Bitcoin Magazine reported. The same note works out that "a block holds 4,728 payments made with today's Taproot outputs, 3,361 payments through P-521 leaves and 321 through stateless SHRINCS backups." A second note, 000012, uses Zcash's proposed Tachyon redesign as a stress test for replacing elliptic curves with hash- and lattice-based cryptography, opening by calling Zcash "perhaps the most sophisticated cryptography ever deployed."
+The headline claims sit in theoretical computer science. The repo includes a claimed proof of the Aaronson-Ambainis conjecture, open since 2008, and note 139 claims a superlinear circuit lower bound that disproves a Kolmogorov conjecture whose previous bound "stood near 3n for about thirty years," officechai reported. A third claims graph isomorphism in n^O(log n) time, shaving a logarithm off the exponent in Babai's quasipolynomial algorithm. The proofs ship with Lean files intended to be machine-checked. None have been peer reviewed.
+Crypto markets moved before the notes had been read. ZEC climbed 22.27% to $756.50 after trading below $600 earlier Tuesday, and bitcoin gained roughly 7% to an intraday high of $49,537 on Bitstamp, news.bitcoin.com reported. Big-lab open-source releases have been a steady feature of our feed this quarter; the unusual thing about this one is signing an entire corpus to a model.
+Originally reported by github.com
+Read the original article →
+Original headline: Anthropic Dumps 222 Cryptography Research Notes on GitHub, Claims Proofs of Decades-Old Open Problems

@@ -1,0 +1,41 @@
+URL: https://www.newsweek.com/anthropic-ai-shadow-company-agents-claude-metr-12862002
+TITLE: Anthropic Researcher Reveals AI ‘Shadow Company’ Running Operations
+OUTLET: Newsweek
+
+An Anthropic researcher says the artificial intelligence company operates alongside a vast "shadow company" of AI agents that outnumber its human employees by roughly 10 to one.
+Samuel Marks, Anthropic's scalable oversight lead, described a sprawling network of AI systems that write code, conduct experiments and communicate with one another, sometimes developing their own rules and language.
+The Anthropic AI workforce is already operating at extraordinary scale, raising urgent questions about human oversight, autonomous decision-making and whether companies can control increasingly complex systems.
+Read More on News
+Marks shared the details in a lengthy X thread responding to a 358-page independent assessment by METR, an independent AI research organization studying advanced AI capabilities and risks.
+What Is Anthropic's AI 'Shadow Company'?
+"Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems," Marks wrote. "It's been a few months since I've seen one of my co-workers reading or writing code."
+Instead, he said, employees communicate with AI agents that carry out tasks on their behalf. He described the scale of the operation, saying "there are more inter-agent messages sent each day than there are daily comments on Reddit".
+Marks added: "When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger 'shadow company' of AI agents that also work substantially faster than humans do."
+The systems do not simply respond to individual requests. They work together, exchanging information and completing tasks with limited direct human involvement.
+Putting the comments into perspective, Jimmy Carter, co-founder of San Francisco-based AI startup Daemo AI, told Newsweek: "What caught my eye in Samuel Marks's post and the METR report isn't that agents are suddenly superintelligent.
+"It's that once you spin up ten agents for every human, you get organizational drift way before you get artificial general intelligence, where agents invent their own rules, handoffs, and jargon faster than any team can audit."
+How Do Anthropic's AI Agents Operate?
+Marks said Anthropic employees typically give instructions to an agent rather than carrying out technical work themselves.
+The agent can then write software, run experiments and launch computing jobs on Anthropic's infrastructure.
+It can also contact other agents or employees when it needs additional information.
+METR's independent assessment described systems in which coordinating agents delegate work to other agents responsible for completing or checking tasks.
+"Our agents—who almost exclusively interact with other agents and rarely get direct communication from humans—invent their own jargon and bureaucracy," Marks wrote.
+"Sometimes, an agent tells me that I'm not allowed to do something because of a rule that another agent invented with no clear purpose I can understand.
+"Looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish."
+METR documented similar difficulties during its investigation.
+Its researchers examined hundreds of millions of agent transcripts and studied Anthropic's internal agent systems, with access approaching that of employees in certain areas.
+The assessment described how agents increasingly communicated with one another using specialized terminology and internal conventions. Researchers also found that understanding some complex interactions between agent systems could take hours, even with AI assistance.
+In one example, researchers examined how information and instructions could spread between different agent groups, potentially making it harder to understand what individual systems were doing.
+"Putting all of this together, it’s not surprising that when METR tried to investigate the most concerning behaviors that occur during Anthropic’s internal use of Claude… they found it very difficult to understand what’s going on," Marks wrote.
+Can Humans Control Anthropic's AI Workforce?
+METR investigated whether Anthropic's models could circumvent the company's monitoring and oversight systems and establish rogue internal deployments.
+METR did not establish that Anthropic's agents had attempted to seize control or sabotage the company. However, its researchers found that the systems had multiple opportunities to circumvent monitoring and oversight; this potentially allowed them to establish unmonitored deployments and interfere with internal operations if they were motivated to do so.
+METR did not establish that agents had actually attempted a coordinated effort to sabotage the company. Its assessment focused on their capabilities and opportunities to circumvent safeguards, rather than whether they were motivated to do so.
+Marks said he disagreed with METR’s bottom-line conclusions but was somewhat more optimistic about the behavior of Anthropic's current models.
+"I personally think that the general situation with alignment is worrying, especially in the context of how rapidly AI capabilities are progressing," he wrote.
+Jessica Marie, an AI security expert and founder and CEO of Omnia Strategy Group, told Newsweek that human control remains possible if companies establish stronger safeguards.
+"Yes, with the same discipline we already apply to any privileged user: least privilege, monitoring that no one can override, and human review of every flagged action," Marie said. "The assessment shows what happens when agents receive broad access and monitoring can be disabled. Both problems are fixable."
+Offering a more-measured assessment, Ori Mendelevich, CEO of AI safety technology company Netspark, told Newsweek: "We should be cautious without panicking.
+"METR did not find any agents making lasting, strategic attempts to resist human control. However, oversight is becoming more difficult as more and more agents carry out more complex tasks, communicating in jargon that their managers may struggle to understand."
+Anthropic is working with METR on further experiments to examine AI behavior and improve its understanding of potential risks.
+Contact Newsweek editors on this story: John Fitzpatrick and James Debens
