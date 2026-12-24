@@ -1,0 +1,80 @@
+URL: https://ppc.land/uk-news-sites-tell-ai-bots-to-keep-out-google-gets-a-pass/
+TITLE: UK news sites tell AI bots to keep out. Google gets a pass
+OUTLET: PPC Land
+
+Most of the biggest news sites in Britain and the United States now ask at least one AI crawler to stay away, but they disagree about which one. According to HasData's AI Crawler Block Index for news sites, last updated on December 18, 2026, 72.9% of UK sites and 83.3% of US sites block at least one of 19 AI agents in their robots.txt files. The widest split concerns Google. Only 15.6% of the UK sites block Google-Extended, the token that keeps content out of Gemini training, compared with 62.2% of the US sites.
+In Short
+A study of 186 leading news sites found that about three in four in the UK and five in six in the US ask at least one AI bot not to read their pages. British sites mostly turn away OpenAI, Anthropic and Common Crawl while leaving Google's AI training control untouched, and American sites are far more likely to refuse the bots that fetch a page when a chatbot user asks for it. These files are requests rather than locks, so the numbers show what publishers want, not what AI companies actually do.
+Who counted, and what they sell
+The study is written by Roman Milyushkevich, co-founder and CTO of HasData, a company that sells a web scraping API, a Google search results API and proxies. Its customers collect web pages automatically, which gives the company a commercial interest in how websites treat bots. The page ends with a section on how to read a news site's robots.txt before fetching from it.
+This is a narrower companion to an earlier project. HasData's original index covered 10,894 domains and found in July that 56.4% of 1,148 news homepages blocked at least one AI crawler, a share that slipped to 53.0% in September. The new shares are higher, but the lists are different: this one looks only at the most popular news sites in two countries, so the two sets of figures do not show a trend.
+The two countries side by side
+A robots.txt file is a plain text file in which a website tells automated visitors which pages they may request. HasData sorted the 19 agents into three jobs: collecting pages to train AI models, indexing pages for AI search, and fetching a page because a person asked a chatbot about it.
+The first two rows match in both countries. That means no site in either sample blocks an AI search or user-request agent without also blocking a training crawler.
+Britain's exception for Google
+Five agents tie for the top spot among UK sites, each blocked by 68.8%: CCBot, ClaudeBot, Applebot-Extended, Meta-ExternalAgent and PerplexityBot. GPTBot follows at 65.6%. Google-Extended sits 50 points lower. Among the agents with a published UK figure, only two newer Amazon bots, at 5% and 6%, are blocked less.
+This is not a story of sites that never got around to writing rules. "About 57% of the readable UK sites block at least one other training crawler and leave Google-Extended allowed," according to HasData. In the US, 21% do the same.
+Why would a publisher refuse Anthropic, Apple and Meta but not Google? HasData does not offer a reason. It does point out that, by Google's own account, the token has no effect on Search, so blocking it should carry no ranking penalty.
+Nor does it do what some publishers might assume. Google-Extended governs the training of Gemini models and the use of pages to support answers in Gemini Apps and Vertex AI. It does not remove a site from AI Overviews or AI Mode, the AI answers inside Google Search. A UK site that blocked the token would still be eligible to appear there.
+Those answers have been handled separately in Britain. On June 3, 2026, the Competition and Markets Authority ordered Google to give publishers controls over the use of their content in generative AI, with the main obligations taking effect on December 3. Google responded with a Search Console setting, tested first with a group of UK site owners, that takes a site out of AI Overviews and AI Mode. HasData's files were read on November 25, eight days before the obligations began, and a Search Console setting would not show up in robots.txt in any case.
+American sites say no to the chatbot's errands
+The second big divide concerns agents such as ChatGPT-User, Claude-User and Perplexity-User. These do not sweep the web for training material. They open a specific page when someone asks an assistant about it.
+Two thirds of US news sites (67.8%) block at least one of them, against 37.5% in the UK. British publishers more often separate the two uses: 34% block GPTBot but leave ChatGPT-User allowed, twice the 17% that do so in the US.
+With AI search, the pattern flips. OAI-SearchBot, the OpenAI crawler that indexes pages for ChatGPT's search results, is blocked by 62% of UK sites and 36% of US sites. "About 27% of US sites block GPTBot and leave OAI-SearchBot open, while only 4% of UK sites do," the study says. American publishers, then, are more likely to turn down training while staying visible in ChatGPT search.
+Separate data point the same way on user requests. TollBit's report on the first half of 2026 found Claude-User disallowed by 9% of European sites against 26% in North America, and Perplexity-User by 13% against 26%.
+A refusal aimed at these agents may count for less than it appears to. "Some operators say their user-request agents may not follow robots.txt, since a person started the fetch," HasData notes. OpenAI is one: in December 2025 it removed language saying ChatGPT-User would comply with robots.txt.
+All or nothing
+Few sites pick off one or two bots. They tend either to block none or to work from a long list.
+Shared files explain part of the British pattern. The 96 UK files contain only 51 distinct sets of rules, and one set appears on 19 sites. In the US, 90 files contain 80 distinct sets, with none used by more than seven sites. "Regional titles make up about two-thirds of the readable UK sites, so their shared files carry the UK totals," according to HasData. The UK figures therefore partly reflect the choices of a few publishing groups, not 96 separate decisions.
+Newspapers refuse, digital-only sites are more relaxed
+Every US national newspaper, network news site, local TV station and wire service in the sample blocks at least one AI agent. Outlets that exist only online block least in both countries, although several of these groups are very small.
+Without the regional titles, 21 of the remaining 33 UK sites block at least one agent, or 63.6%, by PPC Land's calculation.
+How the study was carried out
+According to HasData, the work followed these steps.
+- Candidates. 164 UK and 166 US news sites were checked by hand. Old and duplicate domains were dropped, along with sites that do not publish news. The UK list also left out specialist titles and publishers based abroad.
+- Selection. The top 100 in each country were taken by position in Tranco, a research ranking of website popularity.
+- Fetching. Each robots.txt was requested once on November 25, with 1.5 to 2.5 seconds between requests. Timeouts were tried once more; refusals (HTTP 403 or 429) were not.
+- Exclusions. Four UK and ten US sites returned no readable file, leaving 96 and 90.
+- Reading the rules. Files were read under RFC 9309, the robots.txt standard. Rules naming an agent take priority, and the catch-all group applies only to agents not named.
+- Counting. "A full block means the rules disallow four test paths that stand for any page on the site." Blocks covering only some sections were not counted.
+Three sites in each country shut out everyone through the catch-all rule and then admit named search engines. They count as blocking every AI agent their files do not mention.
+Why it matters for marketers and publishers
+These files influence which news sources AI assistants can draw on, and so where brands may surface when people ask a chatbot rather than a search engine. For publishers, the cost of refusing is still debated. A working paper by researchers at Rutgers and Wharton, revised in April 2026, estimated that blocking AI crawlers cut news publishers' weekly traffic by about 7% within six weeks, down from the 23% fall in monthly visits given in an earlier version.
+News remains far more restrictive than the wider web. A December study of 737 heavily linked websites found that 80% of news sites kept out a training crawler, while 66% of all sites had no AI rule at all.
+Refusing training may soon take one line instead of several. Google, Microsoft, OpenAI and Anthropic said on October 30 that they would honor one shared robots.txt token refusing AI training. Microsoft's support is scheduled for February 1, 2027, and Google's for early 2027.
+What the numbers leave out
+Robots.txt is a request. "It can't stop them, and this study doesn't measure whether they comply," HasData says of crawlers. Blocks applied by a server or a CDN are invisible to the method, and the data covers a single day. The study names no outlets, offers no data file and gives no figure for nine of the 19 agents, ChatGPT-User among them.
+Key facts
+- Source: AI Crawler Block Index 2026, Which AI Crawlers UK and US News Sites Block in robots.txt, HasData
+- Author: Roman Milyushkevich, co-founder and CTO, HasData
+- Last updated: December 18, 2026 (no first publication date shown)
+- Data collected: November 25, 2026
+- Sample: top 100 news sites per country by Tranco rank; 96 UK and 90 US files readable
+- Training crawlers checked (8): GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, CCBot, Meta-ExternalAgent, Amazonbot, cohere-ai
+- AI search crawlers checked (5): OAI-SearchBot, Claude-SearchBot, PerplexityBot, Amzn-SearchBot, DuckAssistBot
+- User-request agents checked (6): ChatGPT-User, Claude-User, Perplexity-User, Meta-ExternalFetcher, Amzn-User, MistralAI-User
+- Standard applied: RFC 9309
+Timeline
+- December 9, 2025: OpenAI removes language saying ChatGPT-User would comply with robots.txt
+- December 31, 2025: Rutgers and Wharton researchers link AI crawler blocking to a 23% fall in monthly visits
+- April 2026: A revised version of the paper puts the loss at about 7% of weekly traffic
+- June 3, 2026: The CMA orders Google to give publishers controls over AI use of their content, and Google begins testing a Search Console opt-out in the UK
+- July 2026: HasData's first index finds 56.4% of news homepages blocking an AI crawler
+- August 14, 2026: TollBit's figures on AI page fetchers in Europe are reported
+- September 16, 2026: HasData's repeat measurement puts the news share at 53.0%
+- October 30, 2026: Google, Microsoft, OpenAI and Anthropic back a shared AI training opt-out
+- November 25, 2026: HasData reads the robots.txt files of 200 UK and US news sites
+- December 3, 2026: The CMA's main obligations on Google take effect
+- December 9, 2026: A study of 737 top websites finds 80% of news sites keeping out a training crawler
+- December 18, 2026: HasData's news index page is last updated
+- February 1, 2027: Microsoft is scheduled to start honoring the shared token
+Related PPC Land coverage
+- Cloudflare drops AI opt-outs from 118 sites' robots.txt, HasData finds - HasData's original index, which also tested whether servers enforce what robots.txt says.
+- 12 news sites with OpenAI deals turn away Anthropic's crawler, not OpenAI's - a study of 737 top websites, including 65 news sites.
+- 15% of AI page fetchers in Europe reached disallowed URLs, TollBit finds - what happens after a site says no.
+- Blocking AI crawlers cost news publishers 7% of traffic, study finds - the revised Rutgers and Wharton estimate.
+- Google reacts to UK order with a Search Console AI opt-out toggle - the setting that covers AI Overviews and AI Mode, which Google-Extended does not.
+- Google, Microsoft, OpenAI and Anthropic back one AI training opt-out - the shared token and its start dates.
+- Google says robots.txt limits AI crawling, not what bots do with data - Google staff on the limits of the file.
+Summary
+Who: HasData, a web scraping API company, in a study written by co-founder and CTO Roman Milyushkevich, covering leading news sites in the U

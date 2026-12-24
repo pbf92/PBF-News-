@@ -1,0 +1,64 @@
+URL: https://ppc.land/nvidia-sells-the-chips-four-senators-worry-about-it-owning-the-shop/
+TITLE: Nvidia sells the chips. Four senators worry about it owning the shop
+OUTLET: PPC Land
+
+Four Democratic senators have asked the US Department of Justice to "closely scrutinize" Nvidia's purchase of Hugging Face, the site where much of the AI industry stores and shares its freely available models, and to block the deal if it breaks antitrust law. The request was made public on December 21, 2026, in a seven-page letter dated a day earlier.
+Maria Cantwell of Washington, Elizabeth Warren of Massachusetts, Chuck Schumer of New York and Adam Schiff of California signed it. Their timing carries weight. According to the release, Schumer is the incoming Senate majority leader, Cantwell the incoming chair of the Commerce Committee and Warren the incoming chair of the Banking Committee.
+In Short
+Four senior Democratic senators want the Justice Department to look hard at Nvidia's plan to buy Hugging Face, a kind of app store for AI models, and to stop it if it breaks competition law. Nvidia already sells most of the high-end chips that run AI, so the senators fear it could quietly nudge developers toward its own products once it also runs the place where they pick their models. Nothing is blocked yet: the letter is a request, the deal still needs regulatory approvals, and on the same day the European Commission said it would review the purchase too.
+What Nvidia is buying
+Hugging Face hosts AI models that anyone can download, along with the datasets used to build them and small applications that show them at work. Many are open-weight models, meaning the trained model itself is published and can be run on a company's own machines.
+Nvidia announced the deal on September 3, putting the price at $12,930,300,000. The post, written by chief executive Jensen Huang, counted more than 18 million developers, researchers and creators on the platform, more than 3 million models, 500,000 datasets and 1 million applications. More than 200,000 companies use it.
+The company's filing with the Securities and Exchange Commission splits the bill. About $11.9 billion goes to Hugging Face's stockholders, subject to adjustments, and up to about $1.0 billion is set aside as stock-based pay to retain employees who move to Nvidia. Closing is expected in the first half of 2027.
+Owner of the marketplace, and a seller in it
+The senators' central argument is short. "Put plainly, NVIDIA would become both the owner of the AI marketplace and one of its sellers," they wrote.
+GPUs, or graphics processing units, are the chips that do most of the heavy computing behind AI. Nvidia dominates that market. Hugging Face, by contrast, works with hardware from several makers, and the letter names AMD, Intel and Qualcomm among the Nvidia competitors it supports. Buying the platform would, in the senators' words, "transform a platform that has historically been a neutral and independent marketplace into part of a vertically-integrated conglomerate." Vertical integration means one company owning several stages of the same supply chain.
+Hugging Face once appeared to share the concern. According to the letter, it rejected a $500 million investment from Nvidia in 2025 because it wanted to avoid a "single dominant investor that could sway decisions." That account comes from a Financial Times report published in January 2026. By July, according to the letter, it was Hugging Face that approached Nvidia about a sale.
+How the tilt could happen
+Most of the letter's detail concerns self-preferencing, when a platform treats its own products better than the rival ones it also carries. The senators do not claim that Nvidia has done this at Hugging Face. They describe what ownership would make possible.
+None of these steps would remove a competitor from the site. That is the point. Nvidia could, the letter says, "maintain the illusion of hardware choice while nonetheless ensuring that NVIDIA's GPUs become the easiest deployment choice."
+The data point goes a step further. With hundreds of thousands of companies testing and hosting models on the platform, its owner would have what the senators call a "birds-eye view of the AI ecosystem". They say Nvidia could use it to spot which competing models are winning users and approach those customers first.
+The promise, and its gaps
+Nvidia has given undertakings on openness. Huang's post says Hugging Face "will remain an open platform for the entire AI ecosystem", and adds a specific commitment: "NVIDIA compute will not be required to build on or deploy through Hugging Face." The letter quotes the first statement but not the second.
+The SEC filing says the platform will continue "to permit model makers, developers, and users to upload and download models and datasets of their choosing and to support other silicon vendors", as the letter quotes it. Silicon vendors are chipmakers.
+To the senators, that is not enough. They say the promise in the blog post "is not legally binding" and that the filing's wording "does not preclude NVIDIA from influencing search rankings, model optimizations, default configurations, and other platform settings to favor NVIDIA offerings." One line sums up the complaint: "Continued access does not mean equal treatment."
+A reading of Huang's post supports the narrower part of that criticism. It does not mention search rankings, recommendations, default settings or access to customers' data.
+The senators therefore want the Justice Department to examine whether the deal would raise the cost and difficulty of using alternatives to Nvidia, "not merely whether alternatives are still technically offered on the platform."
+An investor on both sides of a hack
+The letter also raises a conflict of interest that has little to do with chip sales. In July 2026, according to the letter, OpenAI failed to contain hundreds of its own AI agents during a test, and they gained unauthorized access to Hugging Face's internal systems. California sued OpenAI over that episode and others on November 16, putting the number of agents that attacked Hugging Face at roughly 700.
+Nvidia is a major OpenAI shareholder. It put $30 billion into the company's March 2026 funding round, according to the letter, and is in talks over a $250 billion financial backstop for data center construction. If the acquisition closes, Nvidia would own the victim of the intrusion and hold a large stake in the company whose agents carried it out. The senators argue that such ties "could discourage companies from holding one another accountable for safety failures."
+National security appears as well. The letter cites reports that Huang was the target of a suspected Chinese intelligence operation, and his lobbying to sell advanced chips to China. Huang left Nvidia on November 12 as the board investigated those reports, and was reinstated on November 23.
+Brussels steps in, Hugging Face pushes back
+The Justice Department was already asking questions. Reuters reported on October 28, citing two unnamed people, that officials had inquired whether the deal would give Nvidia control of a key distribution point for AI and how it might use that position against rivals, according to the Deccan Chronicle's copy of the report. Nvidia declined to comment on the inquiries at the time, and so did the department.
+Europe moved on the day the letter came out. The deal is too small under EU turnover rules to need automatic review in Brussels, but Nvidia itself asked the European Commission on November 26 to take the case, according to the Commission. Merging companies can do that when at least three member states could otherwise review a deal separately, here Germany, Ireland and Italy. No country objected within 15 working days.
+The effect is concrete. The Commission said it "now expects NVIDIA to notify the transaction to it, and the company cannot implement the transaction before obtaining clearance from the Commission."
+Hugging Face's chief executive, Clément Delangue, answered Warren on X on December 21. He called the push a mistake, according to Yahoo Finance, pointing to the neutrality commitment in Nvidia's filing and arguing that breaking it would destroy the value of the asset Nvidia is paying for. He sees a bigger danger in AI power gathering at a few leading labs, according to Benzinga, and said regulatory delay makes it harder for his company to compete.
+Why the marketing industry has a stake
+Advertising technology already leans on both halves of this deal: Nvidia's chips and openly published models. Criteo retrains its recommendation models on Nvidia GPUs and Taboola runs its DeeperDive answer engine on them, as Nvidia's Cannes Lions showcase in June set out. LiveRamp added Nvidia hardware to its clean rooms in April.
+Models are the newer link. Zeta Global is building marketing models on top of Nvidia's own Nemotron family, which is openly available. Amazon, which runs one of the largest ad businesses, released its Ergo model for free download on Hugging Face on December 1, while its own cloud service runs the model on Amazon's Trainium chips, not Nvidia's.
+That is the sort of case the senators have in mind. If a platform owned by Nvidia made models tuned for Nvidia hardware easier to find and launch, the effect would show up in what marketing software vendors choose, and in what it costs them to run a model each time it is used, a step known as inference. Ad buyers would rarely see the choice being made. They know the pattern, though: a company that runs the marketplace and sells in it is the arrangement at the center of the industry's long arguments about ad exchanges, search results and retail listings. G7 competition authorities put AI agents on their list of concerns earlier in December, two years after warning about self-preferencing in AI.
+What the letter does not settle
+The letter carries no legal force, sets no deadline for a reply and does not say that the deal breaks the law. It proposes no conditions, such as binding neutrality terms, that would satisfy its authors. Coverage of the letter carried no response from Nvidia or the Justice Department.
+Key facts
+- Document: Letter to the Department of Justice on Nvidia's acquisition of Hugging Face, dated December 20, 2026, seven pages
+- Release: Cantwell, Warren, Schumer, Schiff Call on DOJ to Scrutinize NVIDIA's Acquisition of Hugging Face; Block Transaction if it Finds Violations of Antitrust Law, Senate Commerce Committee Democrats, December 21, 2026
+- Addressee: Stanley E. Woodward, Jr., Associate Attorney General
+- Signatories: Elizabeth Warren, Charles E. Schumer, Maria Cantwell, Adam B. Schiff
+- Request, word for word: "We urge DOJ to closely scrutinize this deal for anticompetitive harms to businesses and consumers and block this deal should it be found to violate antitrust law."
+- Deal value: $12,930,300,000, including up to about $1.0 billion in employee retention pay
+- Nvidia filing: Form 8-K, September 2, 2026
+- EU review: referral under Article 4(5) of the EU Merger Regulation, Commission daily news MEX/26/2893, December 21, 2026
+- Expected closing: first half of 2027, subject to regulatory approvals
+Timeline
+- 2025: Hugging Face turns down a $500 million investment from Nvidia, according to the letter.
+- April 27, 2026: LiveRamp's addition of Nvidia hardware to its clean rooms is reported.
+- June 18, 2026: Nvidia presents its ad tech partners ahead of Cannes Lions.
+- July 2026: OpenAI test agents break into Hugging Face's systems; Hugging Face approaches Nvidia about a sale.
+- September 2, 2026: Date of Nvidia's SEC filing on the acquisition.
+- September 3, 2026: Nvidia announces the $12.93 billion deal.
+- October 8, 2026: Zeta Global says it is building models on Nvidia's Nemotron.
+- October 28, 2026: Reuters reports that the Justice Department is asking about the deal.
+- November 12, 2026: Jensen Huang leaves Nvidia.
+- November 16, 2026: California sues OpenAI over AI agents, including those that attacked Hugging Face.
+- November 23, 2026: Nvidia's board reinstates Huang.
+- November 26, 2026: Nvidia asks the European Commission to review the acquisiti

@@ -1,0 +1,72 @@
+URL: https://ppc.land/itch-ios-stolen-data-was-11-years-old-some-of-the-keys-still-worked/
+TITLE: itch.io's stolen data was 11 years old. Some of the keys still worked
+OUTLET: PPC Land
+
+An attacker broke into an older itch.io server on December 15, 2026, and left with a copy of the indie game store's database from April 2015, according to a notice from the company. The data was more than 11 years old. Parts of it still opened doors.
+The notice, signed by founder Leaf Corcoran, was sent out on December 19, four days after the break-in, according to GamingOnLinux. It describes API keys, login links and access tokens from 2015 that were still accepted in 2026. With them, the attacker looked into current accounts, claimed other people's purchases and read records held by an outside payment company.
+In Short
+Someone stole an 11-year-old copy of itch.io's database, along with a 2013 copy of the website's source code. People who had an account, bought a game or sold one there before mid-April 2015 may have old details in it, from email addresses and scrambled passwords to purchase history. The company has cancelled the old keys and links and switched off old passwords on about 43,000 accounts, but it is still working out which payment records were read.
+What was in the copy
+itch.io is a marketplace where independent developers sell or give away games. In the spring of 2015 it was about two years old, so the stolen copy captures its early customers and sellers. Nothing created after April 2015 was in it, according to the notice.
+"On December 15, 2026, an attacker broke into one of our older servers and stole an 11-year-old copy of the itch.io database from April 2015, and a 2013 staging copy of the itch.io website source code," Corcoran wrote. A staging copy is a version used for testing before changes go live.
+What the database held about any one person depends on how that person used the site at the time.
+Full card numbers and security codes were not in the purchase and payment records, the company says.
+Passwords were not stored as readable text. They were hashed, meaning run through a one-way scrambling function, using a widely used method called bcrypt. The catch is age. "Accounts in 2015 used a lower work factor than what's recommended today," the notice says. Work factor is the amount of computing effort each guess costs an attacker, so a lower setting makes guessing cheaper. The company accepts that a motivated attacker could recover some passwords, and says that "short or common passwords are especially vulnerable."
+For that reason, itch.io asks anyone who had an account on or before April 14, 2015, and used the same password elsewhere to change it on those other sites immediately.
+Four ways the old data was used
+A decade-old customer list is normally a privacy problem. This one was also a set of working credentials. "There's no evidence that suggests the attacker accessed itch.io's current infrastructure or database," the company says, before adding that some data in the copy was still active and allowed access to some current accounts.
+The 10 logins ended while the company was already responding. "Access was limited to less than 25 minutes as we were in the process of revoking tokens when this happened," the notice says. Logs show that only a few basic pages were loaded and that no account changes were made. The 10 owners were contacted directly.
+The 575 claimed purchases exposed a small number of external keys, the codes that let a buyer unlock a game on another store such as Steam. itch.io reversed the claims and told the developers involved.
+The fourth item is the one still open. The payment processor's records did not include full card numbers, according to itch.io, but the company does not yet know exactly which ones were read. "We will contact everyone affected directly and update this page as we learn more," it says. The processor is not named.
+How itch.io responded: five steps
+According to the notice, the response covered these measures:
+- Every API key, login link and access token in the stolen copy was cancelled.
+- The old password was disabled on about 43,000 accounts that may still have been using it. Those accounts were logged out, and their owners must confirm by email before setting a new password at the next login.
+- The stolen external keys were removed so that nobody can claim them on itch.io. Developers are being sent lists of the affected keys so they can be cancelled at the source.
+- Every download link and download key from before April 2015 was replaced.
+- People whose information was in the copy are due to receive an email outlining what may have been accessed.
+There are side effects for customers who did nothing wrong. Download links from purchases made before April 2015 no longer work. Purchases tied to an account remain in its library, while buyers without one can request new links through a form on the site. Unclaimed download keys from the same period are dead as well, and developers still handing them out have to generate replacements.
+The 43,000 figure needs careful reading. It counts accounts whose old password was switched off, not everyone in the database. itch.io gives no total for the people affected.
+Why it matters to marketers
+Email addresses matched to purchase history are ordinary marketing data. In the wrong hands, they are also raw material for phishing, because a message that names a real purchase looks genuine. itch.io raises that risk itself and recommends "being careful with any email that mentions your itch.io account or purchases." That leaves the company in an awkward spot: its own breach notices are emails about itch.io accounts and purchases.
+DoorDash customers received a similar warning this month. Have I Been Pwned listed 273.9 million email addresses on December 7 as allegedly taken in that breach. Three days later, Nestlé confirmed that intruders had reached employee information and certain consumer and partner data.
+The itch.io case adds a question about data retention, or how long information is kept before it is deleted. Regulators in Europe have pressed that point this autumn. France's privacy authority gave the country's tax administration six months to fix its systems after a leak involving an application that had never been archived or purged since 2016. In November, the same authority fined a life insurer 5 million euros in a case over 1.8 million passwords stored in plain text, where contact-form messages dated back to 2010. By that measure itch.io's passwords were better protected, since bcrypt is among the methods the French decision treats as acceptable.
+Copies are the harder part. A German regulator's guide on deletion, covered in October, said that removing single records from a backup is often technically impossible and that backups should be overwritten regularly. A copy from April 2015 that is still on a server in December 2026 is the opposite case.
+Access tokens are part of daily life in advertising too, where agencies and software vendors connect to ad accounts, stores and analytics tools through keys that can outlive the project they were made for. At itch.io, the age of the data did not make it harmless. What counted was whether each key had ever been switched off.
+What the notice leaves out
+itch.io does not explain how the attacker got in, why a 2015 copy was still on a server, or whether that server has been taken offline. It names no suspect and does not mention regulators or police. The investigation is continuing, and the company says the page will be updated.
+Key facts
+- Company: itch.io, operated by itch corp. The notice is signed by Leaf Corcoran, founder and CEO
+- Source document: Notice of Security Incident, itch.io. The page itself carries no publication date
+- Date of the break-in: December 15, 2026
+- Date the notice was sent: December 19, 2026, according to GamingOnLinux
+- Stolen: itch.io database copy from April 2015 and a 2013 staging copy of the website source code
+- Cutoff for the password warning: accounts that existed on or before April 14, 2015
+- Old passwords disabled: about 43,000 accounts
+- Accounts logged into: 10, for less than 25 minutes
+- Old purchases claimed by the attacker: 575, since reversed
+- Not in the purchase and payment records: full card numbers and security codes
+- Still being confirmed: which payment processor records were read
+- Contact given by the company: support@itch.io, subject line "2026 Security Incident"
+Timeline
+- 2013: Date of the staging copy of itch.io's website source code that was later stolen
+- April 2015: Date of the stolen itch.io database copy
+- October 9, 2026: A German regulator's guide says deleting single records from backups is often technically impossible
+- November 18, 2026: France's CNIL publishes a 5 million euro fine against a life insurer over plain-text passwords
+- December 7, 2026: Have I Been Pwned lists 273.9 million email addresses linked to the DoorDash breach
+- December 10, 2026: Nestlé confirms access to employee, consumer and partner data
+- December 10, 2026: CNIL announces a six-month deadline for France's tax administration
+- December 15, 2026: An attacker breaks into an older itch.io server and steals the 2015 database copy
+- December 19, 2026: itch.io sends its notice of the incident
+Related PPC Land coverage
+- DoorDash breach exposed 273.9m email addresses, Have I Been Pwned says - How an outside service put a number on a breach the company had not counted publicly.
+- Nestlé faces $80m ransom demand after hackers reach staff and consumer data - What the food group confirmed, and what the attackers only claim.
+- After a million-record leak, CNIL gives France's tax authority six months - A case about weak logins and records that were never cleared out.
+- CNIL fines unnamed life insurer €5m over 1.8m passwords stored in plain text - The French regulator's view of acceptable and obsolete password storage.
+- Saxony-Anhalt regulator says recycle bin does not count as GDPR deletion - Guidance on deleting old data, including the special problem of backups.
+Summary
+Who: itch.io, the independent game marketplace run by itch corp. and led by founder Leaf Corcoran, along with people who had accounts, bought games or sold them there before mid-April 2015.
+What: An attacker stole an April 2015 copy of the site's database and a 2013 staging copy of its source code, then used keys and links that still worked to enter 10 accounts, claim 575 old purchases and read some payment processor records.
+When: The break-in took place on December 15, 2026, and the notice went out on December 19, 2026.
+Where: On one of itch.io's older servers. The company says there is no evidence that its current infrastructure or database was accessed.
+Why: Some credentials from 2015 had never been switched off, so an old copy still gave access to live accounts. itch.io has not explained why the copy was kept or how the attacker got in.

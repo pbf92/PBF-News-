@@ -1,0 +1,36 @@
+URL: https://www.tradingview.com/chart/ES1!/Fygai0x9-Trailing-drawdown-why-a-green-day-moves-your-max-loss-line/
+TITLE: Trailing drawdown: why a green day moves your max-loss line for CME_MINI:ES1! by KeelCharts
+OUTLET: TradingView
+
+You finish the day up $500, and tomorrow your account has no more room than it had yesterday. The cause is the trailing drawdown, and it comes in two types.
+TWO WAYS THE LINE TRAILS
+Many futures evaluations keep a max-loss line a fixed amount below your best result so far. It only moves up. What counts as best depends on the type:
+- END-OF-DAY (EOD) TRAILING: the line follows your highest closing balance. It moves once a day, at the session close (often 16:00 Chicago / 17:00 New York). Open profit does not move it.
+- INTRADAY TRAILING: the line follows your highest equity in real time, open profit included. A peak you never banked still counts.
+At the firms checked for this post, both types are watched in real time: if equity hits the line at any moment, open P/L included, the account fails.
+WORKED EXAMPLE
+$50,000 account, $2,000 trailing drawdown, so the line starts at $48,000.
+Day 1: a trade runs to +$1,500 open, then you close it at +$500. Balance $50,500.
+- Intraday: the equity peak of $51,500 lifted the line to $49,500. Room left: $1,000.
+- EOD: at the close the line moves to $50,500 - $2,000 = $48,500. Room left: $2,000.
+Day 2: a trade goes straight against you; you close it at -$700. Balance $49,800.
+- Intraday: line still $49,500. Room: $300.
+- EOD: line still $48,500. Room: $1,300.
+Same trades, same balance, very different room.
+THE TRAPS
+- Treating profit as a cushion. After the +$500 day the EOD line rose $500 too. Your room is still $2,000, not $2,500.
+- Letting a winner run and come back. With intraday trailing, every new open-profit high raises the line for good, even if the trade ends small.
+- Reading "end of day" as "checked only at the close". The line moves once a day; hitting it mid-session still counts.
+- Forgetting the lock. At some firms the line stops trailing once it reaches the starting balance (in the example, after a $52,000 close). Until then, gains move the line; after that, they add room.
+HOW TO AVOID IT
+1. Find out which type your program uses and the exact time of its end-of-day snapshot.
+2. Before each session, write down your line: highest close (EOD) or highest equity (intraday) minus the drawdown.
+3. Measure room from current equity to that line, never from the starting balance.
+4. Size each stop as a fraction of that room, for example at most a quarter.
+5. With intraday trailing, plan partial exits before you enter: open profit you give back has already raised the line.
+ON THE CHART: Prop Day Map marks each futures day ending at 17:00 New York time, with a shaded window before the close, when the end-of-day balance is taken.
+Rules differ by firm and program and change over time, so always check your own firm's current rules. This is education, not financial advice.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.

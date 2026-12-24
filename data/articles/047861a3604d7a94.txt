@@ -1,0 +1,76 @@
+URL: https://ppc.land/apple-cant-read-the-faceprints-a-judge-says-it-holds-them-anyway/
+TITLE: Apple can't read the faceprints. A judge says it holds them anyway
+OUTLET: PPC Land
+
+A federal judge in Illinois on December 16, 2026 refused to let Apple appeal a ruling that end-to-end encryption does not free the company from the state's biometric privacy law, holding that data Apple cannot read is still data Apple can possess.
+In Short
+Apple's Photos app turns faces into strings of numbers, and for some users a scrambled copy of those numbers is stored on Apple's servers. Apple says it cannot unscramble the copy, so it cannot be said to have it, but the judge says keeping it on servers Apple owns is enough. For companies that treat encryption as a legal shield, the order means that under this one Illinois law, where the data sits counts for more than who can read it.
+One question, asked twice
+Jane Doe, et al. v. Apple Inc. has come to turn, in part, on an odd question. Can a company "possess" or "collect" something it has locked itself out of?
+Judge Nancy J. Rosenstengel of the US District Court for the Southern District of Illinois first answered on September 30, 2026, when she declined to end the class action before trial. On October 20, Apple asked her to send that answer to a higher court straight away. The eight-page order of December 16 says no, and explains the reasoning on encryption more plainly than before.
+The law involved is the Illinois Biometric Information Privacy Act, or BIPA. Two parts of it matter here. Section 15(a) requires companies in possession of biometric data to set a retention schedule and guidelines for destroying it. Section 15(b) requires informed written consent before such data is collected or otherwise obtained. According to the order, the plaintiffs say Apple met neither requirement when its software created "faceprints" from pictures saved in the Photos app.
+A faceprint, in this case, is not a picture. It is a list of 128 numbers that lets software group photos of the same person, a common method in facial recognition.
+How a faceprint reaches Apple's servers
+The September 30 ruling, which the new order builds on, describes the path:
+- The Photos app finds a face in a picture and cuts out a crop of it.
+- A neural network on the device converts the crop into the 128 numbers.
+- The app compares faceprints and groups similar ones in the People album.
+- Since a software update in July 2024, faceprints can also be copied to iCloud. That applies to people running iOS 17.6 or later with iCloud Photos switched on, at least 10 gigabytes of iCloud storage and more than 5,000 photos or videos.
+- The copy is encrypted end to end, according to Apple. The user's other signed-in devices can download and unlock it. Apple does not have the key.
+The fourth step is what separates the two groups of people in the lawsuit.
+Members of the second group also belong to the first, according to the order.
+Possession without a key
+Apple's position has an intuitive appeal. In its October motion the company compared encrypted data to a coat-check ticket: without the photo ID needed to redeem it, whoever holds the ticket does not have the coat. What sits on its servers, it argued, is a random number that cannot identify anyone.
+The judge does not dispute that Apple is locked out. The order accepts that the company "cannot read the data." What it rejects is the idea that reading is the test.
+According to the order, "control" under BIPA "does not require an entity to understand the contents of the data." Holding it was sufficient: "maintenance of the data on Apple's servers was enough to establish control."
+Apple had pointed to criminal cases in which prosecutors were found not to control the contents of a seized phone they could not unlock. Those did not help. The phones belonged to defendants, and the government had not put the lock there. "Here, to the contrary, Apple alone is responsible for the encryption, and it owns and controls the servers on which the data is stored," the judge wrote.
+She was sharper about Apple's claim that other courts in the region require "access" to the data. "That proposition is disingenuous," the order says, because the plaintiffs in those cases had not even alleged access, and none of the cases had reached the evidence stage.
+The mistake that did not matter
+The third argument deserves a closer look. In September the judge had written that Apple could, among other things, rewrite the faceprint data, publish it, delete it or remove its encryption. Apple objected to the last item. End-to-end encryption does not work that way, it said, and its lawyer had told the court so.
+The new order does not insist that Apple can strip the encryption. It says the examples were "merely to demonstrate that Apple controls its servers - and, consequently, the data stored on them." The effect is to make the reasoning simpler and broader. If storage alone establishes control, the strength of the encryption hardly enters into it.
+A state court had just agreed
+Between Apple's motion and the judge's answer, an Illinois appeals court ruled on a similar point. In Popoca v. Paylocity Corporation, decided on December 1, 2026, it revived a lawsuit against a payroll software company that kept templates of workers' hand scans on its cloud servers. A company possesses biometric data when it stores that data on its own server, the state court held, citing Judge Rosenstengel's September ruling as persuasive.
+Federal courts applying Illinois law generally follow the state's appeals courts when the Illinois Supreme Court has not spoken. "The Popoca decision is controlling," the order says. With state and federal judges aligned, it finds "no substantial ground for difference of opinion," and therefore no reason for an early appeal.
+The match is not exact. The state court said nothing in the record showed that Paylocity's data was encrypted. Popoca was also decided at the complaint stage, the same stage the judge cited when setting Apple's cases aside. The Illinois Supreme Court has not addressed encrypted biometric data in either case.
+Two attempts, no early appeal
+Appeals in US federal courts normally wait until a case is over. The exception Apple tried has four conditions, and all must be met.
+This was Apple's second failed route to the appeals court this year. On July 29, 2026, the Seventh Circuit denied a separate petition from the company under the rule that covers appeals of class action rulings. That petition followed the June 5 decision to certify the case as a class action.
+"The undersigned will not prolong Plaintiffs' right to a jury trial any longer," Judge Rosenstengel wrote. Two days later, in a separate order, she set that trial for April 12, 2027. Apple can still raise the encryption question after a final judgment.
+None of this means Apple has lost the case. The court has not ruled that the company broke the law. A jury could still decide that a faceprint is not a scan of face geometry, or that it cannot identify a person, and either finding would undercut the claims. Where violations are proven, BIPA allows statutory damages of $1,000 for a negligent violation and $5,000 for an intentional or reckless one. Apple's motion says the iCloud group alone puts billions of dollars at stake.
+Why marketers have a stake in this
+Advertising technology has spent several years moving toward designs in which nobody sees the raw data. Matching happens in a clean room, identifiers are scrambled before they travel, and measurement runs on the device. The selling point is often legal as well as technical: what a company cannot see, it cannot be blamed for. Not every design works like Apple's, though. Google said in October that its Data Manager tool would accept encrypted customer lists by default from November 16 and unlock them itself inside isolated hardware.
+The Apple order separates those two claims. Encryption may protect the person whose data it is. It does not, under this law and in this court, settle who is responsible for having it. The September ruling added that BIPA contains no exemption for encrypted data, although it separately requires companies to protect what they hold.
+Europe is debating the same boundary and has leaned another way on part of it. In September 2025 the EU's top court held that data stripped of names is not necessarily personal data for a recipient that has no means of re-identifying people. There, the ability to link data to a person was central. The case concerned pseudonymised comments passed to a consultancy, not encrypted biometrics, so the two rulings do not conflict directly. They do start from different questions.
+The industry wants more credit for such tools, not less. IAB Europe, the trade body, asked regulators in November 2026 to treat privacy-enhancing technology as evidence of compliance and as a mitigating factor in fines. Its guide covers techniques that include computing on data while it stays encrypted.
+How far does the Illinois reasoning travel? Not automatically very far. BIPA covers biometric identifiers such as fingerprints, voiceprints and scans of the face or hand. It does not cover email addresses, cookies or purchase records, and a trial court's order does not bind other federal judges. The marketing uses closest to it are those that process faces or voices, such as virtual try-on features and tools that sort or edit images of people.
+What the order leaves open
+The order does not say whether possession would be found if encrypted data sat on a server rented from another company. Nor does it settle the position of faceprints that never leave a phone. It gives no class size and no damages estimate.
+Key facts
+- Case: Jane Doe, et al. v. Apple Inc., No. 3:20-CV-421-NJR, US District Court for the Southern District of Illinois
+- Document: Memorandum and Order, Document 405, 8 pages, dated and filed December 16, 2026
+- Judge: Nancy J. Rosenstengel
+- Denied: Apple's motion to certify the September 30, 2026 order for interlocutory appeal or to reconsider it (Doc. 392)
+- Denied as moot: Apple's motion to pause the case during an appeal (Doc. 393)
+- Earlier ruling: Document 373, September 30, 2026
+- Appeal rule: 28 U.S.C. section 1292(b)
+- Privacy law: Illinois Biometric Information Privacy Act, 740 ILCS 14, sections 15(a) and 15(b)
+- State ruling relied on: Popoca v. Paylocity Corporation, 2026 IL App (1st) 250973, December 1, 2026
+- Earlier appeal attempt: Apple Inc. v. Jane Doe, et al., No. 26-8015, Seventh Circuit, denied July 29, 2026
+- Product: Photos app and its People album, with faceprint syncing to iCloud since July 2024
+Timeline
+- July 2024 - Apple's software update begins syncing encrypted faceprints to iCloud for users who meet certain conditions.
+- September 4, 2025 - The EU's top court rules that pseudonymised data is not necessarily personal data for every recipient.
+- June 5, 2026 - The case against Apple is certified as a class action.
+- July 29, 2026 - The Seventh Circuit denies Apple's petition to appeal under the class action rule.
+- September 30, 2026 - The judge declines to end the case and rejects the encryption defense.
+- October 18, 2026 - Google's plan to accept encrypted rather than hashed customer data in Data Manager is reported.
+- October 20, 2026 - Apple asks for permission to appeal early, or for the ruling to be reconsidered.
+- November 12, 2026 - IAB Europe publishes its guide to privacy-enhancing technologies.
+- December 1, 2026 - An Illinois appeals court decides Popoca v. Paylocity.
+- December 16, 2026 - The judge denies Apple's request for an early appeal, for reconsideration and for a pause.
+- December 18, 2026 - The judge sets the trial date.
+- April 12, 2027 - Jury trial scheduled to begin.
+Related PPC Land coverage
+- Apple loses bid to end Illinois suit over faceprints in iPhone Photos - The September 30 ruling in full, including how the People album works and where the encryption argument first failed.
+- Court clarifies personal data definition in pseudonymized transfers - The EU ruling on when data without names stops being personal for the company receiving it.
+-

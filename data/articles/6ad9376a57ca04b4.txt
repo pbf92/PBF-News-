@@ -1,0 +1,74 @@
+URL: https://ppc.land/moneygrams-help-desk-let-impostors-in-new-york-wants-5-million/
+TITLE: MoneyGram's help desk let impostors in. New York wants $5 million
+OUTLET: PPC Land
+
+New York's financial regulator on December 23, 2026 announced a $5 million penalty against MoneyGram, the money transfer company, over a September 2024 break-in that began when attackers posed as employees and persuaded its IT help desk to reset their logins. According to the New York State Department of Financial Services (DFS), the intruders then moved through the company's systems and took New Yorkers' personal information, including Social Security numbers.
+The announcement is short. The consent order, the settlement document signed by both sides, holds the detail that explains the fine: exactly which questions the help desk was supposed to ask, and how long the outside company running it went unchecked.
+In Short
+Attackers pretended to be MoneyGram staff, got the help desk to reset their passwords and second login checks, and took customer data, and MoneyGram will now pay New York $5 million. The case matters to any company that lets an outside firm reset staff logins, because the regulator blamed MoneyGram's own procedure and its own missed vendor checks. A second login check offers little protection if someone can have it reset with facts that are easy to find.
+How the break-in worked, according to the order
+MoneyGram already used multi-factor authentication (MFA), the extra check that asks for something beyond a password. According to paragraph 15 of the order, staff had to confirm a login by text message or a software-generated code, "in addition to username, password, and device-certificate." The weak point was what happened when someone said they had lost access. The order describes this sequence:
+- The request. Users could contact the IT help desk to have their second login check reset. The desk was run by an outside vendor "via a call center based in India."
+- The questions. Staff had to verify the username plus at least two of three details: the name of the user's manager, the user's email address and the user's contact number.
+- The impersonation. People posing as MoneyGram employees persuaded help desk staff to reset passwords and second login checks "for multiple employee user accounts, including users with administrative privileges."
+- The spread. The reset accounts opened the internal network. From there the attacker reached more accounts, some of them with administrator rights, and "moved laterally through several MoneyGram corporate systems."
+- The theft. Data on New York consumers was copied out.
+Deceiving people into handing over access is known as social engineering, the wider family to which phishing belongs. No software flaw features in the order's account of how the attacker got in.
+The information taken included "names, contact information, dates of birth, copies of government identification documents, bank account numbers, transaction information, and Social Security numbers," paragraph 11 states.
+Why three questions were not enough
+Security rules sort proof of identity into types: something a person knows, something a person has, and something a person is, such as a fingerprint. Real multi-factor authentication needs at least two different types. MoneyGram's reset procedure asked only for things a person knows.
+"These data elements, however, were all knowledge factors," the order says. Nor were they secrets. The email addresses, manager names and contact numbers "were not secure data elements, as evidenced by the threat actor's possession of this information in perpetrating the attack."
+The conclusion in paragraph 18 is blunt. The reset procedure "rendered MoneyGram's MFA controls ineffective, a weakness exploited by the threat actors."
+The vendor nobody assessed
+MoneyGram hired the help desk company in September 2020. Because the vendor could reset passwords and second login checks, MoneyGram's own instructions put it in the "High" risk category, which required a risk assessment every year.
+None was carried out "between the start of the engagement in September 2020 and October 2022," according to paragraph 27. That is about two years, on a supplier holding the keys to staff accounts. The lapse the order cites ended almost two years before the attack, and the order does not say the missed assessments caused it. What it penalizes is a policy that existed on paper and was not followed.
+A third finding concerns MoneyGram's wider planning. Before May 2024, its policies "did not require a comprehensive enterprise-wide risk assessment." They relied on business owners "rather than dedicated cybersecurity personnel" to nominate what should be assessed, an approach that "risked omitting critical assets." They also did not require anyone to record whether existing protections worked.
+The rules sit in 23 NYCRR Part 500, New York's cybersecurity regulation for financial companies, enacted in March 2017 and strengthened in November 2023. For the login finding, the order applies the older version of section 500.12, which it says "was in effect at the time of the Cybersecurity Incident."
+What MoneyGram must do
+The settlement is about money, not new controls. The terms are set out in paragraphs 38 to 50.
+Cory Feinberg, MoneyGram's chief legal and corporate affairs officer, signed on December 21. The DFS signatures are dated December 23, which would put the payment deadline at January 2, 2027 (PPC Land calculation).
+DFS credited the company for its cooperation, its prompt investigation and response, and its work to fix the violations. A MoneyGram spokesperson told Payments Dive the company was pleased to have resolved "this historical matter" and had completed its remediation.
+"DFS requires financial service providers to maintain strong safeguards to protect against evolving cybersecurity risks including more sophisticated attempts to access sensitive information systems and consumer data," Acting Superintendent Kaitlin Asrow said in the release. "The Department is continuously focused on ensuring institutions implement effective cybersecurity controls to protect New Yorkers."
+Five days from report to warning
+According to the order, the attacker got in on September 20, 2024, and MoneyGram reported the incident to DFS on September 22. The company's own customer notice, dated October 7, 2024, says unauthorized access took place between those two dates and that it determined on September 27 that consumer data was affected. It offered affected US consumers two years of free identity protection and credit monitoring.
+On that same September 27, DFS sent the industry an alert about attacks on IT help desks. The department had "seen evidence that threat actors are targeting IT help desks and call centers to convince help desks to reset passwords and divert multi-factor authentication (MFA) to new devices." Attackers were using voice-altering technology along with details about staff found online, the letter said.
+MoneyGram is not the only company fined after such a deception. On November 19, 2026, DFS announced settlements totaling $6.75 million: $4.75 million over the mortgage servicer Mr. Cooper and $2 million over Rocket Mortgage, which now owns it. In an incident Mr. Cooper reported in November 2023, attackers had also impersonated employees, by phone, to obtain temporary passwords from its IT help desk, according to DFS. The MoneyGram penalty came 34 days later.
+Why this matters for marketers
+Marketing teams depend on the same arrangement that failed here. Agencies, contractors and support desks hold administrator rights over ad accounts, analytics and customer files, and staff often reach them all through one company login, or single sign-on. Whoever takes over that login inherits everything behind it.
+Ad accounts are already a target. In April 2026, scammers posed as prospective clients to approach Google Ads agencies, in what agency owners took to be an attempt to reach the manager accounts that control many advertisers at once. Google has since required passkeys for sensitive account actions, such as changing user access, from July 15, 2026. A passkey ties the login to a person's device, so it falls into the "something a person has" type that MoneyGram's reset procedure did not ask for.
+Regulators on both sides of the Atlantic are punishing similar gaps. New York's Attorney General, a separate office from DFS, this month secured $550,000 from accounting firm Sax over a breach involving an administrator account without a second login check. AT&T agreed to pay 43 states $59 million and to use login checks for staff that a fake sign-in page cannot capture. In the UK, a Scottish health board was fined £102,900 after relying on passwords alone.
+Hiring someone else to do the work does not move the responsibility. European law makes the same point about any data processor, a firm that handles personal data on another's behalf. In July 2025, Poland fined McDonald's about €3.89 million over a leak at its scheduling supplier, partly because the restaurant chain had not verified that the supplier could protect the data.
+What the documents do not say
+Neither the release nor the order says how many New Yorkers were affected, how many accounts were reset, who the attackers were or which company ran the help desk.
+Key facts
+- Announcement: "New York State Department of Financial Services Secures $5 Million Cybersecurity Settlement with MoneyGram", December 23, 2026
+- Settlement document: Consent Order, In the Matter of MoneyGram Payment Services, Inc.
+- Company: MoneyGram Payment Services, Inc., Dallas, Texas, licensed as a money transmitter in New York
+- Regulator: New York State Department of Financial Services; Acting Superintendent Kaitlin Asrow
+- Regulation: 23 NYCRR Part 500, enacted March 2017, strengthened November 2023
+- Penalty: $5,000,000 under section 408 of the Financial Services Law, due within 10 days of the effective date
+- Intrusion: September 20, 2024; reported to DFS September 22, 2024
+- Data taken: names, contact information, dates of birth, copies of government identification, bank account numbers, transaction information, Social Security numbers
+- Signatures: MoneyGram, December 21, 2026; DFS, December 23, 2026
+Timeline
+- March 2017 - New York enacts its cybersecurity regulation for financial companies
+- September 2020 - MoneyGram hires an outside vendor to run its IT help desk; required yearly risk assessments are missed until October 2022
+- November 2023 - New York strengthens the regulation
+- May 2024 - End of the period in which DFS found MoneyGram's risk assessment policies inadequate
+- September 20, 2024 - Attacker enters MoneyGram's network after help desk resets
+- September 22, 2024 - MoneyGram reports the incident to DFS
+- September 27, 2024 - DFS warns the industry about attacks on IT help desks
+- October 7, 2024 - Date of MoneyGram's notice to consumers
+- July 21, 2025 - Poland announces a fine of about €3.89 million for McDonald's over a supplier's data leak
+- April 2026 - Scammers approach Google Ads agencies with fake client inquiries
+- July 15, 2026 - Google Ads begins requiring passkeys for sensitive actions
+- November 19, 2026 - DFS announces $6.75 million in settlements over Mr. Cooper and Rocket Mortgage
+- December 11, 2026 - New York's Attorney General secures $550,000 from Sax LLP
+- December 16, 2026 - UK regulator publishes a £102,900 fine for a Scottish health board
+- December 17, 2026 - AT&T's $59 million settlement with 43 states is announced
+- December 23, 2026 - DFS announces the $5 million MoneyGram penalty
+Related PPC Land coverage
+- Sax LLP took 16 months to tell New Yorkers it was hacked. Cost: $550,000 - New York's Attorney General faults an accounting firm over missing login checks and a late breach notice.
+- AT&T pays 43 states $59m over breaches that hit nearly every wireless user - The settlement requires stronger login checks for staff who can reach customer data.
+- Five-character passwords, no MFA: Scottish NHS board fined £102,900 - The UK regulator penalizes a health board that relied on passwords alone.
+- Goog

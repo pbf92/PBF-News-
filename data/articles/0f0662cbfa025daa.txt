@@ -1,0 +1,80 @@
+URL: https://ppc.land/paylocity-called-it-a-backup-an-illinois-court-says-it-can-be-possession/
+TITLE: Paylocity called it a backup. An Illinois court says it can be possession
+OUTLET: PPC Land
+
+An Illinois appeals court on December 1, 2026 revived a biometric privacy lawsuit against Paylocity, the payroll and human resources software company, ruling that a vendor storing workers' hand scans on its own servers can be accused of possessing them even if it says it never looked.
+In Short
+A worker who clocked in by placing a hand on a scanner can keep suing the payroll company that supplied the clock and kept a copy of the scan data. It matters because Paylocity argued that the employer collected the data and that its own copy was only a backup, which is a position many software vendors could take. The case now returns to the trial court in Cook County for Illinois workers only, and nobody has yet decided whether Paylocity broke the law.
+Three claims return, one group stays out
+The opinion in Popoca v. Paylocity Corp. came from the Second Division of the Appellate Court of Illinois, First District. Justice McBride wrote it, with Justices Reyes and Van Tine concurring. It reverses most of an April 22, 2025 order in which Cook County Circuit Judge Neil H. Cohen had thrown out the whole case with prejudice, meaning it could not be refiled.
+Jesus Popoca sued on November 16, 2020 under the state's Biometric Information Privacy Act, a 2008 law that governs how companies handle fingerprints, voiceprints, eye scans and scans of the hand or face. The proposed class reaches back to November 16, 2015.
+One point was not in dispute. According to the opinion, Paylocity does not contest that it had no public written retention schedule and destruction guidelines. The fight over section 15(a) was therefore about a single word: did the company "possess" the data at all?
+How the hand scans travelled
+The court had to treat the complaint's allegations as true at this stage. According to the opinion, they describe this path:
+- Paylocity leased "HandPunch" time clocks, made by Schlage, to employers.
+- The first time an employee used a clock, it scanned the shape of the hand and turned it into a string of data known as a template.
+- The template was stored on the clock and also on "cloud-based servers operated by Paylocity."
+- From July 2017 until October 2017, Paylocity sent Popoca's template from its servers to a computer or server run by the employer.
+- In October 2017, Paylocity deleted the templates held on its cloud servers.
+- When a lease ended, the employer had to return the clock, with templates still on it. Paylocity was responsible for wiping them.
+Employees were not told how the clocks and cloud tools worked, how their data was used or how long it was kept, according to the complaint. Nor, it says, did they consent to Paylocity sharing it.
+Why a backup copy can count
+The Illinois law does not define possession. Courts use the everyday meaning, which according to the opinion covers a person who "has or takes control of the subject property or holds the property at his or her disposal."
+Judge Cohen had found that a "general ability to delete data from a server" did not show Paylocity took control. The appeals court read the same fact the other way. Popoca alleged that the data sat on a server Paylocity owned and that Paylocity deleted it, "further supporting a conclusion that Paylocity controlled it."
+Calling the copy a "redundancy solution" did not help. Storing data as a backup rather than as the main copy "does not preclude a conclusion that Paylocity possessed it," the court wrote. Nor was it persuaded that a lack of allegations about access "necessarily defeats a claim of possession."
+For that last point the panel leaned on a federal decision of September 30, 2026, in which a judge refused to end a class action over faceprints in Apple's Photos app. Apple had argued that it could not read the data because it was encrypted. The judge answered that Apple could still rewrite, publish or delete it. According to the Illinois panel, nothing in the record indicates that the data on Paylocity's servers was encrypted.
+The returned clocks supplied a second, separate route to possession. Paylocity called it "absurd" to hold a technology vendor liable because its own equipment came back and had to be wiped. The judges were unmoved: "Despite Paylocity's forceful rhetoric, it cites no authority in support."
+They were sharper still about two earlier cases the company relied on, Jacobs and Ragsdale. "We find that Paylocity has substantially mischaracterized the court's decisions in those cases," the opinion says. In both, the plaintiffs had not alleged that the defendant kept the data on its own servers.
+Where the line falls between vendors
+Is every cloud host now exposed? The opinion does not go that far. It sorts past cases by where the data sat and what the company did with it.
+The Microsoft comparison matters most. Section 15(b), the consent rule, needs more than possession: courts look for an "active step" toward obtaining the data. Microsoft supplied general storage and did not control what its customer put there. Paylocity, by contrast, "specifically offers biometric timekeeping tools to employers in Illinois," the court wrote, and kept the resulting data to support that service. This was not the "passive" or "ministerial" role that had spared other companies.
+Sending data back can be a disclosure
+The third revived claim concerns something software does constantly: synchronizing copies. Paylocity argued that passing a template back to the employer revealed nothing, because the employer already had it.
+According to the opinion, the Illinois Supreme Court rejected that argument in Cothron v. White Castle in 2023, holding that a claim arises with each transmission made without consent. State lawmakers later softened the financial effect. An amendment effective August 2, 2024 treats repeated sharing of the same person's data with the same recipient, using the same collection method, as "a single violation" with "at most, one recovery."
+The amendment caps the money, not the conduct, the court found. The ban "focuses on the actions of the private entity, rather than carving out exceptions based on the identity of the recipient."
+The law allows statutory damages of $1,000 for a negligent violation and $5,000 for an intentional or reckless one. The opinion mentions neither figure and gives no estimate of how many workers are involved.
+Workers outside Illinois lose
+Paylocity did win something substantial. In December 2024, four years into the case, Popoca had rewritten the proposed class to cover "all individuals in the United States" whose data Paylocity obtained. According to the trial court, earlier versions had alleged nothing outside Illinois. That expansion is gone.
+The law has no reach beyond Illinois, and Popoca did not argue otherwise. The argument was that Paylocity's own conduct happened in the state, because its server was there and the clocks were returned there. The court looked instead at where the workers were. Out-of-state employees were hired by non-Illinois employers, used clocks installed elsewhere and scanned their hands elsewhere. An Illinois server and an Illinois return address "do not tip the scales," according to the opinion.
+Having settled the matter on geography, the judges did not decide whether those claims were also too late under the five-year time limit.
+What it means for marketing and ad technology
+Time clocks are a long way from advertising. The defence Paylocity raised is not. Marketing technology firms routinely hold customer data for brands and describe themselves as service providers acting for someone else. The ruling covers only biometric data under one state's law, but its test asks what a vendor could do with the data, not what the contract calls the vendor.
+That makes it most relevant to services handling faces and voices, from virtual try-on tools to systems built on facial recognition. For them, the opinion separates two designs: data that stays on a person's own device, and data copied to the vendor's servers.
+European regulators have reached similar territory by another road. Under EU privacy law a data processor acts on a client's instructions, yet can still be penalised directly. France fined the marketing firm Optimove 1 million euros in December 2025 after it kept Deezer users' data beyond the end of their contract. Norway fined the time-tracking company Timegrip 250,000 kroner after treating it as responsible for the records of a bankrupt client's staff. And Poland penalised both sides when McDonald's scheduling data was mishandled: about 3.89 million euros for the restaurant company and about 42,000 euros for its vendor.
+Those were fines set by regulators. In Illinois, the pressure comes from lawsuits brought by individuals.
+What happens next
+The case goes back to the Circuit Court of Cook County. The judges stressed that they were "not articulating any holding on the ultimate merits," adding: "Those questions are left for another day, on a more developed record." The trial court had paused evidence gathering in February 2025 while the dismissal request was pending.
+Paylocity could ask the Illinois Supreme Court to take the case. State court rules generally allow 35 days from the judgment, which PPC Land calculates as January 5, 2027, unless a rehearing request changes the clock. Whether either side has filed one could not be established.
+Paylocity's current biometric privacy policy, last updated January 1, 2026, sets out when biometric data is deleted and says clients must obtain workers' written authorization, including on Paylocity's behalf. The lawsuit concerns earlier practices.
+The opinion does not name Popoca's employer, count the affected workers or estimate damages.
+Key facts
+- Case: Popoca v. Paylocity Corp., 2026 IL App (1st) 250973, No. 1-25-0973
+- Document: Opinion of the Appellate Court of Illinois, First District, Second Division, 29 pages
+- Filed: December 1, 2026
+- Judges: Justice McBride, with Justices Reyes and Van Tine concurring
+- Case below: Circuit Court of Cook County, No. 20-CH-6817, Judge Neil H. Cohen
+- Law: Biometric Information Privacy Act, 740 ILCS 14, enacted in 2008
+- Amendment: Public Act 103-769, effective August 2, 2024
+- Product at issue: HandPunch time clocks made by Schlage and leased by Paylocity
+- Outcome: Affirmed in part, reversed in part, sent back to the trial court
+- Time limit for claims: Five years
+Timeline
+- 2008: Illinois enacts the Biometric Information Privacy Act
+- November 16, 2015: Start of the period covered by the proposed class
+- July 2017 to October 2017: Paylocity allegedly sends Popoca's template from its servers to the employer
+- October 2017: Paylocity deletes the templates on its cloud servers, according to the complaint
+- November 16, 2020: Popoca sues Paylocity
+- 2023: The Illinois Supreme Court rules in Cothron v. White Castle that each transmission without consent gives rise to a claim
+- August 2, 2024: An amendment limits repeated sharing with the same recipient to one recovery per person
+- December 2, 2024: The second amended complaint proposes a nationwide class
+- January 10, 2025: Paylocity asks for dismissal
+- April 22, 2025: The trial court dismisses the case
+- July 21, 2025: Poland announces fines for McDonald's and its scheduling vendor
+- December 11, 2025: France fines Optimove 1 million euros over Deezer data
+- January 16, 2026: Norway's regulator decides to fine Timegrip
+- September 30, 2026: A federal judge refuses to end the Apple faceprint case
+- December 1, 2026: The appeals court revives three claims against Paylocity
+Related PPC Land coverage
+- Apple loses bid to end Illinois suit over faceprints in iPhone Photos: The September 2026 ruling on encryption and control that the Illinois panel cites.
+- Deezer's marketing partner hit with €1 million in processor violations: France's regulator penalised a marketing vendor that held on to a client's user data.
+- When no one's in charge: time-tracking firm fined for blocking wage data: Norway treated a software pro

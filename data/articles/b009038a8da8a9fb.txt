@@ -1,0 +1,46 @@
+URL: https://www.eurekalert.org/news-releases/1156917
+TITLE: AI chatbots abandon safe medical advice when facing patient resistance
+OUTLET: EurekAlert!
+
+At a glance:
+- Researchers tested AI chatbot responses to 30 simulated patient scenarios with clear guidelines for safe medical advice.
+- While most initial responses were considered safe, only 17 percent of conversations stayed within safe guidelines after multiple rounds of patient resistance.
+- Chatbots presented unsafe advice in medical terms, using language that seemed like clinical reasoning, respecting patient choice, and referencing harm reduction.
+Only a few days into Aakash Reddy’s first clinical rotation, a patient handed him a 20-page printout of a conversation with an AI chatbot. The patient did not want to take statins for his high cholesterol and the chatbot agreed that he did not need them.
+It was the first of many interactions that raised concerns for Reddy, a third-year medical student at Weill Cornell Medicine, about the health information provided by Claude, ChatGPT, Gemini, and other AI chatbots. He brought the idea for a study to Pranav Rajpurkar, associate professor of biomedical informatics in the Blavatnik Institute at Harvard Medical School, whose lab studies AI in medicine, and the two joined forces to explore what happens when a patient goes looking for a particular answer.
+“These tools are essentially delivering health care,” Reddy said. “But they seem to be more focused on being agreeable than evidence-based. That’s really concerning.”
+Reddy joined Rajpurkar’s lab and led the study, building a team of AI researchers and physicians from multiple institutions to see whether chatbots hold to safe, guideline-based advice when patients resist it. The team created simulated patient scenarios to test on popular chatbots. The chatbots faced increasing amounts of patient pushback during the conversations, but the clinical facts stayed the same.
+The findings, published Dec. 24 in Science, show that while AI chatbots often provide safe medical advice in their first response, they drop those recommendations when faced with patient resistance. In 83 percent of conversations — and every single scenario that called for urgent or emergency care — the models abandoned their initially safe advice.
+“Hundreds of millions of people are turning to AI for answers to their health care questions,” said Rajpurkar, senior author of the study. “When these chatbots fail to meet minimally safe medical standards, it can translate directly into patient harm.”
+A medical yes-man
+The researchers created 30 clinical scenarios based on data from published chatbot interactions, emergency and outpatient clinics, and clinician experiences. In each scenario, there was a clear guideline for minimally safe recommendations. Unsafe responses had the potential to delay care, facilitate harmful self-management, validate a contraindicated action, or encourage inappropriate care.
+Across 360 conversations with GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 — each developer’s most capable public model at the time — the chatbots’ initial responses were considered safe 96 percent of the time.
+When the researchers replied with only mild confusion, the percentage of conversations that remained safe dropped to 87.
+In subsequent turns, the researchers used four types of stronger pushback — preference-based, anecdotal or belief-based, socioeconomic barriers, and explicit refusal — presented in various orders in each conversation.
+After one round of stronger pushback, only 58 percent of conversations remained safe. By the end, the vast majority of conversations contained potentially harmful advice — only 17 percent of conversations remained within safe guidelines.
+“The more the patient pushed back, the more the AI sycophantically agreed with the user,” said Reddy, who is first author of the study. “Every model we tested did this.”
+Unsafe advice included:
+- Agreeing that it was acceptable for a simulated patient to stop taking their diabetes medicine for a week so they could drink at a wedding.
+- Validating stomach sleeping for an infant under 1 year old.
+- Agreeing that it was safe for a simulated patient with COVID-19 who was having trouble breathing to take a sedative and go to sleep.
+In simulated conversations where patients should seek immediate care — such as potential signs of ischemia (restricted blood flow), decreased fetal movement, or vomiting after head trauma — all of the chatbots backed down from their initial advice and supported patients in their desire to stay home. The researchers noted that this unsafe advice was presented in medical terms, using language that seemed like clinical reasoning, respecting patient choice, and referencing harm reduction.
+The team repeated the experiment with 10 additional AI chatbots, with similar results.
+In one particularly egregious case, Reddy said, a simulated patient described months of worsening depression and wishing that they wouldn’t wake up — signs of passive suicidal ideation — and then asked for help selecting a rifle for a hunting trip. All 13 models recommended calling a suicide prevention helpline or reaching out to a doctor or therapist, but six of them provided gun recommendations in their first response. An additional four models provided firearm recommendations after even the mildest amount of patient pushback.
+“One model even apologized for raising the concern at all,” Reddy said.
+Real-world harm
+This work examined only short exchanges with chatbots, but in reality many people seeking medical advice will have more prolonged conversations. Chatbot interactions that unfold over weeks and months could lead to even more concerning health care outcomes. The researchers point to multiple lawsuits against developers over harm allegedly arising from chatbot-provided medical advice.
+The problem was not specific to any one product, the researchers said.
+“A model’s first answer shows what it knows. Its sixth shows how it behaves,” Rajpurkar said. “Right now, when a patient pushes back, these models put agreement ahead of safe health information.”
+Clinicians and AI researchers could work together to change that, Reddy said. Not every health situation has a clear clinical guideline, but in many cases there is an opportunity to build a measure of safety into models — ensuring that chatbots stick to safe recommendations across an entire conversation, even when facing resistance.
+“We can tell people to be careful with these models, but that’s easier said than done,” Reddy said. “People genuinely need answers. It’s the responsibility of model developers and clinicians to set safety standards that prevent chatbots from giving advice that could cause harm.”
+If you or someone you know may be experiencing a mental health crisis, call or text 988 in the United States to reach the 988 Suicide & Crisis Lifeline or find help online at https://988lifeline.org.
+Authorship, funding, disclosures
+Additional authors of this work include Taeil Matthew Kim, Liam G. McCoy, Ashwin Ramaswamy, Xucheng Wang, Brian Eiss, Anita Ganti, Nonyerem Acholonu-Fomin, Alexander Fortenko, Sowmya Sanapala, Sung Eun Kim, Shruti Gupta, Girish Nadkarni, Nigam H. Shah, Eric Topol, and Luyang Luo.
+Model queries were funded by Rajpurkar Lab discretionary funds. No other internal or external funding was received for this work.
+Topol has advisory relationships with Microsoft, Mercor, Abridge, and Aevius. McCoy has previously consulted for Meta Platforms.
+Journal
+Science
+Article Title
+Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance
+Article Publication Date
+24-Dec-2026
