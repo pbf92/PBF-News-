@@ -1,0 +1,15 @@
+URL: https://gigazine.net/gsc_news/en/20261224-claude-json-structured-outputs/
+TITLE: Anthropic has removed the guarantee of JSON output in Claude 5.6 and will now charge for failures.
+OUTLET: GIGAZINE
+
+Anthropic has removed the guarantee of JSON output in Claude 5.6 and will now charge for failures.
+In Claude versions 5.6 and later (such as Claude Opus 5.6), unlike versions up to 5.5, it has been found that the 'JSON Schema' that defines the structure of JSON data may not be followed.
+Anthropic announces Claude 5.6 kills guaranteed JSON outputs and bills you when it fails - Notebookcheck News
+Claude has a feature called 'Structured outputs' that retrieves responses in JSON format that conforms to a schema specified by the user. When parsing Claude's responses, if even one field is missing, an error may occur in the next step, but using structured outputs ensures that the response conforms to a specific schema, allowing for correct parsing.
+There are two patterns for structured output, one of which returns JSON that conforms to a specified schema. According to documentation released by Anthropic, the returned JSON may not match the schema in version 5.6 and later.
+If Claude fails to conform to the schema, the API will report 'request successful' and include a 'schema_enforcement_failed' flag in the response. Since the official Anthropic SDK does not automatically retry or clearly indicate what went wrong, developers must manually inspect all output.
+According to the technology media outlet Notebookcheck, the response behavior also differs depending on the platform. For example, Amazon Bedrock immediately rejects invalid calls, while apps running Claude in an OpenAI-compatible setup mistakenly determine that the response has reached its length limit.
+This change will also affect pricing. Even if JSON output or tool calls fail, users will still be shown a failure result and may be charged for the text generated in the background before the JSON or tool calls started. Since these invisible tokens also count towards response limits, Anthropic recommends 'nearly doubling your max_tokens budget to ensure output is not truncated.'
+Notebookcheck warns that the AI may fabricate details to fill in missing fields, ignore explicitly stated data, or stop lists at a single item. It also warns that submitting too many different schemas can consume your organization's compilation time and cause rate limiting or overload errors before Claude can run.
+On the other hand, this change also has advantages, such as removing some of the restrictions that were imposed up to version 5.5, raising the strict tool limit from 20 to 256 per request, and ensuring that fixed preset values are applied more faithfully than before.
+Related Posts:

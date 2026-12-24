@@ -1,0 +1,26 @@
+URL: https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software
+TITLE: Claude's cryptography notes claim more than they prove, experts say
+OUTLET: The Next Web
+
+Some of the cryptography research that Anthropic’s Claude wrote claims more than it proves, according to Symbolic Software. The Paris security firm reviewed all 222 notes that Anthropic published on Tuesday. On Wednesday, it listed what it called the 10 worst cases.
+Anthropic did not present the notes as finished work. It posted them on GitHub as “rough notes and working ideas”, with no warranty. It said that it hoped to advance discussion, but it does not accept corrections on the page.
+“Nobody has time to audit 222 papers in a week.” Symbolic Software, in its review
+What the review found
+Most of the notes come with a proof in Lean, a programming language that checks every logical step. Symbolic Software does not say that those checks failed. Its complaint is that some proofs cover less than the titles suggest.
+One note offers encryption code with a proof that it leaks only certain listed values. The proof leaves out some features of real chips. The note’s own tests show that one of those features, on Apple’s M2 chip, can act on a decrypted message.
+Another note asks which kinds of encryption get broken most often. It used AI judges to grade designs with the names removed. According to the review, the judges still recognised all 125 competition entries.
+A third describes a new way to build public-key encryption, but its keys would be too large to exist. The note says so itself.
+“These are not schemes that anyone will run.” Claude, in the note
+Many of the limits that the review lists come from the notes’ own documents. The firm argues that readers will see the titles and miss the fine print. It also says that some of the pure maths notes “check out cleanly”.
+A second expert is unconvinced
+Cryptography researcher Sofía Celi read parts of four notes. She found the more practical ones overcomplicated and of little use.
+“Again, the AI does not seem to understand the real world.” Sofía Celi, on her blog
+She found the two theoretical notes more interesting, and said that AI can sometimes find a clean, original proof. Even so, she wants the labs to send their real results through peer review.
+Checking the notes is harder than it sounds. Some researchers told Scientific American that they cannot get Claude to review its own work. This month, Anthropic banned some cryptography uses of Claude, and its safeguards can block other research too. More than 280 cryptographers asked for access to the best models. OpenAI is planning a trial programme for them.
+OpenAI gets the same request
+Mathematicians want OpenAI to explain its work as well. Last weekend, the company claimed a proof of part of the Birch and Swinnerton-Dyer conjecture, one of the most famous open problems in maths.
+Deniz Genlik, a mathematician at the University of Illinois, invited chief executive Sam Altman to present it at a seminar. He offered to pay for the trip, The Verge reported. Altman turned him down on X:
+“i don’t think i could do a very good job of that” Sam Altman, OpenAI chief executive
+Genlik then invited anyone from OpenAI. He had heard nothing by Tuesday, when The Verge published its report. Anthropic faces similar questions over its Riemann hypothesis claim from November.
+Get the TNW newsletter
+Get the most important tech news in your inbox each week.

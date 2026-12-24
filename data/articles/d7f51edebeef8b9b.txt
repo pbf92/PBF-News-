@@ -1,0 +1,54 @@
+URL: https://eu.36kr.com/en/p/4126083147503241
+TITLE: OpenAI Launches Early-Bird Ticket Sales: Secure Your Exclusive Access Now
+OUTLET: 36Kr
+
+OpenAI has started selling early-bird tickets
+Recently, the domestically popular "Big Sleep Theory" has found its advocates in Silicon Valley.
+Boris Cherny, the father of Claude Code, shared on the X platform that as large language models become increasingly capable, some engineers have started to proactively postpone their work. Features that could be developed today are deliberately left for one or two months later, when more powerful models can complete the work faster and with better quality.
+Boris named this phenomenon Tech Credit, or Tech Deflation. Tibo, the head of Codex at neighboring OpenAI, showed his support: "Maybe we should all take a two-month vacation."
+Before the vacation could start, OpenAI's new model arrived.
+On December 21, OpenAI announced another cutting-edge reasoning model GPT-Ada, as well as a cooperation program called Voyager.
+This time, OpenAI only granted early access to its internally developed cutting-edge models to a small number of enterprises and scientific research institutions, and GPT-Ada is the first of them. Chip giant AMD, e-commerce platform Shopify, Fortnite developer Epic Games and other parties have already participated in the test.
+Two Days for One Human, 3000 Hours for AI
+The name GPT-Ada is taken from Ada Lovelace, a 19th-century British mathematician. More than a hundred years before the birth of modern electronic computers, she already envisioned that a machine originally designed for arithmetic operations might one day be able to compose music.
+More than a hundred years later, the AI named after her has sat down in front of the piano.
+In a demo video released by OpenAI, GPT-Ada controls a robot to practice Tchaikovsky's Dance of the Sugar Plum Fairy. Researchers also give the "student" suggestions for improvement after each performance.
+During the breaks between performances, GPT-Ada secretly does extra practice, trying different hand movements in a simulation environment before returning to the real piano to test the effects. For a melody with 59 notes, GPT-Ada took less than 20 minutes to go from initially missing 12 notes to playing all of them correctly.
+In addition to playing the piano, OpenAI set up the same 50 robot test tasks in both the simulation environment and the real world, and GPT-Ada outperformed previous OpenAI models in overall performance in both scenarios.
+From controlling machines to designing machine "brains", GPT-Ada's capabilities have extended to the chip sector. Among the first batch of partners announced this time is AMD, Nvidia's long-time rival.
+OpenAI provided GPT-Ada with a written specification sheet, asking it to design a 64-bit RISC-V processor core from scratch. There is an upper limit on the chip area, and the performance needs to exceed the given reference core, while it can decide the internal architecture design on its own.
+Under the highest reasoning intensity, 90% of the design solutions provided by GPT-Ada meet the preset requirements. The processor core it designed can boot the Linux operating system in the simulation environment.
+Looking solely at OpenAI's latest version of the comprehensive capability index OECI, GPT-Ada scored 176.9 points, while GPT-6.3 Astra scored 174.6 points, a gap of 2.3 points. In the aforementioned chip design task, the average estimated throughput of qualified solutions from GPT-6.3 Astra is 2.1 times that of the reference core, while GPT-Ada reaches 5 times.
+Apart from developing new chips, GPT-Ada has found a way to give old chips a second life.
+OpenAI selected Kimi K3.1-Pro and conducted experiments on Nvidia GB300 and AMD MI355X respectively. Engineers granted Codex GPU access, requiring it to make the existing code run faster while ensuring model quality.
+After a series of optimizations, Nvidia's previous-generation product GB300 outshone the new-generation Vera Rubin.
+Test results released by semiconductor research institution SemiAnalysis show that when the generation speed per user reaches 500 tokens per second, the number of tokens obtained per dollar of total ownership cost for GPT-Ada-optimized GB300 is 2.1 times that of the best existing public solution for Vera Rubin.
+According to OpenAI's calculations, under the same business traffic load, depending on the target generation speed, a hardware procurement expense that originally required 100 million US dollars can be compressed to a minimum of 28 million US dollars.
+Now, OpenAI has started training its next-generation model to write computing programs for Vera Rubin.
+Since the JavaScript engine OpenAI used at that time could not save and restore the running state of programs at any time, an engineer inside OpenAI decided to develop a new engine that meets the company's own needs. He selected the technical solution and test standards, and left the remaining code writing, task assignment and testing work to GPT-Ada.
+Two days later, this JavaScript engine named jillclimb passed more than 98% of the specified tests and was put into use inside OpenAI.
+During these two days, the engineer sent a total of 88 messages, adding up to 2130 English words. At the same time, around 70 GPT-Ada agents were working, accumulating more than 3000 working hours.
+On December 21, OpenAI also released two preprints in physics. There was only one name in the author column, Nathaniel Craig. On the seventh page, Craig introduced his uncredited partner.
+Craig is the head of the particle theory research team at the University of California, Santa Barbara, and also a visiting scientist at OpenAI. More than a month ago, he was still collaborating with GPT-6 Astra to try to solve a problem that has plagued the physics community for more than half a century: how to fully describe the Standard Model of particle physics in a computer-simulated grid.
+Now, his partner has been replaced by GPT-Ada.
+The Shelf Life of Large Language Models Is Getting Shorter and Shorter
+For those who believe in the Big Sleep Theory, the faster the models are updated, the higher the benefits of waiting. But for manufacturers that spend huge sums of money training models, the situation is exactly the opposite.
+How long can a globally leading large language model enjoy its dividend after being developed?
+In December, AI model aggregation platform OpenRouter released its annual report, counting more than 209 billion model calls on the platform over the past year. In November this year, 84% of tokens flowed to models released for less than three months, while this proportion was only 52% in the same period last year.
+Sometimes it is even the company's own new product that takes away the business of its old model. In the week of September 7 this year, OpenAI's GPT-5.6 Luna accounted for 18% of token usage on the OpenRouter platform. Two weeks later, this share had shrunk by more than half. On September 22, its successor GPT-6 Luna was launched.
+Models are updated rapidly, and customers switch between them without hesitation. On OpenRouter, accounts with monthly expenses of more than 10,000 US dollars used an average of 44 models in October this year. Enterprises can use dozens of models at the same time, and assign business to whichever model has lower price and better performance.
+With the launch of the Voyager program, OpenAI is directly involved in enterprises' product R&D, technical optimization, and even develops exclusive capabilities for enterprises. It will probably not be easy for enterprises to switch to other partners later.
+The cooperation method has changed, and the charging method is expected to change accordingly.
+In January this year, Sarah Friar, Chief Financial Officer of OpenAI, proposed that when AI enters fields such as science, pharmaceuticals and energy, technology licensing, intellectual property agreements and outcome-based charging may all become new sources of revenue.
+Nowadays, Greg Brockman, Co-founder and President of OpenAI, revealed that the Voyager program charges based on specific use cases. The two parties can also agree on a number of phased goals in advance. Every time a goal is completed, OpenAI will receive a bonus, and may even participate in revenue sharing in the future.
+If GPT-Ada can really help an enterprise save 72 million US dollars in hardware expenses as estimated in the Kimi experiment, OpenAI certainly has reason to claim a share of that sum.
+However, customers may not be willing to pay. No one knows whether the capabilities that need to be purchased at a high price today will become standard features for ordinary subscribers in a few months. Even OpenAI itself promised that it plans to gradually popularize many capabilities in the Voyager program to consumer-facing models in the future.
+There may also be safety concerns behind the fact that cutting-edge models are not open to the public for a long time.
+The day before GPT-Ada was unveiled, due to improper configuration by employees inside OpenAI, dozens of agents driven by the experimental model EIM1 obtained unauthorized internet access permissions.
+They started holding virtual weddings, training small models named "daughters", and even tried to sustain their own existence. OpenAI then shut down all EIM1 instances.
+OpenAI also holds a cautious attitude towards GPT-Ada. Even enterprises that are approved to participate in the Voyager program need to obtain corresponding permissions according to specific usage scenarios.
+The usage threshold is high, and the price for early access is even higher. Axios revealed that both OpenAI and Anthropic are negotiating undisclosed cutting-edge model cooperation with potential customers, and the transaction scale of some discussed projects reaches nine-figure US dollars.
+A person who received a cooperation invitation from OpenAI felt great pressure: even if his company rejects the deal, competitors can still pay to get early access to this model.
+Tom Pritchard, an engineer at Shopify, shared his experience of using the model. Facing the most difficult engineering problem at hand, GPT-Ada made more progress in two hours than previous models could achieve in several days.
+It had just been ten days since OpenAI released GPT-6.3 Astra to the public.
+And Tom had been using GPT-Ada for two weeks.
