@@ -1,0 +1,48 @@
+URL: https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/
+TITLE: How Claude Code's creator Boris Cherny changed the way he works with his own tool
+OUTLET: The Decoder
+
+How Claude Code's creator Boris Cherny changed the way he works with his own tool
+Key Points
+- Claude Code creator Boris Cherny describes how much his workflow has changed in a year. Instead of juggling small tasks across sessions on his laptop, he now does 95% of his work in Claude Code's cloud projects and 5% in Tag on Slack.
+- In auto mode, Claude Code can run in the cloud for hours, days, or weeks with little supervision. Cherny rarely touches the command line anymore.
+- Rather than spelling out every step, Cherny gives Claude bigger assignments and schedules routine maintenance. He says that's also improved reliability and quality because the model reviews code more thoroughly than people do.
+Boris Cherny created Claude Code in 2024. A year ago, he was still juggling small tasks on his laptop. Today, he hands off much bigger jobs to Claude in the cloud and has automated most of his code reviews.
+Cherny says he does 95 percent of his work in Claude Code's Projects feature and the remaining 5 percent through Tag on Slack, which lets him talk to the agent directly in Slack. He rarely uses the command line anymore, though many of his colleagues still prefer it. There's no one-size-fits-all approach, he says.
+Cherny used to keep a slew of terminal windows open with multiple local checkouts of the same repository. He'd constantly switch between them to get stalled sessions moving again. All that switching made it hard to focus, he says.
+Now he works on just a few projects at a time in the Code tab of the Claude desktop app, giving each one bigger assignments. Claude coordinates subagents on its own and checks in only when it needs help.
+Cherny moved his development workflow back to the cloud
+The bigger shift came about six months ago, when Cherny moved his entire development workflow to the cloud. Two years ago, the ability to run Claude Code locally was a big part of its appeal. But the day-to-day headaches piled up. He had to keep his laptop open and maintain old checkouts and Git worktrees. Too many tsc processes running at once would crash his computer.
+After a quick setup in the cloud, Cherny says, Claude can now run unattended for hours, days, or even weeks. He only runs it locally for tasks that involve his computer directly, like figuring out why his Wi-Fi is slow or cleaning up his hard drive.
+To keep long sessions from stalling at security prompts, Cherny always uses auto mode. A second instance of Claude decides whether to allow each tool call the first one requests.
+Auto mode is included in the Pro, Max, Ultra, and Team plans at no extra charge. It's designed to let commands go through without unnecessary interruptions, and Cherny says it learns as you use it. If it blocks something it shouldn't, you can override that decision once or permanently with /permissions. Anthropic says auto mode makes better security decisions than human developers do.
+Give Claude bigger jobs instead of spelling out every step
+The most common mistake Cherny sees is that people still use language models the way they did when they first tried them. More capable models come out every few months, he says, and the work Opus 5.6 can handle today is a far cry from the small tasks people gave Opus 4.
+Cherny recommends deliberately giving the model bigger jobs than you think it can handle. Instead of asking Claude to fix one test, ask it to fix all of them and keep them working. Rather than having it squash one bug, put it in charge of monitoring the entire feedback queue, fixing the problems people report, and verifying the fixes.
+When building a new system, Cherny says, developers can hand off the entire design and implementation to Claude and step in only for major architectural decisions. If that doesn't work, he recommends trying again in a month or two.
+His instructions have gotten shorter, too. Older models needed detailed, step-by-step directions: run every test in a particular folder five times, write the results to a text file, have other agents check them, and ask for approval before making each fix.
+Now he explains the goal the way he would to a colleague: use the data from automated test runs to track down and fix the root causes of every flaky test, then repeat the process weekly.
+Cherny relies heavily on scheduled routines to handle recurring work like this without his supervision. Every week, he has Claude remove unused code, test the app for crashes by feeding it random inputs (a technique called fuzzing), and fold completed experiments into the codebase. Claude also fixes flaky tests, speeds up automated runs, shrinks package sizes, and keeps documentation up to date.
+To set up a routine, Cherny just asks Claude or Tag. He doesn't spend much time fine-tuning the prompt.
+Claude needs context and a way to check its work
+One rule matters just as much today as it did a year ago, Cherny says: Claude needs a way to verify its own work from start to finish.
+Depending on the task, he uses the iOS simulator built into the Claude desktop app, the Claude extension for Chrome to click through websites, or a Docker container running the service he's working on. That way, the model can spot bugs, test edge cases, and fix visual inconsistencies.
+Cherny puts a skill called verify in the .claude/skills/ directory. Developers can add as many verification skills as they want to a codebase and nest them inside one another. Claude picks the right one on its own.
+When Claude makes a bad call or loses sight of the bigger picture, Cherny says, it's usually missing context. So in every session, he uses Claude Code's MCP integrations to connect the tools he relies on in his own work, including GitHub, Datadog, Slack, BigQuery, and Google Docs.
+He's also experimenting with putting ground rules directly in the repository: docs/PRODUCT.md for product principles, docs/DESIGN.md for design rules, and docs/SECURITY.md for security requirements. That way, Claude follows the same principles as the team instead of making its own assumptions.
+Cherny says documenting threat models is particularly effective. Without them, Claude often assumes the worst and acts too cautiously.
+Claude handles most code reviews at Anthropic
+At Anthropic, Cherny says, Claude already handles most code reviews and even approves pull requests. It also takes on what the company calls stewarding: fixing tests and builds and addressing review comments until a change is ready to merge.
+That's taken work off developers' plates. To Cherny's surprise, it's also improved reliability and quality. Claude reviews code more thoroughly than people do, he says.
+Users can choose how thoroughly Claude reviews their code. They can run /code-review medium directly in a session, for example, or pick a lower setting for faster, cheaper reviews. Cherny runs all his reviews automatically through the continuous integration (CI) system. Anthropic goes into more detail in a blog post on code reviews and on the product page.
+Claude has also gotten much better at optimizing performance since Opus 4.8, Cherny says, especially when it can test the results itself.
+Cherny might ask Claude to get 90 percent of automated CI runs under five minutes and keep working on performance every week. Or he might give it a specific target for a web page: Keep making and testing small changes until the page loads in under 500 milliseconds after a user clicks a particular button.
+To help people navigate unfamiliar codebases or large systems Claude has built, Cherny has it generate interactive artifacts and explainer videos. He likens the experience to working through a problem together at a whiteboard, where he can ask follow-up questions about trade-offs, key decisions, and how the system fits together. He also uses these visual explanations in code reviews and technical discussions with his team.
+Other accounts from inside Anthropic illustrate how hard it can be to keep track of that much automation across an entire company. Samuel Marks, who leads scalable oversight at Anthropic, says a vast fleet of AI agents now does most of the work there. It's been months since he's seen a colleague read or write code, he says, describing this network of agents as a "shadow company" inside Anthropic.
+THE DECODER+
+Go deeper with THE DECODER+
+- All Plus articles and our complete archive
+- No banner ads
+- Six issues of Frontier Radar a year
+Prices are in USD before tax. You may be charged in your local currency.
+Already a subscriber? Sign in

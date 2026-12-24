@@ -1,0 +1,10 @@
+URL: https://gamenewsplus.net/news/gta-6-reaches-up-to-120-fps-on-ps5-pro-thanks-to-an-unofficial-mod-41324/
+TITLE: GTA 6 Mod Shows Up to 120 FPS on PS5 Pro
+OUTLET: Game News Plus
+
+An unofficial Grand Theft Auto VI mod can produce a displayed output of up to 120 frames per second on PS5 Pro, according to VideoCardz’s report and the FGNG project documentation. That figure includes generated frames. It does not mean the console is natively rendering the game at 120 FPS, and this is not a Rockstar Games update.
+How FGNG increases displayed frames
+FrameGen NextGeneration, or FGNG, inserts interpolated frames between frames the game actually renders. Its MOTION mode uses the game’s motion vectors and depth data; an alternative uses AMD FSR 3.1 frame generation. The developers list a 30-to-60 FPS preset for a base PS5 and a 40-to-120 FPS preset for PS5 Pro on a 120 Hz display. A 60-to-120 FPS mode is also available. Frame generation can improve visual smoothness, but the underlying game simulation and input response do not become equivalent to native 120 FPS rendering.
+The mod requires a jailbroken PS5 or PS5 Pro, an ELF loader and GTA VI version 01.002.001. It is built for this game rather than working automatically across the PS5 library. The project says its main build uses game UI masks to help protect HUD elements and supports variable refresh rate output.
+A separate build can use Lossless Scaling’s LSFG 4.0, provided the user prepares files from their own copy of that software. The developers report roughly 102 to 114 displayed FPS on PS5 Pro from a 34 to 38 FPS base in one 4K configuration. That build lacks UI masking and scene-cut handling, and it does not replace the game’s upscaler. VideoCardz says it has not independently tested the tools. For the official console frame-rate context, see GNP’s GTA 6 performance explainer.
+Would the smoother displayed motion make this kind of frame generation worthwhile to you despite its limits?

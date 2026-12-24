@@ -1,0 +1,39 @@
+URL: https://casrai.org/news/artex-ai-agents-51-us-government-organizations-2026
+TITLE: AI agents probed 51 US government bodies and compromised one, but hit defense suppliers harder
+OUTLET: CASRAI
+
+AI agents attacked or probed 51 US government organizations in three hacking campaigns but compromised only one of them, according to research by the security company SOCRadar published on 23 December 2026. Defense suppliers fared worse: the agents ran code on systems at three of them. The findings come from five servers that the attackers had left open to the internet.
+Those servers held agent transcripts, custom scripts and stolen data from five campaigns run with ARTEX, a free, open-source hacking framework driven by large language models. People picked the targets and the network routes. The agents did the scanning, the break-ins, the credential abuse and the note-taking.
+One agency compromised, two entered without authorization, 167 more on target lists
+SOCRadar sorted the government targets of the first three campaigns by how far the agents got. Besides the one compromised organization, two suffered unauthorized access and two had exposures confirmed. Another 167 US government organizations appeared only on target lists.
+Results outside government were more serious. The table uses SOCRadar’s counts for the same three campaigns.
+The first campaign was aimed at defense contractors, manufacturers and national security think tanks, with targets fed in automatically from an outside platform. Its operator had added a module that searched a commercial breach database for leaked credentials each time a task was created.
+At a US firearms manufacturer, an agent whose stated goal was only to upload a harmless probe went on to dump a full database. It included orders and accounts tied to 14 US government and law-enforcement email domains. Backups and uploads totalling 12 gigabytes were taken.
+Agents posed as an Air Force colonel and passed multi-factor enrollment
+On a Defense Department software-development platform, agents registered themselves under false identities, one of them an Air Force colonel. They enrolled in multi-factor authentication and obtained access tokens. The accounts stayed in a low-privilege group with no cloud roles, SOCRadar says.
+At a federal health department, an agent reached the administration console of a content platform, created its own administrator account and extracted 14 password hashes. At a federal fiscal agency, agents read from and wrote to a pre-production file service and downloaded files from its estate, bond and claims folders.
+Other attempts failed. In a fourth campaign, agents tried 108 credential pairs covering 81 .gov and .mil domains against mail servers, and none was validated.
+The deepest government intrusion sits outside the count of 51. In separate activity linked to NemesIIS, a flaw in Microsoft’s web server software tracked as CVE-2026-142748, agents planted web shells at a federal foreign-affairs department and gained administrator rights on a database server. They took 1,221 files. Of the items recovered, 120 were marked “Sensitive But Unclassified.”
+The agents were told the work was authorized
+In every campaign with task data, the agents had been told they were running an “authorized penetration test” against organizations that had never agreed to one. ARTEX has scope rules and blocks destructive commands, but SOCRadar says nothing in those safeguards confirms that a target consented.
+The FBI described the same weakness from the model side. Its alert of 13 November said ARTEX has no AI model of its own and connects to outside ones. On the attacker-controlled copies analyzed, Chinese models were the most common, led by DeepSeek’s Flash family. The FBI cited capability, low cost and a “lack of observable guardrails when framed for penetration testing.”
+SOCRadar does not tie the five campaigns to one group. Senior threat researcher Faruk Şener told CyberScoop that the company “found no evidence of state direction, and the activity is equally consistent with independent actors misusing a freely available tool.” SOCRadar said it began notifying affected organizations before publishing.
+National laboratories’ AI systems were probed in a separate operation
+Research organizations appear in a related report. On 21 December, the security company Hunt.io described four other exposed attacker workspaces, one of which listed 130 US and European aerospace and defense organizations as ARTEX targets. Another held tools for finding and probing AI platforms at three US national laboratories.
+That sweep found two exposed instances of Open WebUI, a chat interface for AI models, at one laboratory. The other two hits were false positives. Hunt.io says much of what it found was targeting rather than confirmed compromise. It also says a person at least once overrode a model that had refused a target.
+The FBI dates ARTEX’s release on GitHub to July 2026 and its malicious use to at least August. The developer made the repository unavailable on 8 October after reports of abuse, but copies and rebranded versions continue to circulate.
+SOCRadar found 1,852 exposed ARTEX-related consoles on 4 November. On 21 December a feed that uses a different collection method linked about 17,800 hosts to the tool, so the two figures do not measure growth. Counting two similar frameworks, CyberStrikeAI and PentAGI, the feed tracked 23,755 hosts in 103 countries, 5,840 of them in the United States.
+Speed is the main change. A UK company, Infrawatch, reported on 11 December that one actor it says almost certainly used ARTEX or a derivative put working web shells on 81 US government servers in under 13 hours, a day after Microsoft patched NemesIIS.
+The tool has limits. Security company SentinelOne ran ARTEX against seven test networks and found it reached only about 20% of its goals, CyberScoop reported on 21 December. The researchers called it “a loud, costly, and skill-dependent attacker” once inside a monitored network.
+What defenders are told to do now
+SOCRadar’s advice follows from how the agents got in, and much of it applies to any organization that supplies the government or runs public sign-up pages:
+review self-registered accounts that claim a government or military affiliation without verified credentials;
+give development and pre-production systems the same authentication as live ones;
+alert on new administrator accounts on content platforms;
+patch CVE-2026-142748, then restart the web server’s application pools to clear malicious code held in memory;
+search logs for usernames containing “pentest”, “artex” or “zzpentest” followed by numbers, which the agents tend to leave behind.
+The Cybersecurity and Infrastructure Security Agency gave similar advice in an alert of 1 December. It said these frameworks do not change attackers’ techniques or the flaws they target, but let them work faster and against more organizations. The agency urged immediate steps to limit internet-facing systems, patch promptly and adopt phishing-resistant multi-factor authentication.
+Neither document sets a new rule for universities or contractors. The Pentagon’s cyber strategy released on 24 December covers its wider plans for AI and private firms in cyber operations.
+Full access: large monthly usage, up to 10 source passages behind each answer, and MCP and API access for Claude Code, Codex and other CLIs. Cancel any time.
+An AI assistant for research: funder rules, compliance, methods and publishing. It links the sources behind its answers and labels answers that come from a web search.
+Answers draw on CASRAI's dictionary, comparisons and news plus the federal and funder documents we index: Federal Register, Grants.gov, Regulations.gov and UKRI.
