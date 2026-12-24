@@ -1,0 +1,75 @@
+URL: https://ppc.land/its-not-the-sneakers-google-sorts-shopping-searches-by-motive/
+TITLE: It's not the sneakers. Google sorts shopping searches by motive
+OUTLET: PPC Land
+
+It's not the sneakers. Google sorts shopping searches by motive
+Merchant Center's AI insights use topics written by a language model, with rare words dropped to guard privacy. How strict is that filter? Google does not say.
+Google on December 22, 2026 described the system that decides which shopping topics retailers see in Merchant Center, according to a Google Research post by research scientist Alexander Knop and Google Shopping engineer Aymane Lotfi. The method has a language model write the topic list itself, and it is told to name the reason for a purchase rather than the product. It runs behind the "AI insights" feature "across hundreds of retail categories and millions of commercial queries," according to the post.
+In Short
+Google groups shoppers' searches into themes such as "Dressing for a Wedding" and uses them in reports for retailers, and it has now explained how those themes are made. That matters to anyone who relies on those reports, because the themes come from an AI model following Google's instructions, not from a list of what people typed. The reports can capture long, one-of-a-kind searches that older privacy rules threw away, but Google has not published how accurate the grouping is or how strict its privacy setting is.
+The problem with long searches
+People shop on Google "more than a billion times every day," according to the post. Turning that into a report has long involved a trade-off. To avoid exposing individuals, analytics systems only counted a search if enough people had typed exactly the same words, a rule based on k-anonymity.
+Short searches pass that test easily. Long ones do not. Raw thresholds "filtered out a large fraction of search volume because fewer long queries repeat verbatim," according to Google.
+The share of such searches is rising. This month Google's head of Search, Liz Reid, wrote that queries over 15 words have tripled, without giving a period, and that long shopping queries more than doubled during 2026.
+Advertisers have met this kind of filter before. When Google limited its search terms report in September 2020 to terms used by a "significant" number of people, the share of search spend with visible terms fell from 98.7% to 71.0%, as measured by the agency Seer Interactive.
+What Google dropped
+The usual way to find themes in a pile of text is to turn each sentence into a long string of numbers, called an embedding, and group the ones that sit close together. Google calls this a "lossy detour" and lists three faults.
+- Lost meaning. Squeezing a detailed request into one point discards nuance, and turning a group of points back into words "often yields vague or unnatural labels."
+- Old knowledge. Embedding models are trained in advance, so new products and viral trends can land in "unrelated catch-all buckets."
+- Fragile privacy. Protecting people means adding random noise to the numbers. With more noise, the groups blur into one another.
+Google's own earlier system, Urania, is among those the post describes as still tied to this approach.
+The replacement never leaves plain text. A large language model reads, names and sorts. The research version is called CALLIOPE, short for Conversational Architecture for LLM-Led Iterative Organization and Partitioning Engine, and its paper was submitted to arXiv on October 22, 2026.
+How the system works, in five steps
+According to Google, a search becomes part of a merchant report as follows:
+- Abstraction. The model reduces each query to core keywords, product requirements or cues about the shopper's situation.
+- Privacy filter. Keywords are counted, random noise is added to every count, and only keywords whose noisy count clears a threshold are kept.
+- Synthesis. The model sees only the surviving keywords and proposes a taxonomy, meaning a tree of topics and subtopics.
+- Audit. A second automated check, also run by a language model, scans every topic against Merchant Center policies. Any topic "flagged as borderline or violating is pruned prior to serving."
+- Assignment. Each query is placed in a topic. Those that do not fit go to a fallback bucket.
+The first, third and fifth steps repeat to build deeper levels of the tree.
+Google's illustration of the filter shows "running" and "arch support" surviving while a rare personal detail is removed. A search for running shoes with arch support for a first marathon in a named small town may never be typed twice. Its common words still count.
+The last step works differently at full scale. Running a language model on "hundreds of millions of search queries" is "infeasible due to compute and latency constraints," according to the post. Smaller, cheaper models trained to copy the big one's decisions label the full volume instead.
+The house style: why, not what
+The most telling part for retailers is the brief given to the model. It is told to act as a "Senior Taxonomy and Consumer Strategy specialist," and the rules are specific.
+The "Unknown" rule deserves attention. Someone who types only "boots" has given no motive, so the system does not guess one. The post does not say how much search volume ends up there, a figure that would show how much of the market the themes really describe.
+The post links the feature to a Merchant Center report called AI performance insights. The closest match there is a card named "Top search intents," which is meant to reveal "the underlying shopper intent" behind conversational queries, according to the help page. The page also gives "arch support" as an example of a top term, the same phrase used in the research post.
+The report covers English-language queries in Australia, Canada, India, New Zealand and the United States, and unpaid listings only. Google announced it in May, when coverage focused on share of voice in AI Mode.
+What the privacy promise covers
+The method rests on differential privacy, a mathematical limit on how much a published result can reveal about any single record. Its strength is set by a number called epsilon: the lower the number, the stronger the protection.
+The post gives no epsilon for Shopping. It also gives no noise level and no threshold. The paper does state its test settings, using epsilon values of 0.1, 1 and 10, which span a hundredfold range. Where the live product sits, if anywhere on that scale, is unknown.
+Three details in the paper add limits that the post leaves out.
+First, the guarantee is set "at the document level," so it protects one conversation or query at a time. On that basis, a person who searches for the same condition 40 times counts as 40 records. "A more robust standard would be person-level DP," the authors write, using the abbreviation for differential privacy. The post does not say which unit Shopping uses.
+Second, it covers what is published, not what is collected. The approach "does not inherently solve upstream risks such as data centralization," according to the paper. Google still holds the searches.
+Third, there is the matter of counts. The post says sorting queries into the finished topics uses "zero additional privacy budget." That concerns the sorting. In the paper, half of the privacy budget at each level is set aside for estimating how large each topic is, because publishing sizes calls for noise too. Merchant Center shows a "Frequency" measure of how popular intents are, and the post does not say whether that figure has noise added.
+The subject is a live one for Google. In Europe, a method for sharing its search data with rivals deletes any record containing a term searched by fewer than 50 users in a year, and its author said it does not try to offer differential privacy's formal guarantees. The European Commission said Google's first proposal there would have removed 90% to 100% of unique queries.
+The evidence, and the bill
+Google claims its topics keep "100% semantic coherence" even under tighter privacy settings. No test result accompanies the figure, and it does not appear in the paper.
+What the paper reports is more measured. Against Urania, the new method was "on par" in private settings on one test, in which a judge has to spot the item that does not belong. It did "much better" on another, which asks a judge to match conversations to the right topic description. It was also preferred in side-by-side comparisons. The six datasets were public collections, including banking questions, film reviews and news articles. None was a collection of shopping searches, and the paper does not mention Merchant Center.
+The post also credits the approach with "superior emergent trend detection." The paper, by contrast, says the framework "operates on static batches of data," and leaves live streams for future work.
+Then comes cost. Reading and sorting everything with a language model takes far more tokens, the chunks of text that AI usage is billed by.
+Token counts from the paper, for Gemini 3.5 Flash without privacy protection and at the greatest depth tested. Ratios are PPC Land calculations.
+For Massive, a set of more than one million short utterances, the authors put the bill at about $175, against about $40 for Urania. They call the increase "not that steep." At Shopping's volume the sums change, and the smaller models do the final sorting.
+Why it matters to marketers
+Reports of this kind are becoming a layer between what shoppers type and what companies are shown. In May, Google said that for searches in AI Mode and similar surfaces, the search term shown to advertisers is an approximation of intent, not necessarily the words used. The Merchant Center intents go a step further: the label is written by a model, from filtered keywords, under a style guide that favors life events.
+That can be useful. A retailer learning that demand comes from people furnishing a small apartment knows more than one counting searches for "sofa." But the documented report offers no way to check a label against the original queries, and Google measures success at the level of totals. It uses a standard error measure known as SMAPE on "aggregated topic distributions," rather than on individual labels. The score itself is not published.
+Also missing are the date the new method went live, the number of topics per category and any sign of whether it will reach Google Ads. The post is not fully consistent on scope, citing "hundreds of retail categories" in one place and "over a hundred product categories" in another.
+Key facts
+- Source: Embedding-free topic discovery in Google Shopping, Google Research blog, December 22, 2026
+- Authors: Alexander Knop, Staff Research Scientist, Google Research; Aymane Lotfi, Software Engineer, Google Shopping
+- Paper: CALLIOPE: Private Insights into AI Use, Without Embeddings, arXiv 2610.28797, version 1, October 22, 2026, 14 authors
+- Predecessor: Urania: Differentially Private Insights into AI Use, arXiv 2506.04681, 2025
+- Product: AI performance insights in Google Merchant Center, found under Analytics, Products, "AI performance"
+- Report availability: English-language queries in Australia, Canada, India, New Zealand and the United States; organic traffic only
+- Privacy settings tested in the paper: epsilon 0.1, 1 and 10; delta 0.000001
+- Privacy settings used in Shopping: not disclosed
+- Noise type: discrete Gaussian in the Shopping post, truncated discrete Laplace in the paper
+Timeline
+- September 2020 - Google limits the search terms report to terms used by a significant number of people
+- April 2024 - Differential privacy becomes generally available in Google Cloud's BigQuery
+- June 2025 - The Urania paper is posted on arXiv
+- May 2026 - Google documents that search terms from AI surfaces are approximations of intent
+- May 20, 2026 - AI performance insights for Merchant Center are announced for five countries
+- October 22, 2026 - The CALLIOPE paper is submitted to arXiv
+- December 9, 2026 - Google says queries over 15 words have tripled
+- December 22, 2026 - Google Research describes the method's use in Google Shopping
+Related PPC Land
