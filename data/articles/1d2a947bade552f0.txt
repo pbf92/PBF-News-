@@ -1,0 +1,46 @@
+URL: https://blog.gridinsoft.com/gta-6-mac-silvex/
+TITLE: GTA 6 on Mac: Is the Silvex Launcher Safe?
+OUTLET: Gridinsoft
+
+If macOS blocks Silvex, leave the block in place. We tested the GTA 6 launcher in two isolated copies of macOS. One opened it. The other showed “Silvex Not Opened.” Both disk images had the same SHA-256 checksum as the Silvex.dmg file published on GitHub.
+The difference was how the file reached each Mac. We also found a separate risk that remains even if you trust the launcher. Silvex asks you to supply the game executable yourself.
+The developer showed GTA 6 on a MacBook Air [1]. What would someone following the link actually get?
+What we found in Silvex.dmg
+The 51.4 MB download contained an Apple Silicon app. One file, Engine.tar.xz, accounted for 48.6 MB. We checked the app and listed the 2,070 entries in that archive. We found no GTA VI game executable or .rpf game archives.
+Why macOS blocked the Safari download
+We used two fresh macOS Tahoe 26.6.2 virtual machines on an M4 Mac. We enabled Gatekeeper in each before testing, kept both offline and used no personal accounts. In the first machine, we transferred the disk image on read-only media. In the second, Safari downloaded the same file from a local server inside the virtual machine.
+Safari marked the download with the macOS quarantine flag. After we copied the app to Applications and tried to open it, macOS stopped us. Look at the bottom of the window behind the alert. The installer itself suggests choosing Open Anyway. We chose Done and left the warning in place.
+Apple distinguishes an app it can’t verify from one it has identified as malicious [2]. The developer says Apple hasn’t notarized Silvex. Our two local checks show why this distinction matters.
+The app had a valid ad hoc signature with no Apple team identifier. That kind of signature lets macOS check whether signed files have changed. It gives you no verified developer identity. The separate Gatekeeper assessment rejected the app even in the first machine, where the copy lacked the download flag and opened normally.
+What changed after the launcher opened
+The first screen said Bring your own game. We saw no password prompt or request for Full Disk Access during launch or file selection. The app lists reasons for accessing Downloads, Documents and Desktop in its settings file. Those descriptions alone don’t establish that it read those folders.
+Silvex sets up WinMac, a compatibility layer for Apple Silicon. The developer’s instructions call for Rosetta, Apple’s Game Porting Toolkit and a compatible Xbox Series build of the game. Buying a copy for a console doesn’t give you that folder. A PS5 copy won’t work in Silvex either [3].
+Rockstar lists PlayStation 5 and Xbox Series X|S as the platforms for GTA VI [4]. You can also stream your own PS5 to a Mac [5]. In that case the console runs the game. As with Remote Play on a phone, you don’t need a second copy of the game.
+What Silvex checks when you add a game
+We gave Add a Game an empty folder. Silvex asked for the game executable and data files. Next we selected an ordinary text file named Example.exe. Silvex rejected it before adding it to the library.
+After we quit, Silvex left a preferences file and a Library.json file with an empty games list. We compared the files in the user and system LaunchAgents folders and the system LaunchDaemons folder before and after the test. We found no new or changed files in those locations.
+We stopped before installing Apple’s toolkit or running a game. The test can’t establish what the engine or a third-party game build would do, or what the app would send over a working internet connection.
+We read the file selection code for version 1.2.3 [6]. It checks whether the executable looks like a program the launcher can use. When it sees game archives, it also looks for a particular startup file and reads its first four bytes. Those checks can catch a missing or incompatible file. They can’t tell you who put the program in the folder or what it will do when it runs.
+The developer warns that programs running through Wine can reach files on your Mac. A person offering a ready-to-play bundle can supply a genuine copy of the launcher alongside an executable of their own.
+Does the Silvex developer also publish WhaleRAT?
+Yes. On the Silvex publisher’s profile [7], Sidharth S identifies zidhuship as the account he uses to release apps for zidhuxdev. The latter publishes WhaleRAT, an Android remote access tool that its author describes as a security research project.
+That establishes common authorship. We found no evidence that Silvex delivers WhaleRAT in the material we reviewed. We didn’t audit every component or test the separate game files another site might offer.
+A GTA VI download that led to a Mac password stealer
+On December 18, five days before the Silvex repository appeared, DomainTools documented an unrelated GTA VI download scam [8]. It started on a Spanish-language page offering the game for PC.
+The download button sent visitors to a page that looked like GitHub. It even displayed “Verified Publisher.” The actual domain was fileiguanacore[.]com. The page asked visitors to open Terminal, paste a command and enter a password.
+DomainTools identified the program as Atomic macOS Stealer, also called AMOS. It collected browser data, passwords and wallet files. We’ve also covered AMOS delivered through instructions in shared AI chats. In both cases, the attackers counted on the visitor to run the command.
+What to do if you followed a GTA 6 download link
+If you only saw the page or downloaded a file, close it and leave the file unopened. Use your browser history to check the address without going back. You can look up the domain in Gridinsoft’s Website Reputation Checker. A site rating can’t vouch for a file hosted elsewhere.
+If you opened only the launcher, quit it before selecting a game from an unknown source. If you saw the same warning we did and chose Done, that attempt stopped before Silvex opened.
+If you ran a command from a lookalike page or launched a suspicious bundle, disconnect the Mac from the network and stop using it for sign-ins. From a trusted device, secure your email first, change exposed passwords and sign out other sessions. Check the devices on your Apple Account [9]. If you use a crypto wallet, contact its provider through a known support channel before opening the wallet app again.
+DomainTools found that the stealer could replace wallet apps. Have the Mac checked for malware before you sign back in. Deleting the original download won’t undo a stolen password.
+References
+- Sidharth S. GTA 6 at 40 FPS on a MacBook Air. X, December 24, 2026. Accessed December 24, 2026.
+- Apple. Safely open apps on your Mac. Apple Support, May 27, 2026. Accessed December 24, 2026.
+- Sidharth S. Silvex 1.2.3, setup and measured results. GitHub, December 24, 2026. Accessed December 24, 2026.
+- Rockstar Games. Grand Theft Auto VI. Accessed December 24, 2026.
+- Sony Interactive Entertainment. Control your PS5 console from a Mac. PS Remote Play. Accessed December 24, 2026.
+- Silvex project. Game file selection in Installer.swift, v1.2.3. GitHub, December 24, 2026. Accessed December 24, 2026.
+- Sidharth S. Public profile for zidhuship. GitHub. Accessed December 24, 2026.
+- DomainTools Investigations. SecuritySnack: Scam and Malware Sites Following the GTA VI Launch. December 18, 2026. Accessed December 24, 2026.
+- Apple. If you think your Apple Account has been compromised. Apple Support, December 5, 2025. Accessed December 24, 2026.

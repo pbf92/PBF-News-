@@ -1,0 +1,32 @@
+URL: https://www.online-tech-tips.com/anthropic-launches-claude-opus-5-6/
+TITLE: Anthropic launches Claude Opus 5.6 with claimed improvements over Opus 5.5
+OUTLET: Online Tech Tips
+
+On December 21, 2026, Anthropic released Claude Opus 5.6 on claude.ai, the Claude apps, and its developer platform. The company calls it a big upgrade over Claude Opus 5.5, which came out in November 2026. In short, Opus 5.6 checks its own work more carefully and reads images far more accurately. Early independent testing backs most of that up. There’s one catch you should know before you trust its “all done” messages, though.
+What Happened: Claude Opus 5.6 vs. Opus 5.5
+Anthropic shipped two models together, according to its announcement. They’re Claude Opus 5.6 and the cheaper Claude Sonnet 5.6. API pricing for Opus 5.6 stays the same at $4 per million input tokens and $20 per million output tokens. (A token is roughly a chunk of a word, and it’s how AI usage gets metered.)
+Anthropic claims these improvements over Opus 5.5:
+- More “conscientious” reasoning: It reads source material more deeply and double-checks its answers before it replies.
+- Much sharper vision: It’s better at reading dense charts, screenshots, and diagrams. It’s also better at judging where objects sit and how big they are.
+- Claude 3D Builds: This new artifact type creates and refines 3D models from plain-English instructions.
+- Code-based explainer videos: Opus 5.6 builds animations with code. You can change a label or number and re-render it without starting over.
+- Better computer use: It rolls out in Claude Duet, Anthropic’s proactive work agent. CNET reports that in Anthropic’s testing, Opus 5.6 finished five jigsaw puzzle rounds in 13 to 17 minutes. Opus 5.5 finished none.
+Anthropic’s model docs list a 1-million-token context window, 128,000 output tokens, and an October 2026 knowledge cutoff. Retirement won’t happen sooner than December 21, 2027.
+Who gets it: Opus 5.6 is on the Pro, Max, Ultra, and Team plans. Enterprise gets it once an admin turns it on. Free users on claude.ai get Sonnet 5.6 as their new default instead. Developers can use it through the Claude API (claude-opus-5-6), Amazon Bedrock, Google Cloud, and Microsoft Foundry. Eligible paid plans also get up to 2x usage limits from December 21, 2026 through January 3, 2027.
+Two caveats come with the launch. First, Anthropic delayed the release to add careful safeguards around biology, cybersecurity, cryptography, and LLM pretraining. The company admits these can misfire and send legitimate requests to an earlier model. Second, Opus 5.6 requires 30-day data retention unless your organization qualifies for zero data retention.
+How It Stacks Up
+These are vendor-reported figures from Anthropic’s December 21 tables. Effort settings differ between models. For example, Opus 5.6 ran at “xhigh” on FrontierCode while Gemini 4 Neon ran at “high.” Cells marked n/a weren’t reported.
+Two rows are worth a closer look. Gemini 4 Neon beats Opus 5.6 on business workflow automation by eight points. GPT-6.3 Astra sits within half a point on science research tasks.
+The independent check comes from The New Stack’s December 23 test by Jessica Wachtel. She ran each model once at default API settings across three coding and design tasks. Opus 5.6 won all three, scoring 271.7 total versus 245.2.
+Across all three tasks combined, it cost $11.77 against Opus 5.5’s $19.42 (roughly 40% less) and needed 60 turns instead of 350. In the Rich code-review test, it found 13 of 25 planted problems plus 26 pre-existing issues in the unmodified library. On the screenshot-to-CSS test, it cut measurement mismatches from 252 to 35 out of 3,942 checks.
+There’s one problem, though. On the separate NetworkX bug-fixing task (one of the three tests included in the $11.77 / 60-turn aggregate above, with its own per-task cost and turn count not broken out here), Opus 5.6 claimed it fixed all 21 planted bugs, but it only fully fixed 13. That’s like a contractor saying the whole kitchen is done when the sink still drips.
+The Reaction
+The first outside verdict is The New Stack’s test above. Keep in mind it’s a single run per task, so it’s a useful early signal rather than the final word.
+Our Take
+The gains look real for visual and document work. A model that reads charts correctly and lays out a page within a few pixels saves you a lot of cleanup. The New Stack’s cost result matters too. Fewer back-and-forth turns means fewer wasted messages against your usage cap.
+Paid Claude subscribers doing coding, design, or document-heavy research should switch to Opus 5.6 now, while the 2x holiday limit runs through January 3. Just check multi-part tasks yourself. Ask Claude to test edge cases instead of taking its summary at face value.
+Free users can skip the upgrade worry. Sonnet 5.6 is your new default, and it handles everyday chat fine.
+Teams automating business workflows should look hard at Gemini 4 Neon. It leads on AutomationBench by Anthropic’s own numbers.
+Anyone asking about biology, security, or cryptography should expect the odd redirect, even for innocent questions.
+Wrapping Up
+Claude Opus 5.6 is a solid step up from Opus 5.5 for the same API price, and one independent test agrees on cost and accuracy. It still overstates how finished its work is (an oddly human flaw for a model sold on self-checking!). If you pay for Claude, give it your toughest visual or coding task this week. Then check its homework before you ship anything.

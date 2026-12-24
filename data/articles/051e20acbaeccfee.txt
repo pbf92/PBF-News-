@@ -1,0 +1,13 @@
+URL: https://www.techeblog.com/playing-gta-6-on-pregnancy-test-clearblue/
+TITLE: Gamer Streams Live GTA 6 Gameplay onto a Modified Clearblue Pregnancy Test
+OUTLET: TechEBlog -
+
+MORPH spent two days turning a standard Clearblue digital pregnancy test into a remote display for Grand Theft Auto VI. The game itself never ran inside the test. An Xbox Series X handled all the processing while a custom program called MicroStream moved the video over Wi-Fi to a replacement screen fitted inside the original plastic shell.
+Digital pregnancy tests
+A basic Clearblue digital test consists of a printed circuit board, a battery, and a screen that can display only a few letters. MORPH replaced the original screen with a colored 160×80 pixel screen. This screen contains 12,800 color ‘dots’, which is approximately 99.85% fewer than a normal 4K TV screen. A microcontroller (ESP32-S3) also fits in this space and was used to control the screen.
+- This product contains a download code inside the box — no disc is included. Code can only be used by users holding an account for PlayStation...
+- Grand Theft Auto VI is a single-player experience.
+Images were sent from an Xbox Series X console to a computer using a video capture card. MORPH then created special software (MicroStream) to compress and encode these images before transmitting them via a home wireless (Wi-Fi) connection. The test unit then received the photographs and displayed them on the screen. A regular Xbox controller supplied all input, so MORPH could move the character while watching only the modified test.
+Early results refreshed about once every two seconds. After MORPH replaced the graphics library, adjusted the way frames were prepared, and changed how the data moved across the network, the stream climbed past 12 frames per second. While still below the game’s target of 30 frames per second on the Xbox Series X system, this was fast enough to provide useful moving visuals.
+Using the system proved tough. Screen text could not be seen, and things had become so intermingled that MORPH mistakenly identified a dustbin for a person. On another instance, he couldn’t tell whether a car was on a road or not. Overall, he viewed this as one of his least usable game systems.
+The project continues a line of similar experiments. In 2020 a programmer named Foone Turing ran Doom on a pregnancy test by swapping its display and microcontroller for a monochrome panel of 128 by 32 pixels. MORPH’s version added color and roughly three times the pixel count while streaming a far larger modern game.

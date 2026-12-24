@@ -1,0 +1,21 @@
+URL: https://emergent.sh/news/claude-3d-builds-beta-pro-max-ultra
+TITLE: Claude 3D Builds Enters Beta for Pro, Max and Ultra Plans
+OUTLET: Emergent
+
+Claude 3D Builds Enters Beta for Pro, Max and Ultra Plans
+Anthropic announced Claude 3D Builds, a new type of artifact that lets users design 3D objects by describing them in conversation. According to Anthropic's announcement on claude.com, the feature is now available in beta on Claude Pro, Max and Ultra plans and requires no computer-aided design (CAD) experience.
+What Claude 3D Builds does
+Users describe what they want to make, such as custom storage or toys that move on their own, and Claude builds a 3D model. The model can then be refined in chat and exported for 3D printing or built by hand. Inputs are not limited to text: Anthropic says you can also share a photo, sketch or CAD file, along with key measurements and how you plan to make the object.
+Anthropic calls the release an early look at how Claude can help engineer physical things. It says the feature reflects improvements in visual reasoning and spatial awareness in Claude Opus 5.6 and Sonnet 5.6, the models covered in our December 21 article, Anthropic Releases Opus 5.6 and Sonnet 5.6 at Same Prices.
+How the workflow fits together
+Anthropic organizes the process into three stages: design, try and build. In short, Claude produces a first version you can edit through chat, comments on the design or size adjustments; a simulation with realistic physics plus a stress test lets you check the result before making it; and Claude then lays out the parts and assembly, with downloadable files for 3D printing software or another CAD program.
+Anthropic also says people without a printer can build in other ways, including with printable templates, using materials as simple as scissors and cardboard. Anthropic describes the stress test as an early estimate only, and says anything that holds weight or affects safety should be tested in real life too.
+Availability and limits
+Claude 3D Builds is in beta on Claude Pro, Max and Ultra plans. To start, open a chat, ask Claude to use 3D Builds and describe what you want, or start a new 3D Build from the artifacts menu.
+- Designs count toward your plan's usage limits, and each design uses more than a typical chat.
+- Anthropic's usage policy does not allow weapons or copyrighted characters, and Claude is designed to decline those requests.
+The announcement does not give pricing beyond plan-level availability, and it does not list supported file formats. We are not speculating on either. Anthropic directs readers to its Help Center article for plan usage, file formats and what is currently supported.
+Why it matters for builders
+Artifacts have mostly been a way to produce documents and code inside a chat. A 3D artifact with built-in simulation moves that idea into physical objects, and it shows spatial reasoning being packaged as a product feature rather than only a benchmark claim. For hardware founders and makers, the practical appeal is a faster route from a rough idea or sketch to a first file that can be printed and held.
+What this means
+For small teams and solo makers, the sensible approach is to treat 3D Builds as a prototyping aid, not an engineering sign-off. Reasonable first tests are low-risk items: a desk organizer, a cable holder, a simple wheeled toy, or a cardboard template you can cut with scissors. Supply real measurements and a photo or sketch where you can, then compare the printed result against the design. Avoid load-bearing or safety-related parts until you have tested them physically. Before committing to a toolchain, read the Help Center article for supported file formats, and watch how fast each design consumes your plan's usage so you can budget iterations.
