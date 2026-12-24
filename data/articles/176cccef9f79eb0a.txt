@@ -1,0 +1,17 @@
+URL: https://arxiv.org/abs/2612.37875
+TITLE: MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading
+View PDF HTML (experimental)
+            Abstract:Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions covering university mathematics and numerics courses. Its 1,604 STACK questions, written for computer-aided assessment, retain their executable templates; 1,603 have typed answer fields, teacher answers, and Potential Response Trees, so responses can be graded by replaying the authored contract. Of these 1,603, 45.9% structurally encode logic beyond one all-or-nothing algebraic-equivalence test per answer field, and 152 explicitly encode partial-credit scores. It adds a 271-concept vocabulary, supervised baselines, and 252 generated worked solutions that passed release criteria. Corpus-scale model-generated labels reach 65.8% design-weighted micro-F1 on the 140-question probability sample of a blind 200-question expert reference annotated by the vocabulary author. Across four instances of 60 randomized questions, five model profiles attain STACK full-credit rates of 77.5-95.0%; under the prespecified output format, two similarly scoring profiles differ in their mixtures of gradable non-full-credit responses and invalid outputs.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

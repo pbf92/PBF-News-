@@ -1,0 +1,20 @@
+URL: https://wccftech.com/microsoft-is-now-vibe-coding-windows-11s-built-in-apps-using-claude-to-rebuild-photos-as-a-web-app-instead-of-native-winui/
+TITLE: Microsoft Is Now Vibe Coding Windows 11’s Built-In Apps, Using Claude To Rebuild Photos As A Web App Instead Of Native WinUI
+OUTLET: Wccftech
+
+Microsoft's push towards AI-assisted software development has officially reached Windows 11's built-in applications. The Redmond giant has revealed that the revamped Microsoft Photos Gallery was primarily written by AI coding agents, initially using Anthropic's Claude Code before transitioning to GitHub Copilot. Amusingly, parts of the application's code are even named "VibePhotos."
+Microsoft's AI Agents Rebuilt Windows 11's Photos Gallery In Weeks, But Kept Reintroducing Previously Fixed Bugs
+In a recent technical blog post, Microsoft revealed that its Photos team decided to start over with a new front end during a hackathon in March 2026, retaining the existing data platform.
+The team had a functional application by the end of the week. Within five weeks, the project had accumulated 1,021 commits, predominantly authored by AI agents. Microsoft initially relied on Claude Code before beginning its transition to GitHub Copilot in May, utilizing both Anthropic's and OpenAI's models.
+However, the development process wasn't exactly smooth sailing. Microsoft acknowledged that AI agents repeatedly reintroduced previously fixed bugs, while early builds suffered from inconsistent quality, broken thumbnail loading, and an increasing number of conflicting code changes.
+The company temporarily removed features to prioritize stability and performance, eventually developing around 30 reusable agent skills alongside automated verification mechanisms. Human approval remained necessary before changes could be finalized.
+The revamped Gallery became the default Photos experience on Windows 11 on November 16, 2026.
+Interestingly, while reverse-engineering the application, Windows Latest discovered references to two rather amusingly named C++ source files: VibePhotosUtilities.cpp and VibePhotosSqlPool.cpp, seemingly embracing the increasingly popular concept of vibe coding.
+Microsoft's New Photos Gallery Relies On Web Technologies Rather Than Native WinUI
+Despite rebuilding the Gallery specifically for desktop use, Microsoft opted against implementing its interface using native WinUI. Instead, the new Gallery runs on Microsoft Edge WebView2, utilizing WebGL to render its photo grid.
+Ironically, the standalone Photo Viewer and its local image editor utilize native Windows technologies, including WinUI 3 for the editor. Consequently, opening Photos from the Start menu and double-clicking a locally stored image can land users in two fundamentally different applications.
+To Microsoft's credit, the company claims that its WebGL implementation addresses rendering and garbage collection bottlenecks encountered with its earlier approach. The team even developed a dedicated scrolling benchmark featuring approximately 47,000 locally stored photos to evaluate performance and thumbnail availability.
+Nevertheless, Microsoft's decision to rebuild another built-in Windows 11 application around web technologies is bound to raise eyebrows among PC enthusiasts who have long advocated for a more consistent, lightweight, and native Windows experience.
+While AI coding agents can undoubtedly accelerate software development, Microsoft's own experience highlights an important distinction: generating code faster doesn't necessarily mean delivering reliable software faster.
+News Sources: Microsoft, Windows Latest
+See more of Wccftech on Google Add to favorites

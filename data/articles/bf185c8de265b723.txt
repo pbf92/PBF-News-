@@ -1,0 +1,20 @@
+URL: https://www.socialsamosa.com/news-2/meta-ad-measurement-setting-match-more-conversions-to-customers-12943384
+TITLE: Meta adds new ad measurement setting to match more conversions to customers
+OUTLET: Social Samosa
+
+Meta has introduced a setting in its Events Manager that allows advertisers to match more conversion events to customers by retaining previously collected customer information in a browser cookie for up to 90 days.
+The feature, called ‘Match more events to your customers’, is available for datasets connected to Conversions API with Meta and is switched off by default, according to Meta for Developers.
+When enabled, the feature stores customer information already included in conversion events in a cookie named cee in the visitor’s browser. This information is then added to subsequent events from the same browser to improve event matching.
+The information may include email addresses, phone numbers, first and last names, gender, location details, dates of birth and external IDs. Meta said each value is hashed using SHA-256 before being stored, and the cookie expires 90 days after it was last updated.
+“No new information is collected. The information is only used to match events for your dataset,” Meta said in its developer documentation.
+How the feature works
+Digital advertising expert Jon Loomer explained that the feature could help Meta match subsequent website activity, including content views and additions to shopping carts, with customers who had previously provided their contact information. 
+For instance, if a customer provides their email address and phone number while making a purchase and later returns to the website using the same browser, the stored information could be used to match subsequent conversion events, even if the customer does not enter their contact details again.
+According to Loomer, the feature does not track customers across devices, and the stored information is lost if browser cookies are cleared. It also does not extend Meta’s attribution window to 90 days or generate additional conversions.
+Loomer said the update could improve Event Match Quality, conversion reporting, website custom audiences and campaign optimisation.
+Availability and privacy concerns
+The feature is not available to businesses in the European Union, according to Meta’s developer documentation.
+Meta said advertisers must ensure that their use of the feature, including the cookie it sets, complies with applicable laws and regulations in the markets where they advertise, as required under its Business Tools Terms.
+Loomer also cautioned that businesses outside the EU may need to consider European privacy regulations if their websites receive visitors from the region.
+The setting can be accessed through the Settings tab of Events Manager under the Conversions API section. Advertisers using a self-hosted Conversions API Gateway can access a similar feature through separate Gateway settings.
+The update forms part of Meta’s efforts to improve advertising measurement and provide more insight into customers’ paths to purchase.

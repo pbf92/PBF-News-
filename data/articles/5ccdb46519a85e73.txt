@@ -1,0 +1,35 @@
+URL: https://www.thekeyword.co/news/google-ai-agents-dv360-ban
+TITLE: Google Will Bar Unapproved AI Agents From DV360 in January
+OUTLET: https://www.thekeyword.co/
+
+Google will stop AI agents from operating the Display & Video 360 website without its permission from January 2027, according to an email sent to customers of its ad buying platform. The email appeared on X on 22 December in Jeromy Sonne’s post. A matching notice for Google Ad Manager, the tool publishers use to sell ad space, was posted there on 17 December.
+The rule is aimed at software that logs in and works the screen as a person would. Automation is still allowed, but it has to run through Google’s APIs, which connect two pieces of software directly, or through another integration Google has authorized.
+What the Email Prohibits
+Google says it will update the “Prohibited activity” section of its platforms policies. Customers “must not use any autonomous browser environments, AI agents, agentic browsers, or other tools to programmatically scrape, access, collect, interact with, or modify” its interfaces, accounts, campaigns or ad data, “except as expressly permitted by Google.”
+That wording covers reading as well as editing, so an agent that only downloads a morning report falls under it. The email also tells customers to move cloud virtual machines and custom scripts that click through the interface, a kind of automation that does not need AI at all.
+Google’s stated reason is to “ensure the security, auditability, and stability of our platforms.”
+And with the stroke of a pen 1000 AI CMO startups just cried out in horror and then went completely silent. pic.twitter.com/cZ4fUaAJ8e
+Jeromy Sonne (@JeromySonne) December 22, 2026
+Which Products Are Covered
+The platforms program policies name six products: Display & Video 360, Search Ads 360, Campaign Manager 360, Google Ad Manager, Ad Manager 360 and Authorized Buyers. Google can suspend or terminate the account of a customer who breaks them.
+Google Ads is not on that list. Ginny Marvin, Google’s Ads Liaison, wrote on X on 23 December that Google Ads has “similar restrictions” in its own terms, while outside tools that follow its policies remain welcome.
+Google Ads tightened its own rules earlier. On 31 August, Google said tools that connect to Google Ads must do so through their own Cloud project, rather than through a shared go-between service.
+What Cannot Move to an API
+The email asks customers to move “supported workflows,” and some common tasks are not supported. Google’s Display & Video 360 documentation says YouTube line items, the units that hold a campaign’s budget and targeting, cannot be created or updated using the API.
+Search Ads 360 has a similar gap. Its Reporting API is read-only, so an agent can pull results through it but cannot change a campaign. Google does offer scheduled bulk uploads, which edit campaigns and keywords from a spreadsheet.
+Publishers have a newer route. Google made its Ad Manager API generally available on 8 December, and the older version shuts down on 1 March 2028.
+How Rivals Handle Outside Agents
+Other ad platforms have spent the year building official entrances for outside agents. Meta launched connectors for ChatGPT and Claude in April, and TikTok brought its ads server to eight AI platforms and registries in October. Both use the Model Context Protocol (MCP), an open standard that lets an AI assistant call another system’s tools.
+Google is also building agents of its own. In June it announced Ask Ad Manager, a Gemini assistant that can navigate the platform on a publisher’s behalf, and said an MCP server for Ad Manager would follow. Outside agents doing the same work on screen will need Google’s permission.
+What Google Has Not Said
+The email gives no day in January, no grace period and no way to request permission. As of 24 December, the public policy page did not mention AI agents, and Google’s list of policy announcements did not show the change.
+Agencies that rely on screen automation therefore have a few weeks to find out which of their tools log in through a browser and which already use an API.
+Quarterly figures
+Google’s ad revenue by quarter, 2003 to 2026 / Google Search ad revenue by quarter / YouTube ad revenue by quarter
+Recap
+What is Google changing for AI agents in Display and Video 360?
+From January 2027, Google’s platforms policies will prohibit AI agents, agentic browsers and similar tools from operating or reading the Display and Video 360 interface unless Google has expressly permitted it.
+How can advertisers automate Display and Video 360 under the new rule?
+Google tells customers to move supported workflows to its Google Marketing Platform APIs, its Ad Manager APIs or another authorized integration. YouTube line items cannot be created or updated through the Display and Video 360 API.
+Does the change apply to Google Ads?
+Google Ads is not among the six products the policy names. Google’s Ads Liaison says Google Ads has similar restrictions in its own terms but no blanket ban on agents, and that integrations following its policies are welcome.

@@ -1,0 +1,32 @@
+URL: https://casrai.org/news/anthropic-222-cryptography-notes-claude-lean-2026
+TITLE: Anthropic posts 222 cryptography papers signed only by Claude, and an audit finds ten that overclaim
+OUTLET: CASRAI
+
+Anthropic published 222 research notes on cryptography and theoretical computer science on 22 December 2026, each signed only “By Claude”, its AI model. Most come with proofs a computer can check. Cryptographers call some results major advances, but one auditing firm says several notes claim more than their proofs show.
+Anthropic calls the notes rough and will not take corrections
+The files appeared on GitHub in a single release. The front page describes “rough notes and working ideas”, offered “as is”, and says pull requests and issues will not be accepted. “By sharing these unpolished working ideas, we hope to advance discussion of cryptography,” it says.
+The notes do not name the Claude model that wrote them. Nor do they say how much people steered the work or whether anyone read all 222 before release, according to a review by Sulat, a technology news site.
+The strongest results are theory that no one could run
+About 60 of the notes concern public-key cryptography, the kind behind online banking and encrypted messaging, Scientific American reported. It said many of the findings would have easily merited high-profile publication before AI, while their practical effect on existing encryption is limited.
+Three examples show the range of the claims:
+Public-key encryption from a simpler starting point. Note 18 says such encryption exists if one very simple function is hard to reverse. Its proof runs to about two hundred pages. “These are not schemes that anyone will run,” the note says.
+Hiding how a program works. Note 22 claims to build indistinguishability obfuscation, a tool that conceals a program’s inner workings, from one well-studied assumption. The first construction from well-studied assumptions needed several.
+Limits on small circuits. Note 139 says some problems that computers solve quickly need circuits that grow faster than the size of the input.
+Amit Sahai, a professor at the University of California, Los Angeles, told the magazine the release was “the beginning of a new era in cryptographic exploration, powered by AI systems”.
+An audit finds ten notes whose proofs fall short of their titles
+Symbolic Software, a cryptography auditing firm, went through all 222 notes and published the ten worst cases on 23 December. It says some of the pure mathematics and complexity notes “check out cleanly”. Its complaint is with notes whose titles or summaries promise more than the proofs deliver.
+Much of this comes from the notes’ own documentation. The test in note 3, for example, states that it recovers no key.
+A computer-checked proof still needs a person to read the claim
+Lean is a language in which software confirms that each step of a proof follows from the last. It does not confirm that the theorem says what the paper says it does. Anthropic’s documentation for its checking tools makes the same point: they show what a theorem depends on “but not whether its statement is the right one”.
+Sulat’s founder JP Caparas, who discloses being an ambassador for OpenAI, rebuilt three headline proofs, and all three passed. Scott Aaronson, whose name is on a 2009 conjecture that note 140 claims to prove, wrote in a November blog post, before the release: “my working assumption by this point is that any proof that comes directly from OpenAI or Anthropic is correct barring information to the contrary”.
+One note leaves out people who posted the result five days earlier
+Note 213 proves the additive basis conjecture, a 1992 problem about sums of vectors, and gives a specific bound. Peter Keevash posted a proof with the same bound on arXiv on 17 December. Chayim Lowen and Daniel Zhu announced one the same day for the odd primes, the case that is not trivial. Claude’s note names none of them and does not say when its proof was written, so the order of discovery is unclear. Other notes do credit overlapping work, and note 140 cites an earlier proof of its conjecture.
+Lowen and Zhu handled credit differently. They disclosed “heavy AI assistance” and wrote that their purpose was “not to claim credit for its discovery” but to say they were working on understanding the proof.
+No human author stands behind the 222 notes
+The usual route for early work in this field is the Cryptology ePrint Archive, run by the International Association for Cryptologic Research. Its rules bar anonymous papers, require author names and a contact address or affiliation, and make authors solely responsible for correctness. The GitHub release names no person in that role. CASRAI’s entry on AI as author explains how publishers treat the question.
+The timing is awkward for researchers who want to use Claude to test the claims. On 21 December, a day before the release, Anthropic launched Claude Opus 5.6 with filters that block most cryptography research and send those requests to an older model. Mathematicians say the filter also stops ordinary work. The same day the association’s board called for fair access to AI tools for independent researchers.
+What happens next
+Anyone who finds an error will have to publish it somewhere other than the repository, since Anthropic is not accepting reports there. On the additive basis conjecture, Lowen and Zhu say they are working to fit the AI-assisted proof into existing mathematical knowledge.
+Full access: large monthly usage, up to 10 source passages behind each answer, and MCP and API access for Claude Code, Codex and other CLIs. Cancel any time.
+An AI assistant for research: funder rules, compliance, methods and publishing. It links the sources behind its answers and labels answers that come from a web search.
+Answers draw on CASRAI's dictionary, comparisons and news plus the federal and funder documents we index: Federal Register, Grants.gov, Regulations.gov and UKRI.
