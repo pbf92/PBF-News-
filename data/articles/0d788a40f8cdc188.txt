@@ -1,0 +1,18 @@
+URL: https://finance.yahoo.com/markets/crypto/articles/zec-leads-crypto-rally-anthropic-044525799.html
+TITLE: ZEC Leads Crypto Rally After Anthropic’s New Research On Quantum Security – Claude Calls Zcash’s Cryptography ‘Most Sophisticated’
+OUTLET: Yahoo Finance
+
+ZEC Leads Crypto Rally After Anthropic’s New Research On Quantum Security – Claude Calls Zcash’s Cryptography ‘Most Sophisticated’
+- Claude described Zcash's cryptography as "perhaps the most sophisticated" in use, but said much of it could still be broken by a large quantum computer.
+- For Bitcoin, it studied a developer plan that gives users a quantum-resistant backup key.
+- That backup could sharply cut how many payments fit in a block if everyone had to rely on it.
+Zcash (ZEC) surged on Tuesday, outperforming Bitcoin (BTC) after Anthropic (ANT) published research from its AI model Claude on how the two could defend themselves against quantum computers, with Claude describing Zcash's cryptography as "perhaps the most sophisticated" in use.
+ZEC's price jumped more than 16% over 24 hours to as high as $835.40. Bitcoin gained 3.2% to $47,208.95 after earlier rising as high as $49,270.57.
+Anthropic published 222 cryptography notes to its GitHub, calling them "rough notes and working ideas" to advance discussion. The research considered possible cryptographic upgrades to each.
+What Claude Says About Zcash
+Zcash comes in for considerable praise at the start of the note: "Zcash runs perhaps the most sophisticated cryptography ever deployed," the research said. One feature of Zcash is that all transactions may be made 'shielded', that is, verifiable by any third party, but revealing nothing about payer, payee or amount.
+However, many of the protocols underlying shielded transactions use elliptic curves, which would be vulnerable to a sufficiently large quantum computer.
+Claude constructed 12 variant ledgers based broadly on features expected in Tachyon, an upcoming version of Zcash. Many, but not all, features of Tachyon carry over to these constructions. I found that "a good deal" of Tachyon's design survives the change. This "is not a proposal for Zcash," Claude stressed, and added that achieving full privacy against quantum adversaries is still an unsolved problem.
+What Claude Says About Bitcoin
+The Bitcoin note reviews a proposal by Antoine Poinsot and nine other developers to safeguard Bitcoin against quantum attacks. The plan would give each coin two keys: one for everyday transactions and another that would be quantum-computer-proof. But the backup keys are bigger, and so Bitcoin transactions are bulkier.
+Claude thinks that a Bitcoin block can hold 4,728 normal payments right now. The number would drop to 3,361 under the proposed system. If every payment utilizes the strongest quantum-resistant backup, that number could shrink to just 321 payments, or a 93% reduction.

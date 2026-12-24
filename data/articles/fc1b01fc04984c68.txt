@@ -1,0 +1,76 @@
+URL: https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/
+TITLE: Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context
+OUTLET: Amazon Web Services
+
+Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context
+Agents can’t accurately answer questions about data they don’t understand. Without context, they may select the wrong table or misinterpret what a column means, which leads to inaccurate results. The same is true for your data in Amazon Redshift. Amazon Redshift now publishes metadata to the AWS Glue Data Catalog when you turn on auto-discovery, and AWS Context uses it so your agents can find your Amazon Redshift assets and learn what each one means.
+Amazon Redshift publishes metadata for every database, schema, table, view, late-binding view, and materialized view across provisioned clusters and Serverless namespaces in your account and AWS Region. It keeps that metadata current as you create, change, and drop objects.
+AWS Context turns those assets into a context graph your agents can search. Agents use your business definitions, so they’re more likely to find the right asset on the first try, and they query data under the permissions you already manage. You don’t run crawlers or sync anything by hand.
+In this post, we show how it works, and then test it on the public BIRD text-to-SQL benchmark. You ask AWS Context the same question twice, before and after you add business definitions.
+What agents need to answer questions about your data
+To answer a question, an agent must find the right table and understand what its columns mean. Currently, agents learn a warehouse’s structure by running metadata queries, such as SHOW commands or queries on information_schema, one cluster or workgroup at a time. A single question can trigger dozens of these queries. This approach has three limits:
+- Discovery competes with production. Metadata queries run on the same compute that serves your analytics.
+- Business meaning is scattered. Definitions live in notes, spreadsheets, steering files, and agent skills, so different agents read the same table differently.
+- Cross-warehouse search takes custom work. Teams build and maintain their own crawlers and indexes to search across warehouses.
+Meaning matters as much as discovery. Here’s an example question from the BIRD benchmark:
+What is the total number of non-chartered schools in the county of Los Angeles with a percent (%) of eligible free meals for grades 1 through 12 that is less than 0.18%?
+Put simply, the question asks how many Los Angeles County schools that aren’t charter schools have almost no students eligible for free meals: fewer than 0.18 in every 100 students.
+The column that answers it is named Percent (%) Eligible Free (K-12), but it stores a fraction between 0 and 1, and nothing in the schema says so. Without a business definition, the agent answers 201. The correct answer is 1. The agent treats 0.18 as the stored value, which means 18%, so it counts the 201 schools below 18% instead of the 1 school below 0.18%. Later in this post, you’ll see how one business definition fixes that.
+How metadata publishing works
+After you turn on auto-discovery, Amazon Redshift publishes its metadata to the AWS Glue Data Catalog, so search moves out of your warehouses and into the catalog, where people, applications, and AWS Context share one current picture of your data.
+The following diagram shows the two parts of the process: setting up context, and querying with context.
+Your account can have many Amazon Redshift provisioned clusters and Serverless namespaces that publish to the AWS Glue Data Catalog, so one search and one context graph cover every warehouse. The BIRD walkthrough uses one of them, bird-demo.
+Here’s what each stage does:
+- Publish automatically. An administrator turns on auto-discovery once for an account and AWS Region. Amazon Redshift publishes every existing database, schema, table, view, late-binding view, and materialized view, with columns and data types. After that, it publishes an object each time a statement that creates, changes, or drops it commits. Data loads and changes don’t trigger publishing. There are no crawlers or export jobs to run.
+- Add business context once. Data stewards attach descriptions, glossary terms, and metadata forms to Amazon Redshift assets in the catalog. Every person and agent reads the same definitions, and the context stays attached when a table is renamed. To start faster, AWS Context can scan your data and generate a first-cut ontology with the Context Ontology Accelerator (COA), an open source project. Domain experts then review and refine it in the AWS Context console. Ontologies in AWS Context are in preview.
+- Search by meaning, off the warehouse. Search runs in the catalog, so it does not compete with production queries. Semantic search ranks results by business meaning, not only by name.
+- Give agents the graph. AWS Context adds Amazon Redshift assets and their business context to your context graph. Agents built with Amazon Bedrock AgentCore and Model Context Protocol (MCP) clients such as Kiro, Claude Code, ChatGPT, or another MCP-compatible client or tool, can search the graph, read a table’s columns and definitions, and then generate and run SQL on Amazon Redshift. As agents use the graph, AWS Context learns which sources and rules lead to correct answers, and shares what it learns across your organization.
+Amazon Redshift remains the source of truth, and existing workloads don’t change: database users, roles, privileges, datashares, SHOW commands, and system views keep working as they do today.
+Governed by your existing permissions
+Automatic metadata publishing and AWS Context keep three kinds of access separate:
+- Metadata visibility is controlled by AWS Glue permissions. A principal that can read catalog assets in the account sees the published metadata of every cluster and namespace in that account and Region.
+- Agent access is controlled by AWS Identity and Access Management (IAM). Only principals with permissions on the agent context, such as context:SearchAgentContext, can search it through MCP tools.
+- Data access stays under Amazon Redshift privileges. When AWS Context answers a data question, it runs SQL through an AWS Glue connection that signs in as a database user you choose, so row-level security, masking, and column privileges apply to every answer. Each answer includes the SQL that ran, so you can trace how the agent reached it.
+Important: Before you turn on auto-discovery, review who can read assets in AWS Glue. Connect AWS Context with a least-privilege database user, not a superuser, because a superuser bypasses row-level security and masking.
+The following table compares automatic metadata publishing and AWS Context with common alternatives.
+Which agent answers your questions
+In this post, the built-in retrieval agent in AWS Context answers the questions. You use it from Chat with context in the AWS Context console, so you don’t build or configure an agent. The console chat uses the same retrieval API that agents call. Kiro, Claude Code, ChatGPT, Amazon Bedrock AgentCore, AWS Quick, or another MCP-compatible agent or tool can use the same agent context through the AWS Context MCP tools.
+AWS Context reads metadata from the catalog and doesn’t copy table data. Every query runs on Amazon Redshift as the database user in the AWS Glue connection, so Amazon Redshift privileges, row-level security, and masking apply. If that user’s access to a table is revoked, AWS Context can’t query it.
+Walkthrough
+To show the full experience, we use BIRD’s california_schools database. Many BIRD questions depend on definitions that aren’t in the schema, as real business questions do. You turn on auto-discovery, deploy an AWS CloudFormation stack that loads the data into Amazon Redshift, connect AWS Context, and then ask the same question before and after you add business definitions.
+The following diagram shows the five steps in this walkthrough. You ask the same question twice, before and after you add business definitions.
+The following table summarizes the walkthrough.
+Prerequisites
+- Use a Region where both AWS Context and AWS Glue discovery are available. See AWS Context supported Regions and Supported AWS Regions for discovery and business context.
+- If you use the AWS CloudFormation stack, sign in with administrator permissions, because the stack creates IAM roles. Least-privilege policies for each role are in the sample repository’s iam/ folder.
+- The stack creates a new Amazon Redshift Serverless workgroup. If you later use your own clusters and workgroups, they need Amazon Redshift patch 207 or later.
+- Check how your AWS Glue Data Catalog is encrypted. If it uses the AWS managed key (aws/glue), you can’t search assets or add business context. To fix this, open the AWS Glue console, choose Catalog settings, choose the Encryption tab, and then do one of the following: 
+         
+  - Switch to a customer managed key. Create a symmetric customer managed key in AWS Key Management Service (AWS KMS), and allow AWS Glue to use it in the key policy. For Key type, choose Customer managed key, select your key, and choose Save. For the full steps, see Enabling encryption.
+  - Remove the encryption settings, if your organization doesn’t require metadata encryption.
+For more information, see Encrypting semantic search and business context.
+If you use your own Amazon Redshift resources
+If you connect AWS Context to Amazon Redshift without the AWS CloudFormation stack, you also need the following:
+- Choose how AWS Glue authenticates to the database: IAM authentication, or basic authentication with credentials stored in AWS Secrets Manager.
+- Create a least-privilege database user with read-only access to the schemas that agents need. Don’t use a superuser.
+- If the subnet has no NAT gateway (which gives private subnets outbound internet access), create the required virtual private cloud (VPC) endpoints and security group rules.
+- Create an IAM role for the AWS Glue connection and, optionally, a data access role.
+- Create the AWS Glue connection with the AWS Command Line Interface (AWS CLI). It must be type REDSHIFT and show READY before you use it.
+For the required endpoints, IAM policies, and AWS CLI commands, see Amazon Redshift, DynamoDB, Aurora PostgreSQL, and RDS for Oracle.
+Step 1: Turn on auto-discovery
+Amazon Redshift automatically publishes metadata after you turn on auto-discovery in AWS Glue. Turn it on once for each account and Region.
+- Open the AWS Glue console.
+- In the navigation pane, choose Search.
+- Choose Enable auto-discovery.
+The following screenshot shows auto-discovery turned on in the AWS Glue console.
+What you see:
+- The auto-discovery mode shows OPTED_IN, which means it’s on for this account and Region.
+- Amazon Redshift publishes existing and new objects from every cluster and workgroup in that account and Region.
+Note: Do this step first. The stack in Step 2 checks this setting and creates nothing if it’s off. Anyone who can read assets in AWS Glue can see the published metadata, so review catalog access before you turn it on.
+Note: Publishing existing objects can take a few minutes or longer, depending on how many databases and objects you have. Until it finishes, search results can be incomplete. Amazon Redshift publishes only while a provisioned cluster or a Serverless workgroup is running. If a cluster is paused or a workgroup is idle, publishing starts when it runs again. For more information, see Metadata Discovery.
+Step 2: Deploy the AWS CloudFormation stack
+Note: If you use your own Amazon Redshift resources instead of the stack, skip this step. Double-check that you have completed the additional prerequisites, then continue to Step 3.
+The stack builds a private, ready-to-query environment loaded with the BIRD california_schools sample data.
+- Download the bird-demo.yaml template.
+- Open the AWS CloudFormation console, and choose Create stack, With new resources (standard).
+- Choose Upload a template file, choose Choose file, select bird
