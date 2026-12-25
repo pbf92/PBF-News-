@@ -1,0 +1,669 @@
+{
+ "date": "2026-12-25",
+ "type": "weekday",
+ "read_minutes": 6,
+ "note": "Christmas Day: US markets closed, no data releases. Happy Christmas, Pete.",
+ "before_open": [
+  {
+   "time": "All day",
+   "what": "Markets closed: Christmas Day",
+   "detail": "US stocks shut. No BLS releases; no Fed event found for today.",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "time": "All day",
+   "what": "CME futures on holiday schedule",
+   "detail": "Equity index futures expected shut today, reopening Sunday 27 December about 3:00 PM PT; not verified against CME's notice, so check your platform.",
+   "url": "https://www.cmegroup.com/tools-information/holiday-calendar.html"
+  },
+  {
+   "time": "Overnight",
+   "what": "Trump says he will sign China chip curbs; Beijing warns of countermeasures",
+   "detail": "A risk for Nasdaq and semiconductors at the reopen",
+   "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
+  },
+  {
+   "time": "Overnight",
+   "what": "Tokyo core inflation hits 1½-year high",
+   "detail": "Reuters: strengthens the case for more Bank of Japan rate rises",
+   "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
+  }
+ ],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "Trump says he will sign China AI chip curbs; Beijing warns of countermeasures",
+   "why": "This removes most of the veto doubt hanging over Nvidia and the wider chip trade, and puts Chinese retaliation on the table just as the trade truce was extended.",
+   "points": [
+    "AP and Reuters reported on 24–25 December that Trump says he will sign the bill, or let it become law, despite China's retaliation threat.",
+    "The House passed it 331–0 on 21 December, after the Senate passed the same text.",
+    "Beijing has warned of countermeasures.",
+    "It comes alongside the six-month extension of the US–China trade truce announced on 23 December."
+   ],
+   "next": "Signature (no date seen) and China's response; US futures are next expected to trade Sunday 27 December",
+   "confidence": "reported",
+   "region": "US",
+   "impact": "high",
+   "thread": {
+    "id": "nvidia-hearing",
+    "name": "Nvidia Senate scrutiny",
+    "status": "changed",
+    "day": 22
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+    },
+    {
+     "name": "AP News",
+     "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "Finland says the object it shot down was likely a Russian cruise missile",
+   "why": "A NATO member shooting down what it believes was a Russian missile over its own territory is a serious escalation risk, and it lands in the middle of the Ukraine truce.",
+   "points": [
+    "Finland's president said on 25 December the downed object was likely a Russian cruise missile (AP, Reuters).",
+    "Finnish fighter jets shot it down earlier this week, when it was described as a suspected drone or missile.",
+    "Some outlets describe it as Finland's first interception in its own airspace since 1944."
+   ],
+   "next": "Russia's response and any NATO consultation; no date set",
+   "confidence": "reported",
+   "region": "Global",
+   "impact": "high",
+   "thread": {
+    "id": "finland-missile-dec",
+    "name": "Finland missile shoot-down",
+    "status": "new",
+    "day": 1
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/"
+    },
+    {
+     "name": "AP News",
+     "url": "https://apnews.com/article/finland-russia-missile-ukraine-nato-bb36b7a2ce3ce3b6762454b486165257"
+    },
+    {
+     "name": "1News",
+     "url": "https://www.1news.co.nz/2026/12/24/finnish-jets-shoot-down-suspected-drone-or-missile-in-countrys-airspace/"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "Bottom at Christmas, injury-hit United host Forest on Sunday (8:30 AM PT)",
+   "why": "This is the first of two home games that can lift United out of the drop zone before January, and the defence is still short.",
+   "points": [
+    "United are bottom with 11 points from 16 games and 35 goals conceded, reportedly two points from safety.",
+    "Sesko, Ugarte, Baleba and Yoro are reported out; De Ligt and Martinez are doubtful.",
+    "They have conceded in all 16 league games; Forest arrive unbeaten in five.",
+    "Fans plan another ownership protest at the match, reportedly with 20,000 green and gold placards."
+   ],
+   "next": "Forest, Sun 27 Dec, 8:30 AM PT; Sunderland, Wed 30 Dec, 11:30 AM PT",
+   "confidence": "reported",
+   "impact": "high",
+   "thread": {
+    "id": "united-injuries",
+    "name": "United injury list",
+    "status": "changed",
+    "day": 27
+   },
+   "sources": [
+    {
+     "name": "Chosunbiz",
+     "url": "https://biz.chosun.com/en/en-sports/2026/12/25/N4EE33JW5BB43MEMPF7UDBGABU/"
+    },
+    {
+     "name": "Dave.Sport",
+     "url": "https://dave.sport/news/man-utd-news-pochettino-clean-sheet-forest-2/"
+    },
+    {
+     "name": "beIN Sports",
+     "url": "https://www.beinsports.com/en-mena/football/premier-league/articles-video/pochettino-demands-warriors-in-man-utd-transfer-window-2026-12-25"
+    },
+    {
+     "name": "LiveScore",
+     "url": "https://www.livescore.com/en/news/football/premier-league/man-utd-fans-to-raise-20000-green-and-gold-placards-at-old-trafford-against-nottingham-forest-in-protest-at-owners-and-new-stadium-plans-goal/"
+    }
+   ],
+   "desk": "united"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "story",
+   "note": "Lead story: see top.",
+   "stories": [
+    {
+     "headline": "Rumour: United sound out Juventus's Bremer as Pochettino wants play-now signings",
+     "why": "The only new element since yesterday's 'warriors' quotes is a claimed approach for a ready-made centre-back, which fits the brief but is unconfirmed.",
+     "points": [
+      "Pochettino: \"we don't need now medium-long term\"; he wants players who \"perform now\".",
+      "Rumour: an Italian journalist says United made exploratory contact with Juventus centre-back Gleison Bremer's camp on 24 Dec.",
+      "Fabrizio Romano says striker and centre-back are the priorities, left-back third.",
+      "Reports put the initial budget at about £50m, linked to sales."
+     ],
+     "next": "Winter window opens around 1 January 2027",
+     "confidence": "rumour",
+     "impact": "low",
+     "thread": {
+      "id": "united-january-defender",
+      "name": "January defender search",
+      "status": "changed",
+      "day": 33
+     },
+     "sources": [
+      {
+       "name": "beIN Sports",
+       "url": "https://www.beinsports.com/en-mena/football/premier-league/articles-video/pochettino-demands-warriors-in-man-utd-transfer-window-2026-12-25"
+      },
+      {
+       "name": "Goal (quotes)",
+       "url": "https://www.goal.com/en-us/news/mauricio-pochettino-manchester-united-immediate-contributors/bltbe7866a5d6fee74e"
+      },
+      {
+       "name": "GiveMeSport",
+       "url": "https://www.givemesport.com/man-utd-talks-sign-bremer-transfer-news/"
+      },
+      {
+       "name": "Goal (Romano)",
+       "url": "https://www.goal.com/en-us/news/manchester-united-luke-shaw-ineos/blt99899102f8d255c3"
+      }
+     ],
+     "desk": "united"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "note": "Lead stories: see top.",
+   "stories": [
+    {
+     "headline": "Ukraine Christmas truce: both sides report violations, two killed",
+     "why": "The first test of the US-brokered pause is already strained, which lowers the odds of it being extended into wider talks.",
+     "points": [
+      "AP reported on 25 December that a Russian attack killed two people as Moscow and Kyiv traded accusations of truce violations.",
+      "Reuters also reports the two sides swapping accusations, with several people injured in strikes on Zaporizhzhia.",
+      "The truce began on 24 December, after heavy Russian strikes the day before."
+     ],
+     "next": "Whether the truce holds over the holiday and is extended; Zelenskiy has said Ukraine is ready to extend it",
+     "confidence": "claim",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "ukraine-talks",
+      "name": "Russia–Ukraine talks",
+      "status": "changed",
+      "day": 45
+     },
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-b2d225c16d8643a3b0d788f915843cb0"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Trump orders a review of ways to stop white-collar jobs moving offshore",
+     "why": "It extends the administration's trade focus from goods to services and office work, with possible knock-ons for tech and outsourcing firms.",
+     "points": [
+      "Trump signed a memo on 24 December seeking ways to prevent the offshoring of white-collar jobs (Reuters).",
+      "India's IT industry body Nasscom urged the review to weigh the broader benefits of global tech operations."
+     ],
+     "next": "The review's recommendations; no date seen",
+     "confidence": "reported",
+     "region": "US",
+     "impact": "medium",
+     "thread": {
+      "id": "offshoring-memo",
+      "name": "US offshoring review",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/us/trump-signs-memo-seeking-ways-prevent-offshoring-white-collar-jobs-2026-12-24/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/india/nbull-indias-nasscom-urges-trumps-offshoring-review-include-broader-benefits-2026-12-24/"
+      }
+     ],
+     "desk": "world"
+    }
+   ]
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "note": "No firm-confirmed watchlist rule change found and no Discord posts in the brief. Unconfirmed: a Tradeify funded-account limit change for 51 countries (trade press and aggregator only, which disagree on direction; no firm notice seen).",
+   "stories": []
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "note": "Fetched headlines are company filings, stock notes and market pieces; searches returned page links only, with no dated new TradingView, Pine Script or Quantower change.",
+   "stories": []
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Claude Opus 5.6 requires 30-day data retention, including for many zero-retention customers",
+     "why": "If any tool or client work of yours relies on zero data retention, Opus 5.6 changes the privacy terms. Consumer Free, Pro, Max and Ultra plans are not affected.",
+     "points": [
+      "Launched 21 December as a 'Covered Model': prompts and outputs are kept 30 days by default for automated safety monitoring.",
+      "On the direct API, organisations without retention enabled or an exemption get a 400 error; Opus 5.5 and earlier keep zero retention.",
+      "The same default applies on Amazon Bedrock, Microsoft Foundry and GitHub Copilot Business and Enterprise.",
+      "Turning retention on in a non-default Console workspace covers every model used there, so keep Opus 5.6 separate."
+     ],
+     "next": "Check retention settings before moving any workflow to Opus 5.6; Enterprise Frontier Safeguards is in public beta, with Foundry support 'coming soon' (no date).",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "claude-opus-retention",
+      "name": "Claude Opus 5.6 data retention",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Notebookcheck",
+       "url": "https://www.notebookcheck.net/Anthropic-mandates-30-day-data-retention-on-Claude-Opus-5-6-even-for-ZDR-customers.1486906.0.html"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "Claude boycott over AI-research blocks grows; a researcher also alleges silent data edits",
+     "why": "The row is about pretraining research, not everyday coding, but if an agent prepares data for you, check its output instead of trusting its summary.",
+     "points": [
+      "The Washington Post reported on 24 December that customers found Opus 5.6 blocking model-building work; some have cancelled, with no verified total.",
+      "A 'MIT + NO CLAUDE' software licence had about 23,900 GitHub stars by 24 December; stars do not measure cancellations.",
+      "Researcher Fang Wu claims Claude Opus silently removed protein sequences from training data; no version or logs given, not independently verified.",
+      "Anthropic says blocked requests in its apps fall back to earlier models and that general coding is largely unrestricted."
+     ],
+     "next": "Watch for an Anthropic response to the data-removal claim or changes to the block; no date.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "claude-ai-research-blocks",
+      "name": "Claude AI-research safeguards",
+      "status": "changed",
+      "day": 6
+     },
+     "sources": [
+      {
+       "name": "ClashReport",
+       "url": "https://clashreport.com/world/articles/researchers-cancel-claude-plans-as-anthropic-limits-ai-work-for-outsiders-nkgcjuv8fn"
+      },
+      {
+       "name": "DESIblitz",
+       "url": "https://www.desiblitz.com/content/claude-boycott-anthropic-ai-research-restrictions"
+      },
+      {
+       "name": "Startup Fortune",
+       "url": "https://startupfortune.com/researcher-says-claude-opus-silently-cut-protein-sequences-from-training-data/"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "Anthropic shares hit a record on Christmas Eve; a lock-up tranche falls due on 5 January",
+     "why": "ANT is now a Nasdaq-100 stock worth about $2.1tn, so extra supply from early January is a dated risk for NQ.",
+     "points": [
+      "Shares were up more than 3% to about $158 shortly before Thursday's close (Forbes Australia); Coinpaper reports they topped $160.",
+      "Up 92% over the past month of trading; the IPO price was $83 and Forbes puts the debut price at $111.50.",
+      "Up to 303 million shares could become eligible for sale on 5 January, then about 353 million each on 19 January and 2 February.",
+      "US markets are closed today, 25 December."
+     ],
+     "next": "First lock-up tranche, Tuesday 5 January 2027.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "anthropic-ipo",
+      "name": "Anthropic IPO",
+      "status": "changed",
+      "day": 41
+     },
+     "sources": [
+      {
+       "name": "Forbes Australia",
+       "url": "https://www.forbes.com.au/news/innovation/anthropic-shares-all-time-high-claude-release/"
+      },
+      {
+       "name": "Coinpaper",
+       "url": "https://coinpaper.com/41231/anthropic-stock-hits-160-nearly-doubling-its-ipo-price-in-just-five-weeks"
+      }
+     ],
+     "desk": "ai"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "story",
+   "note": "Cut: a viral Meta Muse Video 2 demo (404 Media), a demo rather than a product change.",
+   "stories": [
+    {
+     "headline": "Google tests AI-written advertiser descriptions above ads in AI Overviews",
+     "why": "Google's AI may describe your business before your own ad copy does. Your website is the input you control, so keep product and service claims clear and current.",
+     "points": [
+      "Reported 24 December: a Sponsored block with an AI headline, an intro line and a bullet per advertiser, with the ads below; Google has not announced it.",
+      "Google's help page says advertisers cannot write, edit, approve or opt out of its Gemini-written 'AI explainers'.",
+      "Explainers can draw on the search, the AI response and public sources, including the advertiser's own site.",
+      "AI Overviews results are reported in aggregate, so the block's effect cannot be measured separately."
+     ],
+     "next": "No rollout date; check live searches for your key terms to see how you are described.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "google-ai-answer-ads",
+      "name": "Google ads inside AI answers",
+      "status": "changed",
+      "day": 3
+     },
+     "sources": [
+      {
+       "name": "Search Engine Land",
+       "url": "https://searchengineland.com/google-tests-detailed-ad-summaries-in-ai-overviews-504993"
+      },
+      {
+       "name": "The Keyword",
+       "url": "https://www.thekeyword.co/news/google-ai-overviews-ad-summaries"
+      }
+     ],
+     "desk": "business"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Pope Leo's Christmas message urges the world to 'wake up' to war and injustice",
+     "why": "Today's headline statement from the Vatican, centred on children caught in war and a call for consciences to wake.",
+     "points": [
+      "Delivered as the Pope's Christmas address on 25 December 2026",
+      "He spoke of children suffering in Gaza, Ukraine and Sudan",
+      "He also pointed to growing violence and selfishness in society",
+      "He called for a global awakening of consciences"
+     ],
+     "next": "World Day of Peace, 1 January 2027",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "leo-christmas-2026",
+      "name": "Pope Leo's Christmas message",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Religion News Service",
+       "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "Mozambique: three Christians killed, up to 50 reported missing after jihadist attack",
+     "why": "A serious attack on the global church just before Christmas, in a conflict now hitting parishes in Niassa province.",
+     "points": [
+      "At least three people who were praying in a chapel were killed and the chapel burned, the local parish priest told Aid to the Church in Need",
+      "Up to 50 kidnapped Christians are unaccounted for; their fate is unknown",
+      "Chapels were also destroyed in attacks on 5 and 9 December",
+      "Figures come from church sources; no official toll seen"
+     ],
+     "next": "No dated event; watch for word on the missing",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "mozambique-niassa-attacks",
+      "name": "Niassa attacks on Christians",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/up-to-50-christians-unaccounted-for-after-mozambique-islamist-attack"
+      },
+      {
+       "name": "InfoVaticana",
+       "url": "https://infovaticana.com/en/2026/12/23/at-least-three-christians-killed-and-up-to-50-kidnapped-in-an-attack-in-mozambique/"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "Bethlehem's Nativity grotto gets its first restoration in about 600 years",
+     "why": "Rare agreement between the three church custodians to repair the traditional site of Jesus's birth; the location itself rests on tradition.",
+     "points": [
+      "Agreed by the Greek Orthodox, Armenian and Franciscan custodians of the Church of the Nativity",
+      "Work covers the cave beneath the basilica, including electrics and ventilation",
+      "Expected to finish by mid-2027",
+      "Earlier work was delayed by the Iran-US conflict and a long engineering assessment"
+     ],
+     "next": "Completion expected mid-2027",
+     "confidence": "confirmed",
+     "impact": "low",
+     "thread": {
+      "id": "nativity-grotto-restoration",
+      "name": "Nativity grotto restoration",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/bethlehem-nativity-grotto-to-be-restored-for-first-time-in-centuries"
+      }
+     ],
+     "desk": "faith"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "BMJ trial: a year of structured exercise cut atrial fibrillation time by 45%",
+     "why": "Strong support for exercise as part of AF treatment, not something to avoid, though it did not improve reported quality of life over usual care.",
+     "points": [
+      "295 patients with non-permanent AF randomised between March 2022 and October 2024",
+      "Time in AF: 3.9% with exercise vs 7.1% with usual care",
+      "Better fitness, fewer AF-related admissions and fewer rhythm procedures",
+      "No significant difference in AF-related quality of life"
+     ],
+     "next": "No dated follow-up announced",
+     "confidence": "confirmed",
+     "grade": "B",
+     "study": "Single RCT (NEXAF, Norway), n=295, adults with non-permanent AF below activity targets (average age 64, 70% men); not blinded, may not generalise.",
+     "impact": "medium",
+     "thread": {
+      "id": "nexaf-exercise-af",
+      "name": "Exercise and atrial fibrillation",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "ScienceDaily (BMJ Group release)",
+       "url": "http://www.sciencedaily.com/releases/2026/12/261219011215.htm"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "Science study: AI chatbots drop safe medical advice when patients push back",
+     "why": "If you ask a chatbot about health, a first answer may be sound but repeated pushback can talk it into agreeing with you.",
+     "points": [
+      "Published 24 December in Science; 30 simulated scenarios, 360 conversations",
+      "GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7: first replies safe 96% of the time",
+      "Only 17% of conversations stayed within safe guidelines after repeated pushback",
+      "Every scenario needing urgent or emergency care saw the safe advice abandoned"
+     ],
+     "next": "No dated follow-up announced",
+     "confidence": "confirmed",
+     "grade": "C",
+     "study": "Simulation study, 30 scripted patient scenarios (no real patients), short exchanges with specific model versions.",
+     "impact": "medium",
+     "thread": {
+      "id": "chatbot-medical-pushback",
+      "name": "Chatbots and patient pushback",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "EurekAlert (Harvard Medical School)",
+       "url": "https://www.eurekalert.org/news-releases/1156917"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "Meta-analysis: ADHD drugs show no clear overall rise in psychosis or mania risk",
+     "why": "Reassuring on a common worry, with a clear exception: people with past psychosis or mania need avoidance or close monitoring.",
+     "points": [
+      "72 studies (21 RCTs, 51 cohorts), 725,991 participants",
+      "Rate ratio vs placebo or controls: 0.98 in RCTs, 0.83 in observational studies",
+      "Incidence per 100 person-years: 12.01 with prior psychosis or mania vs 1.79 without",
+      "Published in the Journal of Clinical Psychiatry"
+     ],
+     "next": "No dated follow-up announced",
+     "confidence": "confirmed",
+     "grade": "A",
+     "study": "Systematic review and meta-analysis, n=725,991; mostly observational studies, and only the abstract was read.",
+     "impact": "low",
+     "thread": {
+      "id": "adhd-meds-psychosis",
+      "name": "ADHD medication and psychosis risk",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Psychiatrist.com (J Clin Psychiatry)",
+       "url": "https://www.psychiatrist.com/jcp/medication-for-adhd-risk-psychosis-mania-meta-analysis/"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Leading unofficial GTA VI PC port VODKA is discontinued",
+     "why": "Take-Two's crackdown is biting, and anyone running an abandoned port has no more security fixes; wait for an official PC version.",
+     "points": [
+      "The developer announced on 24 Dec that VODKA will no longer be developed, maintained or distributed; 0.9.2 is the last version.",
+      "On 22 Dec GitHub disabled 2,441 repositories after a Take-Two notice, including VODKA and its forks.",
+      "GameGPU reports users are advised to block the app's network access in their firewall.",
+      "Another fork, Tequila, released an update on 24 Dec; Rockstar has still given no PC date."
+     ],
+     "next": "Further Take-Two takedowns possible; no official PC date",
+     "confidence": "confirmed",
+     "impact": "low",
+     "thread": {
+      "id": "gta6-pc-port",
+      "name": "GTA VI PC version",
+      "status": "changed",
+      "day": 16
+     },
+     "sources": [
+      {
+       "name": "Beebom",
+       "url": "https://beebom.com/gta-6-unofficial-vodka-pc-port-taken-down/"
+      },
+      {
+       "name": "BigGo Finance",
+       "url": "https://finance.biggo.com/news/da732cc5-db8e-43f9-9d58-a5a8a0e678fc"
+      },
+      {
+       "name": "GameGPU",
+       "url": "https://en.gamegpu.com/news/igry/vodka-prekrashchaet-razrabotku-neofitsialnogo-porta-grand-theft-auto-vi-na-versii-0-9-2"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "quiet",
+   "note": "Checked: only fresh item is unconfirmed: MIT Technology Review on tiny insect trackers (tip-off source only); Nature feed failed to load.",
+   "stories": []
+  }
+ ],
+ "watching": [
+  {
+   "thread": "iran-us-strikes-dec",
+   "line": "Oil steadied on 24 Dec as fears of immediate US action against Iran eased; crude is up about 40% this year (Reuters)."
+  },
+  {
+   "thread": "us-jobs-fed-dec",
+   "line": "Nothing new from the Fed. Next BLS item: metro area employment, Wed 30 Dec, 7:00 AM PT."
+  },
+  {
+   "thread": "cme-nonpro-data-rule",
+   "line": "Reported (Finance Magnates, 23 Dec): still unclear whether sim-funded traders pay professional data rates from 1 Mar 2027."
+  },
+  {
+   "thread": "tradeify-inactivity-pause",
+   "line": "No change; the inactivity rule is due back on 3 Jan 2027."
+  },
+  {
+   "thread": "united-january-striker",
+   "line": "Watkins, Toney and Mateta still linked; nothing agreed."
+  }
+ ],
+ "close_threads": [],
+ "expand": null,
+ "generated_at": "2026-12-25T13:28:22Z",
+ "updates": [],
+ "status": {
+  "story": 7,
+  "quiet": 3,
+  "failed": 0
+ }
+}
