@@ -1,0 +1,26 @@
+URL: https://www.thekeyword.co/news/meta-match-more-events-cookie
+TITLE: Meta Adds a 90-Day Cookie to Match More Customer Events
+OUTLET: https://www.thekeyword.co/
+
+Meta is giving advertisers a setting that stores customer details in a browser cookie for 90 days, so that more website activity can be matched to individual customers. The setting is called “Match more events to your customers” and is off by default. An advertiser that turns it on is also responsible for making sure the cookie is legal where it advertises.
+The option sits in Events Manager, for datasets connected to Conversions API with Meta. Meta’s developer page was last updated on 18 November. Digital ads expert Jon Loomer drew attention to the setting on 22 December, and Social Media Today reported that some advertisers now see it.
+What the Cookie Stores
+Many visits to a store never include contact details. A shopper who buys something gives a name and email address, but the same person looking at a product page a month later usually gives nothing. Meta then has less to match that second visit with.
+With the setting on, details from the first visit are kept in a cookie named “cee” and added to later events from the same browser. Meta lists email, phone number, name, gender, location, date of birth and an external ID. Only details the advertiser’s events already include are stored, and each value is hashed with SHA-256, which turns it into a fixed code, before it is saved.
+The 90 days run from the last time the cookie was updated. Meta says that “no new information is collected” and that the information is used only to match events for the advertiser’s own dataset.
+The Legal Responsibility Sits With Advertisers
+Meta’s page tells advertisers to check, before turning the setting on, that their use of it, “including the cookie it sets,” follows the law where they advertise. Meta’s Business Tools Terms go further. Where the law requires consent for cookies, the advertiser must ensure “in a verifiable manner” that people have given it.
+The setting is not available to businesses in the European Union. Loomer noted that a business based elsewhere can still have visitors from the EU, and that EU privacy law may apply to them. Meta’s page does not mention the UK, and says only that the option may be missing in some locations.
+What Advertisers May See in Reports
+Loomer wrote that many advertisers had misread the setting. It does not lengthen the attribution window to 90 days, and it does not follow people from one device to another. Clearing cookies removes the stored details.
+He expects the clearest benefit for actions such as viewing a product or adding it to a cart, where shoppers rarely enter contact details. Reported conversions could therefore rise while sales stay the same, because Meta is recognising activity it previously could not match. Meta has not published figures on how many more events the setting matches.
+Meta Keeps Adding Ways to Match Conversions
+This is the second matching setting to reach Events Manager in two months. In November, Meta began to “measure conversions on customer devices,” which pairs details a customer has already shared with temporary device information. PPC Land reported that Meta switched that one on by default. The cookie setting needs an advertiser to choose it.
+Both depend on advertisers sending Meta good data in the first place. In April, Meta introduced a one-click Conversions API setup for businesses without developers. The gaps have not closed everywhere, and ad buyers said in December that they still could not measure conversions from Muse, Meta’s AI agent.
+Recap
+What is Meta’s “Match more events to your customers” setting?
+It is an Events Manager option for datasets connected to Conversions API with Meta. It keeps customer information an advertiser’s events already include in a browser cookie, then adds it to later events from the same browser. It is off by default.
+How does the 90-day cookie work?
+Meta hashes details such as email, phone number and name, then stores them in a cookie named “cee.” The cookie expires 90 days after it was last updated. It works only in the same browser, and clearing cookies removes the stored details.
+What changes for advertisers that turn it on?
+Meta may match more website events to customers, so reported conversions could rise without extra sales. The attribution window does not change. Advertisers are responsible for making sure the cookie follows the laws where they advertise.

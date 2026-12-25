@@ -1,0 +1,74 @@
+URL: https://ppc.land/ad-variation-video-type/
+TITLE: Ad variation video type
+OUTLET: PPC Land
+
+Ad variation video type is a dimension in Amazon Ads unified reporting that names the format of a video running as a variation of a sponsored ad. The one documented value is SPv, short for Sponsored Products video. The field exists because a Sponsored Products ad, for years nothing more than a product image with a title and a price, can now show the same item as a playable clip, and the clip shares a budget and a bid with the still image. A label is needed to separate the two in the results.
+Amazon defines it as "the format of a video ad variation, like SPv (Sponsored Products video)," according to its dimensions reference, last modified on November 17, 2026. It is the narrowest of the four ad variation fields. The other three apply to Sponsored Products and Sponsored Brands, while this one is marked for Sponsored Products alone. In older sponsored ads reports the corresponding column was called "Video details."
+What an SPv is
+Sponsored Products is the cost-per-click (CPC) format that promotes individual listings in Amazon's search results and on product pages. An SPv adds a main video to that ad, with up to three thumbnails beneath it, where the standard version shows only a still image. Each thumbnail stands for a feature, such as "waterproof," and a shopper can skip to it before clicking through.
+The specification is set out in Amazon's video guidelines, updated on October 20, 2026:
+- Count: one to five feature videos per product.
+- Length: six seconds or more.
+- Layout: horizontal 16:9, with 1920 x 1080 pixels recommended. Vertical 9:16 was promised for 2026.
+- File: MP4 or MOV, up to 500 MB.
+- Sound: none. Audio is removed.
+- Review: 48 to 72 hours.
+When more than three videos are uploaded, Amazon selects at least two to show, based on signals such as search relevance. It may also cut a long file. A two-minute upload can be trimmed to the 30 seconds judged most relevant to the shopper.
+There are two sources of footage. Advertisers can upload their own, or Amazon can build an Amazon-assembled video from clips already on the product page, from Sponsored Brands videos or from the account's creative library. No new footage is generated, according to its guide to the format, and there is no fee for the assembly. Clicks are charged on the same basis as those on the image ad.
+How the field works in a report
+The field sits in the level of detail category of unified reporting, next to Ad variation type. The two work as a pair. Ad variation type says a variation is a VIDEO, and Ad variation video type says which kind. With only one format documented, the second field adds little to the first for now. Its use lies in what might follow.
+Rows that are not Sponsored Products video return null. That includes prompts, the AI-written questions that form the other kind of variation, as well as every row from Sponsored Brands, Sponsored Display and the programmatic campaign type DVA+.
+Metrics need care. Only two viewing measures hold data for the format: 5-second views and 5-second view rate. The first counts the times a user watched at least five seconds of a video, or all of it if shorter. The second divides those views by impressions and not by the number of times the video started. Other video metrics "may display 0 as a placeholder, which isn't the actual measurement," Amazon's data availability page warns. A completion rate of zero in an SPv row is therefore missing data and not a failed video.
+An illustrative case shows the reading. A rucksack ad records 50,000 impressions and 300 clicks in a month, a click-through rate of 0.6%. Filtered to SPv, there are 10,000 impressions, 90 clicks and 2,000 five-second views. The video's click-through rate is 0.9% and its 5-second view rate is 20%. The remaining 40,000 impressions produced 210 clicks, or about 0.53%.
+Bidding on the video separately
+Reporting on video would be academic if nothing could be done with the answer. Sponsored Products gives video its own bid adjustment, a percentage increase that applies only when the video version is in contention. The range is 0% to 900%, and it stacks on other adjustments.
+Amazon's worked example starts with a $1.00 bid. A 50% increase for the rest of search lifts it to $1.50. Another 50% for a custom audience makes it $2.25, and a 100% increase for video brings the final bid to $4.50. The parts multiply and do not add up, so a video boost costs more where other boosts already apply.
+Origin and evolution
+Amazon announced the format on November 11, 2025, at its unBoxed conference, as an interactive video option inside existing Sponsored Products campaigns. It opened to US sellers and vendors through the console and the API. Results came in a dedicated Sponsored Products Video report, whose columns included video details, placement, impressions, clicks, click-through rate, orders, sales, return on ad spend, 5-second view and 5-second view rate.
+Amazon's reporting overhaul left that report behind. Unified reporting reached general availability on June 8, 2026 with no way to isolate the format, although the two viewing metrics were present. PPC Land found in November that those were the only engagement metrics of 42 marked for Sponsored Products. The ad variation fields closed the gap, with data from October 1, 2026.
+Management tools caught up in parallel. On December 9, 2026 Amazon let advertisers add, change or remove up to five videos per ad by spreadsheet.
+Why it matters
+Amazon makes strong claims for the format. Campaigns with video saw a 67% higher click-through rate and a 9% higher conversion rate than those without, according to its announcement page, which cites internal US data from June 2026. The figure at launch was a 9% gain in click-through rate. Amazon also says that the 20% of shoppers who watched for more than five seconds clicked at eight times the usual rate, which explains why the five-second mark became the format's yardstick in reports. Advertisers who choose to make videos may differ from those who do not, and the comparison does not say how that was handled.
+An account's own rows offer a narrower test. The same product, targeting and week can be read with and without the clip. That is still not an experiment, because Amazon's system decides which shopper sees which version, "based on shopper search query and browsing history," in the words of its video guide.
+Limitations and disputes
+The change of name suggests a change of content. "Video details" sounds like a description of the clip, while "video type" is a format label. Amazon has not said whether the title or asset behind each video survives anywhere in unified reports. Nor does it say whether uploaded and assembled videos share the SPv value. The console labels them apart.
+Amazon's own pages disagree on basic points. The minimum length is six seconds in the video guidelines and seven in its Sponsored Products overview. Feature titles are limited to 15 characters in one line of the guidelines and 22 in another. On assembled videos, the help page updated on December 14, 2026 says the setting is on by default, while the video guide tells advertisers to opt in, a clash PPC Land included in a list of 25 contradictions.
+Reach is limited too. As of December 2026 the format runs only in the US and excludes books.
+Ad variation video type is not...
+Video placement type. A field describing the setting in which a programmatic video played, such as in-stream or interstitial. It belongs to DVA+.
+Ad format. The creative category of a DVA+ ad, for instance video or image. It does not cover sponsored ads.
+Sponsored Brands video. A separate ad with its own campaign type and Ad ID, promoting a brand rather than one listing. It is not a variation and is not marked for this field.
+Video player size. A small, medium or large label for the player in programmatic buying.
+Recent developments
+Amazon's migration page was edited on December 22, 2026 to say that Sponsored Products video data is available by adding the ad variation dimensions to a unified report. PPC Land noted that results from before October 1 cannot be broken out that way.
+That leaves almost 11 months of video results in the older report pages alone. Those pages become read-only on January 18, 2027 and are deleted on January 31.
+Timeline
+- November 11, 2025 - Amazon announces Sponsored Products video in the US.
+- June 8, 2026 - Unified reporting reaches general availability without a video breakdown for Sponsored Products.
+- June 2026 - Period of the internal data behind Amazon's 67% click-through claim.
+- October 1, 2026 - First date for which Ad variation video type holds data.
+- October 20, 2026 - Amazon updates its Sponsored Products video guidelines.
+- November 17, 2026 - The updated dimensions reference lists the field, formerly "Video details."
+- December 9, 2026 - Videos on Sponsored Products ads become manageable by bulk spreadsheet.
+- December 14, 2026 - Amazon's help page describes assembled videos as on by default.
+- December 22, 2026 - The migration page names the ad variation dimensions as the replacement for the video report.
+- January 18, 2027 - Legacy reports scheduled to become read-only.
+- January 31, 2027 - Legacy reports scheduled for deletion.
+Related PPC Land coverage
+- Amazon launches interactive video format for Sponsored Products campaigns - The November 2025 launch, its mechanics and first performance figures.
+- Amazon lets advertisers manage up to 5 product ad videos by spreadsheet - The December 2026 bulk management tool and its rules.
+- Only 2 of Amazon's 42 engagement metrics cover Sponsored Products - The two viewing metrics that work for the format.
+- Amazon's January ad fee change slips to April. The report deletion does not - The new route to video data and its start date.
+- Amazon's ad documents contradict themselves in 25 places - Conflicting statements on assembled videos, among others.
+- Amazon Ads unified reporting exits beta - and takes two old tools with it - The June 2026 release of the reporting system.
+- Explaining Sponsored Products - The ad format to which the video is attached.
+- Sponsored Brands - The brand format with its own, separate video ads.
+- Video placement type - The programmatic field most easily confused with this one.
+- Video player size - Player size labels in programmatic reports.
+- DVA+ - The campaign type for which the field returns null.
+Summary
+Who: Amazon sets the label. US sellers, vendors, agencies and reporting tools running Sponsored Products campaigns with video read it.
+What: A unified reporting dimension naming the format of a video ad variation. The only documented value is SPv, for Sponsored Products video.
+When: The format launched on November 11, 2025. The field holds data from October 1, 2026 and appears in the reference updated on November 17, 2026.
+Where: In the level of detail category of Amazon Ads unified reporting, for Sponsored Products campaigns in the US.
+Why: Video and still image share one ad, one budget and one base bid. The label separates their results before the older video report is deleted on January 31, 2027.
