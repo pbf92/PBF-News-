@@ -1,0 +1,65 @@
+URL: https://ppc.land/x-robots-tag/
+TITLE: X-Robots-Tag
+OUTLET: PPC Land
+
+X-Robots-Tag is a Hypertext Transfer Protocol (HTTP) response header that carries the same instructions as a robots meta tag, such as noindex or nosnippet, but in the server's reply rather than in the page itself. It exists because the robots meta tag lives in the head of a HyperText Markup Language (HTML) document, and most files on the web have no head. A Portable Document Format (PDF) file, a spreadsheet, an image or a video cannot carry a meta element. A header can be attached to any of them. Google introduced it on July 27, 2007; as of October 2026 it is supported by Google, Bing, Yandex and Apple, among others, though no standards body has ever defined it.
+How the header works
+Every server reply opens with a status line and a block of headers before the content. X-Robots-Tag is one more line in that block:
+HTTP/1.1 200 OK
+Content-Type: application/pdf
+X-Robots-Tag: noindex, nofollow
+A crawler fetching the file reads the header, applies the rules and decides what to store and show. According to Google's robots meta tag documentation, last updated on March 24, 2026, several rules can share one header as a comma-separated list, or a response can carry several X-Robots-Tag headers, which are combined. Header name, values and crawler names are case-insensitive.
+Rules can be addressed to one crawler by prefixing its name. "X-Robots-Tag: googlebot: nofollow" applies only to Google; a header with no name applies to every crawler that honours it. Mozilla's MDN Web Docs reference classes the header as non-standard but a "de-facto standard method" for communicating with crawlers.
+The vocabulary is the meta tag's. Google lists all (the default), noindex, nofollow, none (noindex plus nofollow), nosnippet, indexifembedded, max-snippet, max-image-preview, max-video-preview, notranslate, noimageindex and unavailable_after. Values follow fixed conventions: max-snippet:0 equals nosnippet, max-video-preview:-1 removes the limit and max-image-preview takes none, standard or large. The expiry rule accepts dates in Request for Comments (RFC) 822, RFC 850 or ISO 8601 format. Three values sit in a historical section Google says it ignores: noarchive, nocache and nositelinkssearchbox.
+Implementation happens in server configuration, not a page editor. Google's documentation shows an Apache rule wrapping Header set X-Robots-Tag "noindex, nofollow" in a block matching every file ending in .pdf, and an NGINX equivalent using add_header. Content delivery networks (CDNs) add the header through their own rule engines. Since it never appears in a browser window, the usual check is a command-line request such as curl -I, which prints headers only.
+Where it sits in the crawl
+The header is read after a fetch, and that creates its main dependency. A crawler barred by robots.txt never requests the file and never sees the header. Google states that if robots.txt disallows a URL, its indexing and serving rules are ignored; Yandex says the same. A blocked URL can still appear in Google's index if other pages link to it. Removing a file from search therefore requires letting the crawler in to read the instruction. The robots.txt explainer covers the fetch-level side, and the indexing explainer the stages after it.
+Conflicts are resolved differently by different engines. Google applies the more restrictive rule, so max-snippet:50 plus nosnippet becomes nosnippet. Microsoft took the same line in June 2008, writing that "the most restrictive version applies". Yandex's documentation states the opposite: permissive directives take priority over restrictive ones.
+Timing depends on recrawl. Google's noindex documentation says a page still visible after the rule is added has probably not been recrawled, and that the wait may be long.
+From 2007 to the AI era
+The robots meta tag dates to a World Wide Web Consortium (W3C) workshop in May 1996, where its first six terms were agreed. For eleven years it covered HTML alone. On July 27, 2007, Google product manager Dan Crow wrote that the meta tags gave useful control over each webpage, "but it only works for HTML pages". The fix was to "simply add any supported META tag to a new X-Robots-Tag directive in the HTTP Header used to serve the file", with PDF, video and audio files as targets. The same post launched unavailable_after, which Google treats as a removal request.
+Yahoo followed in December 2007 with noindex, noarchive, nosnippet and nofollow, according to Search Engine Land, although Search Engine Roundtable's report described the change in terms of robots.txt. On June 3, 2008, Google, Yahoo and Microsoft's Live Search published a joint summary of the Robots Exclusion Protocol; Fabrice Canel and Nathan Buggia of Live Search said the directives worked in meta tags or headers so that "non-HTML resources" received the same treatment. Support stayed patchy: a January 25, 2012 survey by Michael Lissner of the Free Law Project found Ask and Yandex apparently honoured only the meta tag, and DuckDuckGo and Blekko neither. Yandex has since documented header support.
+The vocabulary grew in steps. Google introduced max-snippet, max-image-preview and max-video-preview on September 24, 2019, and Bing adopted them in April 2020. On January 21, 2022, Google added indexifembedded, which lets content embedded through iframes be indexed in the host page despite a noindex on the embedded URL. Values also left: Google moved noarchive to its historical section on October 2, 2024 after retiring cached links, and archived nositelinkssearchbox that November.
+The name itself is an anachronism. RFC 6648, published by the Internet Engineering Task Force (IETF) in June 2012, deprecated the "X-" prefix for new headers. X-Robots-Tag kept it because renaming would break every existing configuration.
+Why it matters for marketers
+Many assets that need indexing control are not HTML. Gated white papers, price lists, media kits and image libraries sit exactly where a meta tag cannot reach. A lead-capture report stops being gated once search engines index the PDF directly; one server rule for the download directory prevents that.
+The header also governs whole environments. Cloudflare's documentation says "every preview deployment generated by Cloudflare Pages includes the X-Robots-Tag: noindex HTTP response header" by default. Vercel does the same for non-production branches, except where a custom domain is assigned. Staging copies of campaign sites are routinely kept out of organic results this way.
+Privacy is a third use. When DuckDuckGo added chat sharing to Duck.ai on October 7, 2026, it said each shared conversation carries noindex "both in the page and in the response our servers send", which PPC Land read as a header-level instruction after shared ChatGPT and Claude conversations surfaced in search results.
+Generative search raised the stakes. Since March 5, 2025, Google's documentation has said nosnippet keeps content from being a direct input for AI Overviews and AI Mode, whether set in a meta tag or the header. At Bing, noarchive and nocache have since 2023 decided whether content feeds AI captions and chat answers. Apple's June 8, 2026 documentation lets publishers send Applebot directives in a response header.
+Limits and disputes
+Compliance is voluntary; MDN notes that "only cooperative robots follow these rules". The header does not stop a fetch, so reducing crawler load requires robots.txt or server-side blocking.
+Mistakes are easy because nobody sees the header. A noindex left on production after a migration, or a CDN rule matching too many paths, can drop large sections of a site from search with no visible change. Joost de Valk's website specification, published in May 2026, marks both meta robots and X-Robots-Tag as required and warns that a meta tag saying index beside a header saying noindex resolves to noindex. MDN adds that where mutually exclusive values both appear, "the crawler's behavior is undefined and may vary".
+Expiry carries its own weakness. In July 2026 Gary Illyes of Google said a changed unavailable_after date requires Google to "crawl the page again", and that Google rarely uses the HEAD requests that would read headers alone; the exchange showed the behaviour is largely undocumented.
+The vocabulary also predates artificial intelligence (AI). DeviantArt introduced "noai" and "noimageai" values in November 2022, relying on its terms of service rather than any crawler commitment; TechCrunch noted that less scrupulous actors could ignore them.
+Not the same as
+Robots meta tag. The HTML counterpart with the same values, confined to the page head. X-Robots-Tag works for any response, HTML included.
+robots.txt. A site-wide file controlling fetching. It cannot remove a URL from an index, and when it blocks a URL, that URL's header goes unread.
+Noindex. One value the header carries, not the header itself; the sibling explainer on noindex covers it in detail.
+Link header with rel="canonical". Another response header for non-HTML files, covered in the rel canonical HTTP header explainer. It nominates a preferred URL among duplicates, and combining it with noindex sends contradictory signals.
+Recent developments
+The IETF's AI Preferences (aipref) working group is drafting a separate header. Draft-ietf-aipref-attach-05, dated August 19, 2026 and written by Gary Illyes and Martin Thomson, defines a Content-Usage header such as "Content-Usage: train-ai=n" plus a matching robots.txt rule. The companion vocabulary draft of September 14, 2026 defines categories for AI training, AI use and search, and notes that its contents do not reflect working group consensus. Neither mentions X-Robots-Tag, so the two may run in parallel.
+On October 21, 2026, Google updated its "Control what you share with Google Search" page to list seven ways to keep content out of Search, adding a row for the robots meta tag, data-nosnippet and X-Robots-Tag beside the Search Console control that removes a whole domain from AI Overviews and AI Mode. The UK Competition and Markets Authority's Publisher Conduct Requirement demands page-level controls by March 3, 2027. Google has not said whether a new X-Robots-Tag value will be part of the answer.
+Timeline
+- May 1996: W3C workshop defines the robots meta tag with six terms
+- July 27, 2007: Google's Dan Crow introduces the X-Robots-Tag header and unavailable_after
+- December 2007: Yahoo adds support for noindex, noarchive, nosnippet and nofollow
+- June 3, 2008: Google, Yahoo and Microsoft publish a joint Robots Exclusion Protocol summary covering the header
+- January 25, 2012: Free Law Project survey finds Ask, Yandex, DuckDuckGo and Blekko not reading the header
+- June 2012: RFC 6648 deprecates the "X-" prefix for new HTTP headers
+- September 24, 2019: Google introduces max-snippet, max-image-preview and max-video-preview
+- April 2020: Bing adopts the snippet control values
+- January 21, 2022: Google introduces indexifembedded
+- November 2022: DeviantArt introduces noai and noimageai values
+- September 22, 2023: Bing redefines noarchive and nocache for Bing Chat and model training
+- October 2, 2024: Google moves noarchive to a historical section
+- November 2024: Google archives nositelinkssearchbox
+- March 5, 2025: Google extends nosnippet documentation to AI Mode
+- December 15, 2025: Google documents that noindex may cause it to skip JavaScript rendering
+- March 24, 2026: Google documents how it processes robots meta tags outside the HTML head
+- June 8, 2026: Apple documents header-based directives for Applebot
+- August 19, 2026: IETF publishes draft-ietf-aipref-attach-05 with a Content-Usage header
+- October 7, 2026: Duck.ai launches chat sharing with header-level noindex
+- October 21, 2026: Google adds X-Robots-Tag to its list of ways to control content in Search
+- March 3, 2027: CMA deadline for page-level AI controls
+Related PPC Land coverage
+- Explaining noarchive - A robots value delivered through the header, with the July 2007 introduction of X-Robots-T

@@ -1,0 +1,60 @@
+URL: https://ppc.land/video-plays/
+TITLE: Video plays
+OUTLET: PPC Land
+
+Video plays are a count of the number of times a video begins playing. The metric exists because an impression only records that a video was delivered to a screen, not that anything moved on it. A play, sometimes labelled a video start, marks the moment playback began. It says nothing about whether anyone watched, for how long, or with the sound on - a gap that explains most of the disputes around the term.
+How a play is counted
+A player loads a video, playback begins, and the player or ad server fires an event that increments a counter. In programmatic video, that signal is typically the start tracking event defined in the IAB Tech Lab's Video Ad Serving Template (VAST), which the player calls when the first frame of the ad renders.
+What varies is the rule attached to the event: first frame or minimum duration, replays counted or ignored, autoplay treated like a deliberate click or not.
+Google's Campaign Manager 360 shows the conservative end. Its Video Plays metric, also known as video starts, counts "served video impressions" when a clip was played or started, and "only one video play is counted, even if the user stopped and restarted the video," according to Google's help documentation. Google Ad Manager reports Starts as the number of times a video is started, with a separate Auto-play metric for ads that start without user action.
+TikTok's Ads Manager splits the idea across tiers. Its "Video views" metric is the number of times a video started to play, counted separately for each impression, with replays excluded. Above that sit 2-second video views, 6-second video views and quartile counts at 25%, 50%, 75% and 100% of length, according to TikTok's help page on video play metrics, last updated in November 2025. A 6-second view also counts if the video is shorter than 6 seconds and plays in full, or if the viewer engages within the first 6 seconds.
+Meta's developer documentation shows how far apart definitions sit inside one company. On the Graph API video insights endpoint, total_video_views counts videos "played for at least 3 seconds, or for nearly their total length if they're shorter than 3 seconds," and time spent replaying is excluded. On the same page, the Facebook Reels metric fb_reels_total_plays counts sessions of 1 millisecond or more and includes replays. A separate count, blue_reels_play_count, excludes them.
+Plays, views and the threshold ladder
+Platforms tend to stack metrics in a ladder, from a raw start to a completion. A worked example helps. Suppose a 20-second ad appears 1,000 times in a mobile feed. It might generate 1,000 impressions, 700 plays at the first frame, 300 views that pass 2 seconds, 120 that pass 6 seconds and 40 completions. Each figure answers a different question. The play count is the widest number on the ladder that still involves motion on screen, which is why it is often the one that appears in public counters and press releases.
+The Media Rating Council (MRC) set the reference point for a viewable video impression in its Viewable Ad Impression Measurement Guidelines, version 1.0, dated June 30, 2014: at least 50% of the ad's pixels in view for 2 continuous seconds. The guideline adds that a measurement organisation "cannot assume" an autoplay video is viewable when it starts. It is a viewability standard, not a play definition, but many buyers treat it as the floor.
+The IAB's Anatomy of a Video Impression report, published in December 2024, set out how starts relate to impressions. A digital video impression, in the IAB's description, is counted when an ad loads and begins playing, regardless of whether it is in view. The same report notes that on Meta and TikTok a video "is not required to start playing for the impression to be counted." On those platforms, impressions can exceed plays.
+Who operates it
+On the sell side, plays are reported by whoever runs the player: YouTube, Meta, TikTok, a publisher's own player, or a server-side ad insertion vendor on connected TV. On the buy side, ad servers count starts through VAST tracking, and verification vendors measure them alongside viewability and invalid traffic.
+Payment rarely rests on raw plays. YouTube bills cost-per-view campaigns only on TrueView views. For skippable in-stream ads, a viewer must watch at least 30 seconds, or to the end if the ad is shorter, or interact, according to Google Ads documentation. Meta's equivalent paid unit is the ThruPlay, introduced in September 2018 at 15 seconds or completion. Facebook paused campaigns optimising for 10-second video views on July 31, 2019, as PPC Land reported in its ThruPlay explainer.
+Origin and evolution
+Start counters are as old as online video advertising, but became contested once social platforms began autoplaying video in feeds. The defining controversy came in 2016. In September that year, Facebook disclosed that its Average Duration of Video Viewed metric had been overstated for about two years. The calculation divided total watch time by the number of people who watched for 3 seconds or more, rather than by everyone who played the video. Publicis Media estimated the inflation at "60 to 80 percent," according to TechCrunch on September 22, 2016. Facebook said billing was not affected.
+Since then the direction of travel has split in two. Paid units have moved toward longer, engagement-based definitions. Public counters have moved toward the earliest possible start.
+YouTube changed Shorts view counting on March 31, 2025, dropping any minimum watch time. A YouTube representative told Tubefilter there was no "minimum watch time requirement," and the older measure survived as "engaged views" for Partner Program eligibility. According to PPC Land's coverage of public view counts, first-frame counting reached long-form videos and live streams on August 24, 2026.
+Meta took a parallel path. On November 14, 2024, Meta for Creators announced that Views would become the primary metric for Facebook reels, videos, posts and stories, with Plays renamed and the separate replays metric removed. The post stated that "how Views are calculated will not change." On Instagram, the plays, clips_replays_count and ig_reels_aggregated_all_plays_count metrics were deprecated in all API versions on April 21, 2025, according to Meta's developer documentation. Instagram had defined plays as sessions of 1 millisecond or more, excluding replays. Meta then replaced the Page Insights impressions metric with views, with the old metrics removed on November 15, 2025.
+Why it matters for marketers
+Plays sit at the top of most video reports and feed headline figures in creator pitches and media plans. Because the triggers differ, a play on one platform is not a play on another. A first-frame Short view, a TikTok start and a Facebook 3-second view are three different events sharing one word.
+The changes also break year-on-year comparisons. Channels on YouTube saw Shorts counts rise after March 2025 without any change in audience behaviour. Separately, creators reported falling Shorts viewership after a September 2025 algorithm change, a distribution shift that public counters alone could not explain.
+Third-party tools depend on the same feeds: after Instagram API changes, Tubular Labs restored Reels view counts through Meta's Business Discovery API in September 2025.
+Limitations and criticisms
+The core criticism is that a play measures delivery dressed up as attention. A first-frame count records a Short that loads as a user swipes past. A Reels count at 1 millisecond can include a play nobody saw. Autoplay in feeds counts the same as a deliberate click on most platforms, although Meta's Graph API does separate autoplayed and click-to-play views.
+Replays are a second fault line: some counters include them, some exclude them, and Meta's former Instagram aggregate mixed in plays from the Facebook app. Muted playback is rarely addressed at all.
+Co-viewing is the newest dispute. Since November 2026 YouTube's public view counts incorporate estimated co-viewers on TV screens, according to YouTube's help documentation. A single TV playback can now register as several public views. The estimate comes from statistical modelling of demographic patterns, genre and viewing times, as PPC Land reported when YouTube introduced the private co-viewed metric in September 2026. Co-views do not count toward engaged views, unique viewers or Partner Program earnings.
+Video plays versus adjacent terms
+Impressions count delivery of the ad or video to a screen. On Meta and TikTok an impression can register without playback, so impressions may exceed plays.
+Views is the most overloaded neighbour. On YouTube a public view now starts at the first frame, while a TrueView view requires 30 seconds or an interaction. On Facebook a 3-second view is a separate metric from Views, the renamed play count.
+Completions or completed views count playback to the end (or to 97% on Meta). They sit at the bottom of the ladder and are often used to calculate video completion rate.
+ThruPlays are Meta's paid unit, a play reaching 15 seconds or completion, or 6 seconds where that option is selected.
+Recent developments
+Meta now offers a shorter paid threshold. As of November 16, 2026, six seconds can count as a ThruPlay in Awareness and Engagement campaigns, with 15 seconds remaining the default. Bram Van der Hallen of Edge.be described the option in a LinkedIn post: "You can now optimize ThruPlays for 6 seconds." Meta had not published a formal announcement at the time.
+In the same month, YouTube began folding estimated TV co-viewers into public view counts. The Views (Co-viewed) metric stays in Advanced Mode in YouTube Analytics until May 2027. The public metric is getting looser while the paid unit is getting shorter, widening the distance between a play and a person watching.
+Timeline
+- June 30, 2014 - MRC publishes Viewable Ad Impression Measurement Guidelines 1.0, setting video viewability at 50% of pixels for 2 continuous seconds.
+- September 2016 - Facebook discloses its Average Duration of Video Viewed metric was overstated for about two years; Publicis Media estimates inflation at 60 to 80 percent.
+- September 2018 - Facebook introduces ThruPlay, counting plays of 15 seconds or completion.
+- July 31, 2019 - Facebook pauses campaigns optimising for 10-second video views.
+- November 14, 2024 - Meta makes Views the primary Facebook content metric, renaming Plays and removing the separate replays metric.
+- December 2024 - IAB publishes Anatomy of a Video Impression, comparing start and impression rules across platforms.
+- March 31, 2025 - YouTube counts Shorts views at the start of playback, with no minimum watch time.
+- April 21, 2025 - Instagram plays and related Reels play metrics deprecated across all API versions.
+- November 15, 2025 - Meta removes the Page Insights impressions metric in favour of views.
+- November 2025 - TikTok updates its video play metric definitions.
+- August 24, 2026 - YouTube extends first-frame view counting to long-form videos and live streams.
+- September 5, 2026 - YouTube announces the private Views (Co-viewed) analytics metric.
+- November 2026 - YouTube public view counts incorporate estimated TV co-viewers.
+- November 16, 2026 - Meta's 6-second ThruPlay option reported in Ads Manager.
+Related PPC Land coverage
+- Six seconds can now count as a watched video ad on Meta - Meta's new 6-second ThruPlay option and the history of its view thresholds.
+- What is ThruPlay? - Explains Meta's 15-second paid video unit and the 2019 end of 10-second optimisation.
+- YouTube adds estimated TV co-viewers to public view counts - How YouTube's public counts moved to first-frame starts and modelled co-viewers.
+- YouTube estimates three TV viewers where analytics counted one device - The September 2026 introduction of the private co-viewed metric.
+- YouTube creators report drops in Shorts viewership after September algorithm change - Data on Shorts channel declines after a 2025 ran

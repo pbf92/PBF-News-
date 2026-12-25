@@ -1,0 +1,23 @@
+URL: https://www.tradingview.com/news/99Bitcoins:f0542db99094b:0-xrp-ledger-foundation-targets-early-2027-vote-on-post-quantum-signatures/
+TITLE: XRP Ledger Foundation targets early-2027 vote on post-quantum signatures
+OUTLET: TradingView
+
+XRP Ledger Foundation targets early-2027 vote on post-quantum signatures
+The XRP Ledger Foundation plans to put a proposal for quantum-resistant signatures in front of the network’s developers and validators in the first quarter of 2027, and wants validator voting to start by the end of that quarter. The foundation set out the timeline on X on December 23, saying the transition to the new signatures would follow through 2027.
+It told holders their XRP “is safe today, and there’s nothing you need to do,” and said a migration toolkit would help wallets, custodians, institutions and token issuers get ready.
+XRP traded at $0.808 at 16:07 UTC on December 25, down 0.8% in 24 hours, according to CoinGecko.
+In plain English
+- The XRP Ledger wants to switch to a new kind of digital signature that a future quantum computer could not forge.
+- Validators could start voting on the change by the end of March 2027, with the switch rolling out over 2027.
+- Nothing changes for holders yet, and the foundation says no action is needed.
+Why signatures are the weak point
+Every XRP Ledger transaction is authorised by a digital signature made with the account’s secret key. The ledger supports two signing algorithms today, secp256k1 and Ed25519, both based on elliptic curves. With today’s computers it is effectively impossible to work out a secret key from its public key. A large enough quantum computer would change that.
+Ripple, whose RippleX team works on the ledger, spelled out the risk in its post-quantum roadmap on April 20: each time an account signs a transaction, its public key becomes visible on-chain, and accounts that hold value for years are the most important to protect. Ripple also described “harvest now, decrypt later,” where attackers collect public data from the chain today and wait for hardware that can crack it.
+Ahead of Ripple’s 2028 target
+Ripple’s April roadmap had four phases and set full readiness as a 2028 target. Its last phase, targeting 2028, was to design and propose a new amendment for native post-quantum signatures and begin moving the network to them. The foundation’s timeline puts that proposal in front of validators in early 2027.
+The roadmap also included a contingency plan for a sudden break. In that case the ledger would stop accepting today’s signatures, and funds would have to move to post-quantum secure accounts.
+One feature helps holders here. The XRP Ledger lets an account swap its keys without changing its address, which Ripple says gives owners a path away from vulnerable keys that most other chains lack. Ripple was clear that key rotation is not a post-quantum fix on its own.
+What has to happen before anything changes
+A date is a target, not a switch. Changes to how the XRP Ledger processes transactions go through its amendment system: an amendment passes only after holding more than 80% validator support for two weeks, and then applies permanently. Servers that have not upgraded by then stop processing transactions and drop out of consensus until they do.
+New to this? Our guide to non-custodial wallets explains who holds the keys to your coins, which decides who has to act when a network changes its signatures.
+The foundation has not given a completion date for the transition. Its December 23 post says the proposal goes to developers and validators for review in Q1 2027.

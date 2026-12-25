@@ -1,0 +1,76 @@
+URL: https://ppc.land/vulnerability-scanning/
+TITLE: Vulnerability scanning
+OUTLET: PPC Land
+
+Vulnerability scanning is the automated inspection of computers, networks, websites and software for weaknesses that are already known and catalogued. A scanner identifies what is running on a target, compares it against databases of published flaws, and produces a list of matches ranked by severity. It exists because organisations run more software than anyone can track by hand, and because most intrusions still exploit flaws that were public, and often patched, before the attack began.
+The US National Institute of Standards and Technology (NIST) classes scanning as a "target identification and analysis technique" in Special Publication 800-115, its September 2008 guide to security testing. A scanner finds what is documented. It confirms nothing by exploiting it.
+How a scan works
+Most scans follow the same sequence.
+- Discovery. For a network, the scanner probes ranges of internet protocol (IP) addresses to see which hosts respond and which ports are open. For a website, it crawls pages, forms and application programming interface (API) endpoints.
+- Fingerprinting. It identifies the software behind each port or page: web server and version, operating system, content management system plugins, JavaScript libraries. Version banners, response headers and file hashes serve as evidence.
+- Matching. Each product and version is compared against vulnerability records keyed by CVE (Common Vulnerabilities and Exposures) identifiers, such as CVE-2025-30208. Products are named in the Common Platform Enumeration (CPE) scheme, so "Vite 6.2.2" in a scan can be matched to the records listing that version as affected.
+- Checking. Better scanners send harmless test requests, for example asking for a file that should not be readable, to confirm the flaw rather than infer it.
+- Scoring. Each finding gets a severity, usually from the Common Vulnerability Scoring System (CVSS), on a scale of 0 to 10.
+An external scan sees what the internet sees; an internal scan runs inside the network. An authenticated scan logs in with supplied credentials and reads installed package lists directly, finding more and producing fewer false alarms than an unauthenticated one. Network scanners such as Nessus, Qualys and OpenVAS sit alongside web application scanners, which test for flaw classes catalogued by the Open Worldwide Application Security Project (OWASP), and software composition analysis tools, which flag vulnerable open source libraries in a codebase before deployment.
+The databases behind the matches
+The CVE program, run by the non-profit MITRE Corporation under contract to the US Cybersecurity and Infrastructure Security Agency (CISA), assigns identifiers through hundreds of numbering authorities, including Microsoft, Google and GitHub. The list launched in September 1999 with 321 entries. Roughly 40,000 CVEs were published in 2024 alone.
+The National Vulnerability Database (NVD), run by NIST since 2005, "enriches" each CVE with a CVSS score and the CPE product names that let scanners match versions. Without enrichment, many scanners cannot tell which versions a flaw affects.
+CISA's Known Exploited Vulnerabilities (KEV) catalogue lists only flaws with evidence of real-world attacks. Created on November 3, 2021, under Binding Operational Directive 22-01, it obliges federal civilian agencies to fix listed flaws by deadlines. The version released October 16, 2026, held 1,748 entries, 264 added this year and 361 marked as used in ransomware campaigns, according to CISA's data file.
+Severity is not priority
+An enterprise scan can return thousands of findings, so ranking matters more than detection. CVSS, maintained by the Forum of Incident Response and Security Teams (FIRST), scores how damaging a flaw would be if exploited; 9.0 and above is "critical". Version 4.0, published on November 1, 2023, separated base, threat and environmental scoring, though many tools kept displaying version 3.1 scores long afterwards.
+FIRST's Exploit Prediction Scoring System (EPSS), first released in 2021 and in its fourth model version since March 2025, estimates the probability that a CVE is exploited within 30 days. A flaw can score 9.8 on CVSS and below 1% on EPSS. Mature programmes check KEV first, then EPSS, then CVSS, and NIST's SP 800-40 Revision 4 (April 2022) treats scanning as one input to a wider patch management cycle.
+Origins
+In April 1995, Dan Farmer and Wietse Venema released SATAN (Security Administrator Tool for Analyzing Networks), which alarmed critics because attackers could use it as easily as administrators. Gordon Lyon published the Nmap port scanner in September 1997. Renaud Deraison released Nessus as open source in 1998; when it went proprietary in 2005, OpenVAS was forked from the last open version. CVE (1999) gave vendors a shared vocabulary and CVSS version 1 (2005) a shared severity scale.
+Payment cards made scanning mandatory for merchants. The Payment Card Industry Data Security Standard (PCI DSS) requires internal scans at least every three months and after significant changes (requirement 11.3.1), and quarterly external scans by a council-certified Approved Scanning Vendor (11.3.2). Version 4.0, published in March 2022, added authenticated internal scanning, mandatory since March 31, 2025.
+Why it matters for advertising and publishing
+Publishers, retailers and ad tech companies run large, public, script-heavy websites. That makes them targets, and it makes other people's scans part of their analytics.
+In August 2026, scanners spread across 824 IP addresses forged the names of AI crawlers such as ClaudeBot and GPTBot while hunting for credential files, requesting /.env and /.aws/credentials and probing for the Vite flaw CVE-2025-30208. Such requests inflate logs, distort bot share reports and, where page tags fire, fall into the general invalid traffic measurement standards require to be filtered. They are why crawler claims are checked against published IP ranges, as with a verified bot. Firewalls do not always reach the right layer: Shopify merchants found in April 2026 that custom web application firewall rules had no effect on traffic reaching their myshopify.com subdomains.
+The larger exposure is code nobody on site wrote. Pages load tags, consent tools and ad scripts from dozens of suppliers, and scanning a publisher's own servers reveals nothing about a compromised vendor. In March 2026, AppsFlyer's Web SDK served cryptocurrency-stealing JavaScript, and in July 2026 an Adform delivery script was altered to swap wallet addresses on sites that loaded it, according to BleepingComputer. Skimming of this kind, often labelled "Magecart", is why PCI DSS 4.0 added requirements 6.4.3 and 11.6.1, which oblige merchants to inventory payment page scripts and detect unauthorised changes. Adobe Commerce and Magento flaws recur in the KEV catalogue, two of them added in September 2026. The problem overlaps with malvertising and, in apps, with every bundled tracking SDK.
+Limitations and disputes
+Scanners find only what is known. A flaw without a CVE, a logic error in custom code or an unchecked misconfiguration passes unseen. False positives arise when a scanner infers a vulnerable version from a banner a vendor patched without changing; false negatives when a service hides its version.
+The public infrastructure has proved fragile. In February 2024, NIST sharply slowed NVD enrichment and a backlog built, leaving scanners unable to match new flaws to products. On April 15, 2025, MITRE warned its CVE contract would lapse the next day; CISA signed an 11-month extension hours before expiry, and CVE board members set up the CVE Foundation as a possible independent home. Funding was put on a longer footing in early 2026, according to CSO Online. In April 2026, NIST said it would stop enriching every CVE and prioritise KEV entries and software used by federal agencies, citing a 263% rise in submissions, according to The Hacker News.
+Critics also argue that treating CVSS base scores as a to-do list wastes effort, because severity is not risk.
+Not to be confused with
+- Penetration testing: a human tester exploits and chains weaknesses to show what an attacker could reach. Scanning is an input to it.
+- Bug bounty: programmes paying outside researchers for unknown flaws. Scanners look for known ones.
+- Threat modelling: a design exercise asking what could go wrong before a system is built, with no probing.
+- Security audit: an assessment of controls against a standard such as ISO 27001 or SOC 2, for which a scan report may be evidence.
+Recent developments
+Artificial intelligence (AI) is changing how many flaws exist to scan for. Google's Big Sleep agent found an exploitable SQLite bug in November 2024, and OpenAI introduced its Aardvark security agent in October 2025. Cloudflare's 2026 threat report described a critical flaw scored 9.4 on CVSS, found by an AI coding agent analysing Cloudflare's own gaps. At Mozilla, a harness built on Anthropic's Claude Mythos Preview found 271 bugs fixed in Firefox 150, released April 21, 2026, 180 rated high severity.
+Vendor patch cycles show the volume. Microsoft's October 13, 2026, Patch Tuesday set a record, though trackers disagree on the count: Tenable reported 1,407 CVEs, The Cyber Express 1,413 and Security Affairs 1,415. Each becomes another signature for scanners to check.
+Timeline
+- April 1995 - Dan Farmer and Wietse Venema release SATAN.
+- September 1997 - Gordon Lyon publishes Nmap.
+- 1998 - Renaud Deraison releases Nessus as open source.
+- September 1999 - MITRE launches the CVE list with 321 entries.
+- 2005 - NIST launches the National Vulnerability Database; CVSS version 1 is published; Nessus goes proprietary and OpenVAS is forked.
+- September 2008 - NIST publishes SP 800-115.
+- November 3, 2021 - CISA launches the KEV catalogue under BOD 22-01.
+- 2021 - FIRST releases the first EPSS model.
+- March 2022 - PCI DSS 4.0 is published.
+- April 2022 - NIST publishes SP 800-40 Revision 4.
+- November 1, 2023 - FIRST publishes CVSS 4.0.
+- February 2024 - NVD enrichment slows and a backlog builds.
+- November 2024 - Google's Big Sleep reports an SQLite flaw found by AI.
+- March 2025 - EPSS version 4 is released.
+- March 31, 2025 - PCI DSS requirements for authenticated scanning and payment page script monitoring become mandatory.
+- April 16, 2025 - CISA extends MITRE's CVE contract by 11 months, hours before expiry.
+- October 2025 - OpenAI introduces Aardvark.
+- March 2026 - AppsFlyer's Web SDK is used to distribute cryptocurrency-stealing code.
+- April 2026 - NIST moves NVD to prioritised enrichment.
+- April 21, 2026 - Firefox 150 ships with 271 fixes from an AI harness.
+- July 2026 - An Adform delivery script is compromised.
+- August 2026 - GreyNoise records scanners forging AI crawler names from 824 addresses.
+- October 13, 2026 - Microsoft's Patch Tuesday sets a record of more than 1,400 CVEs.
+- October 16, 2026 - The KEV catalogue reaches 1,748 entries.
+Related PPC Land coverage
+- Scanners posing as ClaudeBot hunt credential files from 824 addresses - GreyNoise data on scanners forging AI crawler names to probe for .env files and a Vite flaw.
+- Cloudflare's 2026 threat report: attackers ditch hacking for smarter exploitation - Bot logins, DDoS figures and an AI-found critical flaw.
+- The Firefox security harness that fixed 271 bugs no one had found for years - Mozilla's account of AI-assisted vulnerability discovery in Firefox 150.
+- Shopify's myshopify.com gap exposes merchants to unstoppable bot floods - Why merchant firewall rules failed against automated traffic.
+- Explaining invalid traffic - How non-human traffic is classified and filtered in ad measurement.
+- Explaining verified bot - How crawler identity is checked against published addresses.
+- Explaining malvertising - Malicious code delivered through advertising.
+- Explaining tracking SDK - Third-party code bundled inside apps.
+Summary
+Who: Security teams at companies of every size run scans, using to

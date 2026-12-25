@@ -1,0 +1,62 @@
+URL: https://ppc.land/whatsapp-business/
+TITLE: WhatsApp Business
+OUTLET: PPC Land
+
+WhatsApp Business is the label Meta puts on two separate products that let companies talk to customers inside WhatsApp. The first is the WhatsApp Business app, a free download for small firms that runs on one phone number and looks much like the consumer app. The second is the WhatsApp Business Platform, an application programming interface (API) that larger companies and software vendors connect to customer-service, marketing and chatbot systems, and which Meta charges for message by message. Both exist because people already messaged shops, airlines and banks on WhatsApp informally, and Meta wanted to turn that traffic into a paid channel. Mark Zuckerberg told investors on Meta's first-quarter 2025 earnings call that "business messaging should be the next pillar of our business."
+Two products, one name
+The app launched on January 18, 2018, on Google Play in Indonesia, Italy, Mexico, the UK and the US, according to WhatsApp's announcement. It offered a business profile with address and website, quick replies, greeting and away messages, simple statistics and WhatsApp Web access. The iPhone version followed in April 2019, when Facebook launched the app on the Apple App Store in seven markets. By June 2023 the app had more than 200 million monthly users, up from 50 million in 2020, according to TechCrunch. It remains free to download.
+The platform started as the WhatsApp Business API on August 1, 2018, after tests with more than 90 large companies including Uber, Singapore Airlines and Wish, according to Engadget. Companies initially hosted the software themselves or through a Business Solution Provider (BSP), a reseller such as Twilio or Infobip. The Cloud API entered beta in November 2021 and opened to businesses worldwide on May 19, 2022, when Zuckerberg presented it at Meta's Conversations event, according to TechCrunch. The self-hosted On-Premises API stopped accepting new numbers on July 1, 2024 and expired on October 23, 2025, according to Meta's developer documentation. As of October 2026, the Cloud API and the related Marketing Messages API are the only routes.
+The API has no inbox of its own: messages arrive as webhooks, which the business's software, or a BSP's, must receive and display.
+How messaging on the platform works
+Everything turns on who speaks first. When a customer messages a business, a customer service window of 24 hours opens. Inside it, the business may send free-form replies, known as non-template or service messages: text, images, buttons, catalogues. Once the window closes, the business may contact that person only with a template message.
+Templates are pre-approved message formats. A business writes one in WhatsApp Manager or through the API, with variables such as {{first_name}} or {{1}}, and assigns it to one of three categories: marketing (promotions, offers, re-engagement), utility (order, delivery and account updates tied to a transaction the user started) or authentication (one-time passcodes). Review is automated and can take up to 24 hours, according to Meta. Approved templates carry a quality rating of high, medium or low, based on blocks, reports and read rates. Low-quality templates can be paused or disabled. An unverified business portfolio may hold 250 templates per WhatsApp Business Account (WABA); a verified one may hold up to 6,000.
+A second ceiling governs reach. Messaging limits cap how many unique users a business portfolio may contact outside an open window in a rolling 24 hours. New portfolios start at 250. Business verification, or 2,000 high-quality deliveries in 30 days, lifts the cap to 2,000; Meta then raises it automatically to 10,000, 100,000 and unlimited, provided quality stays high and the business uses at least half its current limit over seven days.
+In practice, a retailer confirms an order with a utility template; the customer's reply opens a window for free-form answers; a sale announcement days later needs a marketing template and counts against the limit.
+One market sits outside this logic. Meta stopped delivering marketing templates to US (+1) phone numbers from April 1, 2025. Its documentation still said in August 2026 that WhatsApp "does not currently deliver Marketing template messages" to US users, according to the vendor Wati, and no resumption date has been announced.
+Pricing: from conversations to messages
+Meta first charged per message, then moved to conversation-based pricing, which billed a flat rate per 24-hour conversation by category. That model was replaced on July 1, 2025 by per-message pricing: a charge each time a template is delivered, priced by category and by the recipient's country code, according to Meta's pricing page. Utility and authentication rates fall in monthly volume tiers, and rates may change only on the first day of a calendar quarter. As of July 2026 Meta bills in 16 currencies.
+The free part of the model narrowed on October 1, 2026. Meta's page on upcoming pricing says service messages and utility templates sent inside an open window became chargeable from that date, at the same per-market rates as utility messages, without volume tiers. Brazil's rate is given as 0.68 cents per message. Vendors including respond.io and Techweez report that each business phone number keeps 1,000 free service messages a month; Meta's upcoming-pricing page consulted for this article did not state that allowance, and its main pricing page still described non-template messages as free, so the documentation is not yet consistent.
+Two exceptions survive. Conversations started from a click-to-WhatsApp ad or a Facebook Page call-to-action open a 72-hour free entry point window in which all messages are free. And from August 1, 2026, replies written by Meta Business Agent, Meta's own AI customer-service tool, are billed per token instead, at a global $2.00 per million tokens. Meta estimates a typical message at 20,000 to 25,000 tokens, roughly four to five cents.
+Why it matters for marketers
+WhatsApp has about 3 billion monthly users, and in Brazil, India, Indonesia and Mexico it is the default channel between consumers and companies. For advertisers it ends the funnel: a click-to-WhatsApp ad opens a chat instead of a landing page, and the free-entry window makes that chat cheap to continue. Meta's "other revenue" line, which includes the platform, rose 48% to $434 million in the third quarter of 2024, a figure PPC Land cited when WhatsApp introduced ads using Instagram and Facebook data.
+The platform is also widening beyond text. Meta added voice through the WhatsApp Business Calling API on July 1, 2025, and on June 3, 2026 Meta Business Agent rolled out globally across WhatsApp, Messenger and Instagram, after more than a million businesses had used earlier versions.
+Limitations and disputes
+The sharpest dispute concerns AI. Meta's revised WhatsApp Business Solution Terms, introduced on October 15, 2025 and effective January 15, 2026, barred providers whose "primary (rather than incidental or ancillary) functionality" is a general-purpose AI assistant. ChatGPT, Perplexity and Microsoft Copilot lost access; customer-service bots stayed. PPC Land reported that WhatsApp bars AI chatbots as Meta solidifies messaging monopoly.
+Regulators moved quickly. Italy's competition authority, the AGCM, widened an existing investigation on November 25, 2025 and on December 24 ordered Meta to "immediately suspend" the terms. Brazil's Administrative Council for Economic Defense (CADE) suspended the ban in January 2026 under threat of R$250,000 daily fines. Meta then charged AI providers per non-template message, from February 16, 2026 in Italy and from March 11 in Brazil and 29 other European markets, according to its developer documentation. The European Commission said in a supplementary statement of objections on April 15, 2026 that the fees had the same exclusionary effect. Meta stopped charging in Europe from May 13, and on June 9 the Commission ordered free access restored through interim measures in case AT.41034. "Competition can be lost long before a final decision is adopted," said Teresa Ribera, the Commission's executive vice-president. Meta called the order "regulatory overreach subsidized by the many European companies that pay," according to the Associated Press, and appealed to the General Court in August 2026, according to its lawyers Slaughter and May.
+India raised a different complaint. The Competition Commission of India fined Meta Rs 213.14 crore in November 2024 over WhatsApp's 2021 privacy policy. An appeals tribunal upheld the fine in November 2025 but lifted a five-year ban on sharing WhatsApp data with Meta for advertising.
+Practical criticisms persist. Meta polices template categories and quality ratings, so it decides both what a message costs and whether a campaign keeps running. Cloud API messages are also processed by Meta on the business's behalf, so they are not sealed between two personal devices as consumer chats are.
+What WhatsApp Business is not
+- WhatsApp (consumer app). The personal messenger. Business accounts appear inside it, but individuals cannot send templates or use the API.
+- Messenger for business. Meta's Facebook-based equivalent, with its own Send API and policies. Meta Business Agent spans both, but pricing and window rules differ.
+- RCS business messaging. Rich Communication Services is the carrier-based upgrade to SMS, run through Google and mobile operators rather than a single platform owner.
+- Telegram Bot API. Telegram lets developers build bots without template approval or per-message fees, but lacks Meta's ad integration.
+Recent developments
+Business-scoped user IDs began appearing in webhooks in early April 2026, preparing for usernames: WhatsApp opened username reservations on June 29, 2026, and users who adopt one can hide their number from businesses they contact first, which may complicate CRM matching. Meta's March 2026 DMA compliance report said Status and Channels ads would reach the EU within weeks. Under the Digital Markets Act (DMA), WhatsApp also opened third-party chats in Europe with apps such as BirdyChat in November 2025. The newest change, as of October 2026, is the end of free service replies, which moves the cost of answering customers onto businesses.
+Timeline
+- February 2014 - Facebook agrees to buy WhatsApp for $19 billion.
+- January 18, 2018 - WhatsApp Business app launches on Android in five countries.
+- August 1, 2018 - WhatsApp Business API launches for large companies.
+- April 2019 - Business app arrives on iPhone.
+- November 2021 - Cloud API enters beta.
+- May 19, 2022 - Cloud API opens globally.
+- June 2023 - Business app passes 200 million monthly users.
+- July 1, 2024 - New numbers can register only on the Cloud API.
+- November 2024 - Competition Commission of India fines Meta Rs 213.14 crore.
+- April 1, 2025 - Marketing templates to US numbers paused.
+- June 16, 2025 - Ads announced for the Updates tab.
+- July 1, 2025 - Per-message pricing replaces conversation pricing; Business Calling API launches.
+- October 15, 2025 - Meta introduces terms excluding general-purpose AI assistants.
+- October 23, 2025 - On-Premises API expires.
+- November 2025 - Indian appeals tribunal upholds fine, lifts data-sharing ban.
+- December 24, 2025 - Italy's AGCM orders the AI terms suspended.
+- January 2026 - Brazil's CADE suspends the AI terms.
+- January 15, 2026 - AI assistant exclusion takes effect elsewhere.
+- February 16, 2026 - AI provider message fees begin in Italy.
+- March 11, 2026 - AI provider fees extend to Brazil and 29 European markets.
+- April 15, 2026 - European Commission issues supplementary statement of objections.
+- May 13, 2026 - Meta stops AI provider fees in Europe.
+- June 3, 2026 - Meta Business Agent rolls out globally.
+- June 9, 2026 - European Commission orders interim measures.
+- June 29, 2026 - Username reservations open.
+- August 1, 2026 - Token billing for Meta Business Agent begins.
+- August 2026 - Meta appeals in

@@ -1,0 +1,68 @@
+URL: https://ppc.land/wire-transfer/
+TITLE: Wire transfer
+OUTLET: PPC Land
+
+A wire transfer is an electronic payment that one bank sends to another individually, on a customer's instruction, with settlement that is final once the receiving bank is credited. It exists for payments too large, too urgent or too cross-border for batch systems. The trade-off is cost and permanence: wires cost more than batch payments and, once sent, are very hard to recall.
+Wires do not travel on one network. In the United States most move over the Fedwire Funds Service, run by the Federal Reserve Banks, or CHIPS, the Clearing House Interbank Payments System run by The Clearing House. Across borders, banks exchange instructions over Swift, the Society for Worldwide Interbank Financial Telecommunication, and settle through correspondent accounts.
+How a domestic wire moves
+The originator asks its bank to pay, supplying the beneficiary's name, account number and the receiving bank's nine-digit ABA routing number. Its bank checks the balance, screens for sanctions and sends a message to Fedwire. Fedwire debits the sending bank's reserve account at the Federal Reserve and credits the receiving bank's account in the same moment. The beneficiary's bank then credits its customer.
+Fedwire is a real-time gross settlement system: each payment settles on its own, in central bank money. The Federal Reserve describes transfers as "immediate, final, and irrevocable once processed." In 2025 the service handled 217.3 million transfers worth about $1.15 quadrillion, or $4.59 trillion a business day, according to Federal Reserve Financial Services. The average transfer was $5.28 million.
+CHIPS, owned by large banks, uses an algorithm that nets offsetting payments through the day, so each bank funds only part of its gross obligations. Payments are final on release, and balances settle through Fedwire. On April 8, 2024, its first day on the ISO 20022 standard, CHIPS released 555,345 payments worth $1.81 trillion, according to The Clearing House.
+Crossing borders through Swift and correspondents
+Swift carries messages, not money. The money moves through correspondent banking, in which banks hold accounts with one another: nostro accounts are a bank's own funds held abroad, vostro accounts are a foreign bank's funds held at home. A euro-to-dollar payment from a Spanish advertiser to a US platform may pass through three or four banks, each able to deduct a fee, which is why the amount received can fall short of the invoice. A charges field tells the chain whether the sender pays all costs, shares them or passes them to the beneficiary (OUR, SHA or BEN in the legacy format).
+Swift's gpi service, launched in 2017, attaches a Unique End-to-End Transaction Reference (UETR) so each payment can be tracked. Nearly 60% of gpi payments reach the beneficiary within 30 minutes and almost all within 24 hours, according to Swift.
+Messages, fields and the ISO 20022 switch
+For decades cross-border wires used Swift's MT formats: the MT103 for customer transfers and the MT202 for bank-to-bank payments, with short free-text fields. ISO 20022, first published in 2004, replaces them with structured XML messages such as pacs.008 for customer transfers and pacs.009 for bank transfers with dedicated fields for addresses and remittance data.
+Fedwire moved to ISO 20022 on July 14, 2025, as confirmed by Federal Reserve Financial Services. Swift ended MT coexistence for cross-border payment instructions on November 22, 2025, after a transition that began in March 2023, according to Payment Expert.
+US wires must also carry identifying data. FinCEN's Recordkeeping and Travel Rules, in force since May 1996, require banks to record and pass on originator and beneficiary details for transfers of $3,000 or more. A 2020 proposal to cut the threshold to $250 for cross-border transfers was never finalised, according to Skadden.
+Cut-off times, fees and finality
+Fedwire opens at 9:00 p.m. Eastern Time on the previous calendar day and closes at 7:00 p.m., Monday to Friday, with a 6:45 p.m. deadline for customer transfers, according to the Federal Reserve Board. Banks set earlier cut-offs, often mid-afternoon, to leave time for fraud and sanctions review.
+The Fed charges banks cents per transfer; customers pay far more. The median US bank fee is $25 for an outgoing domestic wire, $15 for an incoming wire and $45 for an outgoing international wire, according to a NerdWallet survey updated in July 2026.
+Finality is the defining legal feature. US commercial wires fall under Article 4A of the Uniform Commercial Code, drafted in 1989, and Federal Reserve Regulation J. Once the beneficiary's bank accepts a payment order, the sender cannot cancel it alone. There is no chargeback as with cards and no return window as with ACH; recovery depends on the receiving bank freezing funds before withdrawal. Consumers sending money abroad gained a 30-minute cancellation right on October 28, 2013, under a Consumer Financial Protection Bureau rule, according to the World Bank.
+Origin and evolution
+The name comes from the telegraph. The Federal Reserve began leasing a dedicated telegraph system in 1918 to move funds between Reserve Banks, according to Federal Reserve History. Teletype replaced Morse code in the 1930s, a 1970 overhaul computerised the network and CHIPS went online the same year. Swift was founded in 1973 and carried its first live messages in 1977.
+Why wire transfers matter in advertising
+Advertising runs on invoices, and the large ones are settled by bank transfer. Terms have lengthened: average agency fee payment terms rose from 45.7 days in 2013 to 58.1 days in 2019, according to ANA data, and 58% of agency invoices are paid late, according to The Kaplan Group, as covered in PPC Land's report on the freelancer payment trap. Wires settle large invoices and prefund campaigns where credit is refused.
+Google Ads' "money transfer" prepayment option requires a unique reference number with each transfer, generally credits funds within two to five business days and does not reimburse bank fees, according to Google Ads Help. When Google stopped accepting cards for a segment of advertisers in 2024, it pointed them to monthly invoicing with a 30-day payment window, or direct debit. Going the other way, Google's AdSense payment timeline puts wire payouts at up to 15 business days, against seven for electronic funds transfers. When Character.ai entered Chapter 11, an interim cash management order of October 14, 2026 let advertising partners keep paying by ACH or wire into the same operating account.
+Fraud, criticism and open disputes
+Speed, size and finality also attract criminals. In business email compromise (BEC), a fraudster impersonates an executive or supplier and asks finance staff to pay, or redirect payments to, a new account. BEC caused just over $3 billion in losses across 24,768 complaints in 2025, according to FBI Internet Crime Complaint Center (IC3) data summarised by Insurance Business. The average BEC wire request rose 45% to $61,732 in the second quarter of 2026, according to the Anti-Phishing Working Group. Agencies are exposed because they handle client billing: scammers have posed as corporate clients to reach agency Google Ads accounts.
+Stolen funds move on within hours through money mule accounts, often recruited through fake job offers. The FBI's Recovery Asset Team asks banks to freeze such transfers through its Financial Fraud Kill Chain; in 2025 it acted on 3,900 incidents involving $1.16 billion and froze $679 million.
+Who bears the loss is disputed. Under Article 4A, a bank that follows a commercially reasonable security procedure is generally not liable for a payment the customer authorised, even if the customer was deceived. US banks have historically not checked that the beneficiary name matches the account number, a gap critics say helps fraud. Europe has gone further: the EU's Instant Payments Regulation required Verification of Payee for euro credit transfers from October 9, 2025, and the Bank of England extended mandatory reimbursement for authorised push payment fraud to CHAPS from October 7, 2024. The Financial Action Task Force (FATF) revised its payment transparency standard, Recommendation 16, in June 2025, calling for recipient verification tools by the end of 2030, according to A&O Shearman. Banks counter that matching raises costs and false rejections.
+Wire transfer versus ACH, SEPA, instant payments and bank drafts
+- ACH: the US batch network covered in PPC Land's ACH explainer. Cheaper and reversible, but settled in batches.
+- SEPA credit transfer: the euro-area account-to-account standard, settled within one business day and often loosely called a "wire".
+- FedNow, RTP and Zelle: FedNow (2023) and RTP (2017) settle each payment in seconds, around the clock, with limits far below typical wire sizes. Zelle moves money between enrolled bank customers; it is not a wire, though it is similarly hard to reverse.
+- Bank draft: a paper cheque drawn by a bank on its own funds. Guaranteed, but physical.
+Counter services such as Western Union are also called "wire transfers" by regulators, but run on money transmitter networks rather than Fedwire.
+Recent developments
+The next deadline is weeks away: after November 14, 2026, Swift will reject or delay cross-border messages with fully unstructured postal addresses, according to Swift.
+The Fedwire calendar is set to change too. On October 9, 2025, the Federal Reserve announced plans to open the Fedwire Funds Service on Sundays and weekday holidays, targeting 2028 or 2029, according to Federal Reserve Financial Services. "In our always-on, interconnected world, this expansion will provide financial institutions with greater access," said Mark Gould, its chief payments executive.
+Enforcement continues against weak controls. The Federal Trade Commission began mailing $9.8 million to 65,022 consumers on October 15, 2026, from Walmart's $10 million settlement of June 2025 over scammers' use of its money transfer services. PPC Land reported the refunds today.
+Timeline
+- 1915 - The Federal Reserve establishes the Gold Settlement Fund for transfers between Reserve Banks.
+- 1918 - The Fed begins leasing a dedicated telegraph system to move funds.
+- 1930s - Teletype replaces Morse code on the Fed's wire network.
+- 1970 - Fedwire is fully computerised; CHIPS goes online.
+- 1973 - Swift is founded in Belgium.
+- 1977 - Swift carries its first live messages.
+- 1981 - The Fed begins charging for all Fedwire transactions under the Monetary Control Act.
+- 1987 - Fedwire processes 52.4 million transfers.
+- 1989 - UCC Article 4A, governing commercial funds transfers, is drafted.
+- May 1996 - FinCEN's Recordkeeping and Travel Rules for transfers of $3,000 or more take effect.
+- 2004 - ISO 20022 is first published.
+- October 28, 2013 - The CFPB remittance transfer rule takes effect.
+- 2014 - Fedwire moves from a mainframe to a distributed network.
+- 2017 - Swift launches gpi with end-to-end payment tracking.
+- October 27, 2020 - FinCEN and the Fed propose a $250 threshold for cross-border transfers; it is not finalised.
+- March 2023 - Swift's MT and ISO 20022 coexistence period begins for cross-border payments.
+- April 8, 2024 - CHIPS migrates to ISO 20022.
+- October 7, 2024 - Mandatory APP fraud reimbursement extends to CHAPS in the UK.
+- June 2025 - FATF revises Recommendation 16; Walmart agrees a $10 million FTC settlement.
+- July 14, 2025 - Fedwire migrates to ISO 20022.
+- October 9, 2025 - The Fed announces plans for six-day Fedwire operations; EU Verification of Payee obligations begin.
+- November 22, 2025 - Swift ends MT coexistence for cross-border payment instructions.
+- October 15, 2026 - The FTC begins mailing $9.8 million in Walmart refunds.
+- November 14, 2026 - Last day before Swift stops accepting fully unstructured postal addresses.
+- 2028 or 2029 - Target for Fedwire Sunday and holiday operations.
+Related PPC Land coverage
+- FTC sends $9.8 million to 65,022 Walmart 

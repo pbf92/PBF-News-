@@ -1,0 +1,69 @@
+URL: https://ppc.land/ad-variation-prompt-text/
+TITLE: Ad variation prompt text
+OUTLET: PPC Land
+
+Ad variation prompt text is a dimension in Amazon Ads unified reporting that returns the wording of a sponsored prompt: the short, AI-written question or suggestion Amazon attaches to an advertiser's ad. It exists because the advertiser did not write that wording. Amazon's systems compose it, choose when to show it and charge for the click, so the report is where a brand can read, line by line, what was said on its behalf and what each line cost.
+Amazon defines the field as "the text shown to shoppers in a prompt ad variation," according to its dimensions reference, last modified on November 17, 2026. It applies to Sponsored Products and Sponsored Brands. Of the four fields in the ad variation group it is one of two with a history: the older sponsored ads reports called it "Prompt details."
+How the text is written
+A sponsored prompt is a clickable line that appears in shopping results or on a product page. Tapping it opens an answer, either in place or inside Amazon's shopping assistant, known as Rufus until May 2026 and as Alexa for Shopping since.
+The raw material comes from the brand. Prompts are generated from product pages, Brand Store content, campaign data and "other Amazon-verified first-party signals," according to Amazon's guide to prompts. They then pass through "both AI-based moderation and human audits, including fact-checking and removal of outdated references." No step in that sequence asks the advertiser for approval.
+The results fall into recognisable patterns. A category question might read "Which TV features are essential for gaming?" while a brand-specific version becomes "Which Samsung TVs are good for gaming?", in examples published by Intentwise, an Amazon advertising analytics company, on November 30, 2025. A product-level prompt asks why a shopper should choose one item.
+The largest public sample comes from Marketplace Ad Pros, an Amazon advertising software company. Its study of 306,501 Sponsored Products prompt rows, covering May 17 to August 21, 2026, put the median prompt at 6.36 words. The commonest opening words were does, why, is, can, will and how. Between 20% and 75% of prompts carried no question mark, depending on the catalogue. Compatibility, installation, durability, size and materials were among the 12 themes it identified.
+How the field behaves in a report
+Prompt text is a descriptive dimension. It names a row but does not guarantee a unique one, since the same sentence can be attached to several ads. Its sibling, Ad variation ID, does the identifying.
+There are two places to read the text. In the console, the path runs from campaign to ad group to ads to a Prompts tab, which lists wording, the associated ad, impressions, clicks and orders. Only prompts with at least one click appear there. In a unified report, the field is added from the level of detail group beside any traffic or conversion metric the builder allows.
+The older Prompts report offered a fixed set of columns: prompt text, associated ad, impressions, clicks, click-through rate, cost per click, spend, sales, advertising cost of sales (ACOS), return on ad spend (ROAS), and seven-day orders and units. Unified reporting drops ACOS across the board, and Amazon points users to ROAS instead.
+Free text brings a counting problem. Consider an illustrative month for a blender. The line "Why choose this blender?" collects 22 clicks and one order, which puts it top of the list. Below it sit "Can it crush ice?" with 12 clicks, "Does this blender crush ice?" with nine and "Is it good for crushing ice?" with seven. Read as one theme, the ice question has 28 clicks and, say, four orders. The ranking flips. Simple clean-up does not solve this: lowercasing, stripping punctuation and matching words merged only about 5.6% of duplicate phrasings in the Marketplace Ad Pros data.
+Who controls the wording
+The advertiser's powers are narrow. An individual prompt can be paused at any time, but the guide describes no way to edit one. Prompts carry no bid of their own either. They use the campaign's existing cost-per-click bid and budget.
+Opting out altogether takes a request, as Amazon's guide tells advertisers to contact the company if they want no prompts at all. Its launch page adds that prompts can be managed "via API," the interface used by software tools. Gloriads, a campaign software company, disputes how far that works, writing in a guide updated on December 22, 2026 that its own checks that month returned no prompts through the interface.
+Influence is therefore indirect. The inputs are the product page and the Brand Store, so a wrong claim in a prompt usually traces back to a listing, and the text column is how such a claim gets noticed.
+Origin and evolution
+Prompts were announced on November 11, 2025, at Amazon's unBoxed conference, as a free open beta for US advertisers. Authors and publishers were left out. Campaigns were enrolled by default from the start.
+Charging began on March 25, 2026, when prompts left beta and clicks became billable under existing bids. The announcement, dated March 10, also described a downloadable report at prompt level.
+The system that would replace that report had no room for it. As late as November 12, 2026, prompt reports stood among ten report types missing from unified reporting. Days later the text field turned up in the revised reference. PPC Land noted on November 18 that Amazon's data page listed the field without defining an ad variation.
+Why it matters
+Search advertising has always reported language, but the language belonged to the shopper. A search term report shows what a person typed. Prompt text shows what the platform chose to suggest, which makes it closer to ad copy than to a query, and it is copy the buyer pays for without having signed it off.
+The sums are still small. Median spend on prompts was 0.32% of Sponsored Products spend in the Marketplace Ad Pros sample. Yet the audience is large: Amazon says more than 400 million customers used Alexa for Shopping over the 12 months to October 2026.
+Whether the clicks are good ones is disputed. Andy Jassy, Amazon's chief executive, said in July 2026 that shoppers who click a sponsored prompt convert 48% more often and spend 21% more than those who do not. The Marketplace Ad Pros study pointed the other way, with a median conversion rate 0.62 times each brand's own baseline. One compares groups of shoppers and the other compares clicks, so both can be true.
+Limitations
+The archive is thin. Text is available from October 1, 2026 onward, according to Amazon's data availability page, and earlier dates return null. Six months of paid prompts fall outside the window.
+Only half the exchange is recorded. The field holds the opening line, not the answer the assistant gave or any follow-up question from the shopper. Amazon also does not state whether prompts without a click appear in unified reports, as they do not in the console.
+Rows from Sponsored Products can be tied to one product. A Sponsored Brands ad features several, so its prompt text cannot always be pinned to a single item.
+Ad variation prompt text is not...
+Search term. The words a customer entered. The search terms report records demand, while prompt text records a suggestion.
+Targeting. The keyword, product or category an advertiser chose. It decides when an ad is eligible, and prompts inherit it.
+A prompt for a language model. In artificial intelligence a prompt is the input a person or program gives a model. Here the model wrote the line and the shopper receives it.
+Video title or description. The captions on Sponsored Products video are written or approved by the advertiser and are not returned in this field.
+Recent developments
+On December 22, 2026 Amazon changed its migration page to say that prompt data can be had by adding the ad variation dimensions to a unified report. The older report becomes read-only on January 18, 2027 and disappears on January 31.
+The wording itself is set to change. Branded Conversations, due in the US in January 2027, will let brands supply a campaign brief that informs the exchange behind a Sponsored Brands prompt, with an opt-out at campaign or account level. The aim is to give brands "the ability to bring their product expertise and storytelling into those conversations," said Muthu Muthukrishnan, vice-president of sponsored ads at Amazon Ads. Only the opening prompt is charged. Follow-up turns are free, and nothing published so far suggests they will be reported as text.
+Timeline
+- November 11, 2025 - Amazon announces Sponsored Products and Sponsored Brands prompts as a free US beta.
+- March 10, 2026 - Amazon announces general availability and describes a prompt-level report.
+- March 25, 2026 - Prompt clicks become billable in the US.
+- May 13, 2026 - Rufus is merged into Alexa for Shopping.
+- July 30, 2026 - Andy Jassy cites conversion and spending gains among shoppers who click prompts.
+- October 1, 2026 - First date for which Ad variation prompt text holds data.
+- November 17, 2026 - The updated dimensions reference lists the field, formerly "Prompt details."
+- December 22, 2026 - Amazon names the ad variation dimensions as the replacement for prompt reports.
+- January 2027 - Branded Conversations scheduled to launch in the US.
+- January 18, 2027 - Legacy reports scheduled to become read-only.
+- January 31, 2027 - Legacy reports scheduled for deletion.
+Related PPC Land coverage
+- Amazon's AI shopping prompts are now billable: what changed on March 25 - The move to paid clicks and the first prompt report.
+- Amazon launches free AI prompts for sponsored ad campaigns - How prompts were introduced and enrolled in November 2025.
+- Amazon's January ad fee change slips to April. The report deletion does not - The new route to prompt data and the closing dates of the old one.
+- January 2027: the month Amazon's ad numbers will stop matching 2026 - Report types missing from unified reporting, prompts included.
+- Amazon limits daily unified reports to 120 days of its 24-month history - The October 1, 2026 start date for the field.
+- Amazon advertising gains 26% to $19.8 billion as sports inventory sells out - Jassy's claims for prompt performance.
+- US Alexa for Shopping users spend 50% more per order, Amazon says - Audience figures for the assistant that answers prompts.
+- Explaining prompt - The artificial intelligence sense of the word.
+- Explaining search terms report - The report that records shoppers' own words.
+- Explaining ROAS - The return ratio that replaces ACOS in unified reports.
+Summary
+Who: Amazon's AI systems write the text. Brands, sellers, agencies and reporting tools read it in campaign reports.
+What: A unified reporting dimension returning the wording of a sponsored prompt shown to shoppers. Its former name in sponsored ads reports was "Prompt details."
+When: Prompts launched on November 11, 2025 and became billable on March 25, 2026. The field holds data from October 1, 2026.
+Where: In the level of detail category of Amazon Ads unified reporting, for Sponsored Products and Sponsored Brands campaigns in the US.
+Why: Advertisers pay for clicks on lines they did not write. The field shows which lines ran, what they cost and whether the claims in them hold up.

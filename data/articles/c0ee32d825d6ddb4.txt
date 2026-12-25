@@ -1,0 +1,62 @@
+URL: https://ppc.land/week/
+TITLE: Week
+OUTLET: PPC Land
+
+Week is a time dimension in Amazon Ads unified reporting. Added to a report, it collapses daily rows into seven-day blocks, so impressions, clicks, spend, purchases and sales are summed per week rather than shown day by day. It exists because a week is the smallest period that contains every day of the shopping cycle exactly once. Daily figures swing between weekdays and weekends; monthly figures arrive too late to act on, so trading teams commonly use weekly grain for pacing and week-on-week comparison. The catch is that "a week" has no single definition. Whether it starts on Sunday or Monday, and how the weeks that straddle New Year are labelled, depends on the system producing the report.
+Where Week sits in the unified report
+Amazon's unified reporting dimensions page, updated on November 11, 2026, lists 156 attributes in 11 categories. The Time category holds eight of them: Date, Week, Day of month, Month, Year, Day of week, Hour and Date range. PPC Land's count of that page found that all eight time attributes apply to DVA+, Sponsored Products, Sponsored Brands and Sponsored Display. DVA+ is the AI-led display, video and audio campaign type Amazon introduced on September 29, 2026, the day Amazon DSP (demand-side platform) was renamed DVA.
+The same reference states that Streaming TV smart mode and Sponsored TV are not yet supported. As of November 2026, weekly figures for Sponsored TV may therefore be missing from a unified report.
+Week sits between Date and Month in the hierarchy of grains. It is often paired with Year. Date range, by contrast, records the reporting window itself, replacing the older "Start Date / End Date" (sponsored ads) and "Interval start date / Interval end date" (DSP) names.
+How a weekly row is built
+A weekly row is an aggregate. Amazon assigns each delivery and conversion event to a calendar day and sums seven consecutive days into one row. Four rules decide what ends up in a given week.
+The week boundary. Amazon's unified reporting pages reviewed for this article do not state which day a week starts on, nor the format of the Week value. Other Amazon systems and third-party tools point in different directions. For Brand Analytics reports in the Selling Partner API, such as Search Query Performance, a weekly request must start on a Sunday and end on a Saturday, according to Supermetrics' Vendor Central documentation (updated September 10, 2026) and ClearAds, an agency that documents the SQP API. Two Minute Reports, a reporting connector, exposes four week fields for Amazon Ads data: week number and week start date in a Sunday-to-Saturday version, and the same pair in a Monday-to-Sunday ISO (International Organization for Standardization) version. Without an Amazon statement, the start day of the native unified Week field should be checked against the Date column in any given export.
+The time zone. Amazon's unified reporting pages also do not name a reporting time zone. The Airbyte connector documentation says reports are "generated relative to the target profile's timezone", and AdLabs, a dayparting vendor, says that means marketplace local time, such as Pacific time for the US, converted from UTC (Coordinated Universal Time) logs. A sale at 11pm on a Saturday in Los Angeles is a Saturday event in a US report, and so stays in the closing week, even though it is already Sunday in UTC.
+Attribution. Unified reporting credits conversions to the date of the ad interaction. A shopper who clicks a Sponsored Products ad on Saturday and buys on Tuesday, inside a 14-day window, adds a sale to the earlier week. The most recent week, and often the two before it, keeps growing as late conversions arrive, so a Monday-morning pull of "last week" is a first draft.
+History and pull limits. On November 17, 2026, Amazon updated its data availability page for unified reporting. PPC Land's summary of that table shows 24 months of history for Week, with a maximum of 15 months per report pull, identical in the reporting app and the Reporting API. For comparison, Date also has 24 months of history but only 120 days per pull, Hour has 14 days, and Month keeps 72 months with a 25-month pull. A 15-month pull covers roughly 65 weeks, enough for a year-on-year comparison of any week.
+Two calendars for one word
+The disagreement over where a week begins is older than advertising technology.
+The ISO 8601 standard, issued by ISO since 1988 and last revised in 2019, starts weeks on Monday. Week 01 is "the week with the first Thursday of the Gregorian year" in it, which is the same as the week containing January 4, according to the standard's description on Wikipedia. Under that rule an ISO year has either 52 or 53 weeks.
+The US convention starts weeks on Sunday and numbers week 1 as the week containing January 1, which can be as short as a single day.
+Ad platforms have split along the same line. Microsoft Advertising offers both explicitly. Its Reporting API value "Weekly" aggregates "each week running from Sunday through Saturday", labelled with the Sunday's date in yyyy-mm-dd format, while "WeeklyStartingMonday" runs Monday through Sunday and is labelled with the Monday, according to Microsoft Learn (updated June 3, 2026). Google Ads took the Monday side. In a 2015 thread on the AdWords API forum, a member of Google's API team, Michael Cloonan, wrote that "there is no way to customize which day of the week the Week field starts on, nor is there an alternative field that starts on Sunday rather than Monday."
+The effect is concrete in 2026. January 1, 2026 fell on a Thursday, so 2026 is a 53-week ISO year: ISO week 53 runs from Monday, December 28, 2026 to Sunday, January 3, 2027. A Sunday-start calendar instead has a week from December 27 to January 2 that belongs partly to each year. The same seven days of spend can be filed under 2026 in one export and split across two years in another.
+Origin and evolution at Amazon
+Weekly grain reached Amazon's ad tools unevenly. The sponsored ads Reporting API version 3 offered only SUMMARY and DAILY time units, according to Airbyte's connector documentation.
+The DSP moved first inside the console. On October 6, 2022, Amazon added a time breakdown to Amazon DSP campaign management tables offering a "daily, weekly, monthly and day of week view" nested under orders and line items, according to Amazon's launch notice. It covered self-service buyers in 17 marketplaces and did not define the week.
+Unified reporting brought weekly grain to all products in one schema. Amazon opened the beta on November 11, 2025, combining sponsored ads and DSP data in one report builder; at launch Amazon said daily and weekly data would be kept for 15 months. Unified reporting reached general availability on June 8, 2026, when Amazon also set the sunset of legacy Sponsored Ads and Amazon DSP reports. The November 17, 2026 availability table extended weekly history to 24 months but capped a single weekly pull at 15 months.
+Why it matters
+The week is the working unit of a trading desk: budget pacing, bid changes and creative rotations are usually reviewed weekly. Retail events also cluster inside single weeks. In 2026 Black Friday falls on November 27 and Cyber Monday on November 30. Under either convention the two land in different weeks, so a "Cyber Week" comparison depends on whether the report splits on Sunday or Monday.
+Week definitions also matter when Amazon data is joined to other sources. Sales data or Google Ads exports running Monday to Sunday misalign by a day against a Sunday-start feed, and the error is largest in promotion and holiday weeks.
+Limitations and disputes
+The start day is undocumented. As of November 2026, Amazon's unified reporting reference reviewed here does not say whether Week begins on Sunday or Monday, or how weeks crossing December 31 are labelled.
+Partial weeks distort comparisons. A date range that starts mid-week yields short first and last rows. Microsoft expands such ranges to full weeks, according to Microsoft Learn; Amazon's documentation reviewed here is silent.
+Methodology changes fall mid-week. On January 1, 2026, a Thursday, Amazon applied shopping-signal attribution with shorter windows to several ad products, PPC Land reported, splitting ROAS reporting into two metric families. From January 1, 2027, a Friday, DVA display ads on the Amazon Store count an impression only once on screen, and Amazon expects 63% fewer impressions on average. In both cases the week containing New Year mixes two counting rules, which no weekly total can separate.
+Retail calendars use their own weeks. The National Retail Federation's 4-5-4 calendar builds months from blocks of four or five weeks and adds a 53rd week every five or six years, most recently in 2023.
+Commonly confused terms
+Week vs Day of week. Week groups seven days into one row. Day of week keeps daily rows and labels each with its weekday, which is used to find patterns such as weaker Tuesdays.
+Week vs Date range. Week is a grouping inside the report. Date range defines the report's start and end, and determines whether the first and last weeks are complete.
+ISO week vs US week. ISO weeks start Monday and week 1 contains the first Thursday of January. US weeks start Sunday and week 1 contains January 1. Week numbers can differ by one between the two systems for much of the year.
+Week vs Cyber Week. Cyber Week is a retail event from Thanksgiving to Cyber Monday, not a reporting grain, and it cuts across calendar weeks.
+Recent developments
+The November 17, 2026 data availability update gave Week 24 months of history, up from the 15 months Amazon stated at the beta launch, while capping a single pull at 15 months. Days earlier, on November 12, Amazon published a revised shutdown timeline: legacy reports become read-only on December 17, 2026 and unmigrated reports and their history are deleted on January 31, 2027. Weekly dashboards built on legacy reports must be rebuilt on the unified Week field before then.
+Timeline
+- 1971 - ISO 2015 defines a week-numbering system with Monday-start weeks.
+- 1988 - ISO 8601 is first issued, carrying the week date rule.
+- 2019 - ISO 8601 is revised.
+- October 6, 2022 - Amazon adds daily, weekly, monthly and day-of-week breakdowns to Amazon DSP campaign management tables in 17 marketplaces.
+- November 11, 2025 - Amazon launches unified reporting in beta, with 15 months of daily and weekly data.
+- January 1, 2026 - Shopping-signal view attribution takes effect for several Amazon ad products.
+- June 8, 2026 - Unified reporting reaches general availability; legacy report sunset announced.
+- September 29, 2026 - Amazon DSP renamed DVA; DVA+ enters closed beta.
+- November 11, 2026 - Amazon updates its dimensions reference; the Time category lists eight fields, including Week.
+- November 12, 2026 - Amazon moves the legacy report shutdown to January 31, 2027.
+- November 17, 2026 - Amazon's data availability table sets Week at 24 months of history and a 15-month maximum pull.
+- December 17, 2026 - Legacy reports become read-only.
+- December 28, 2026 - ISO week 53 of 2026 begins, running to January 3, 2027.
+- January 1, 2027 - On-screen impression counting begins for DVA display ads on the Amazon Store.
+- January 31, 2027 - Legacy Amazon Ads reports shut down.
+Related PPC Land coverage
+- Amazon limits daily unified reports to 120 days of its 24-month history - Amazon's November 2026 data availability table, including the Week history and pull limits.
+- 85% of Amazon's 156 unified report dimensions apply to Sponsored Products - Category-by-category count of Amazon's reporting dimensions, including the eight time fields.
+- Amazon launches unified reporting system across advertising products - The November 2025 beta that put sponsored ads and DSP data in one report builder.
+- Amazon Ads unified reporting exits beta and takes two old tools with it - General availability in June 2026 and the legacy report sunset.
+- Amazon advertisers will lose unmigrated repo
