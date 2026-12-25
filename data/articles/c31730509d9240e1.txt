@@ -1,0 +1,26 @@
+URL: https://emergent.sh/news/google-gemini-4-argon-agents-solve-nmr-problems
+TITLE: Google Gemini 4 Argon agents solve 19 of 20 NMR problems
+OUTLET: Emergent
+
+Google Gemini 4 Argon agents solve 19 of 20 NMR problems
+Google Research says a multi-agent system built on Gemini 4 Argon solved 19 of 20 problems on a chemistry test that turns raw nuclear magnetic resonance (NMR) spectra into exact molecular structures. The figures come from the Google Research post, as relayed by AI Weekly, which quotes the team saying the 95.0% top-1 score "nearly doubled baseline performance" versus a single-agent version of the same model.
+How the NMR agent system works
+The pipeline comes from Visiting Faculty Researcher Hadi Tavassol and Software Engineer Eric First. They describe it as a "scientist-guided AI system that combines rule-based chemistry, 3D machine learning, and Antigravity's /teamwork multi-agent harness." Gemini 4 Argon is the backbone model, wrapped with openly released neural models, cheminformatics tools and physics principles.
+Solving an NMR problem means inferring a molecule's structure from the way "atomic nuclei absorb and re-emit radiofrequency energy" in a strong magnetic field. The 3D neural simulation is handled by NMRNet, which is built on Uni-Mol.
+- Backbone model: Gemini 4 Argon
+- Orchestration: Antigravity's /teamwork multi-agent harness
+- 3D neural simulation: NMRNet, built on Uni-Mol
+- Other components: rule-based chemistry, cheminformatics tools and physics principles
+Benchmark results
+On a 20-problem set, the system identified the exact structure as its first choice 19 times. When the correct answer was allowed anywhere in its top three candidates, it reached 100.0%. The team also reports a mean Morgan Tanimoto similarity of 0.98, where 1.0 means an identical molecular fingerprint.
+- Top-1 accuracy: 95.0% (19 of 20)
+- Top-3 accuracy: 100.0% (20 of 20)
+- Mean Morgan Tanimoto similarity: 0.98
+The post says the agent team "outperformed other frontier models." Google's comparison names GPT-6-Astra, Claude Opus 5.5, Gemini 4 Carbon and Gemini 4 Neon. That claim is Google's own and has not been independently verified.
+For builders, two points of context matter. Twenty problems is a small test set, and the figures are self-reported by the authors rather than independently replicated, so they are best read as a promising signal, not a general performance claim. The gap between 95% top-1 and 100% top-3 also shows why returning a short ranked list can be useful: a chemist may still need to choose among candidates in some cases.
+Availability
+This is a research result. The pipeline uses openly released models such as NMRNet (built on Uni-Mol) inside Antigravity's /teamwork harness, which makes it a useful reference for developers who want to study how the pieces fit together.
+What Google says comes next
+The authors frame structure elucidation as a starting line. "Determining the exact structure of an isolated molecule is only the first step toward designing new medicines and functional materials," they write. Their next step is to push the same "iterative agentic workflows" toward "biomolecular partnerships."
+What this means
+The result is a useful case study in a pattern builders can reuse: a strong general model, coordinated by several agents and constrained by domain rules and specialist models, performs far better than the same model working alone. The "nearly doubled" figure credits the orchestration and tooling rather than a bigger model, which matters for anyone building agents in a technical field. If that describes your product, check where deterministic rules or a purpose-built model can verify or narrow what the LLM proposes, return ranked candidates instead of a single answer, and test the approach on your own, larger evaluation set before relying on it.
