@@ -1,0 +1,63 @@
+URL: https://ppc.land/ad-inventory/
+TITLE: Ad inventory
+OUTLET: PPC Land
+
+Ad inventory is the stock of advertising opportunities a publisher, app, streaming service or other media owner has to sell. It is counted in impressions, the individual occasions on which an ad can be shown, and organised into the slots, formats and audiences buyers pay for. The IAB's contract definitions, revised in May 2026, describe it as "the total number of Impressions or Ad views that a Digital Property has to sell/make available over a given period of time (typically calculated over the course of a month)."
+The concept exists because the product is perishable. An impression not sold when a page loads or a video starts cannot be stored and sold later. Every system built around inventory, from rate cards to real-time auctions, is an attempt to sell as much of it as possible before it expires, at the highest price the market will bear.
+How inventory is built and counted
+Inventory starts as a configuration decision. A publisher defines ad units, the named slots on a page, in an app or within a video stream, each with permitted sizes and formats. Ad units can be grouped into placements for selling purposes, such as all sports pages or all homepage slots, and tagged with key-values that describe the content or audience. In Google Ad Manager, the dominant publisher ad server, the tag on a page sends the ad unit code, requested sizes and key-values to the server each time the page loads, as the PPC Land publisher ad server explainer sets out.
+The arithmetic is simple. A site with 10 million monthly page views and three ad units per page holds roughly 30 million monthly impressions of potential inventory. Ad refresh and infinite scroll can raise that figure without a single extra reader, so inventory counts reflect publisher policy as much as audience.
+What counts as a delivered impression is standardised. The same IAB definitions state that an ad must be loaded and "at a minimum, begin to render," with invalid traffic filtered out, and refer channel-specific rules to the Media Rating Council. Inventory, in other words, is measured in opportunities; billing happens on impressions that meet that threshold.
+Available, booked and unsold
+Publishers divide their inventory by how it is sold. Guaranteed inventory is reserved in advance at a fixed price and volume, whether through an insertion order or a programmatic guaranteed deal. Non-guaranteed inventory is sold impression by impression, through private marketplaces or the open auction. What neither route sells is remnant, which falls to networks, backfill or house ads.
+Selling guaranteed inventory requires a forecast. Ad Manager lets publishers check availability before booking a line item, and its help centre states that forecasts can run up to two years into the future. The model draws on "unsampled historical traffic from the last 24 months or more," applies seasonality, and asks publishers to wait 28 days after adding new ad units or key-values before relying on the numbers. The availability forecast returns matched units (all impressions fitting the targeting), available units (the maximum that can still be booked) and contending line items that compete for the same supply.
+Only guaranteed demand consumes forecasted supply. Google's documentation states that "non-guaranteed line items aren't considered booked inventory by forecasting," because they can be displaced without breaching a contract. In the ad server, Sponsorship line items run at priority 4, Standard at 6, 8 or 10, remnant types at 12 and house ads at 16, and the trafficker who configures them decides which demand sees an impression first.
+How inventory is described to buyers
+Programmatic buyers never see an ad unit directly. They see a bid request. In OpenRTB, the IAB Tech Lab protocol behind most real-time trading, each impression on offer is an Imp object, which the 2.6 specification defines as describing "an ad placement or impression being auctioned." It carries the format (banner, video, audio or native), a tagid identifying the placement, a bidfloor in CPM with its currency, and a pmp object listing any private deals in effect. A separate site, app or dooh object identifies where the ad will run.
+Authorization sits alongside the description. Publishers list approved sellers in ads.txt, and exchanges publish seller identities in sellers.json, so buyers can check that an account offering a given domain is entitled to sell it. A dated OpenRTB 2.6 update in late 2022 moved inventorypartnerdomain into the site and app objects for cases where a content owner, such as a streaming programmer, sells part of the inventory inside a distributor's app. The same update added a DOOH object and a quantity multiplier, because a single out-of-home screen spot may be deemed equivalent to, in the specification's own example, 14.2 impressions.
+From flat fees to auctions
+The first web inventory was sold like magazine pages. When HotWired launched on October 27, 1994, it charged advertisers $10,000 a month to run ads in a section of the site and "made no traffic commitments whatsoever," chief executive Andrew Anker told Digiday. The IAB began standardising display dimensions in 1996, turning bespoke slots into units that could be bought across sites.
+Ad servers then made impressions countable, and the surplus visible. Ad networks emerged to resell unsold inventory, with yield managers such as Rubicon, Admeld and PubMatic managing publishers' relationships with them. Google, announcing the DoubleClick Ad Exchange on September 17, 2009, wrote that some publishers were left with up to 80% of their ad space unsold.
+Standards followed the auction. OpenRTB 2.0 arrived in June 2011, and in September 2013 the IAB published four programmatic transaction types sorted by two variables: whether inventory is reserved and whether price is fixed. Automated guaranteed is reserved at a fixed price, unreserved fixed rate is unreserved at a fixed price, and invitation-only and open auctions are unreserved and auctioned, according to an IAB summary of April 2014. OpenRTB 2.2 formalised private marketplace deals the same month. Ads.txt arrived in 2017, sellers.json in 2019, and Google moved Ad Manager to a unified first-price auction in 2019.
+Why it matters to marketers
+Inventory is the unit through which every other trade is priced. The route through which it is sold changes what a buyer can know. Larger publishers sell most of their volume through open auctions, while premium and niche sellers lean on direct and programmatic guaranteed deals. In the bid stream itself, Jounce Media's March 2025 analysis of 1.5 billion requests found only 18.6% were pure open auction, with an average of 3.5 deal IDs per request, as the PPC Land private marketplace explainer reports.
+Supply is also shrinking in parts of the open web. Ozone data showed publisher ad requests fell 32% to 37% in the US and 39% to 41% in the UK year on year in the second quarter of 2026, while average June eCPMs rose about 30% in the UK and 7% in the US.
+Limitations and disputes
+Forecasts are estimates. Google states that results are based on samples and are not guaranteed, and an overbooked guaranteed campaign that under-delivers is settled through a makegood, defined by the IAB as "equivalent value (or comparable media) scheduled within a mutually agreed timeframe."
+Volume is not quality. PubMatic, which processes about 2.7 trillion bid requests a day, began charging an Excess Inventory Fee of $0.001 CPM on requests above undisclosed caps from April 16, 2026. IAB Tech Lab's Programmatic Best Practices 1.0, released for comment on September 16, 2026, targets duplicate bid requests and aggressive ad refresh; DataBeat found 46% of domains duplicated across Tier 1 SSPs.
+Some inventory should not exist. Integral Ad Science's 2025 data put the made-for-advertising rate on mobile web display at 2.0% against 0.5% on desktop. In connected TV, DoubleVerify estimates more than a third of impressions are delivered while the television is off. Both count as inventory under definitions built around rendering, not attention.
+The rules of access are contested in court. A US federal court found on April 17, 2025 that Google monopolised the publisher ad server and ad exchange markets, and the September 2, 2026 remedies order prohibits first look and last look on open-web display inventory.
+Disambiguation
+Retail inventory means physical stock. Formats such as Google's local inventory ads use a merchant's product availability as ad content; the "inventory" is goods on shelves, not ad space.
+Out-of-home inventory is sold as spots or faces on screens and billboards, and converted to impressions through audience multipliers rather than counted one per view.
+Avails is the broadcast and CTV term for unsold commercial slots within a break, a subset of inventory expressed in time rather than impressions.
+Ad requests are calls for an ad. They become inventory only if an ad can be served and rendered; unfilled requests are lost inventory, not sold inventory.
+Recent developments
+New inventory keeps appearing outside the open web. OpenTable launched OpenTable Media on February 24, 2026, selling confirmation pages and sponsorships without programmatic access. OpenAI's ChatGPT ads, piloted from February 9, 2026, reached self-serve with CPC bidding on May 5, 2026. Amazon made Alexa+ an automatic inventory source for Sponsored Tiles buyers on June 17, 2026, and Netflix inventory, previously limited to private and guaranteed deals, joined The Trade Desk's marketplace on July 20, 2026.
+How inventory is described is changing too. Brian O'Kelley's adagents.json proposal would let publishers declare placements, countries and dates per sales path. IAB Tech Lab's AAMP 3.0 and OpenProposal, drafts that let seller agents package inventory into machine-readable proposals, close for comment tomorrow.
+Timeline
+- October 27, 1994: HotWired launches with banner ads sold at flat monthly rates and no traffic commitments
+- 1996: The IAB is founded and begins standardising display ad dimensions
+- September 17, 2009: Google announces the DoubleClick Ad Exchange, saying some publishers leave up to 80% of ad space unsold
+- June 2011: OpenRTB 2.0 unifies display, mobile and video bid requests
+- September 2013: The IAB defines four programmatic transaction types by reservation and pricing
+- April 2014: OpenRTB 2.2 formalises private marketplace deals
+- 2017: Ads.txt 1.0 is released to authorise web inventory sellers
+- July 31, 2019: Sellers.json 1.0 is finalised
+- 2019: Google Ad Manager moves to a unified first-price auction
+- April 2022: OpenRTB 2.6 is published
+- Late 2022: OpenRTB 2.6 adds inventorypartnerdomain, a DOOH object and impression multipliers
+- April 17, 2025: A US court finds Google monopolised the publisher ad server and ad exchange markets
+- April 16, 2026: PubMatic's Excess Inventory Fee takes effect
+- May 2026: IAB contract definitions v1.1 define ad inventory as impressions available over a period
+- September 2, 2026: Google remedies order bars first look and last look on open-web display inventory
+- September 16, 2026: IAB Tech Lab releases Programmatic Best Practices 1.0 for comment
+- October 22, 2026: The AAMP 3.0 and OpenProposal comment period closes
+Related PPC Land coverage
+- Explaining publisher ad server - How ad units, key-values and line item priorities decide which ad fills each slot.
+- Explaining remnant - The unsold portion of inventory and the line item types that monetise it.
+- Explaining trafficker - The role that configures line items and priorities in the ad server.
+- How publishers sell their ad inventory to buyers - Direct, programmatic guaranteed, open auction and private marketplace routes.
+- Display advertising: from direct buys to real-time bidding - A 2011 Google presentation on networks, yield managers and exchanges.
+- Explaining ad - The first banner ad and the IAB's standard formats.
+- Explaining OpenRTB - The protocol that describes inve

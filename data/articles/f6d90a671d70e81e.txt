@@ -1,0 +1,62 @@
+URL: https://ppc.land/ad-authorization/
+TITLE: Ad authorization
+OUTLET: PPC Land
+
+Ad authorization is the process an advertising platform uses to confirm who a person or organisation is, and where they are based, before allowing them to buy ads on regulated topics. The term comes from Meta, which built an "Authorizations" tab into Facebook Page settings in April 2018 and still requires advertisers to "complete our authorization process" before running ads about social issues, elections or politics. It exists because self-serve ad systems let anyone with a payment card reach millions of people, and after the 2016 US presidential election that openness was shown to have let foreign actors buy political ads under false identities.
+The phrase has no single industry-wide definition. Meta uses it as a product name. Google calls its equivalent "advertiser verification" and "election ads verification". In programmatic supply chains, "authorised" describes something different again: a seller permitted to trade a publisher's inventory. This article leads with the dominant, platform-side meaning and separates the others below.
+How the process works
+Meta's version runs in stages, and each must clear before a single political ad can serve.
+First, the person who will manage the ads secures their account with two-factor authentication. Turning it off later revokes the authorization and disables existing ads and disclaimers, according to a 2026 guide published by the nonprofit consultancy Whole Whale.
+Second comes identity confirmation. The applicant uploads a government-issued document from the country where the ads will run. When the US process went live on April 23, 2018, Page and ad account admins had to upload a US passport or driver's licence, give the last four digits of their Social Security number and enter a residential address, according to TechCrunch. Facebook then posted a letter with a one-time access code to that address, which could take up to 10 days to arrive. In Europe, IDs are now typically checked within 48 hours, according to a guide by the Austrian agency e-dialog.
+Third is location confirmation. The account must be shown to be operating from the country being targeted. For the 2019 European Parliament elections, Facebook required political advertisers to prove they were based in an EU member state and said it would run technical checks on identity and location, according to the Associated Press.
+Fourth, a Page admin creates a disclaimer: the name of the organisation or person paying, which appears as the "Paid for by" line on every ad. PPC Land's explainer on disclaimers describes how Meta reviews these names, and how one account can hold several. In the US, organisations can back the disclaimer with an Employer Identification Number, a Federal Election Commission ID, a government website and email, or contact details, according to Whole Whale. Meta's published review targets were up to 48 hours for an ID, 24 hours for a disclaimer and 72 hours for an ad, as listed in its 2024 US election notice.
+Finally, each campaign must be flagged as political. Advertisers using Meta's Marketing API set the ISSUES_ELECTIONS_POLITICS value in the special_ad_categories field, which restricts targeting options. Approved ads then enter the Ad Library, where they remain for seven years with spend ranges and audience breakdowns.
+Authorization attaches to a person, not to an ad account. That design choice means a named individual, verified by document, stands behind each disclaimer, and losing that individual's credentials can halt an organisation's political advertising.
+Origin and evolution
+The process was a direct response to evidence that the Internet Research Agency, a Russian organisation, had bought Facebook ads during the 2016 campaign. On April 6, 2018, days before Mark Zuckerberg testified before Congress, he announced that anyone running political or issue ads would have to verify their identity and location. "These steps by themselves won't stop all people trying to game the system," he wrote. The authorization flow went live in the US on April 23, and labelled ads with a public archive followed on May 24, 2018.
+Google moved in parallel. On May 4, 2018, it began requiring US election advertisers to show a government-issued photo ID and prove they were US citizens or lawful permanent residents, according to TechCrunch.
+Meta then exported the model country by country. The UK requirement was announced on October 16, 2018, with enforcement starting on November 29, 2018. EU-wide enforcement began in mid-April 2019, ahead of the European Parliament vote.
+Google widened the concept beyond politics in April 2020, when it extended identity verification to all advertisers, requiring legal names that match registration documents. Further layers followed: an optional step to confirm an agency's affiliation with the business it represents in June 2024, and a May 2025 change to display the payer's name alongside the verified advertiser. On November 4, 2025, Google spelled out that false verification information leads to suspension without warning and a permanent ban.
+The model has also spread to regulated industries. Google's financial services verification, which asks for a licence and a regulator registration number, began in the UK in September 2021 and reached 42 countries after a June 2026 expansion into 24 more EU and EEA markets. Meta now asks select advertisers reaching Thai users to verify both the payer and the beneficiary within seven days of notification, following similar rules for securities ads in India from June 26, 2025.
+Why it matters for marketers
+For campaign and advocacy teams, authorization is a gate with a calendar. Meta's pre-election blackouts allow only ads that already have an approved disclaimer and at least one impression. For the 2026 US midterms, Meta recommended completing authorization by October 13, 2026, ahead of a restriction window from October 27 to November 3, as PPC Land reported today. AdImpact projects USD 11.6 billion in midterm political spending, according to that report.
+The scope also reaches beyond candidates. "Social issue" ads cover topics such as immigration or the environment, so a brand campaign touching those themes can be pulled into the process. Commercial advertisers increasingly face verification triggered by sector rather than politics, particularly in finance.
+Limitations and disputes
+The central criticism is that confirming an identity does not confirm honesty. In October 2018, Vice News reporters passed Facebook's checks and then ran ads with false "Paid for by" labels naming every US senator, and others naming Vice President Mike Pence and ISIS. On November 2, 2018, Senators Mark Warner and Amy Klobuchar wrote to Zuckerberg citing "Facebook's failure to utilize human reviewers of the political ads it sells".
+Scams expose a second gap. Verification has not prevented large-scale fraud on Meta's platforms: internal documents reported by Reuters in November 2025 projected that around 10% of Meta's 2024 revenue, roughly USD 16 billion, came from scam ads and banned goods, and showed that Meta banned advertisers only when 95% certain of fraud, charging suspected fraudsters higher rates below that threshold. Meta spokesman Andy Stone called the 10.1% estimate "rough and overly-inclusive". Fraud tactics such as cloaking, described in PPC Land's malvertising explainer, are designed to pass review after an account is verified.
+A third dispute concerns cost. Small organisations, volunteers and advertisers without local documents can be locked out, and the identity check is only as strong as the documents a platform will accept. Platforms counter that enforcement is heavy: Google suspended more than 24.9 million advertiser accounts in 2025, down from 39.2 million in 2024.
+Finally, where regulators demand more than authorization, platforms have left. Meta and Google stopped political advertising in Washington State over disclosure rules, a regime now challenged in a USD 35 million case at the state Supreme Court. In Europe, both companies withdrew from political ads entirely (see below).
+Not the same as
+Disclaimer. The "Paid for by" label is the output; authorization is the identity check that must be completed before a disclaimer can be created.
+Authorised digital sellers. The ads.txt standard, short for Authorised Digital Sellers, lets publishers list which exchanges may sell their inventory. It authorises sellers, not advertisers, and was proposed in 2017 as a defence against domain spoofing. A proposed successor, adagents.json, aims to describe more complex delegation, particularly in connected TV.
+Payment authorisation. Card networks authorise a charge before ad spend is billed. This confirms funds, not the identity or intent of the advertiser.
+Advertiser verification. Google's term overlaps heavily but applies to all advertisers, not only political ones. Meta's own authorization remains topic-specific.
+Recent developments
+The EU's Regulation 2024/900 on the transparency and targeting of political advertising, adopted on March 11, 2024, began applying on October 10, 2025. It requires sponsor identification, labelling and seven-year record keeping, with fines of up to 6% of annual turnover. Rather than adapt their authorization systems, the two largest platforms exited. Google announced its withdrawal in November 2024 and from September 22, 2025 allowed only official electoral communications, enforced through a mandatory campaign-level declaration in its Ads API. Meta stopped political, electoral and social issue ads across the EU on October 6, 2025, citing "an untenable level of complexity and legal uncertainty". PPC Land described the effect as digital political advertising disappearing from the EU's largest channels.
+As of October 2026, authorization remains mandatory for political and issue ads on Meta in the US, UK and many other markets, while verification requirements continue to spread into financial services across Europe and Asia.
+Timeline
+- 2016: The Internet Research Agency buys Facebook ads during the US presidential campaign
+- April 6, 2018: Mark Zuckerberg announces identity and location verification for political and issue advertisers
+- April 23, 2018: Facebook's US authorization process goes live, with mailed access codes
+- May 4, 2018: Google begins election ads verification in the US
+- May 24, 2018: Facebook and Instagram launch "Paid for by" labels and the political ad archive in the US
+- October 2018: Vice News passes verification and runs ads falsely attributed to US senators
+- October 16, 2018: Facebook announces authorization for UK political ads
+- November 29, 2018: Facebook begins enforcing UK authorization
+- Mid-April 2019: Facebook enforces EU-based authorization ahead of the European Parliament elections
+- April 2020: Google announces identity verification for all advertisers
+- September 2021: Google launches financial services verification in the UK
+- March 11, 2024: EU adopts Regulation 2024/900
+- June 2024: Google adds an optional affiliation step to advertiser verification
+- November 2024: Google announces it will stop serving EU political ads
+- May 2, 2025: Google announces payer name disclosure for verified advertisers
+- June 26, 2025: Meta requires SEBI registration verification for securities ads in India
+- September 22, 2025: Google stops serving declared EU political campaigns
+- October 6, 2025: Meta stops political, electoral and social issue ads in the EU
+- October 10, 2025: Regulation 2024/900 begins to apply
+- October 27, 2025: Meta announces payer and beneficiary verification in Thailand
+- November 4, 2025: Google clarifies permanent bans for false verification information
+- November 6, 2025: Reuters reports Meta's internal scam ad revenue projections
+- June 23, 2026: Google expands financial services verification to 24 more EU and EEA countries
+- October 6, 2026: Meta announces its 2026 US midterm ad restriction window
+- October 27 to November 3, 2026: Meta's restric

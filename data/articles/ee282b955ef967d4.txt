@@ -1,0 +1,107 @@
+URL: https://es.tradingview.com/script/A4jesskV/
+TITLE: ADX + DI Range State Machine: indicador de wenhsiaoyi
+OUTLET: TradingView
+
+Actualizado 
+ADX + DI Range State Machine
+█ WHAT THIS INDICATOR DOES
+ADX Range marks consolidation ranges directly on the main chart. A bar counts as "ranging" when ADX is below a ceiling and the DI spread (|DI+ − DI−|) is within a ceiling. When that holds for a set number of consecutive bars, the indicator draws a box around those bars' high–low:
+• Range box — covers the high–low of the bars that completed the range, then expands to follow the running high/low while the range is active.
+• Release — the range ends when price breaks out beyond the original range by a configurable number of ATRs (judged by close, or by high/low).
+• Kept after release — the box stays on the chart so you can review every range.
+• Breakout markers — a green ▲ below the bar on an up-break and a red ▼ above the bar on a down-break.
+It does not judge direction, generate signals or draw entries and exits. It simply marks where the market was ranging and where it left the range.
+█ WHY MARK A CONSOLIDATION RANGE
+Low ADX with a small DI spread is the textbook picture of a sideways market: trend strength is weak and the two directional lines are close together. That is often where breakouts are born — price coils inside a tight band, then expands out of it. Counting the bars by hand and redrawing the box every time is slow and easy to misplace; this indicator fixes the job and keeps the breakout reference anchored to the original range.
+█ HOW THE RANGE AND THE RELEASE WORK
+1 — Ranging bar: ADX < ADX Ceiling and |DI+ − DI−| <= DI Spread Ceiling.
+2 — Enter range: the condition holds for "Consecutive Bars" in a row. The box's left edge is placed on the first bar of that streak, and its high/low come from the last "Consecutive Bars" bars.
+3 — While in range: the box's right edge follows each bar, and the box expands to cover the running high/low.
+4 — Release: price moves beyond the original range high/low by ATR at entry × Release Breakout ATR Multiplier. Release is judged by close (default) or by high/low. On release the box is frozen and kept.
+Note: the box expands to follow the running high/low, but the release threshold is always measured against the original opening range, not the expanded edges. This keeps the breakout line anchored to the range you actually entered instead of a box that keeps growing.
+█ SETTINGS
+• DMI / ADX Length — default 14. Shared length for DI and ADX smoothing (both use the same value).
+• ADX Ceiling — default 25.0. A bar is ranging when ADX is below this.
+• DI Spread Ceiling — default 10.0. A bar is ranging when |DI+ − DI−| is at most this.
+• Consecutive Bars — default 5. Number of consecutive ranging bars needed before a box is drawn (min 2).
+• ATR Length — default 14. ATR length used to size the release threshold.
+• Release Breakout ATR Multiplier — default 0.5. Release when price moves beyond the range by this many ATRs.
+• Release on Close Only — default on. Judge release by close; turn off to use high/low.
+• Show Breakout Markers — default on. Draw a green ▲ below the bar on an up-break and a red ▼ above the bar on a down-break.
+█ USAGE TIPS
+• Raise ADX Ceiling or DI Spread Ceiling to mark looser, longer consolidations; lower them for tighter, shorter ones.
+• Increase Consecutive Bars to demand a longer sideways stretch before a box appears (fewer, more stable ranges).
+• Lower Release Breakout ATR Multiplier to release earlier on smaller breakouts; raise it to wait for a decisive move.
+• Keep Release on Close Only on for cleaner, less noisy releases on lower timeframes; turn it off if you want intrabar high/low breaks to count.
+█ LIMITATIONS
+1 — This is a drawing-only indicator with no series output; it takes effect when added to the chart and provides no signals or backtest.
+2 — The release threshold is measured against the original range, not the expanded box (see above).
+3 — ATR at entry is captured once when the box is created; later ATR changes do not move an active range's release line.
+4 — DMI / ADX Length drives both DI and ADX smoothing; they cannot be set independently.
+5 — Boxes and labels are kept after release; press Reset or reload the indicator to clear old ones.
+6 — The number of visible boxes is capped by max_boxes_count (500 in this build).
+7 — Breakout markers mark only the release bar (one ▲ or ▼ per release); they are not a trade signal, just a visual cue that the range ended.
+█ FAQ
+Q: Why doesn't the breakout line move when the box gets wider?
+A: The box expands to show the running high/low, but the release threshold is fixed to the original range you entered. This is intentional — the breakout reference stays anchored to the range's starting high/low.
+Q: Can I use it on any market and timeframe?
+A: Yes. ADX and DI are scale-free, so it works on stocks, FX, futures and crypto, on any timeframe. The defaults (14 / 25 / 10 / 5 / 0.5) are a reasonable starting point; tune them to the instrument's typical range length.
+Q: The box released immediately — why?
+A: With a low Release Breakout ATR Multiplier (e.g. 0.5) and Release on Close Only off, an intrabar wick can exceed the range and release at once. Raise the multiplier, or keep "Release on Close Only" on.
+█ DISCLAIMER
+This indicator is a visualization tool for consolidation ranges and is not investment advice. All trading decisions and their consequences are the user's own responsibility.
+Notas de prensa
+█ WHAT THIS INDICATOR DOES
+ADX Range marks consolidation ranges directly on the main chart. A bar counts as "ranging" when ADX is below a ceiling and the DI spread (|DI+ − DI−|) is within a ceiling. When that holds for a set number of consecutive bars, the indicator draws a box around those bars' high–low:
+• Range box — covers the high–low of the bars that completed the range, then expands to follow the running high/low while the range is active.
+• Release — the range ends when price breaks out beyond the original range by a configurable number of ATRs (judged by close, or by high/low).
+• Kept after release — the box stays on the chart so you can review every range.
+• Breakout markers — a green "Long" label below the bar on an up-break and a red "Short" label above the bar on a down-break.
+• Exit markers — optional. Simulates one position; when ADX falls 40% below its post-entry peak, labels the exit "Exit Long" or "Exit Short".
+It does not judge direction, generate signals or place orders. It marks where the market was ranging, where it left the range, and (optionally) the exit direction of a simulated position.
+█ WHY MARK A CONSOLIDATION RANGE
+Low ADX with a small DI spread is the textbook picture of a sideways market: trend strength is weak and the two directional lines are close together. That is often where breakouts are born — price coils inside a tight band, then expands out of it. Counting the bars by hand and redrawing the box every time is slow and easy to misplace; this indicator fixes the job and keeps the breakout reference anchored to the original range.
+█ HOW THE RANGE AND THE RELEASE WORK
+1 — Ranging bar: ADX < ADX Ceiling and |DI+ − DI−| <= DI Spread Ceiling.
+2 — Enter range: the condition holds for "Consecutive Bars" in a row. The box's left edge is placed on the first bar of that streak, and its high/low come from the last "Consecutive Bars" bars.
+3 — While in range: the box's right edge follows each bar, and the box expands to cover the running high/low.
+4 — Release: price moves beyond the original range high/low by ATR at entry × Release Breakout ATR Multiplier. Release is judged by close (default) or by high/low. On release the box is frozen and kept.
+Note: the box expands to follow the running high/low, but the release threshold is always measured against the original opening range, not the expanded edges. This keeps the breakout line anchored to the range you actually entered instead of a box that keeps growing.
+█ SETTINGS
+• DMI / ADX Length — default 14. Shared length for DI and ADX smoothing (both use the same value).
+• ADX Ceiling — default 25.0. A bar is ranging when ADX is below this.
+• DI Spread Ceiling — default 10.0. A bar is ranging when |DI+ − DI−| is at most this.
+• Consecutive Bars — default 5. Number of consecutive ranging bars needed before a box is drawn (min 2).
+• ATR Length — default 14. ATR length used to size the release threshold.
+• Release Breakout ATR Multiplier — default 0.5. Release when price moves beyond the range by this many ATRs.
+• Release on Close Only — default on. Judge release by close; turn off to use high/low.
+• Show Breakout Markers — default on. Draw a green "Long" below the bar on an up-break and a red "Short" above the bar on a down-break.
+• Show Exit Markers — default on. Simulates one position and labels the exit "Exit Long" / "Exit Short".
+• ADX Retrace Exit (%) — default 40. Exit when ADX falls this percentage below its post-entry peak.
+█ USAGE TIPS
+• Raise ADX Ceiling or DI Spread Ceiling to mark looser, longer consolidations; lower them for tighter, shorter ones.
+• Increase Consecutive Bars to demand a longer sideways stretch before a box appears (fewer, more stable ranges).
+• Lower Release Breakout ATR Multiplier to release earlier on smaller breakouts; raise it to wait for a decisive move.
+• Keep Release on Close Only on for cleaner, less noisy releases on lower timeframes; turn it off if you want intrabar high/low breaks to count.
+█ LIMITATIONS
+1 — This is a drawing-only indicator with no series output; it takes effect when added to the chart and provides no backtest and places no orders.
+2 — The release threshold is measured against the original range, not the expanded box (see above).
+3 — ATR at entry is captured once when the box is created; later ATR changes do not move an active range's release line.
+4 — DMI / ADX Length drives both DI and ADX smoothing; they cannot be set independently.
+5 — Boxes and labels are kept after release; press Reset or reload the indicator to clear old ones.
+6 — Visible boxes are capped by max_boxes_count (500 in this build) and labels by max_labels_count (500).
+7 — Breakout markers mark only the release bar (one Long or Short per release); they are a visual cue that the range ended, not a trade signal.
+8 — Exit markers are a visual aid for a simulated one-position lot; they place no real orders. Backtests show them working in downtrends and hurting in slow uptrends.
+█ FAQ
+Q: Why doesn't the breakout line move when the box gets wider?
+A: The box expands to show the running high/low, but the release threshold is fixed to the original range you entered. This is intentional — the breakout reference stays anchored to the range's starting high/low.
+Q: Can I use it on any market and timeframe?
+A: Yes. ADX and DI are scale-free, so it works on stocks, FX, futures and crypto, on any timeframe. The defaults (14 / 25 / 10 / 5 / 0.5) are a reasonable starting point; tune them to the instrument's typical range length.
+Q: The box released immediately — why?
+A: With a low Release Breakout ATR Multiplier (e.g. 0.5) and Release on Close Only off, an intrabar wick can exceed the range and release at once. Raise the multiplier, or keep "Release on Close Only" on.
+█ DISCLAIMER
+This indicator is a visualization tool for consolidation ranges and is not investment advice. All trading decisions and their consequences are the user's own responsibility.
+Exención de responsabilidad
+La información y las publicaciones no constituyen, ni deben considerarse como, asesoramiento o recomendaciones financieras, de inversión, de trading u otro tipo, proporcionadas o respaldadas por TradingView. Obtenga más información en Condiciones de uso.
+Exención de responsabilidad
+La información y las publicaciones no constituyen, ni deben considerarse como, asesoramiento o recomendaciones financieras, de inversión, de trading u otro tipo, proporcionadas o respaldadas por TradingView. Obtenga más información en Condiciones de uso.

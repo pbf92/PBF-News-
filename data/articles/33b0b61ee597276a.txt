@@ -1,0 +1,61 @@
+URL: https://ppc.land/ad-inventory-seller-id/
+TITLE: Ad inventory seller ID
+OUTLET: PPC Land
+
+Ad inventory seller ID is a dimension in Amazon Ads unified reporting that records, for each row of a report, the account identifier under which an impression was sold to the advertiser. Amazon's dimensions reference, as summarised by PPC Land on November 12, 2026, defines it as "the unique identifier assigned to a seller by a supply-side platform (SSP)". In practice it is a short string, usually digits, issued by an exchange such as Magnite, PubMatic or Index Exchange to the publisher or intermediary holding an account there. The field exists because a seller's name can change, be withheld or be spelt three ways across three platforms, while the account ID is the value that actually travels through the auction. It is the key linking Amazon's delivery data to the public files that identify who was paid.
+Where the field sits
+Amazon opened unified reporting in beta on November 11, 2025 and made it generally available on June 8, 2026. It merges sponsored ads reporting with the display, video and audio products sold as Amazon DSP (demand-side platform) until September 29, 2026, now called DVA, and the newer DVA+ campaign type. Amazon's reference page, updated on November 11, 2026, lists 156 dimensions in 11 categories, and PPC Land counted that 137 of them carry the DVA+ marker.
+Ad inventory seller ID belongs to the Supply category, 35 attributes that PPC Land described as reading "like an inventory audit". The seller ID forms a trio with Ad inventory seller, the readable name of the selling entity, and Ad inventory seller type, a classification with values "such as direct, reseller, both, or unknown". Amazon's mapping table gives the seller fields no former name in legacy DSP reports. Where a dimension does not apply to an ad product, Amazon states that its value appears as null, so Sponsored Products rows in a mixed report carry no seller ID.
+How the identifier is created and carried
+The seller ID is not an Amazon invention. The same value appears at four earlier points in the supply chain, each governed by an IAB Tech Lab (Interactive Advertising Bureau Technology Laboratory) standard.
+1. Issuance by the SSP. When a publisher, ad network or sales house opens an account with an SSP, the SSP assigns an account number. Formats vary by platform. Google, for instance, uses a publisher code of the form "pub-" followed by 16 digits, according to the Authorized Buyers Help Center. The sample file in the sellers.json specification shows IDs such as "1942009976", "00000001" and "EB_0001". The SupplyChain specification says the ID "should be limited to 64 characters in length".
+2. The ads.txt line. The publisher lists each authorised account in an ads.txt file on its domain. The second field of each line is the seller ID, preceded by the SSP's domain and followed by a relationship of DIRECT or RESELLER.
+3. The sellers.json entry. The SSP publishes a sellers.json file in which each entry's seller_id field "is the same ID that appears in an ads.txt file and in the SupplyChain.nodes array sid property", according to the specification, and "in most cases will also appear in the Publisher.Id property of an OpenRTB request". The entry maps the ID to a legal name, a domain and a seller_type of PUBLISHER, INTERMEDIARY or BOTH, as PPC Land's sellers.json glossary entry describes.
+4. The bid request. In an OpenRTB (Open Real-Time Bidding) auction, every company that handles the request appends a node to the SupplyChain object. Each node pairs an asi (advertising system identifier, the SSP's domain) with a sid (seller ID). Since OpenRTB 2.6, the object sits at BidRequest.Source.schain.
+5. The Amazon report. Amazon's DSP bids and, after a win, records the seller ID with the impression, surfacing it in the Ads Console or the Reporting API.
+Two rules define what the ID can represent. "It is invalid for a seller_id to represent multiple entities," the sellers.json text states, and every ID "must map to only a single entity that is paid for inventory transacted with that seller_id". The reverse does not hold: "It is valid for a selling entity to have multiple seller_ids within an advertising system."
+Why the ID is only half a key
+The phrase "within an advertising system" carries a consequence for anyone analysing the field. A seller ID is unique only inside the SSP that issued it. Account "1234" at one exchange and account "1234" at another are unrelated businesses. Buyers that act on seller IDs therefore treat the ID and the SSP domain as a pair: Display & Video 360's seller ID blocklist, introduced in April 2025 at a fee of 1.5% of media cost, takes an exchange domain plus a seller ID for each entry.
+Amazon's public definition does not say whether its seller ID column carries the SSP domain. Analysts can approximate the pair by adding the Supply source dimension, which identifies the exchange or Amazon property an impression ran through, to the same report.
+A worked example illustrates the logic. Suppose a DVA campaign's report shows 400,000 impressions under a hypothetical seller ID "561118" with supply source PubMatic and seller type reseller. A lookup in PubMatic's sellers.json would return the legal entity behind 561118, its seller_type and, for intermediaries, the domain where that company hosts its own file. The publishers' ads.txt files, checked against the Publisher name rows, would confirm whether the account is authorised as RESELLER. A confidential entry yields an account but no name; a missing entry means the path is undocumented.
+Origin and evolution
+Ads.txt, released by IAB Tech Lab in 2017, made the seller account ID a public field for the first time, but it revealed nothing about who sat behind each account. On April 11, 2019, IAB Tech Lab released sellers.json and the SupplyChain object for public comment; both were finalised on July 31, 2019, and the sellers.json changelog still lists only version 1.0. Index Exchange adopted both standards in August 2019, while Google followed in 2020 with Google Ad Manager and then AdSense and AdMob.
+Amazon's supply policy developed alongside. On June 13, 2024, Amazon launched its Certified Supply Exchange with Magnite, PubMatic and Index Exchange, citing "expanded signal integrity" requirements for participating SSPs. By July 21, 2026, OpenX and Microsoft Monetize had joined; Microsoft's route followed its decision to make Amazon DSP the preferred partner for Microsoft Monetize. A July 2026 post by Chris Conetta, director of omnichannel supply at Amazon Ads, said the programme certifies SSPs across "eight technical areas". Neither announcement mentions seller IDs.
+Why it matters for marketers
+Seller IDs are the unit of supply path optimisation. An advertiser that can count spend by seller ID can see how many separate accounts sold access to the same publisher, and which of them are resellers that may add a fee on top of the SSP's. That matters because reseller routes are growing: PPC Land reported on September 30, 2026 that, among the top 50,000 US publishers, reseller ads.txt lines grew by a net 44,608 in a month against 10,334 for direct lines, according to DataBeat. The ID is also more durable than a name, which can change through mergers or be blank for confidential sellers, making it the safer key for month-on-month comparisons and third-party supply audits.
+Limitations and disputes
+Declarations are not verification. A seller ID resolves only as far as the SSP's sellers.json file allows, and nothing in that file is signed. A study by IAB Europe of 2,054 European news publishers, released on August 7, 2025, found that about 79% of valid ads.txt lines matched sellers.json entries, and that sellers.json files could be collected in only about 61% of attempts.
+Which node is reported is unclear. A multi-hop SupplyChain object contains several sid values. Amazon's one-sentence definition does not say whether the reported ID belongs to the first node (the account closest to the publisher), the last (the account that sent the request to Amazon) or the account on Amazon's direct SSP connection. Those can be three different businesses.
+Confidentiality limits resolution. A seller can set is_confidential to 1 in sellers.json and omit its name; the ID still appears in Amazon's report, but the company behind it may be unknowable from public data.
+Reporting is not control. Amazon has not publicly documented a seller ID exclusion setting for DVA+ comparable to DV360's blocklist, so an unwanted account can be identified without a documented lever to remove it.
+Not to be confused with
+Seller ID (Amazon store). In Amazon's retail business, a seller ID or merchant token identifies a third-party merchant in Seller Central. It has nothing to do with advertising supply.
+Ad inventory seller. The companion dimension giving the readable name behind the ID, which may vary or be blank.
+Ad inventory seller type. The account's relationship to the inventory, in values blending ads.txt's DIRECT and RESELLER with sellers.json's BOTH.
+Publisher ID. OpenRTB's Publisher.id usually carries the same value, but in resold traffic that account may belong to an intermediary rather than the site owner.
+Recent developments
+The seller ID's first public listing came in Amazon's November 11, 2026 dimensions update, timed for a migration deadline: report creation on legacy pages stops on December 17, 2026, and Amazon will permanently decommission legacy report centres on January 31, 2027. From January 1, 2027, display impressions on the Amazon Store count only once on screen, and Amazon expects 63% fewer impressions on average, which will shift baselines in any seller-level series spanning the change. The adagents.json proposal and IAB Tech Lab's Programmatic Best Practices both press for cleaner seller records. As of November 2026, DVA+ is in closed beta in the United States, so most seller IDs in unified reports come from DVA campaigns.
+Timeline
+- 2017: IAB Tech Lab releases ads.txt, publishing seller account IDs alongside SSP domains.
+- April 11, 2019: Sellers.json and the SupplyChain object released for public comment.
+- July 31, 2019: Both specifications finalised as version 1.0.
+- August 2019: Index Exchange adopts sellers.json and SupplyChain.
+- 2020: Google publishes sellers.json data for Ad Manager, then AdSense and AdMob.
+- June 13, 2024: Amazon launches the Certified Supply Exchange with Magnite, PubMatic and Index Exchange.
+- April 2025: Display & Video 360 offers a seller ID blocklist at 1.5% of media cost.
+- August 7, 2025: IAB Europe study finds about 79% of valid ads.txt lines match sellers.json entries.
+- November 11, 2025: Amazon opens unified reporting in beta.
+- June 8, 2026: Unified reporting becomes generally available.
+- July 21, 2026: Certified Supply Exchange reaches five SSPs, adding OpenX and Microsoft Monetize.
+- September 29, 2026: Amazon renames Amazon DSP as DVA and announces DVA+.
+- November 11, 2026: Amazon's dimensions reference lists Ad inventory seller ID in the Supply category.
+- December 17, 2026: Legacy report creation stops (scheduled).
+- January 31, 2027: Legacy report centres decommissioned (scheduled).
+Related PPC Land coverage
+- 85 of Amazon's 156 unified report dimensions apply to Sponsored Products - The breakdown of Amazon's dimensions reference, including the Supply category and its seller fields.
+- What is Sellers.json? - The glossary entry on the file that maps seller IDs to companies.
+- Explaining SupplyChain object - The bid request object that carries seller IDs node by node.
+- Explaining supply path - How buyers choose routes to inventory using seller data.
+- DV360 introduces seller ID blocklist with additional fee - Seller-level blocking keyed on exchange domain plus seller ID.
+- Resellers gain 44,600 ads.txt lines to directs' 10,300, DataBeat finds - Monthly growth in reseller accounts among top US publishers.
+- European publishers show 73% adoption of supply chain transparency standards - IAB Europe's measurement of ads.txt and s

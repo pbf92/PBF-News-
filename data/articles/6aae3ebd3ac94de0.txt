@@ -1,0 +1,63 @@
+URL: https://ppc.land/ad-inventory-seller-type/
+TITLE: Ad inventory seller type
+OUTLET: PPC Land
+
+Ad inventory seller type is a dimension in Amazon Ads unified reporting that classifies the business which sold an impression to an advertiser. Amazon's definition, as reported by PPC Land, lists the values as "direct, reseller, both, or unknown". A direct seller is the publisher itself, or a company paid on the publisher's behalf, selling through its own account on a supply-side platform (SSP). A reseller is an intermediary that holds an SSP account and sells inventory it does not own. The field exists because, on the open internet, the same ad slot on the same website can reach a buyer through several different routes, and those routes differ in cost, transparency and fraud risk.
+Where the field sits in the report
+Amazon lists the field in the Supply category of its unified reporting dimensions, a page last updated on November 11, 2026. PPC Land counted 156 attributes across 11 categories, each marked with the ad products it covers: DVA+, Sponsored Products, Sponsored Brands, Sponsored Display and Streaming TV Smart mode/Sponsored TV. The supply category is the largest DVA+ block and is almost entirely made up of fields that apply only to programmatic display, video and audio buying. Sponsored Products ads appear on Amazon's own shopping pages, where there is no third-party seller to classify. Amazon states that "when a dimension does not apply to an ad product, its value appears as null."
+The seller type field travels with three siblings, and the four are best read together:
+- Ad inventory seller ID - "the unique identifier assigned to a seller by a supply-side platform (SSP)", in Amazon's wording.
+- Ad inventory seller - the business entity that holds the rights to sell a publisher's inventory and holds the accounts with SSPs. Amazon notes that "sellers typically represent many publishers."
+- Ad inventory seller type - the direct, reseller, both or unknown label.
+- Publisher name and publisher owner - the owner of the app, site or stream, and its parent company.
+Next to them sit supply source (the exchange or Amazon-owned property the campaign ran on) and supply type (Amazon owned and operated versus open internet). Together they reconstruct the last legs of the supply path.
+How the classification works
+The labels are borrowed from two IAB Tech Lab standards that govern the open programmatic market, and Amazon's vocabulary mixes them.
+The first is ads.txt, short for Authorized Digital Sellers, introduced in 2017. A publisher hosts a text file at the root of its domain listing every advertising system allowed to sell its inventory. Each line has four fields: the exchange's domain, the seller account ID on that exchange, the relationship and an optional certification authority ID. The third field takes one of two values. DIRECT means the publisher, or a party it pays directly, controls the account. RESELLER means the publisher has authorised another company to control the account and resell the inventory.
+The second is sellers.json, finalised by IAB Tech Lab on July 31, 2019. Exchanges and SSPs publish a file listing every account they pay, with a seller_type of PUBLISHER, INTERMEDIARY or BOTH. BOTH covers accounts that carry owned and resold inventory at once.
+Amazon's four values read as a hybrid: "direct" and "reseller" come from the ads.txt relationship field, "both" from the sellers.json seller type. The fourth value, "unknown", has no counterpart in either specification. Amazon has not published how it assigns the label, which source wins when the two files disagree, or what triggers "unknown". The most likely cases are a seller ID missing from the SSP's sellers.json file, an entry marked confidential, or a publisher file that cannot be crawled, but Amazon has not confirmed any of these.
+A worked example shows how the fields interact. A sports news site lists SSP A, account 1234, as DIRECT in its ads.txt file, and lists SSP A, account 5678, as RESELLER because a video ad network sells some of its inventory. SSP A's sellers.json names account 1234 as the site's owner and 5678 as the ad network, with seller type INTERMEDIARY. A DVA+ campaign that wins impressions on the site through both accounts would show one publisher name, one supply source and two rows split by seller: one labelled direct, the other reseller, each with its own spend, impressions and conversions. A higher cost per thousand impressions (CPM) and fewer conversions on the reseller row would be evidence for excluding that path.
+Buy side and sell side
+On the buy side, the field is read by advertisers and agencies running DVA+, the campaign type Amazon introduced on September 29, 2026 when it replaced the Amazon DSP (demand-side platform) product name with DVA. Its advanced settings include publisher inclusion and exclusion lists, the levers a trader would pull after reading a seller-type split.
+On the sell side, the label is set by documents publishers and SSPs maintain. Publishers write the ads.txt relationship; SSPs write the sellers.json seller type. Since March 11, 2024, Amazon DSP has supported ads.txt and app-ads.txt "to identify and filter bid requests from unauthorized sellers", according to Amazon's launch announcement, so campaigns on third-party inventory "can only activate against inventory from authorized sellers." The seller type field therefore never shows unauthorised sellers by design; it shows which kind of authorised seller won.
+Origin and evolution
+Programmatic buyers began separating direct and resold supply in 2017 and 2018, once ads.txt made the distinction machine-readable, and the practice became known as supply-path optimisation. IAB Tech Lab added sellers.json and the SupplyChain object, a record of every node an impression passes through, in July 2019. Ads.txt version 1.1, released in 2022, added the OWNERDOMAIN and MANAGERDOMAIN variables to tie sites to parent companies and managers. Sources disagree on the month: an IAB Tech Lab PDF carries an April 2022 upload path, while Blockthrough wrote that the version was released in August 2022.
+Amazon's reporting caught up later. Unified reporting launched in beta in November 2025 and reached general availability on June 8, 2026, with Amazon promising "standardized metrics and dimensions across ad products". Amazon then pushed the shutdown of legacy Amazon DSP and sponsored ads reports from December 31, 2026 to January 31, 2027, as PPC Land reported when it warned that advertisers will lose unmigrated reports on that date.
+Why it matters
+Reselling is growing, not shrinking. DataBeat's September 2026 Sellers Report, covering the top 50,000 US websites, found that resellers gained 44,608 net ads.txt lines against 10,334 for direct sellers, meaning reseller entries made up 81% of net growth in a month. An earlier DataBeat report found 46% of domains at the largest SSPs were duplicated, reachable through more than one path on the same exchange. Each extra hop can add a fee and dilute the data attached to a bid request, as PPC Land's supply path explainer sets out.
+For Amazon advertisers, the field matters because DVA+ hands most supply choices to Amazon's systems. A report that splits spend by seller type is one of the few ways to audit what the automation bought. It also sits against Amazon's own supply strategy. Amazon's Certified Supply Exchange programme, described in a July 21, 2026 post by Chris Conetta, director of omnichannel supply at Amazon Ads, certifies SSPs including Magnite, PubMatic, Index Exchange, OpenX and Microsoft Monetize, and reported more than 375 certified sports deals built since December 2025. The seller type field offers a way to check whether certified paths are also direct ones.
+Limitations and disputes
+Declaration is not verification. Both ads.txt and sellers.json are self-asserted and unsigned. A reseller that labels itself DIRECT in a publisher's file, or an SSP that marks an intermediary as a PUBLISHER, will flow through to Amazon's label. Blockthrough reported mislabelling of this kind on "upwards of 70,000 distinct domains".
+Mixed vocabularies. Because Amazon combines terms from two standards, "direct" in an Amazon report may not mean exactly what "PUBLISHER" means in sellers.json.
+Duplicate labels for one company. DataBeat noted that SSPs "may inadvertently be listed as a reseller on domains where they are already directly connected." In that case a single relationship can show up under two seller types.
+Incomplete source data. IAB Europe's August 2025 study of 2,054 European news publishers found 72.64% hosted an ads.txt file and roughly 79% of valid lines could be matched to a sellers.json entry, according to PPC Land's coverage. Every unmatched line is a candidate for "unknown".
+Documentation gaps. PPC Land found that Amazon's own supply category table and text disagree: the table shows 34 DVA+ supply attributes, while the text says 32 of 35 apply to DVA+ alone.
+Commonly confused terms
+Ad inventory seller type vs supply type. Supply type separates Amazon owned and operated inventory from the open internet. Seller type classifies the account that sold open-internet inventory.
+Ad inventory seller vs Amazon seller. On Amazon, "seller" usually means a merchant in Seller Central. In this dimension it means the company selling ad space, typically through an SSP.
+Seller type vs deal type. Deal type distinguishes programmatic guaranteed, private auction and preferred deals, which describe the commercial terms. A deal can run through a direct or a resold account.
+Recent developments
+Amazon's November 11, 2026 update to the unified reporting dimension list documents the ad inventory seller fields, as covered in PPC Land's 156-dimension count the next day. It lands as advertisers move reports before the January 31, 2027 legacy cutoff. As of November 2026, DVA+ remains in closed beta in the United States, so the field's practical audience is still limited.
+Timeline
+- 2017 - IAB Tech Lab introduces ads.txt, with DIRECT and RESELLER as relationship values.
+- April 11, 2019 - IAB Tech Lab releases sellers.json and the SupplyChain object for public comment.
+- July 31, 2019 - Sellers.json 1.0 finalised, with PUBLISHER, INTERMEDIARY and BOTH seller types.
+- 2022 - Ads.txt 1.1 adds OWNERDOMAIN and MANAGERDOMAIN; sources differ on April or August.
+- March 11, 2024 - Amazon DSP begins filtering bid requests from sellers not authorised in ads.txt and app-ads.txt.
+- November 2025 - Amazon launches unified reporting in beta.
+- June 8, 2026 - Unified reporting reaches general availability.
+- July 21, 2026 - Amazon reports progress on its Certified Supply Exchange programme.
+- September 18, 2026 - DataBeat Sellers Report shows reseller lines at 81% of net ads.txt growth.
+- September 29, 2026 - Amazon DSP name replaced by DVA; DVA+ enters US closed beta.
+- November 11, 2026 - Amazon updates its unified reporting dimension list, which includes the ad inventory seller fields.
+- January 31, 2027 - Legacy Amazon DSP and sponsored ads reports scheduled to shut down.
+Related PPC Land coverage
+- 85 of Amazon's 156 unified report dimensions apply to Sponsored Products - counts the unified report attributes by ad product and quotes Amazon's supply field definitions.
+- Explaining sellers.json - covers the file that assigns PUBLISHER, INTERMEDIARY and BOTH seller types.
+- Ads.txt - describes the ads.txt fields, including the direct or reseller relationship.
+- Explaining supply path - explains how bid requests travel from publisher to DSP and how resellers lengthen the chain.
+- SupplyChain object - explains the OpenRTB record of every node in a transaction.
+- Unified reporting - explains Amazon's single reporting layer across ad products.
+- Resellers gain 44,600 ads.txt lines to directs' 10,300, DataBeat finds - reports reseller growth across the top 50,000 US sites.
+- Same ad slot, bid twice: DataBeat finds 46% auction duplication at top SSPs - measures duplicated direct and reseller paths.
+- European publishers show 73% adoptio

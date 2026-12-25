@@ -1,0 +1,63 @@
+URL: https://ppc.land/ad-density/
+TITLE: Ad density
+OUTLET: PPC Land
+
+Ad density is the proportion of a web page, or of the visible screen, occupied by advertising rather than by the content a reader came for. It exists as a measure because the number of ads on a page says little on its own: one large unit can crowd out an article more than four small ones. Density turns that trade-off between revenue and readability into a percentage, which standards bodies, browsers, ad networks and buyers can then set limits against.
+The term covers several calculations that do not agree. The best known comes from the Coalition for Better Ads, which judges a mobile page above 30% density to be disruptive, a standard Google enforces through Chrome. Since September 15, 2026, Chrome has also published a separate, viewport-based figure in its Chrome User Experience Report (CrUX).
+How ad density is measured
+The Better Ads method. The Coalition for Better Ads measures density against the main content of a fully expanded page, not against the screen. According to its desktop definition, ad density is determined "by summing the heights of all ads within the main content portion" of a page and dividing by the height of that main content. Headers, footers and site navigation, including related-article modules, are excluded. Ads below the main content are not counted, ads in siderails are, and a sticky ad's height is counted once however far it travels down the page.
+Google's mobile ad experiences page adds that text, video and image ads all count, "including 'sticky' ads and inline ads", as do external content recommendation widgets. User comments are left out.
+A worked example shows the arithmetic. A mobile article whose main content is 6,000 pixels tall carries four 250-pixel-tall medium rectangles and a 50-pixel anchor ad that stays fixed at the bottom of the screen. The ads total 1,050 pixels, giving density of 17.5%. Adding three 600-pixel-tall units takes the total to 2,850 pixels, or 47.5%, well above the mobile limit, even though the page has only eight ads.
+The Chrome method. Chrome's CrUX metric works differently. According to Chrome's documentation, the browser samples the viewport each second and calculates "the ratio of the visible ad area to the total viewport area", then averages those samples across the visit. A page that shows ads across half the screen for five seconds and none for the next five scores 25. CrUX reports the 75th percentile of page views at URL and origin level, as an integer percentage.
+Chrome identifies ads using a condensed version of the EasyList filter list and by flagging frames created while an ad script is running, according to its ad detection guide.
+Ratio and policy measures. Other bodies use cruder tests. Google Publisher Policies prohibit Google-served ads on screens "with more ads or other paid promotional material than publisher-content", according to its policy page, where whitespace, headers, footers and internal links do not count as content. The definition of made-for-advertising (MFA) sites published by the Association of National Advertisers (ANA), the 4A's, ISBA and the World Federation of Advertisers on September 26, 2023 uses an ad-to-content ratio "at least twice the internet average", giving 30% or more on desktop as an example, according to the ANA.
+Thresholds and who sets them
+The Coalition for Better Ads now names three density experiences. Mobile pages above 30% have been listed since the initial standards. Desktop pages above 50%, and desktop pages above 30% combined with a sticky video ad, were added on January 14, 2026, with compliance assessed no earlier than May 2026.
+On the sell side, density is set by whoever controls page layout. Managed-service networks expose it as a setting. Raptive, for example, recommends 20% on desktop and 24% on mobile and calculates how many in-content ads fit the chosen percentage, according to its help centre. Google's AdSense Auto ads replaced its ad load slider on April 16, 2026 with numerical settings for maximum ad count and minimum distance between ads.
+On the buy side, density is a filtering signal rather than a setting.
+Origin and evolution
+Ad networks capped ads by count long before density was measured. AdSense limited publishers to three content ad units per page until August 24, 2016, when Google removed the limit and said it would look at "the overall balance of content and ads on a page", citing infinite scrolling and in-stream video. Search had already moved on layout: Google's page layout algorithm, announced on January 19, 2012 by Matt Cutts, demoted sites that dedicated "a large fraction of the site's initial screen real estate to ads" and affected less than 1% of searches globally, according to the Inside Search blog.
+The Coalition for Better Ads launched on September 15, 2016 and published its initial standards on March 22, 2017, after consumer research involving more than 25,000 people in North America and Europe, as covered in PPC Land's Coalition for Better Ads explainer. Mobile density above 30% was one of eight mobile experiences on the original list. Thresholds were set where annoyance ratings met stated likelihood to install an ad blocker.
+Chrome began filtering all ads on failing sites in North America and Europe on February 15, 2018. Chrome samples pages from each site and rates it passing, warning or failing in the Ad Experience Report; sites that remain non-compliant 30 days after notification lose their ads, according to a Chromium blog post by Chris Bentzel. Filtering went worldwide on July 9, 2019. By January 1, 2019, two-thirds of once non-compliant publishers were in good standing and fewer than 1% of reviewed sites had ads filtered, according to Google.
+Google's Publisher Ads Audits for Lighthouse, released in 2020 and since discontinued, included an audit recommending no more than 30% of vertical space for ads.
+Why it matters for marketers
+Density sits at the centre of publisher yield: extra units add impressions without adding readers, but crowded pages lower the share of ads seen. Mediavine said it had reduced in-content ad density by 54 percent in December 2024, arguing the change would lift publishers' revenue per thousand pageviews (RPM).
+For buyers, high density is a marker of low-quality supply. Integral Ad Science found ad clutter rising from 0.3% of impressions in January 2025 to 0.8% in December 2025, with mobile web accounting for 71.5% of cluttered impressions, as PPC Land reported in its coverage of IAS's 2025 benchmarks. DoubleVerify's tiered MFA categories, introduced in February 2024, describe the highest tier as sites with "high ad density and low organic traffic".
+Attention research points the same way. A Mail Metro Media and Lumen Research study comparing layouts of up to 15 ads per page with premium layouts of up to five on desktop and three on mobile found the share of ads viewed rose from 53% to 78%, according to Adweek. "More inventory does not create more impact, too many ads can dilute attention," said Mike Follett, chief executive of Lumen Research.
+Limitations and disputes
+The measures are not interchangeable. Long articles dilute Better Ads density, which divides by the full height of the main content, while a large anchor unit raises Chrome's on-screen figure for every second of the visit. Mediavine's 54% figure drew questions from publishers about whether comment sections counted toward content length, and the company did not publish its method.
+Chrome's numbers have their own gaps. Only pages that declare at least one authorised seller in ads.txt receive ad metrics, so sites selling solely through direct deals are absent. Detection relies on filter rules and script analysis, which may miss first-party or native placements. Chrome labels the metrics experimental, sets no targets and says they are not part of Core Web Vitals, as PPC Land noted when it reported that Chrome put publishers' ad loads on public record.
+Documentation also conflicts. Google's desktop ad experiences page lists the new "30% with a sticky video ad" rule but defines it using wording about "a mobile page". The Coalition's January 2026 press release carries a dateline of January 14, 2025, although its blog and archive date the update to 2026.
+Governance is a further point of contention. Google is a member of the Coalition, sells ads through AdSense and Ad Manager, and enforces the standards through Chrome, placing one company in the roles of standard-setter, seller and enforcer. Chrome's filter list covers Google's own AdSense and DoubleClick domains, according to the 2018 Chromium post, but Google still decides which sites fail.
+Ad density and adjacent terms
+- Ad load is the broader quantity of advertising per unit of content: minutes per hour in video, share of runtime in audio. PPC Land's ad load explainer treats density as the web-page form of that measure.
+- Ad count or ads per page counts units. Chrome's Ad Count metric is the average number of ads in the viewport; density weighs those ads by area.
+- Ad clutter describes the experience density produces. IAS defines it as impressions where too many simultaneous ads reduce the chance any one is noticed.
+- Frequency counts how often one campaign reaches one person, not how much of a page is advertising.
+Recent developments
+The largest change came on September 15, 2026, when Chrome added Ad Count, Ad Density and two Ad Weight metrics to CrUX, available through the CrUX API, the CrUX History API and the DevTools Ad panel. As of October 2026, Chrome's documentation says ad metrics are not yet in the CrUX BigQuery dataset, and Google has not said whether they will carry thresholds or feed into Search ranking.
+Timeline
+- January 19, 2012 - Google announces its page layout algorithm, demoting sites with heavy above-the-fold advertising.
+- August 24, 2016 - AdSense drops its three-ads-per-page limit in favour of a content-to-ads balance policy.
+- September 15, 2016 - Coalition for Better Ads launches at Dmexco.
+- March 22, 2017 - Initial Better Ads Standards list mobile ad density above 30% as a disruptive experience.
+- February 14, 2018 - Chrome explains its ad filtering, reporting that 42% of failing sites had fixed issues as of February 12.
+- February 15, 2018 - Chrome begins filtering ads on failing sites in North America and Europe.
+- July 9, 2019 - Chrome ad filtering extends worldwide.
+- August 2020 - Publisher Ads Audits for Lighthouse released, with a 30% ads-to-page-height audit.
+- September 26, 2023 - ANA, 4A's, ISBA and WFA publish an MFA definition including an ad-to-content ratio test.
+- February 13, 2024 - DoubleVerify introduces tiered MFA categories that weigh ad density.
+- December 6, 2024 - Mediavine announces a 54% cut in in-content ad density.
+- January 14, 2026 - Coalition adds desktop density limits of 50%, and 30% with a sticky video ad.
+- April 16, 2026 - AdSense replaces the ad load slider with maximum ad count and minimum distance settings.
+- May 2026 - Earliest date for assessing compliance with the new desktop density rules.
+- September 15, 2026 - Chrome adds an experimental Ad Density metric to CrUX.
+Related PPC Land coverage
+- Chrome puts publishers' ad loads on public record with 4 new metrics - How CrUX now measures ad count, density and weight for real sites.
+- Explaining Coalition for Better Ads - The standards body, its research and the 2026 desktop and mobile updates.
+- Explaining ad load - The broader measure of advertising per unit of content across media.
+- Google AdSense changes policy and removes the limit of 3 ads per page - The 2016 move from ad counts to content balance.
+- Google kills the ad load slider: AdSense banner ads get granular controls - Numeric count and spacing settings from April 2026.
+- Mediavine reduces in-content ad density by 54 percent in latest platform update - A managed network's density cut and publisher questions about it.
+- Explaining made for advertising - How high ad-to-content ratios define MFA sites.
+- DoubleVerif

@@ -1,0 +1,26 @@
+URL: https://cryptobriefing.com/cryptographer-says-claude-copied-mithril-design/
+TITLE: Cryptographer says Anthropic’s Claude presented her Mithril design as its own
+OUTLET: Crypto Briefing
+
+Sofía Celi says a scheme called Rime in Anthropic's batch of 222 AI-written cryptography notes is essentially a copy of work she co-authored.
+Anthropic released a large set of cryptography research written by its Claude AI just before Christmas. One of the human researchers whose work it seems to have drawn on noticed the resemblance almost immediately.
+Cryptographer Sofía Celi says a security design Claude calls “Rime” is “essentially a copy” of Mithril, a protocol she helped create. She recognized her own work in the first note she opened.
+What Anthropic published
+On December 22, Anthropic launched a GitHub repository called “anthropics/crypto-notes.” It holds 222 research notes credited to Claude.
+The repository is big. It contains roughly 193,000 files and takes up 2.7 GB, which is a lot of holiday reading.
+Each note comes with a plain-language README, a PDF, and formal proofs written in Lean. Lean is a proof assistant, a tool that checks mathematical arguments line by line so errors are harder to hide.
+The subjects run from practical post-quantum cryptography, including threshold ML-DSA signatures, to theoretical claims about circuit lower bounds in complexity theory.
+The repository README says the notes are provided “as is” with no warranty. The repository also does not accept pull requests or issues, so the usual GitHub routes for outside correction are closed.
+AI, tech, and the markets they move, in one daily briefing.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+The Mithril problem
+Mithril, which Celi co-authored, lets a group of people sign a digital document together without any single member holding the complete key.
+Celi’s complaint is about attribution. In the notes, Rime appears under Claude’s name and is not credited to the earlier human work she says it closely copies.
+Anthropic had not publicly responded to her claims as of December 25.
+Why attribution matters here
+Academic cryptography runs on credit. Researchers build careers on being the first to propose a scheme, and later papers are expected to cite where an idea came from.
+The “as is” disclaimer and the closed issue tracker complicate things further. Anthropic has published a large body of technical claims but shut the repository’s standard channel for reporting problems, so critics like Celi have to raise them elsewhere.
+What to watch
+So far, the dispute involves one note out of 222. The open question is whether other researchers will go through the remaining notes and find similar overlaps.
+Source: ZeroHedge
+Disclosure: This article was edited by Diego Almada Lopez. For more information on how we create and review content, see our Editorial Policy.

@@ -1,0 +1,25 @@
+URL: https://gigazine.net/gsc_news/en/20261225-gta6-on-pregnancy-test/
+TITLE: I successfully played GTA 6 on a tiny 160x80 pixel LCD panel, the same size used in pregnancy tests.
+OUTLET: GIGAZINE
+
+I successfully played GTA 6 on a tiny 160x80 pixel LCD panel, the same size used in pregnancy tests.
+The latest installment in the globally popular open-world game series, 
+I Played GTA 6 on a Pregnancy Test - YouTube
+Morph has prepared a digital pregnancy test called 'Clearblue.' Unlike typical pregnancy tests, it can display the test results in text on a small LCD screen.
+Digital pregnancy tests contain a small circuit board, battery, and LCD display. Since the original display was not suitable for displaying game footage, Morph decided to replace it with a different display.
+The replacement color display has a resolution of 160 x 80 pixels, with a total of 12,800 pixels. Compared to a 4K TV, the number of pixels is approximately 99.85% less.
+Morph used the 'ESP32-S3' microcontroller to control the video display.
+The system built by Morph is as follows: It captures video from GTA 6 running on Xbox Series X using an HDMI capture card, scales it down using custom software called 'MicroStream' running on a MacBook, transfers it to an ESP32-S3, and displays it on a small display.
+A board equipped with an ESP32-S3 and a display are connected using a flat cable.
+They actually succeeded in displaying footage from GTA 6. However, initially, it only produced about 0.5fps, meaning the video only updated once every two seconds.
+Therefore, Morph modified the graphics library to speed up the rendering process. In benchmarks measuring rendering performance to the display, they achieved a 206-fold speed increase, from 0.33fps to 68fps.
+Furthermore, by compressing the video captured on the MacBook into JPEG format frame by frame, we reduced the amount of data transferred to the ESP32-S3.
+Thanks to improvements to MicroStream, the video transfer speed has increased from 3fps to 6fps, and then to around 11fps. Ultimately, it seems that it's now possible to display GTA6 footage at speeds exceeding 12fps.
+Next, Morph modified the plastic casing of a pregnancy test kit.
+A color display has been incorporated internally. The circuit board with the ESP32-S3 is located outside the casing and is connected to the display via a flat cable.
+Thus, a pregnancy test kit capable of displaying GTA 6 footage was created.
+I immediately picked up an Xbox controller and started playing GTA 6 while peering at the small screen of the pregnancy test kit.
+Here's a comparison of the actual game screen and the image displayed on a pregnancy test kit.
+While it is possible to control the character, the screen is so small that players sometimes mistake trash cans for people or can't tell if there are cars on the road. Furthermore, they were completely unable to read the text displayed in the game.
+Morph rated the graphics at 1 out of 10 and the portability at 10 out of 10.
+Furthermore, the pregnancy test feature used in playing GTA 6 has reportedly become unavailable.

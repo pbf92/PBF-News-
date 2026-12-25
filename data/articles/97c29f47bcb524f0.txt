@@ -1,0 +1,66 @@
+URL: https://ppc.land/ad-refresh-rate/
+TITLE: Ad refresh rate
+OUTLET: PPC Land
+
+Ad refresh rate is the percentage of impressions that came from an advertising slot replacing its own content without the page being reloaded. A reader opens an article and leaves it on the screen. After 30 seconds the banner beside the text changes, and a second impression is recorded, though the reader has done nothing. The metric exists to show buyers how much of their delivery was created in that way.
+Amazon's traffic metrics reference describes it as "the percentage of begin to render impressions that were the result of an automatic refresh." The base is worth noting. It is not all impressions but those that had begun to draw on the device, the stricter count used for audited reports. The field kept its name when it moved from the old Amazon DSP (demand-side platform) reports into the new system. It has never existed for sponsored ads.
+How a slot refreshes
+A page contains a fixed number of spaces. The simplest way to sell more advertising is to add spaces, and the next simplest is to use each one twice. Publishers do this with a script that asks for a new ad when a condition is met.
+Google Ad Manager, a widely used publisher system, recognises three such conditions in its rules for declaring refresh.
+- User action. The visitor does something, such as applying a filter to a list of results
+- Event. The content itself changes, for example when a playlist moves to the next clip
+- Time. A clock runs out
+The first is the least contentious, because a new view of the page has in effect been created. The last is the most, because nothing has changed except the ad. Google sets a minimum of 30 seconds for the second and third types on websites, and recommends 60 in apps.
+Good implementations add a further test. They refresh only while the slot is on screen, so that ads are not replaced where no one can see them.
+Reading the number
+An illustrative campaign records 2m begin to render impressions, with an ad refresh rate of 18%. That is 360,000 impressions from reloaded slots and 1.64m from slots that were filled when a page opened.
+The value of those 360,000 depends on the site. On a live score page, where people stay for an hour, they may be perfectly good. On a slideshow stuffed with banners, they may be close to worthless. The metric identifies the mechanism. It does not judge the result.
+The rate is most telling when it is split by site or app. An average of 18% might be made up of many publishers at zero and a few at 70%. Those few deserve a closer look, together with their viewable rate and their click-through rate.
+Amazon's own rule
+Amazon does not only report refresh. It also limits it. The inventory policies for DVA+, the name under which the DSP is now sold, say that ad placements which "refresh faster than once every 30 seconds or refreshed when not in-view" are not eligible for demand. The version published on December 6, 2026 also lists auto-refreshing slideshows among the marks of made for advertising inventory, meaning sites built mainly to carry ads.
+The policy and the metric do separate jobs. The first is meant to keep out abusive refresh. The second reveals how much of the permitted kind remains.
+The blind spot
+The figure depends on honesty. A buyer's system cannot tell by itself whether an impression came from a fresh page or an old slot. The publisher has to say so.
+Amazon's methodology is explicit about this. It provides parameters that publishers can use to pass the information back. Where a publisher has not set them up, Amazon "will not be able to detect or report on traffic generated as a result of auto-refresh".
+The consequence is awkward. A rate of 0% has two meanings: that no slot was refreshed, or that nobody declared it. The publishers most likely to abuse the technique are the least likely to report it. The metric is therefore a floor and not an estimate.
+Origin and evolution
+Refreshing pages is an old trick. News sites in the 1990s and 2000s used code that reloaded the whole page every few minutes, which kept headlines current and also created impressions. As pages became more like applications, it became possible to change the ad alone.
+Rules followed the money. Buyers who paid for each impression discovered that some came from pages left open in a background tab. The Media Rating Council (MRC), which audits advertising measurement in the US, asks measurement companies to disclose auto-refresh, and exchanges began to require declarations from sellers.
+At Amazon the metric is one of the default columns in the Industry Standard report, the template that also contains its accredited measures. The company described its counting methods in more detail over the course of 2026. Unified reporting, in which the template now sits, became generally available on June 8 of that year.
+Why it matters
+Refresh changes what an impression is worth. An advertiser who pays $3.00 for a thousand impressions assumes a certain amount of attention behind each. If half come from the fourth and fifth ads in the same slot during one visit, the audience has seen the space so often that it may have stopped looking.
+It also affects reach. Impressions from refreshed slots tend to go to people who have already been shown an ad, so they raise frequency more than they raise the number of people reached. A campaign that wants breadth will find that a high refresh rate works against it.
+A worked comparison shows the cost. Two sites each sell 100,000 impressions at $3.00 a thousand. The first shows them to 50,000 people, two each. The second refreshes its slots and shows them to 20,000 people, five each. The price is $300 in both cases, yet each person costs $0.006 on the first and $0.015 on the second.
+For publishers the technique is a genuine source of income, and not always a cynical one. Long sessions on maps, games or live blogs offer few natural moments to load a new page. Selling the time in slices is one way to pay for them.
+Limitations and disputes
+There is no agreed threshold for what is too high. Amazon does not suggest one. Buyers set their own, if they set any.
+The 30-second minimum is itself a convention. Nothing in research shows that an ad has finished its work at that point, and critics of the practice regard any refresh without a user action as inflation. Supporters answer that an ad which has been in view for 30 seconds has had far more exposure than the one second required to count as viewable.
+Seasons and news cycles move the figure as well. During an election night or a cup final, visitors stay on one page for hours, and a site with an unchanged setting can post double its usual rate.
+The metric does not reveal the interval. A slot that changed after 30 seconds and one that changed after five minutes both count as refreshed.
+Coverage is limited to placements where the idea applies. Streaming television has ad breaks and not slots, and Amazon's own shopping pages load ads with the page.
+Ad refresh rate is not...
+Refresh interval. The time between one ad and the next in the same slot, for instance 30 seconds.
+Frequency. How often one person saw the campaign, from any source.
+Paid traffic rate. The share of impressions on visits that the publisher bought. Both describe how inventory was produced, but one concerns the slot and the other the visitor.
+Data refresh. How often a report is updated, a phrase with no connection to ads.
+Recent developments
+Scrutiny of such inventory has grown with the attention paid to made for advertising sites. A study by the Association of National Advertisers in June 2023 found that they took 21% of impressions and 15% of spending in the campaigns it examined, and rapid refresh is among their usual features.
+Amazon's policy update of December 2026 and its methodology of December 1 left the 30-second rule and the reporting gap side by side. Buyers can see the refresh that publishers admit to. For the rest they rely on filters, including outside data from Jounce Media and DeepSee, which Amazon uses when it checks traffic before bidding.
+Timeline
+- October 27, 2015: The MRC publishes its first guidelines on invalid traffic
+- June 19, 2023: The Association of National Advertisers reports on made for advertising sites
+- June 8, 2026: Unified reporting becomes generally available with the metric included
+- November 2, 2026: Amazon updates its traffic metrics reference
+- December 1, 2026: Amazon revises its measurement methodology
+- December 6, 2026: Amazon updates its DVA+ inventory policies, with the 30-second limit
+Related PPC Land coverage
+- Explaining made for advertising - The sites where rapid refresh is most common
+- Explaining begin to render - The type of impression on which the rate is based
+- Explaining viewability - Whether an ad, refreshed or not, could be seen
+- Amazon's ad counting rulebook now opens with what it sells - Amazon's description of its own measurement
+Summary
+Who: Publishers refresh the slots and declare it. Amazon Ads reports the share to buyers of display, video and audio campaigns.
+What: The percentage of begin to render impressions that resulted from an automatic refresh.
+When: Amazon's policy bars refresh more often than every 30 seconds, as stated on December 6, 2026.
+Where: In the delivery section of Amazon's traffic metrics and in the Industry Standard template.
+Why: Refreshed impressions can be worth less than new ones, and a buyer cannot see them in the ordinary count.

@@ -1,0 +1,66 @@
+URL: https://ppc.land/ad-external-id/
+TITLE: Ad external ID
+OUTLET: PPC Land
+
+Ad external ID is a dimension in Amazon Ads unified reporting that carries a reference code attached to an ad by the buyer, not by Amazon. The Ad ID is a number Amazon generates for every ad. The external ID is a text value an advertiser, agency or ad server writes in, so that a row of Amazon data can be matched to the same asset in another system: a creative management platform, a third-party ad server, a rights database or a client's media plan. It exists because a single piece of creative usually lives in several systems at once, and each of them numbers it differently.
+The field belongs to the ad attributes in the unified reporting dimensions reference that Amazon updated on November 11, 2026. In PPC Land's field-by-field reading of that reference, it is one of four ad fields, with format, size and language, that apply to DVA+ only. DVA+ is the AI-driven campaign type that buys across the programmatic platform called Amazon DSP until September 29, 2026, Sponsored Display and Sponsored TV. On Sponsored Products, Sponsored Brands and Sponsored Display rows, the column is empty.
+From creative to ad
+Unified reporting renamed Amazon's programmatic hierarchy to match its sponsored ads vocabulary. PPC Land put it in one line: "What DSP reports called an order is now a campaign. A line item is an ad group, and a creative is an ad." The reference records this for the identifiers. Ad ID carries the former DVA+ name "Creative ID", and Ad name the former name "Creative name".
+Ad external ID has no former name in the reference, and that absence is informative. Legacy DSP reports did expose external IDs, but at the order and line item levels. Funnel, a marketing data company, lists "Line item External ID" and "Order External ID" in its campaign, inventory and product DSP report types, next to creative columns such as "Creative ID", "Creative Ad ID", "Creative Size" and "Creative Type". No creative-level external ID appears in that list, in the creative glossary published by Teikametrics, a retail media software company, in June 2025, or in Amazon's own DSP self-service reporting guide from August 2022. Supermetrics, another data connector, marked its line item and order external ID fields deprecated on June 25, 2025.
+The value at ad level therefore appears to be newly exposed in reporting rather than carried over from an old column. That conclusion rests on third-party connector documentation and on what the reference omits. Amazon has not described the field's history.
+How the value gets there
+Amazon does not generate the external ID. Somebody has to send it, and the main route is the creative API. Amazon made its DSP campaign and creative APIs generally available on January 9, 2025, after a beta that began in October 2024, giving "self-serve advertisers and their partners" programmatic control of campaigns, ad groups, targets and creatives.
+Documentation of those endpoints, as reproduced by integration vendor withone.ai in an update dated February 25, 2026, shows the field directly:
+- POST /dsp/v1/adCreatives accepts an optional externalId described as "External ID for third-party association/tracking", with a minimum length of 1 and a maximum of 255 characters.
+- PATCH /dsp/v1/adCreatives/{adCreativeId} accepts the same optional field, described as "External ID associated with the creative (e.g., to map to a third-party system)", again capped at 255 characters.
+- POST /dsp/v1/adCreatives/list returns externalId in each creative object.
+The mandatory fields on creation are format properties, a hosting type and a language. The hosting type is either AMAZON_HOSTED, where Amazon serves the files, or THIRD_PARTY_HOSTED, where an outside ad server returns a tag. The external ID is not required in either case. The update documentation does not say whether an empty value clears it.
+This differs from the ad group. On PATCH /dsp/v1/adGroups, the same reproduction shows no externalId field at all, only an optional purchaseOrderNumber described as "Purchase order number (externalId)". At ad group level, "external ID" appears to mean a finance reference. At ad level, the documentation describes a technical mapping key. Amazon's own API reference could not be read for this article, so the comparison relies on the vendor's copy of Amazon's schema.
+Where it fits in the transaction flow
+The external ID plays no part in the auction and is not passed to publishers. It travels only between the buyer's systems and Amazon's reporting.
+Third-party hosting explains why such a key is useful. On May 30, 2024, Amazon consolidated its legacy "Third party" and "Third party mobile AAP" templates into a single third-party display format supporting 54 placement sizes, and added a THIRD_PARTY_DISPLAY ad experience to the creative API to help outside ad servers automate trafficking. When an agency traffics a tag from an ad server, the creative exists twice: once as a placement in the ad server, with its own ID, and once as an ad in Amazon, with Amazon's Ad ID. Writing the ad server's placement or creative ID into the external ID field lets impressions counted by Amazon be joined to impressions counted by the ad server without a hand-built lookup table.
+A worked example
+Consider a beverage brand running a holiday campaign through DVA+. Its creative agency produces six video spots and twelve display banners. Each video carries an industry identifier from Ad-ID, the US registry run by the Association of National Advertisers (ANA) and the American Association of Advertising Agencies (4A's). Each banner is trafficked through the agency's third-party ad server.
+When the trading desk uploads the assets through the API, it puts the Ad-ID code in the externalId of each video ad and the ad server placement ID in each banner's. Amazon assigns its own Ad IDs. A month later, a report of impressions and spend broken down by Ad ID, Ad name and Ad external ID can be loaded into the agency's warehouse and joined to talent usage records keyed by Ad-ID, and to ad server delivery logs keyed by placement ID. If a trader renames a video from "Holiday 30s v2" to "Holiday 30s final", the join still holds, because the external ID did not change.
+Sponsored Display rows in the same report show null in the column.
+Why it matters
+For advertisers with large creative libraries, the gap between creative operations and media reporting is expensive. Rotation, talent fees, rights expiry and testing all depend on knowing which asset ran where, and each platform invents its own IDs. A buyer-controlled key is the simplest way to carry one identity across them.
+The industry has pursued the same idea at a standards level. VAST 4.0, the Interactive Advertising Bureau's video ad serving template, introduced the UniversalAdId element in January 2016 to carry a registered creative code inside the ad tag. PPC Land's explainer on UniversalAdId traces how that element spread to older VAST versions through a 2024 addendum and how IAB Tech Lab's Ad Creative ID Framework, announced on June 11, 2024, set up a directory of registries. Amazon's external ID is a narrower, platform-specific version of the same principle.
+Timing adds pressure. Under the schedule Amazon published on November 12, 2026, legacy report creation and editing stop on December 17, 2026, and unmigrated reports and their history are deleted on January 31, 2027.
+Limitations and open questions
+Coverage is the first constraint. Ad external ID is one of 59 dimensions that, according to PPC Land, serve DVA+ alone. DVA+ itself is in US closed beta, with broader availability planned for 2027, so few ads can carry the value yet.
+Validation is the second. The field is free text up to 255 characters with no format check and no uniqueness rule. Two ads can share an external ID, and a typo reaches the report unchanged. It is not a registered identifier in the sense of Ad-ID or ACIF, which validate codes against a registry.
+Meaning is the third. Amazon's reference does not say what the field should hold. The creative API describes "third-party association/tracking", while the ad group's equivalent is documented as a purchase order number.
+History is the fourth. With no legacy creative-level column, there is no back data to migrate, and it is unclear whether values entered through the API before unified reporting will populate historical rows.
+Ad external ID is not...
+Ad ID. Amazon's own identifier for the ad, formerly the creative ID in DSP reports. The system assigns it and it is always unique. The external ID is assigned by the buyer and need not be.
+Ad group external ID. The comparable field one level up, on the ad group, formerly the line item. API documentation ties it to a purchase order number, a finance reference, not a creative key.
+Ad-ID. Despite the near-identical name, Ad-ID is an industry registry founded by the ANA and 4A's in 2003, issuing eleven-character codes for commercials. An Ad-ID code can be stored in Amazon's external ID field, but the two are not the same thing.
+UniversalAdId. A VAST element that carries a registered creative code inside the ad tag itself, readable by publishers and verification vendors. Amazon's external ID never leaves the buyer's account.
+Recent developments
+On November 11, 2026, Amazon published the dimensions reference that lists Ad external ID among 156 attributes, and PPC Land's analysis the next day placed it among the DVA+-only ad fields alongside format, size and language. The same week, Amazon set December 17, 2026 as the date legacy reports become read-only, with deletion on January 31, 2027. As of November 2026, Amazon has not published guidance on what values the field should contain.
+Timeline
+- 2003 - ANA and 4A's launch Ad-ID as a registry for advertising creative codes.
+- January 2016 - IAB releases VAST 4.0 with the UniversalAdId element.
+- December 12, 2018 - ANA and 4A's call for adoption of Ad-ID and VAST 4.1.
+- May 30, 2024 - Amazon consolidates DSP third-party creative templates into third-party display and adds THIRD_PARTY_DISPLAY to the creative API.
+- June 11, 2024 - IAB Tech Lab announces the Ad Creative ID Framework.
+- October 2024 - Amazon DSP campaign and creative APIs enter beta.
+- January 9, 2025 - Amazon DSP campaign and creative APIs become generally available.
+- June 25, 2025 - Supermetrics marks DSP line item and order external ID fields deprecated.
+- November 11, 2025 - Amazon Ads unified reporting opens in beta.
+- February 25, 2026 - Third-party reproductions of the DSP v1 creative schema show externalId, up to 255 characters.
+- June 8, 2026 - Unified reporting reaches general availability in the Ads Console.
+- September 29, 2026 - Amazon DSP name retired in favour of DVA; DVA+ enters US closed beta.
+- November 11, 2026 - Dimensions reference lists Ad external ID as a DVA+-only field.
+- December 17, 2026 - Legacy report creation and editing scheduled to stop.
+- January 31, 2027 - Legacy reports and unmigrated report data scheduled for deletion.
+Related PPC Land coverage
+- 85 of Amazon's 156 unified report dimensions apply to Sponsored Products - The November 2026 field-by-field count, including the four DVA+-only ad fields and the creative to ad renaming.
+- Explaining UniversalAdId - The VAST element for registered creative identifiers, Ad-ID and the Ad Creative ID Framework.
+- Amazon advertisers will lose unmigrated reports on January 31, 2027 - The legacy report shutdown schedule.
+- Amazon launches unified reporting system across advertising products - The November 2025 beta launch of unified reporting.
+- Amazon Ads unified reporting exits beta - and takes two old tools with it - General availability in June 2026.
+Summary
+Who: Advertisers, agencies and their ad servers or creative tools enter the value; Amazon Ads defines the field and returns it in reports. Creative operations, analytics and finance teams consume it.
+What: A unified reporting dimension holding a buyer-supplied reference for an ad, the unit formerly called a
