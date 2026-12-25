@@ -1,0 +1,79 @@
+URL: https://hackernoon.com/your-api-knows-your-app-does-it-know-your-ai-agents
+TITLE: Your API Knows Your App: Does It Know Your AI Agents?
+OUTLET: HackerNoon
+
+The platform signs a separate grant for each agent. The OAuth server decides access, and the document API checks the resulting access tokens.
+ 
+A document agent reads manuals, while a database agent queries tables. They can live in the same application without needing the same access.
+ 
+But if both can use one application credential, a receiving API may recognize the app without knowing which agent called. If the app is allowed to access the database, the document agent may be able to request that access too. A prompt telling it to read manuals does not, by itself, enforce the permission.
+ 
+You can restrict agents inside your application. Sometimes the receiving system also needs to recognize each agent and apply its own rules. Workload Authorization Grant (WAG) is a draft proposal for that case. It builds on OAuth, a framework for obtaining limited access to a service.
+ 
+The idea is to trust the platform that identifies the agents, then let the receiving server decide their access. I used a small local document service to test that separation: accept two new agent identities, allow reading and refuse deletion.
+First decide whether the app's identity is enough.
+If all your agents need the same access, and one application identity meets your requirements, ordinary OAuth may be enough. An agent can perform many tasks under one identity. A new report does not automatically need a new identity.
+ 
+Even when you need separate identities, WAG is not the only option. Separate OAuth clients can already identify agents. Client registration can be automated, and clients can authenticate with signed tokens instead of shared secrets.
+ 
+WAG changes what the receiving OAuth server must manage: it must not require a separate client registration for each agent. It can assess a new agent through its trust in the agent's issuer.
+Keep the OAuth token flow.
+Call the document agent A. Document API B is the interface A calls to request documents. The OAuth authorization server checks credentials and issues an access token, the credential A presents to B.
+ 
+In one common setup, you register the application and give it a client ID and secret. The ID identifies the app; the secret proves its identity. A uses them to request a token, then presents that token to B. This is the client credentials flow.
+B still has work to do. Authentication establishes who is calling; authorization decides what that caller may do. B validates the token, checks its expiry, and requires the permission for the requested action. It can verify a signed token or check a stored token record.
+ 
+Your own backend can provide the authorization server. A managed identity service is another option. These responsibilities do not require three separately hosted applications.
+Let the platform introduce the agent.
+The agent platform is the software that creates, runs, and tracks agents. It can be your own backend or a hosted product such as Claude Managed Agents. Calling a model API alone does not set up agent identity.
+ 
+The platform's grant issuer, called the workload identity provider, signs a WAG identifying one agent. Before signing, the platform needs to establish which agent is asking and check that it may obtain a grant. WAG leaves that process to the implementation.
+ 
+The receiving administrator configures the OAuth server to trust the issuer and its verification keys, and defines the access policy. Whoever controls that issuer can introduce new agent identities. The receiving server is therefore relying on the issuer's security as well as its signature.
+ 
+- The platform gives A a signed WAG.
+- A presents it to the OAuth server's token endpoint, its address for token requests.
+- The server verifies the grant and applies its own permission rules. If approved, it issues an access token for B.
+- A presents that access token to B. B checks it before returning a document.
+The grant goes to the OAuth server. The access token goes to B. WAG does not replace OAuth or make B's permission checks unnecessary.
+Ask for two permissions. Get one.
+I built the local example for the fictional Example Co. It tests two agent identities accessing documents, with no AI model or cloud calls. The document and database roles in the opening explain the design problem; this demo does not implement a database agent.
+ 
+The issuer checks predefined agent records before signing. This is not a production agent login process. The receiving OAuth server has one issuer trust registration and maps the role manual-review to docs:read, meaning permission to read documents.
+ 
+A requests docs:read and docs:delete. Its signed grant lists both. The receiving server still allows only reading because its local rule does not permit deletion.
+ 
+A named permission is called a scope. After verifying the grant, the code keeps a requested scope only if the local rule permits it and the issuer's optional scope list also allows it. Here, requested lists the scopes A asks for. permitted contains the locally allowed scopes, and asserted holds the issuer's list. A null list means the grant omitted it.
+const granted = [...new Set(requested)].filter(scope => permitted.has(scope)
+  && (asserted === null || asserted.has(scope)));
+if (!granted.length) throw new OAuthError('invalid_scope');
+ 
+The grant is a signed JSON Web Token (JWT). It carries statements called claims; the signature lets the server verify the signer and detect changes. The access token in this demo is an opaque random string. B looks it up in shared in-memory records and checks its expiry and scopes. It does not verify a JWT access-token signature.
+ 
+These are the recorded HTTP outcomes. 200 means success, 400 a rejected token request, 403 a refused API action, and 401 a credential the API did not accept.
+The tests also check altered signed claims, another customer’s tenant, invalid fields, and an unapproved agent named “Administrator.” A tenant identifies the customer organization. The name does not override the permission rule. Both successful agents have the same read-only role; this does not test different database or tool permissions.
+A blocked agent may still have a working token.
+The walkthrough then blocks new token requests from the first agent, agent/7f3d. The second agent, agent/b812, can still get tokens. But the first agent can also keep reading with its old access token until that token expires.
+This is the distinction an application needs to handle: refusing a new token does not automatically cancel a token already issued. Immediate cancellation would need an additional mechanism enforced by B. The walkthrough advances a test clock to show expiry; a separate test waits for real time to pass.
+ 
+The draft forbids refresh tokens for this grant. A refresh token normally obtains another access token. Here, the agent needs another accepted grant-based exchange. The demo also rejects reuse of an accepted grant, so it requires a fresh grant.
+Run the document example locally.
+Use Node.js 20 or later. The demo and all 17 tests pass on Node.js 20, 22, 24, and 26. Get the example and its tests on GitHub. From the repository root, open experiments/workload-authorization-grant, then run:
+node wag-demo.mjs
+node verify.mjs
+ 
+No third-party packages or cloud credentials are needed. The app opens two temporary HTTP servers on 127.0.0.1, your own computer. It signs grants using ES256, a digital-signature algorithm. The example URLs identify the intended parties; all actual requests stay local.
+ 
+In the token request, assertion carries the signed grant, as defined in RFC 7523, and resource identifies the document API, as defined in RFC 8707. The grant’s audience identifies the authorization server. The server receives the grant; B receives the access token.
+Choose the identity, then check the permissions.
+Before adding WAG, decide whether the receiving system needs to distinguish individual agents, whether it trusts their issuer, and how quickly existing access must stop after an agent is blocked. Separate identities alone do not isolate credentials. If one agent can obtain another's token, it may still use that access.
+ 
+As of December 15, 2026, WAG is an individual Internet-Draft, revision 02, not an approved IETF standard. It covers workloads acting as themselves; acting for a person is outside its scope.
+ 
+Anthropic’s December 8 announcement describes a public beta in Claude Tag and a private beta in Claude Managed Agents, with draft coauthors from Anthropic, Defakto, Okta, OpenAI, and Ping Identity. Its Managed Agents guide says Anthropic’s grants expire within 45 seconds and tells receivers to reject a grant that was already accepted. Claude Tag uses a different format. The draft still leaves open whether every receiver must reject a previously used grant.
+ 
+The demo’s issuer signs 45-second grants. Its receiver rejects grants whose lifetime exceeds 60 seconds. Access tokens last at most 45 seconds and never outlive the grant. The demo uses local HTTP and memory, with no production HTTPS, key rotation, distributed replay storage, or real-platform verification. It implements neither a vendor integration nor Model Context Protocol (MCP), which connects AI applications to tools and data.
+ 
+These are bearer credentials: possession may be enough to use them before expiry or rejection. A signature identifies the signer, not necessarily the presenter. Protecting those credentials remains an application responsibility.
+ 
+WAG helps the receiving server recognize the agent. Your permission rules determine what that agent can do, and how you handle tokens determines when its access ends.

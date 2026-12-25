@@ -1,0 +1,24 @@
+URL: https://cryptobriefing.com/carnegie-mellon-flashcua-openai-skydive/
+TITLE: Carnegie Mellon’s FlashCUA offers open-source rival to OpenAI’s Skydive for computer use
+OUTLET: Crypto Briefing
+
+The toolkit lets off-the-shelf open models control a desktop in real time, trading some accuracy for speed.
+Carnegie Mellon University researchers have released FlashCUA, an open-source toolkit that lets open AI models operate a computer in real time without any specialized training.
+FlashCUA running Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU. That is roughly twice as fast as OpenAI’s Skydive, which has been out for about a week.
+What FlashCUA actually does
+Pranjal Aggarwal and Sean Welleck of Carnegie Mellon’s L3 Lab introduced FlashCUA on December 22, 2026. Their changes are on the serving side, and the model itself is left alone. The team used three main tricks:
+- NVFP4 quantization, which stores model weights at lower precision to speed up computation.
+- Fused megakernels, which combine many GPU operations into fewer, larger ones.
+- Pixel-delta transmission over QUIC, which sends only the parts of the screen that changed instead of the full image each time.
+The Qwen4-35B-A3B model runs unmodified, so nobody has to retrain anything to benefit.
+Speed versus accuracy
+The speed numbers hold up in head-to-head reaction tests. There, the Qwen4-35B-A3B setup averaged 219 milliseconds per target, compared with 504 milliseconds for Skydive, or about 2.3 times faster.
+AI, tech, and the markets they move, in one daily briefing.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+On the OSWorld-50 benchmark, the FlashCUA configuration completed 37 of 50 tasks, a 75.8% success rate, with a median completion time of 6.36 seconds.
+Skydive scored 88.3% on the same benchmark. OpenAI’s agent still finishes more tasks; FlashCUA just finishes its attempts much sooner.
+Background: a very short head start
+OpenAI added Skydive to the ChatGPT desktop app for macOS on December 14, 2026, and for Windows on December 18. It is a proprietary product, and using it requires access through OpenAI.
+FlashCUA came out four days after the Windows release. It ships under the Apache 2.0 license, a permissive license that allows anyone to use the code, change it and build on it.
+Source: The Decoder
+Disclosure: This article was edited by Diego Almada Lopez. For more information on how we create and review content, see our Editorial Policy.
