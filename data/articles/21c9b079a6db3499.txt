@@ -1,0 +1,24 @@
+URL: https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic
+TITLE: Claude saved logins let it 'act as you' on websites while you're away
+OUTLET: The Next Web
+
+Claude can now store people’s website passwords and sign in for them. If users choose, it can do this without asking each time, even during scheduled tasks that run while they are away.
+Anthropic announced saved logins on Tuesday. The feature is in beta and is reaching US users on its paid Pro, Max, and Ultra plans gradually, according to its help page. It works on the web, on iPhones, and on Macs, where Claude has its own built-in browser. Claude’s Android and Windows apps do not support it yet.
+Two ways to sign in
+By default, Claude asks every time. The user approves each sign-in with a passkey, such as a face or fingerprint scan. Anthropic says this locks the password with a key that it does not hold.
+The other setting is “Always allow”. Claude can then sign in to that site without asking in most cases. Here, Anthropic holds the key that opens the stored password. A scheduled task needs approval only the first time it uses the login.
+“Claude can sign in and act as you on that site while you’re away,” the help page warns.
+Anthropic says it hides password fields from Claude and does not use saved passwords to train its models. Claude may still see a password if the website shows it on the page. Saved passwords expire after 90 days. Users cannot save logins for many banks, the company says.
+Some banks have their own rules. Spain’s BBVA is changing its contract to bar customers from sharing passwords with AI agents, from 24 February, BilbaoHiria reported.
+What critics and Anthropic say
+AppleInsider advised its readers to leave the feature off. Reporter Andrew Orr wrote that attackers do not need a password if they can trick an agent that is already signed in.
+“Don’t give them unrestricted access to your personal accounts,” Orr wrote about AI agents.
+Security experts call that trick prompt injection. Attackers hide instructions in a web page or an email, and the agent follows them. In July, security firm LayerX said it had used the method to make six AI browsers leak login details. One was Claude’s Chrome extension, which does not support saved logins.
+Anthropic addresses the risk in its safety guidance. It says its safety measures lower the risk but do not remove it, and that Claude could act on hidden instructions before the user notices. The company advises people to start with low-risk scheduled tasks. It tells them not to schedule ones that make purchases, send messages, or open sensitive files.
+Deleting a saved login does not sign Claude out. Its cloud browser can stay signed in for up to seven days after its last use, so users have to sign out separately. Anthropic says it emails users when a login is set to “Always allow”.
+How it compares with 1Password
+Claude could already use logins kept in 1Password, through a July integration. 1Password said at the time that passwords never reached Claude or Anthropic’s systems. It asks for approval at each sign-in.
+In November, security expert Alex Stamos said giving AI agents the passwords to your financial life was “totally insane”. He was talking about AI agents in general, before Anthropic announced this feature.
+Anthropic’s help page gives no date for a launch outside the US.
+Get the TNW newsletter
+Get the most important tech news in your inbox each week.

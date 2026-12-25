@@ -1,0 +1,62 @@
+URL: https://ppc.land/year/
+TITLE: Year
+OUTLET: PPC Land
+
+Year is a time dimension in Amazon Ads unified reporting. Added to a report, it groups every row by calendar year, so impressions, clicks, spend, purchases and sales from January 1 to December 31 are summed into a single line for 2024, another for 2025 and so on. It exists for the comparisons that a business makes once a year: annual budgets, agency contract renewals, retailer negotiations and the question of whether advertising on Amazon grew or shrank. Year is the coarsest grain Amazon offers that still cuts a period into units, and it is the only one, apart from a single summary row, that can reach the full six years of history in one request.
+Where Year sits in the unified report
+Amazon's unified reporting dimensions page, a Support Center reference updated on November 11, 2026, lists 156 attributes in 11 categories. The Time category holds eight of them: Date, Week, Day of month, Month, Year, Day of week, Hour and Date range. PPC Land's count found that all eight apply to DVA+, Sponsored Products, Sponsored Brands and Sponsored Display. DVA+ is the AI-led display, video and audio campaign type Amazon introduced on September 29, 2026, the day Amazon DSP (demand-side platform) was renamed DVA.
+Time is one of the few categories every major ad product shares. Amazon's documentation says that "when a dimension does not apply to an ad product, its value appears as null," which is what happens to deal fields on sponsored ads rows. Year always has a value. The same reference notes that Amazon does "not support Streaming TV Smart mode/ Sponsored TV yet," so as of November 2026 annual totals for Sponsored TV may be missing from a unified report.
+Year is the top of a ladder. Below it sit Month, Week, Date and Hour, each finer and each with a shorter memory. Date range, which states the report's start and end, is the only other field that shares Year's reach.
+How a yearly row is built
+A yearly row is an aggregate, not a separate measurement. Amazon records delivery and conversion events with timestamps, assigns each to a calendar day, and sums the days into years when Year is selected.
+Step one is the window. An analyst sets the report period in the Ads Console report builder or the Reporting API. Amazon's "Data availability in unified reporting" page, updated on November 17, 2026, gives Year 72 months of historical data and a maximum report pull of 72 months, according to PPC Land's reading of the page. Date range carries the same limits. Month also keeps 72 months of history but allows only 25 months per pull. Daily data keeps 24 months but allows 120 days per pull, and hourly data stops at 14 days.
+Step two is the grain. With Year selected, the report returns one row per year for each combination of the other dimensions. A campaign that ran from March 2024 to the present produces three rows: 2024, 2025 and 2026.
+Step three is the boundary. The 72-month window is a rolling one. A Year report pulled on November 20, 2026 reaches back only to November 2020, so the 2020 row covers about six weeks and the 2026 row covers about ten and a half months. Only 2021 to 2025 are complete. The month presets on the same page include "This year" and "Last year," and Year shares Month's presets, according to PPC Land; "This year" is a year-to-date figure, not a full year.
+Time zone decides the edge. Amazon's unified reporting pages reviewed here do not state a reporting time zone. The Airbyte connector documentation says reports are "generated relative to the target profile's timezone," a profile being one advertiser account in one marketplace. Under that rule, an ad click at 11pm on December 31 in Los Angeles belongs to the old year in a US report, even though it was already January 1 in Coordinated Universal Time.
+Attribution decides the rest. Unified reporting credits a sale to the date of the click or view, not the date of purchase. A shopper who clicks a Sponsored Products ad on December 28, 2025 and buys on January 6, 2026 adds a sale to 2025. Conversion data is restated at one, seven and 28 days after the event, according to PPC Land's guide to unified reporting, so a 2025 total pulled in the first week of January is still moving.
+Origin and evolution
+Amazon's own fiscal year ends on December 31, so its annual advertising revenue lines up with the Year dimension. Amazon's ad tools long lacked the grain. Version 3 of the sponsored ads Reporting API offered only SUMMARY and DAILY time units, according to Airbyte's documentation, so an annual figure meant summing daily rows elsewhere.
+The programmatic side gained time breakdowns first. On October 6, 2022, Amazon added a Time option to Amazon DSP campaign management tables with daily, weekly, monthly and day-of-week grains, according to Amazon's launch notice. Yearly was not among them.
+Unified reporting introduced yearly grain across products. Amazon opened the beta at its unBoxed conference on November 11, 2025, combining sponsored ads and DSP data in one report builder. The beta notice set history at "two weeks for hourly reporting, 15 months for daily or weekly reporting" and "up to six years for monthly, yearly, or summary-grain reporting." The product reached general availability on June 8, 2026, when Amazon also set the sunset of legacy Sponsored Ads and Amazon DSP reports. The November 17, 2026 data availability page then separated history from pull limits and confirmed that Year, alone with Date range, can use all 72 months at once.
+Why it matters
+Annual figures are the ones negotiated over. Agency retainers and joint business plans are typically set for a year, and the Year row has to reconcile with them.
+The grain also frames the size of the business being reported on. Amazon's advertising services revenue was $68.6 billion in calendar 2025 and $78.0 billion over the twelve months to September 30, 2026, PPC Land reported, against $2.95 billion in 2016. That trailing figure is not a calendar year, a distinction that matters when an advertiser compares its own Year rows with Amazon's disclosures.
+For long-term questions, Year is the cleanest route. A five-year trend built from monthly rows needs at least three requests under the 25-month cap; one Year request covers it.
+Limitations and disputes
+Event timing distorts annual comparisons. Prime Day ran in July in 2025 and from June 23 to 26 in the US in 2026. The shift moved spend between quarters: Amazon's ad revenue grew 10.9% in the third quarter of 2026, down from 26% in the second, and Amazon attributed the slowdown to "timing anomalies primarily related to Prime Day". Annual totals absorb that move, because both editions fall inside their calendar years.
+Years are unequal. 2028 is a leap year with 366 days. Retailers on the National Retail Federation's 4-5-4 calendar add a 53rd week roughly every five to six years, most recently in 2023, and their fiscal years often end in late January or early February. Amazon's Year follows the civil calendar, so a brand's finance year and its Amazon year cover different days.
+Methodology breaks fall on January 1. On January 1, 2026, Amazon applied shopping-signal attribution with shorter windows to view-tracked Sponsored Brands, vCPM Sponsored Display and some DSP campaigns, splitting ROAS reporting into two metric families. From January 1, 2027, DVA display ads on the Amazon Store will count an impression only once on screen, and Amazon expects 63% fewer impressions on average. The 2025, 2026 and 2027 Year rows therefore measure under three different rule sets for some products.
+Fields started at different times. Reach data begins on July 1, 2024, off-Amazon conversions on June 27, 2025 and ad variation fields on October 1, 2026, according to PPC Land's account of the data availability page. A Year report that includes them returns nulls or partial totals for earlier years rather than failing, which can make a metric appear to grow from nothing.
+Documentation conflicts. Amazon's 2025 beta notice and the June 2026 GA notice gave daily and weekly history as 15 months. The November 17, 2026 page gives daily history as 24 months. The page has no change log. The six-year figure for yearly data is consistent across all three sources.
+Commonly confused terms
+Year vs Date range. Both reach 72 months. Year cuts the period into calendar years; Date range returns one row labelled with the report's own start and end dates. A report from July 2024 to June 2026 shows three Year rows and one Date range row.
+Year vs Month. Month groups by calendar month and is usually paired with Year so that March 2025 and March 2026 do not merge.
+Calendar year vs fiscal or retail year. Amazon's Year runs January to December; many brands' fiscal years and NRF 4-5-4 retail years do not.
+Year vs trailing twelve months. A trailing figure, such as Amazon's $78.0 billion to September 2026, spans parts of two calendar years. The Year dimension never does.
+Recent developments
+Amazon published its data availability page on November 17, 2026, the first to list Year's 72-month pull limit separately from history; PPC Land reported it the next day. Five days earlier, Amazon revised the legacy shutdown: legacy reports become read-only on December 17, 2026 and unmigrated reports and their history are deleted on January 31, 2027. Year-end 2026 reviews will be among the first prepared mainly in the unified schema.
+Timeline
+- October 6, 2022 - Amazon adds daily, weekly, monthly and day-of-week time breakdowns to Amazon DSP campaign tables; no yearly option.
+- November 11, 2025 - Amazon launches unified reporting in beta, with up to six years of monthly, yearly and summary data.
+- January 1, 2026 - Shopping-signal view attribution takes effect for several Amazon ad products.
+- June 8, 2026 - Unified reporting reaches general availability; legacy sunset first set for December 31, 2026.
+- September 29, 2026 - Amazon DSP renamed DVA; DVA+ introduced.
+- November 11, 2026 - Amazon updates its dimensions reference; the Time category lists eight fields, including Year.
+- November 12, 2026 - Amazon moves the legacy report shutdown to January 31, 2027.
+- November 17, 2026 - Amazon's data availability page gives Year 72 months of history and a 72-month maximum pull.
+- December 17, 2026 - Legacy reports become read-only.
+- January 1, 2027 - On-screen impression counting begins for DVA display ads on the Amazon Store.
+- January 31, 2027 - Legacy Amazon Ads reports shut down.
+Related PPC Land coverage
+- Amazon limits daily unified reports to 120 days of its 24-month history - The November 2026 data availability page, including Year's 72-month history and pull limit.
+- 85% of Amazon's 156 unified report dimensions apply to Sponsored Products - Category-by-category count of Amazon's reporting dimensions, including the eight time fields.
+- Unified reporting - PPC Land's guide to Amazon's single report builder, its attribution and its deadlines.
+- Amazon launches unified reporting system across advertising products - The November 2025 beta that introduced yearly grain.
+- Amazon Ads unified reporting exits beta and takes two old tools with it - General availability in June 2026 and the first legacy sunset date.
+- Amazon advertisers will lose unmigrated reports on January 31, 2027 - The revised legacy shutdown timeline.
+- Amazon ad revenue growth drops to 11% after Prime Day moves to June - How a calendar shift in Prime Day distorted quarterly comparisons.
+- Amazon's $78bn ad machine now sets the defaults agencies buy inside - Amazon's annual advertising revenue series from 2016 to 2025.
+- Amazon tightens view attribution as ROAS reporting splits - The January 1, 2026 attribution change that breaks year-on-year series.
+- Amazon drops off-screen ads from impression counts, expects 63% fewer - The January 2027 impression counting change.
+Summary
+Who: Amazon Ads defines the Year dimension; advertisers, agencies, finance teams and data engineers use it for annual reviews across DVA+, Sponsored Products, Sponsor
