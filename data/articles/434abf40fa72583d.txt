@@ -1,0 +1,20 @@
+URL: https://www.techtimes.co.uk/anthropic-claude-saved-logins-browser-tasks-1811474
+TITLE: Anthropic Gives Claude the Ability to Save Passwords and Log In to Websites
+OUTLET: www.techtimes.co.uk
+
+Anthropic is giving Claude a more active role, allowing it to save website credentials and sign in for users during browser tasks.
+Users can enter their username and password through a sign-in card and choose whether the assistant should remember them. It is in beta and gradually rolling out to Claude Pro, Max and Ultra subscribers in the United States.
+How Claude's Saved Logins Work
+When Claude reaches a login page during a browser task, it displays a form where users can enter their credentials. They can select 'Save for next time' and choose between 'Ask every time' and 'Always allow'.
+The default setting requires users to approve each sign-in with a passkey, confirmed through a fingerprint, facial recognition, a device screen lock or a phone.
+'Always allow' lets Claude sign in to that specific website without asking each time. Anthropic says it can also support scheduled tasks.
+Once a user approves the first sign-in for a task, later runs can usually proceed without another confirmation. Users can save one login per site or choose not to save it.
+Where the Feature Is Available
+Saved Logins are rolling out on Claude's web version, its Mac application running macOS 15 or later, and its iOS app. It also works with Claude Duet, except on Android.
+The feature is not supported by Claude for Android or Windows, or by the Claude in Chrome extension. Anthropic has not announced an international rollout, so users in markets such as India may not have access yet.
+Not every website supports saved credentials. Anthropic says some logins, including those used by many banks and single sign-on providers, cannot be saved.
+Security and Privacy Questions Remain
+Anthropic says saved passwords are encrypted in transit and at rest using AES-256-GCM. Under 'Ask every time', an additional encryption layer uses a key unlocked by the user's passkey, which the company says it does not hold.
+Passwords are entered on the website's sign-in page rather than in the chat, and password fields are hidden from Claude. However, the assistant may still see a password if a website displays it on the page. When Claude uses its cloud browser, credentials are entered in a browser running on Anthropic's servers. Claude can view and interact with content available in the account.
+Deleting a saved password does not necessarily end an active website session. Anthropic says its cloud browser can remain signed in for up to seven days after last use. Saved passwords expire 90 days after they are saved, but users may need to sign out separately to end a session.
+The feature marks another step towards AI assistants completing multi-stage online tasks independently. However, the convenience comes with a trade-off: users must decide how much access Claude should have to their accounts, particularly when allowing automatic sign-ins for tasks that may run while they are away.

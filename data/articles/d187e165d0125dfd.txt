@@ -1,0 +1,29 @@
+URL: https://astig.ph/harvard-stanford-claude-conjecture-163-biochemistry-errors-2026/
+TITLE: Harvard and Stanford researchers say a Claude biology conjecture breaks basic biochemistry
+OUTLET: astig.ph
+
+Anthropic opened its Claude Conjectures catalog on Dec. 17 with an offer of up to $100 million in grants for scientists to test the leads, a bet that AI could give biology labs a head start. Within days, three researchers from Harvard and Stanford published a line-by-line rebuttal of one entry, saying the proposed mechanism runs into “obvious biological and chemical constraints.”
+The critique targets Conjecture #163, which concerns an E. coli enzyme called YgiC and a protein called YgiB encoded next to it. The authors are Zixiao Jolene Wang and Haoxuan Tang of Harvard and Abe Bohan Hou of Stanford, who list themselves as equal contributors.
+What Conjecture #163 proposes
+Anthropic’s catalog entry says bacterial ligases that attach spermidine to small peptides may also modify proteins encoded by neighboring genes. Its case rests on three pieces of evidence.
+- YgiC and YgiB are encoded next to each other in many bacteria. A C-terminal tail motif turns up beside 56.5% of ligase genes, against 2.05% of random control genes.
+- Of 9,719 tails encoded beside a ligase, 87.8% end in glycine or serine, compared with 13.2% of control tails.
+- In public mass spectra, the YgiB tail appears 856.62 or 1,099.78 daltons heavier than its sequence predicts, and the added group breaks apart in 243.158-dalton steps.
+From that, Claude proposed that YgiC might build a nylon-like chain of alternating spermidine and dicarboxylic acid units on the tail. The follow-up asks whether “YgiC might make every link.”
+What the critics say
+The blog, titled “Rethinking Claude Conjecture #163,” argues that the model asks one small enzyme to do three jobs at once.
+YgiC is 386 amino acids long with a single active site per monomer, the authors write. The precedents Claude cited each cover only one of those abilities: RimK repeatedly adds glutamate, and TryS attaches glutathione to both ends of spermidine. The synthetases that do all three run to more than 3,000 amino acids and split the work across separate domains.
+Their verdict on the inference: “The problem is not that a 386-aa enzyme could never perform these reactions. The problem is that Claude’s inference goes far beyond the available evidence and overlooks fundamental biochemical constraints.”
+The compartment problem
+The critique also faults the model for not resolving where the reaction would happen. YgiB is an outer membrane lipoprotein, while YgiC is a cytoplasmic protein, according to the studies the authors cite.
+If YgiB is modified before export, the added group would raise its net positive charge by roughly 4 to 7 units, which the authors say would make it harder to pass the Sec translocon. They write that Claude listed the compartment issue and the missing single-spermidine signal among its limitations, then “ignored all limitations” when proposing the mechanism.
+Their reading is simpler: the genes may be co-transcribed and functionally linked, with other enzymes doing the modification. They did not run new lab experiments, and they call the conjecture “more speculative than grounded.”
+What Anthropic had already said
+Anthropic’s own Conjecture #163 page carries both caveats. It notes that “a cytoplasmic ligase might not reach” exported tail proteins, and that the single spermidine YgiC adds in vitro “did not stand out in any of five datasets searched for YgiB.”
+The company defines conjectures as statements “supported by strong evidence, but that haven’t been confirmed by experiment.” It also says of its catalog: “Some will undoubtedly prove false; others may already be known to scientists.”
+Anthropic had not posted a response to the critique on the conjecture page as of Dec. 26. The critique covers one entry out of a catalog Anthropic describes as running into the hundreds.
+Why it matters
+The dispute tests how much weight labs should give AI-generated leads. Anthropic opened the catalog with up to $100 million for lab tests after saying its agents produced tens of thousands of candidate discoveries.
+It also lands as Anthropic faces questions about how far its systems can be trusted to reason on their own. Independent auditors found its internal AI agents could set up unmonitored deployments. The company also blocked pretraining research when it launched Claude Opus 5.6 and Sonnet 5.6 in December.
+Tang put the complaint more bluntly on X on Dec. 21: “We have found some critical biological errors in Anthropic’s Claude Conjectures. Blogpost release incoming. They are wasting everyone’s time.”
+(Image: Official artwork for Anthropic’s Claude Conjectures catalog. Credit: Anthropic.)

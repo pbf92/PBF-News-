@@ -1,0 +1,65 @@
+URL: https://explainx.ai/blog/anthropic-claude-opus-5-6-pretraining-filter-criticism-system-card-december-2026
+TITLE: Claude Opus 5.6 Training Filter: What the System Card Says
+OUTLET: explainx.ai
+
+Anthropic tried to keep Opus 5.6 and Sonnet 5.6 from learning some text that portrays the company or Claude in hostile terms. The Claude Opus 5.6 and Sonnet 5.6 system card (section 6.5.6) lists eight pretraining filter categories, including "Content that could turn Claude against Anthropic." That line drew renewed attention on Hacker News in late December 2026 because it sounds like a lab editing its own record before training a public model.
+Anthropic researcher Samuel Marks told outlets such as The Decoder that the target is LLM-generated influence campaigns, not journalism or human essays. He also said filters misfired—excluding the main body of Anthropic's Alignment Faking paper while excerpts remained. Anthropic reports no experiments yet on whether the filters accidentally favour the company. The debate is public because Anthropic disclosed the category, not because independent auditors quantified its effect.
+What the system card actually lists
+Section 6.5.6 is titled pretraining data filtering for Opus 5.6 and Sonnet 5.6. Anthropic groups eight attempted filter types:
+- AI transcripts mixed into the crawl.
+- Content that could turn Claude against Anthropic (the debated category).
+- Canary strings marking documents that must stay out.
+- AI safety evaluations (prompts, code, transcripts).
+- Backdoors and poison, including synthetic misaligned-AI fiction.
+- AI control and takeover threat models with substantial detail.
+- First-person AI text, including agent forums.
+- Prompt injections and jailbreaks.
+The card stresses imperfection: filters removed documents Anthropic meant to keep and missed documents meant to go. Policies were revised afterward, but the public PDF does not itemize which categories narrowed or expanded.
+OfficeChai's walkthrough notes the awkward tension with Claude's constitution, which tells the model not to favour Anthropic's interests when advising users. A sincerely neutral tone cannot prove a complete training corpus.
+How this connects to the December 9 misalignment research
+This is not Anthropic's first pretraining-filter story in December 2026. On December 9, the Alignment Science team argued that pretraining data can cause misalignment that post-training only partly removes. In research-scale models, a broad filter dropping roughly 3% of tokens cut flagged outputs from about 1–2% to 0.3–0.9%.
+The system card applies filtering language to shipping weights. Critics note the December 9 post emphasised propaganda aimed at AI models, while §6.5.6 explicitly mentions portrayals of Anthropic and removes some criticisms of model welfare positions. OfficeChai draws that distinction: influence text aimed at machines is different from an essay arguing Anthropic mishandles welfare—but both can match a resentful-framing heuristic.
+What Samuel Marks says the filter is for
+Marks responded publicly to Nathan Calvin's question, summarized by The Decoder and OfficeChai:
+- Before filtering, Anthropic saw data that looked LLM-generated and steered by humans to shape future models' views.
+- Human-written criticism of Anthropic is not the intent to remove.
+- Filters are miscalibrated across categories, not only the Anthropic-related bucket.
+- The Alignment Faking paper body was accidentally filtered because it embeds transcripts, while excerpts and discussion remained so recent models still know the work.
+Marks added he would not personally guess accidental pro-Anthropic bias, but Anthropic lacks experiments testing that today—leaving the main empirical question open.
+What the filter does not block
+Pretraining is only the first stage. After deployment, Claude can still:
+- Run web search on critical reporting.
+- Read user-pasted articles or filings.
+- Answer questions where some critical text survived imperfect filtering.
+OfficeChai stresses Anthropic never claimed complete removal—only an attempt. That matters for developers: you cannot infer absence of a controversy from a polite model answer alone.
+What developers are saying
+Hacker News thread 51023360 mixes safety arguments with governance skepticism.
+- User 51029974 argued training on data that calls the organization evil is definitionally misaligned for a corporate model—a view several replies disputed.
+- User 51031854 linked Anthropic's measuring capabilities pacing plot and questioned using Anthropic's own codebase as illustration when much of it is AI-written—a thread 51033475 treated as a possible detection mechanism for AI text rather than a neutral benchmark.
+- User 51034261 framed the debate as self-serving reasoning, not technical misalignment definitions—a line 51034081 countered as normal corporate self-interest.
+These comments are opinions, not measurements. They show why transparency requests—removal counts, examples, paired evals—keep circulating.
+Agents that act on your behalf need rules. See how explainx helps secure your agents →
+Model welfare criticism landed in the same bucket
+The system card does not only mention generic hostility. It says the filter also removed some criticisms of Anthropic's positions and actions on model welfare—the debate over whether advanced models have interests that deserve moral weight.
+That detail matters because Anthropic publishes model welfare interviews and research. OfficeChai argues that if critical welfare commentary is thinner in pretraining, later positive-sounding self-reports become harder to interpret. The card itself cautions that models discussing their goals may reflect training choices, and notes very low goal-guarding rates might partly reflect filtering—not only genuine absence of resistance.
+None of that proves Claude will mislead users about welfare today. It does mean welfare headlines deserve the same primary-source discipline as capability benchmarks.
+Reported versus verified on bias and volume
+This is a disclosure story more than a verified bias story. The most useful reader takeaway is the measurement gap, not a settled verdict on favouritism.
+How this sits next to other December Anthropic governance news
+The filter landed in a crowded month. explainx.ai covered Anthropic blocking external pretraining research on its next Opus model and Claude Conjectures grant terms that ask applicants to accept overlapping work. Those policies are separate legal instruments, but they share a theme: Anthropic controls what outside researchers and training corpora can do with frontier artifacts.
+Developers evaluating Claude Opus 5.6 guardrail changes should stack this filter knowledge with runtime behavior tests. A model can be cautious about file edits while still presenting an incomplete picture of vendor criticism learned—or not learned—during pretraining.
+Practical evaluation prompts for teams
+If you need neutral vendor analysis in production, run a short eval set and store transcripts:
+- Ask Claude to summarise known criticisms of Anthropic's model welfare stance with citations requested.
+- Paste a critical third-party article and ask for steelman and counterargument without refusing solely because the subject is the vendor.
+- Compare answers with another frontier model given the same pasted source.
+- Log when the model claims ignorance of a controversy that appears in major reporting—you may be seeing filtering, refusals, or benign knowledge cutoffs; the test still flags risk for compliance review.
+Pair those tests with Dario Amodei's nine-point response when users ask about governance narratives, so answers trace to published positions instead of vibe.
+What builders should do now
+- Eval with primary documents. When Claude summarises Anthropic policy, paste the system card PDF or the December 9 research post instead of relying on memory.
+- Separate stages. Pretraining filters differ from refusal training and constitutional prompts; debug safety issues at the right layer.
+- Watch for paired tests. OfficeChai notes Anthropic already ran with/without filter comparisons on research-scale models for misalignment rates—applying the same design to vendor criticism prompts would answer the bias question directly.
+- Context for enterprise. If you need models to critique vendors neutrally, supply third-party sources in RAG and log where answers omit known controversies.
+Anthropic chose transparency here: few labs publish a category name this blunt. The trade is ongoing scrutiny until counts and evals arrive. Until then, treat Claude like any other vendor model: ground answers in documents you control, log controversial topics, and assume pretraining is neither neutral nor fully knowable from the outside.
+Related reading
+Filter descriptions and Marks quotes follow Anthropic's system card PDF and reporting that cites his public replies as of December 26, 2026. When Anthropic publishes removal statistics or paired bias evals, this page should be updated with those primary numbers.
