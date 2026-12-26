@@ -1,0 +1,52 @@
+URL: https://www.tradingview.com/script/jGJubb2X-Reclaim-Value-Gated-Trend-Strategy-with-Volatility-Sizing/
+TITLE: Reclaim | Value-Gated Trend Strategy with Volatility Sizing by blitz_algo
+OUTLET: TradingView
+
+Reclaim | Value-Gated Trend Strategy with Volatility Sizing
+STRATEGY EXPLANATION
+Many trend systems buy as soon as price breaks a volatility band, even if heavy trading from the last decline still sits overhead. Reclaim asks three questions first.
+1. Which way is the trend?
+A ratcheting band (2.8 x ATR 14) turns up when price closes above the upper band and down when it closes below the lower one.
+2. Has price earned it?
+The strategy builds a volume profile for each trend leg and notes its Point of Control (POC), the price with the most volume. After an upturn, it buys only once price closes above the previous leg's POC. If it already has, entry is immediate.
+3. How much to hold?
+Position size is target volatility divided by recent realised volatility, capped at 100% by default. Calm markets get larger positions and turbulent ones smaller.
+Exit: a close below the trend line closes the position. Orders are decided at the bar close and filled at the next open.
+What makes it original: the profile is used as an entry condition tied to the previous trend leg, and the ribbon and panel show how large the position is, as well as its direction.
+FEATURES
+- Reclaim entry filter (can be switched off)
+- Volatility-based position sizing, resized when exposure drifts by more than 15% of equity
+- Live volume profile of the current leg
+- State-coloured candles and trend line
+- Status panel with size, volatility, exit level and gate
+- Optional short side (off by default)
+- Alerts for entries and trend-line breaks
+HOW TO READ THE CHART
+- Teal candles and line: long
+- Amber candles and line: the trend has turned and is waiting for the reclaim
+- Grey candles and line: flat
+- Rose candles and line: short (only if enabled)
+- Amber dots: the level price must close beyond
+- White step line: POC of the current leg
+- Profile on the right: volume by price for this leg; the white bar is the POC
+- Arrow label with a percentage: entry and position size
+- More solid ribbon: larger position
+- Exit line (panel): the current trend-line level. While flat in a downtrend, it is the level that would turn the trend up
+TIPS
+- Start on the daily chart, which is the only timeframe I tested
+- Lower the target volatility if the swings feel too large
+- Compare results with the reclaim filter on and off for your market
+- Judge it against buy-and-hold on drawdown as well as return
+- Set alerts to "Any alert() function call"
+WARNINGS
+- This is for education and research, not financial advice
+- In my offline tests, the later period trailed buy-and-hold on return and Sharpe ratio, with shallower drawdowns
+- The reclaim filter has not shown a consistent benefit
+- It can be whipsawed in sideways markets, and waiting for a reclaim can mean entering late
+- Price gaps can cause exits well below the trend line
+- Volume differs between exchanges and data feeds, so POC levels can differ too
+- Past results do not predict future results
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
