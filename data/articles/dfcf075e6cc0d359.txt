@@ -1,0 +1,23 @@
+URL: https://www.eurekalert.org/news-releases/1156811
+TITLE: Modeling current colorectal cancer screening status among adults aged 45–75 years in the 2024 BRFSS
+OUTLET: EurekAlert!
+
+Background and objectives
+We compared logistic regression, random forest, and extreme gradient boosting (XGBoost) for classifying current colorectal cancer screening status among U.S. adults aged 45–75 years.
+Methods
+We analyzed 2024 Behavioral Risk Factor Surveillance System data for 227,647 adults aged 45–75 years with determinable screening status. Data were split into stratified training and held-out test sets before imputation. Missing predictors were handled with 20 multiply imputed datasets; imputation and preprocessing were fitted in training data and applied to held-out data. Model performance was assessed using five-fold cross-validation and the held-out test set.
+Results
+In the test set, areas under the receiver operating characteristic curve were 0.771 for logistic regression, 0.778 for random forest, and 0.781 for XGBoost; corresponding areas under the precision-recall curve were 0.884, 0.888, and 0.890. Brier scores were 0.152, 0.153, and 0.149, respectively. At model-specific Youden thresholds, sensitivity ranged from 75.5% to 78.6% and specificity from 62.5% to 66.3%.
+Conclusions
+Overall, random forest and XGBoost provide only modest improvements over logistic regression for classifying current CRC screening status. Healthcare access and utilization factors are consistently among the strongest predictors, while performance remains weaker for identifying respondents who were not up-to-date. Future work should determine whether these models maintain their performance in other populations and time periods and whether their use improves the efficiency or reach of CRC screening outreach.
+Full text
+The study was recently published in the Cancer Screening and Prevention.
+Cancer Screening and Prevention (CSP) publishes high-quality research and review articles related to cancer screening and prevention. It aims to provide a platform for studies that develop innovative and creative strategies and precise models for screening, early detection, and prevention of various cancers. Studies on the integration of precision cancer prevention multiomics where cancer screening, early detection and prevention regimens can precisely reflect the risk of cancer from dissected genomic and environmental parameters are particularly welcome.
+Follow us on X: @xiahepublishing
+Follow us on LinkedIn: Xia & He Publishing Inc.
+Journal
+Cancer Screening and Prevention
+Article Title
+Modeling Current Colorectal Cancer Screening Status Among Adults Aged 45–75 Years in the 2024 BRFSS: A Comparative Evaluation of Ensemble Machine Learning Models and Logistic Regression
+Article Publication Date
+28-Oct-2026

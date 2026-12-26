@@ -1,0 +1,52 @@
+URL: https://www.storyboard18.com/digital/google-restricts-autonomous-browser-access-to-ad-platforms-for-ai-agents-ws-l-117383.htm
+TITLE: Google is restricting AI agents on its ad platforms: What does it mean for advertisers and agencies?
+OUTLET: Storyboard18
+
+The advertising industry is increasingly looking at artificial intelligence not just as a tool to create campaigns, but as technology that can plan media, execute buys, adjust budgets and optimise advertising performance with limited human intervention.
+However, Google's upcoming restrictions on autonomous browser access to its advertising platforms could introduce a new layer of complexity for this shift towards agentic advertising.
+In a customer notification sent by its Display & Video 360 (DV360) team, Google said it would update its Platform Program Policies from January 2027 to prohibit unauthorised autonomous browser access.
+The restrictions will cover AI agents, agentic browsers, cloud-based virtual machines and custom scripts that programmatically interact with Google's advertising interfaces.
+The policy covers platforms including Display & Video 360, Campaign Manager 360, Search Ads 360, Google Ad Manager, Ad Manager 360 and Authorized Buyers.
+Google has cited security, auditability and platform stability as reasons for the change. It has advised customers relying on third-party AI agents and automated browser workflows to transition towards official Google Marketing Platform APIs, Google Ad Manager APIs or other authorised integrations.
+But what exactly changes for the advertising industry, and could this affect the way agencies build their AI-powered media buying infrastructure?
+What is Google restricting?
+The key distinction is between an AI tool using an authorised integration to access an advertising platform and an autonomous agent independently navigating its web interface.
+For instance, an advertising agency may deploy an AI agent to monitor campaign performance, identify underperforming advertisements and recommend changes to budgets or bids.
+If the agent retrieves campaign information and executes permitted changes through an authorised API, that workflow can continue within the scope of the API's permissions.
+However, if the same agent logs into DV360, navigates its dashboard, extracts performance data and changes campaign settings through the browser interface without Google's permission, it would fall under the restricted activity.
+The policy also extends to traditional automation scripts. This means the restrictions are not limited to AI agents; existing non-AI automated workflows that access the interfaces in an unauthorised manner could also be affected.
+Does this mean Google is banning AI in advertising?
+No. Google's policy is not a blanket restriction on the use of artificial intelligence in advertising.
+The company is drawing a distinction between the use of AI to perform advertising-related tasks and the manner in which third-party tools access its platforms.
+Agencies can continue developing AI-powered tools for campaign planning, optimisation, reporting and execution, provided they use authorised methods of accessing the relevant platform functionalities.
+Google's Display & Video 360 API already supports several programmatic functions, including setting up campaigns, managing targeting, assigning custom bidding algorithms, uploading creative assets and retrieving campaign resources.
+The API uses OAuth 2.0 authentication and allows developers to build integrations that automate parts of campaign management.
+However, API access does not necessarily mean every action available on the web interface can be replicated through an API. Google's documentation, for instance, notes that certain YouTube & Partners resources can be retrieved through the DV360 API but cannot be created or updated through it.
+This could become an important consideration for agencies that have built automation around specific dashboard functionalities.
+What is it for Indian ad landscape
+Indian advertising agencies have increasingly invested in proprietary technology to bring media planning, campaign execution, optimisation and reporting under integrated systems.
+The objective is to reduce manual work across multiple advertising platforms and allow teams to make faster, data-led decisions.
+The development is particularly relevant to India's programmatic advertising market. According to the FICCI-EY Media and Entertainment Report 2026, programmatic advertising accounted for 42% of India's digital advertising expenditure in 2025, growing 19% over the previous year.
+For instance, ReBid has integrated multiple advertising channels into its marketing platform, including Google, Meta, LinkedIn, Snapchat, X and DV360. Its AI-powered optimisation system monitors campaign performance and recommends changes to budgets, bids and creatives.
+Madison Media has invested in its proprietary AI-led strategic media planning system MbrAIn, alongside Catalyst OS, its technology, data and automation backbone.
+Meanwhile, Indian ad-tech company ThinkResult executed a connected TV campaign using PubMatic's AgenticOS. According to the companies, the technology reduced campaign setup time from three to four hours to 30 minutes.
+The extent to which these systems depend on browser-based automation, rather than authorised APIs, will determine how much of their infrastructure needs to be reworked.
+Will agencies have to rebuild their AI tools?
+Not necessarily, but some may have to revisit their technology architecture.
+Agencies that already use authorised APIs and integrations for accessing campaign data and making changes may not need significant changes to their workflows.
+However, companies that rely on autonomous browsers, scripts or cloud-based virtual machines to interact directly with advertising dashboards will need to evaluate alternative methods.
+One potential challenge is API functionality. While APIs allow programmatic access to several campaign management functions, their capabilities may not always match every feature available through the user interface.
+Agencies may therefore need to work with technology teams to identify which existing workflows can be migrated directly and which require alternative integrations or manual intervention.
+There could also be engineering and compliance costs associated with rebuilding and maintaining these systems.
+Why is Google tightening control over autonomous access?
+Google has cited security, auditability and platform stability as the reasons behind the policy revision.
+Autonomous agents can perform multiple actions across accounts and campaigns with limited human intervention. This makes it important for platforms to establish how these tools authenticate, what information they access and which actions they execute.
+Authorised APIs provide a more structured mechanism for access, with defined permissions, authentication and programmatic interfaces.
+The change also raises a broader question about control over advertising infrastructure. As agencies develop independent AI systems to manage campaigns across multiple platforms, their ability to access individual advertising ecosystems becomes central to the value of those tools.
+Google's policy makes it clear that third-party automation cannot assume unrestricted access to its interfaces.
+What happens next?
+Google has advised customers using third-party AI agents, cloud virtual machines and custom scripts to transition their workflows towards authorised integrations.
+However, the company has not specified an exact implementation date in January 2027 or publicly detailed the process through which agencies can obtain permission for autonomous browser access.
+For advertising agencies and ad-tech companies, the immediate task will be to audit existing automation workflows and identify which systems depend on browser-based access.
+The larger industry question is whether the next phase of agentic advertising will be shaped only by how capable AI agents become, or equally by how much access advertising platforms are willing to give them.
+As AI moves from generating advertising recommendations to executing media buying decisions, access to platform infrastructure could become as important as the technology powering the agents.

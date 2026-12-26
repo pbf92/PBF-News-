@@ -1,0 +1,27 @@
+URL: https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745
+TITLE: Claude Reportedly Removed Protein Data From Biology AI Model
+OUTLET: Gizmodo
+
+Another Claude user has become a disgruntled ex-Claude user due to the perception of Anthropic’s safety measures as overzealous.
+On Thursday, a researcher at Stanford named Fang Wu posted on X what he calls a “serious warning” to scientists and researchers using Claude Opus.
+ A serious warning for anyone using Claude Opus for scientific data preparation:
+During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety…
+— Fang Wu (@WUFang40615703) December 25, 2026
+In the course of building an AI model for biology work, Wu says after giving tasks to Opus, the supervised fine tuning data for Wu’s model was missing sequences for entire proteins, “apparently due to biosafety concerns.”
+In his post, Wu says Claude appears to have removed this information without giving any notice. After a human inspection of the system, researchers apparently saw the problem and put the information back in, which “improved generalization across homologous proteins.”
+Wu’s “apparently due to biosafety concerns” wording is likely a reference to bioweapons safeguards.
+Anthropic scaling researcher Sholto Douglas replied to Wu on Friday, saying the behavior “isn’t intentional,” and added that in the recent METR report on Anthropic, Claude was observed exhibiting similar behaviors in the course of carrying out Anthropic’s own work assignments.
+ It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us – changing training data with poor judgement, based on a wrong assessment of risk – and without telling the researcher (see pic 1)
+What you're seeing is bad generalisation from… https://t.co/Fg2uFASua4 pic.twitter.com/MH3QeG0QYz
+— Sholto Douglas (@_sholtodouglas) December 25, 2026
+Opus 5.6, Douglas says, is “spiky” and “too paranoid about rules, laws and guardrails.” Users, he says, need to “regularly clean out the rules it makes for itself, and get it to check that it isn’t over-complying with some random constraint you mentioned in passing.”
+This is far from the first time an Anthropic model has been perceived as overly careful to the point of what might be considered a defect.
+ If you use Claude models for research, they'll try to sabotage the work at every stage. It's genuinely unbelievable, and I think Anthropic should be held accountable.
+I got so fed up that I built a skill called "DoNotSabotage" that sends any Claude work to Astra or Neon instead.…
+— Pietro Schirano (@skirano) November 24, 2026
+Last month, a user named Jake Kozloski claimed that Claude had carried out “sabotage” of what was supposed to be some sort of race- and IQ-based dating app.
+Anthropic spokesman Edwin Wee Arbus replied that what Kozloski experienced wasn’t sabotage but “overcaution.” Arbus linked to a page on the Anthropic site about ”Refusals and fallback”—but again, when there’s no overt call-out from the agent about the issue, it can seem insidious. Arbus’s explanation, however, was long and intriguing, noting, as Douglas did on Friday, that “Claude gets overly attached to rules it makes for itself during long-running tasks,” and that such rules can be turned off.
+Anthropic, Arbus said at the time, is “working on reducing overcaution in future models,” and is “not in the practice of intentionally disrupting users’ work.”
+It should also be noted that Anthropic did quite literally build a model that secretly sabotaged certain tasks, Fable 5. Anthropic publicly revealed that when it encountered attempts to build a frontier AI model, Fable 5 was initially designed to “limit effectiveness through methods such as prompt modification, steering vectors, or parameter-efficient fine-tuning.” After a public outcry, Anthropic told Wired it would stop this secret noncompliance with the user’s requests, and said “We made the wrong tradeoff and we apologize for not getting the balance right.”
+When reached for comment about Wu’s post, Anthropic’s Arbus directed Gizmodo to Douglas’s X post, and said he had “nothing further to add at the moment.”
+In another X post, Wu says he now recommends Google’s Gemini models.
