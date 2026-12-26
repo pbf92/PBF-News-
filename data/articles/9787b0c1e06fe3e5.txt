@@ -1,0 +1,66 @@
+URL: https://felloai.com/claude-usage-limits/
+TITLE: Claude Usage Limits: Session, Weekly and Message Caps
+OUTLET: Fello AI
+
+Claude usage limits run on two meters at the same time, and most people who get cut off mid-task only know about one of them. A five-hour session limit governs short bursts of work, while a separate weekly limit governs sustained use across every model. The exception is Ultra, the plan called Max 20x until 30 October 2026: verified Ultra accounts have no five-hour limit. Anthropic no longer publishes message counts for any plan, which is why the numbers floating around the web rarely match what you actually experience.
+This guide covers how each meter works, when they reset, how to check your own usage before you hit a wall, and what your real options are once you do. We have sourced every figure here from Anthropic’s own help centre and pricing documentation, and we flag clearly where Anthropic simply does not publish a number.
+The Key Takeaways
+- Claude runs two limits at once, a five-hour session limit that resets in full and a weekly limit that applies across all models. Verified Ultra accounts have no session limit.
+- Max plans have three meters, not two. Max and Ultra carry a second weekly limit that applies to Fable only.
+- Anthropic no longer publishes message counts. The help articles that once listed them have been removed.
+- Neither Fable 5 nor Fable 5.1 is in Pro’s included usage. Pro and Standard Team reach both through usage credits, and there is no one-time credit for 5.1.
+- Usage bundles cut the cost of overage. Anthropic’s last published list took up to 30% off, and discounts can now differ between accounts.
+- A limit reset is a free refill that Anthropic occasionally gives to eligible plans. If you have one, the Reset for free button is under Settings, Usage.
+How Claude Usage Limits Work: Two Meters, Not One
+Almost every complaint about Claude cutting people off traces back to one misunderstanding. There is no single allowance that empties and refills once a day. Instead there are two independent meters running in parallel, and hitting either one of them stops you dead.
+The first is the session limit. It is a five-hour window that starts with your first message and resets in full, built to absorb short, intense bursts of work, and it is the one most people mean when they say Claude cut them off. The second is the weekly limit, which catches sustained heavy use across a full week. Anthropic added that weekly layer in late August 2025, saying it would affect fewer than 5% of subscribers.
+Knowing which meter you hit changes what you should do about it. A session limit clears in hours, sometimes minutes. A weekly limit can strand you for days, and no amount of patience inside a single afternoon will shift it.
+What Is a Session Limit in Claude?
+A session limit is the amount of usage you can consume inside a five-hour window. Anthropic’s help centre puts it directly: “The period starts when you send your first message, and your limit resets in full five hours later.” You can see how much you have used and the time remaining under Current session in Settings, Usage.
+The start time is what trips people up.
+The window does not start at midnight or at any other fixed hour. It starts when you send your first message, and your whole allowance comes back at once five hours later, rather than ageing out bit by bit.
+When Does the Claude Session Limit Reset?
+There is no fixed clock time. Any page that gives you one is guessing.
+Because the window starts with your first message, your reset moment shifts with your own behaviour. Start work at 9am and your earliest relief arrives around 2pm; start at 11am the next day and it moves to 4pm.
+You do not need to calculate it yourself. When Claude blocks you it names the exact time in the error, and the usage dashboard shows the time remaining in your current session while you still have room.
+Anthropic’s blocking message reads “5-hour limit reached – resets [time].” On paid plans with credits available, you may instead see “5-hour limit resets [time] – continuing with usage credits.”
+Claude Message Limit: Why There Is No Fixed Number
+The most common way people search for this topic is Claude message limit, and it is the one question with no clean answer. Anthropic does not express its limits in messages, because two messages can differ in cost by orders of magnitude.
+Anthropic lists eight factors that drive how fast you burn through an allowance, and message count is not among them.
+They are message length, file attachment size, current conversation length, tool usage such as research or web search, model choice, effort level, artifact creation and usage, and multi-step tasks like running code, creating files or browsing websites. Building a Claude dashboard counts too: Anthropic says Claude Data (formerly Claude Dashboards) counts toward your plan's usage limits. So does Claude Duet: its morning brief and background check-ins draw on your weekly limit, though not on the five-hour one.
+That list explains the experience most people describe as inconsistent. A long conversation with three PDFs attached, running a high effort setting on a flagship model, can consume more allowance in ten messages than a hundred short questions to a smaller model. The smallest current model is Claude Haiku 5.5, released on 7 October 2026, and Anthropic's own model guide calls Haiku the lightest Claude model on your limit. Our Claude Haiku 5.5 guide explains which jobs it handles well enough to save your allowance.
+How Many Messages Do You Get on Claude Pro?
+Anthropic no longer publishes this figure. The help articles that once carried per-plan message estimates have been taken down, and the numbers still circulating on comparison sites point at pages that now return a 404.
+What Anthropic does publish is a relative measure. Its Pro plan documentation describes the plan as offering “more usage per session than the Free plan”, and Anthropic’s pricing page puts that at “at least 5x more usage per 5-hour session than Free”. The Pro page adds that the number of messages varies with message length, attached files, conversation length and the model or feature you use.
+Treat any hard message count you see elsewhere as an estimate built on a retired source.
+When Does Claude’s Weekly Limit Reset?
+Anthropic now gives each account its own fixed weekly reset. In its words, weekly limits “reset at a fixed time each week that is assigned to your account,” and the reset day and time stay the same regardless of when you start using Claude or when your subscription began.
+That makes the reset predictable for you but not for a guide: two subscribers can have different reset days, which is why competing guides disagree so sharply on this point.
+The practical approach is to stop trying to predict it and read it instead. Your usage dashboard reports weekly limit status alongside your current session, and that reading is authoritative for your specific account.
+Why Max Plans Have Two Weekly Limits
+This is the detail almost no guide mentions, and it changes how you should plan heavy weeks. Pro carries a single weekly limit that applies across all models. Max carries two: Anthropic’s Max plan page lists “a weekly usage limit that applies across all models, and a separate weekly limit for Fable.” Ultra has the same pair. Older versions of this guide quoted the second meter as Sonnet-only; Anthropic’s current pages tie it to Fable. Which of those two plans is worth paying for is a separate question, and our comparison of Claude Pro vs Max answers it.
+The consequence catches people out constantly. A Max subscriber gets blocked from Fable while still holding room on the general weekly meter, because Fable can use at most half of it. The reverse is not true: Fable draws on the general meter too, so when that one is spent, every model stops. If you have ever wondered why one model stopped working while another kept going, that is your answer. If a model vanished from the picker altogether rather than hitting a meter, that is a different problem: our running list of AI models discontinued in 2026 covers what Anthropic has retired and when.
+What Is a Claude Limit Reset, and Who Gets One?
+A limit reset is a free refill that Anthropic occasionally gives to eligible Claude plans, and you choose when to use it. The usage you have already spent comes back right away, so you do not have to wait for the clock. It does not raise your limits, and once you use one you cannot undo it.
+Anthropic’s limit reset help page gives no schedule and no list of eligible plans, so nobody can tell you when the next one is due. Two recent rounds went to paid plans only: the Claude Fable 5.2 launch offers in November 2026 and the holiday offer in December 2026.
+What Does a Limit Reset Restore?
+That depends on its type, and Anthropic lists three.
+- Five-hour reset: your session limit goes back to full.
+- Weekly reset: your weekly limit goes back to full.
+- Fable limit reset: you get back the weekly usage you spent on Fable models, and your five-hour limit, if you have one, refills completely. Weekly usage you spent on other models stays spent.
+Your normal weekly reset day does not move. The shared daily and weekly limits on some Team plans are not cleared, and usage credits you have already been billed for are not refunded.
+Where Is the “Reset for Free” Button?
+The button is under Settings, Usage, in the Limit resets section, on the web, in Claude Desktop and in the mobile app. Click Reset for free, then confirm with the same button. It also appears on the message you see when you reach a limit, but you can use a reset before you get that far.
+Claude Code does not show the button in the terminal or an IDE, but a reset you use in a browser or an app applies there too. If you have usage credits turned on, check Settings before you pay for extra usage. Anthropic said those accounts may not be offered its December 2026 reset when they reach a limit.
+Do Limit Resets Expire, and Can You Buy One?
+Yes, an unused reset expires on the date and time listed with the offer, and the date is shown under Settings, Usage. The Fable resets that eligible Max, Ultra and premium seat accounts received in November 2026, one to three each, last until 8 March 2027 at 11:59pm PT. Cancelling or downgrading ends an unused reset sooner, and Anthropic does not guarantee you get it back if you return.
+We found no way to buy a limit reset. As of 24 December 2026, neither Anthropic’s pricing page nor its help articles on limits offer one for money. What Anthropic sells is usage credits, which let you keep working past a limit but do not change when it resets.
+The Holiday 2026 Offer: Double Usage and One Reset
+For the holidays, Anthropic is doubling the usage on eligible paid plans. What you use counts at half the normal rate toward the five-hour and weekly limits, from 21 December 2026 at 11am PT until 3 January 2027 at 4pm PT. The holiday promotion terms cover Pro, Max, Ultra, Team and seat-based Enterprise plans on the web, desktop, mobile and in Claude Code, if the account or organisation was created before 21 December at 10am PT. They leave out the Free plan, the API, usage credits and usage-based Enterprise plans, and they let Anthropic end the offer early.
+Plans that started before that same cut-off also got one limit reset. It cleared both the five-hour and the weekly usage, Fable included, and it had to be used by 24 December 2026 at 11:59pm PT.
+How to Check Your Claude Usage Limit
+Checking takes about ten seconds and removes all the guesswork above. In the web and desktop apps, open Settings and then Usage. You will see how much of the current five-hour session you have consumed, how long is left in that window, and your weekly limit status.
+If you work in the terminal, run the /usage command in Claude Code instead. Anyone who regularly gets cut off should make this a habit before starting long work, not after being blocked.
+Claude Usage Limits by Plan
+The table below reflects what Anthropic actually documents.
+Where a cell says

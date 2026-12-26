@@ -1,0 +1,22 @@
+URL: https://www.eurekalert.org/news-releases/1157243
+TITLE: Glutamate-weighted MRI follows the brain's main excitatory messenger during vision and sharpens maps
+OUTLET: EurekAlert!
+
+Brain scans in hospitals and labs map activity by watching blood flow rather than nerve cells. Writing in The Innovation, Qicheng Lu and Yi Zhang of Zhejiang University report a magnetic resonance imaging method that instead follows glutamate, the brain's main excitatory neurotransmitter, during a visual task, producing maps more tightly confined to visual cortex than standard blood-oxygen-level-dependent (BOLD) functional MRI.
+Since the 1990s, fMRI has relied on BOLD contrast: active neurons set off local changes in blood flow, volume and oxygenation, and that vascular response stands in for neural activity. The proxy blurs localization because large vessels respond too, and it does not identify the messenger. Glutamate is released by roughly 90% of neurons during excitation, and spectroscopy studies report its concentration rising 2% to 4% during stimulation, but cannot place the change in space. Earlier attempts to pair fMRI with chemical exchange saturation transfer (CEST), a molecular MRI technique sensitive to glutamate at a 3 ppm frequency offset, targeted glucose in rats or pH in people; the human study found nothing, because fluctuating BOLD signals contaminate the CEST readout.
+The authors modeled the signal in three compartments, arterial blood, venous blood and brain tissue, with BOLD effects multiplying the CEST effect, and simulated the full time course. Because the response shape tracks blood-oxygen dynamics, glutamate information sits in the amplitude. To strip out the static asymmetry from glutamate already present at rest, they normalized the amplitude difference between negative and positive offsets to the temporal mean, a quantity called normalized response amplitude asymmetry (NRAasym).
+Seventy-four healthy volunteers aged 18 to 32 viewed an 8 Hz flickering checkerboard in a block design on a 3 Tesla scanner. Near glutamate's resonance (2, 2.5, 3 and 3.5 ppm), NRAasym was about 0.1% and exceeded the far-off-resonance control (p = 0.0032 at 3 ppm); at 10, 50 and 100 ppm it stayed near zero. Simulations matched that pattern only when tissue glutamate rose 3% during stimulation; with glutamate constant, predicted values fell below one-tenth of the observed level. Spectroscopy under the same task predicted 0.08%, close to the observed 0.10%; T2 increases above 3 ms or blood-pool effects did not reproduce the spectral shape.
+Acquiring each offset in a separate run, the team built a voxel-wise glutamate-weighted signal and mapped activation. The resulting map was smaller than the BOLD-derived M0 map and contracted inward. Its voxels fell within anatomically defined visual areas V1-V4 more often: 68.35% versus 57.38% (p < 0.01), a difference driven by V1, 49.44% versus 40.10% (p < 0.05), with no significant difference in V2-V4. Maps from the ±M0 control pair were significantly smaller (p < 0.001).
+The maps cover a single two-dimensional slice in healthy volunteers during one visual task, sampled every 3 seconds. The authors plan whole-brain three-dimensional acquisition and tests in epilepsy, where glutamate release is abnormal. Until then, the work is a proof of principle for a contrast that reports a neurotransmitter rather than its vascular shadow.
+Journal
+The Innovation
+Method of Research
+Experimental study
+Subject of Research
+People
+Article Title
+Direct mapping of neural activity via glutamate-weighted magnetic resonance imaging
+Article Publication Date
+4-May-2026
+COI Statement
+The authors declare no competing interests.

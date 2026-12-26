@@ -1,0 +1,28 @@
+URL: https://tech.yahoo.com/ai/claude/articles/claude-now-remember-website-passwords-014820721.html
+TITLE: Claude can now remember your website passwords and log in for you, but there’s a catch
+OUTLET: Yahoo Tech
+
+Anthropic wants Claude to do more than answer questions, write emails, and summarise documents. It now wants the AI assistant to log in to your favourite websites and get things done on your behalf, without making you enter your password every single time.
+The company is rolling out a new Saved Logins feature that lets users securely store website credentials so Claude can access accounts through its browser. Instead of stopping whenever a website asks for authentication, Claude can use the saved login to continue a task, whether that involves browsing a service, managing an account, or completing a multi-step workflow.
+The feature is currently in beta and rolling out gradually to Pro, Max and Ultra subscribers in the US. It works with Claude on the web, Claude for Mac running macOS 15 or later, Claude for iOS and Claude Duet, although the Android version of Duet is excluded. Claude for Windows, Android and Chrome do not support saved logins yet.
+It is a potentially useful upgrade, particularly as AI assistants move towards performing tasks rather than simply suggesting how users should complete them. But handing an AI assistant access to your accounts also raises an obvious question: how much control are you comfortable giving it?
+Claude can log in for you, even when you're not watching
+Setting up a saved login is relatively straightforward. When Claude encounters a website that requires authentication, users can enter their credentials and select the option to save them for future sessions. They then choose between two permission settings: Ask every time or Always allow.
+The default Ask every time option requires users to approve each sign-in using a passkey, verified through a fingerprint, face recognition, or device screen lock. Always allow gives Claude permission to sign in without asking for approval each time. This permission applies to the individual website, rather than every account a user accesses.
+You can now save logins for the sites you use with Claude.
+When a task needs one, Claude can sign in and keep going. By default, you approve each sign-in.
+Rolling out in beta on Pro, Max, and Ultra plans in the US. Works on Mac and iOS, in Claude and Claude Duet. pic.twitter.com/IsNd93kNpi
+— Claude (@claudeai) December 22, 2026
+The distinction becomes particularly important with scheduled tasks. Anthropic says Claude can use an Always allow login to complete scheduled tasks after the user approves its first use. Subsequent runs generally do not require another confirmation. In practice, that means Claude could access an account and perform an authorised task while the user is away.
+Anthropic says saved passwords are encrypted using AES-256-GCM, both in transit and at rest. However, the two permission modes use different protections. With Ask every time, a second encryption key is unlocked by the user's passkey, which Anthropic does not hold. With Always allow, Anthropic holds the encryption key.
+Convenience comes with a few important privacy questions
+Anthropic says passwords are entered directly into the website's sign-in page rather than being shared in the chat. However, the company acknowledges that Claude uses a browser running on Anthropic's servers when accessing websites through its cloud browser. Once signed in, Claude can see and interact with the contents of that website.
+There is another detail worth understanding: Anthropic can see the website and username associated with a saved login. It also warns that Claude may see a password if a website displays it directly on the page. Saved passwords are not used to train its models, according to the company.
+Saved passwords expire after 90 days, while cloud browser sessions can remain signed in for up to seven days after their last use. Users can manage permissions or remove credentials through Settings, under Capabilities and Saved logins.
+The feature could make autonomous AI agents considerably more useful, but it also makes permission management essential. Giving Claude access to a website is no longer just about letting it browse. It could mean allowing an AI to act as you. That convenience is appealing, but users should think carefully before choosing Always allow.
+RELATED COVERAGE:
+- Anthropic unveils Claude Duet, its answer to AI agents like Dots
+- Anthropic's Claude gets new Skills system to help you work smarter
+- I tested ChatGPT apps and I love these 5 heavy-hitters to ease the daily grind
+- Claude's new Apple Watch app lets you leave your phone behind (mostly)
+- Unity showcases AI vibecoding tools to build your next game, people warn of a flood of slop

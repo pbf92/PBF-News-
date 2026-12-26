@@ -1,0 +1,17 @@
+URL: https://www.a90skid.com/zlizz3r-releases-faster-startup-1-1-0-for-gta-vi-fan-launchers/
+TITLE: Zlizz3R releases Faster Startup 1.1.0 for GTA VI fan launchers
+OUTLET: A 90s Kid
+
+Zlizz3R’s Faster Startup 1.1.0 targets the wait before GTA VI gets going on unofficial PC launchers. The mod works with Vodka and larp-more-better, with its creator claiming a 67% improvement in startup loading, as reported by Tom’s Hardware.
+The report describes a combination of skipped waiting, fewer repeated file reads and fixes for failures along the startup path. The percentage is Zlizz3R’s claim; the concrete changes focus on getting through the launcher and into the game.
+What Faster Startup changes
+Tom’s Hardware details three main changes in version 1.1.0.
+- It automatically skips both the initial pause and the account screen that follows.
+- When using Vodka, the mod makes a single read of each item: Nvidia’s profile database and the shader files for both the game and the launcher.
+- It prevents the account screen’s “Failed to load” error after a long wait, along with the occasional crash after pressing “Play”.
+The file-reading change is the most specific technical detail here: it cuts repeated work from the startup sequence. Alongside the account-screen shortcut, that makes this an optimization of the route into GTA VI, rather than a claim about higher in-game frame rates.
+Unofficial PC projects meet Rockstar’s rules
+The catch is the platform context. According to Tom’s Hardware, several fan-built projects let players run GTA VI on PC without an official release, and Rockstar has yet to announce a launch date for the platform.
+The report also points to Rockstar’s modding guidelines, which aim to help players and content creators feel welcome, enjoy themselves and express their creativity. Those guidelines draw an explicit line around moving games onto unreleased platforms.
+“Do not modify our games to operate on consoles, hardware devices, or other platforms where they have not been officially released by Rockstar Games.”
+Tom’s Hardware also reports that Take-Two Interactive removed 3,007 GTA VI repositories on GitHub. That enforcement history puts the startup improvements in perspective: Faster Startup addresses practical friction in fan-made launchers, but those projects sit directly against Rockstar’s stated platform-modification rules.
