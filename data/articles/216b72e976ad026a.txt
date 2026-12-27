@@ -1,0 +1,81 @@
+URL: https://ppc.land/reranking/
+TITLE: Reranking
+OUTLET: PPC Land
+
+Reranking is the step in which a search system takes a short list of results it has already found and sorts them again with a slower, more careful model. It exists because of cost. A model able to read a query and a document side by side cannot be run over millions of pages in the instant a searcher will wait. It can be run over 50 or 100.
+The idea is almost three decades old. Google has described it under oath as part of web search, and it now helps to decide which passages are handed to the artificial intelligence (AI) models that write answers. The model that does the sorting is a reranker. A passage it drops is one the AI never reads.
+Two passes, two kinds of model
+The first pass, called retrieval, is built for speed and breadth. It usually combines two methods. Keyword search, most often with a formula known as BM25, scores documents on the words they share with the query. Vector search turns texts into lists of numbers called embeddings and returns those closest to the query's own list.
+Embeddings are quick because the work is done in advance. A bi-encoder converts each document on its own, long before anyone searches, so the query and the document meet only as two sets of coordinates. Much is lost in the compression.
+A reranker is typically a cross-encoder. It reads the query and one candidate together, as a single text, and returns a score. That lets it notice that a returns policy excludes the country named in the question, or that a product costs more than the limit the shopper set. Nothing can be prepared beforehand, since each score belongs to one pair. Ten million documents would mean ten million model runs for every query. A hundred candidates mean a hundred.
+What happens to a query
+In a typical system the sequence has five steps.
+- Expansion. The query arrives, and an AI assistant may split it into several. An analysis of five million ChatGPT sub-queries found an average of 2.1 per prompt
+- Retrieval. Keyword and vector searches run in parallel, each returning its own list
+- Fusion. The lists are merged, often with Reciprocal Rank Fusion (RRF). Each appearance earns 1/(rank + k), where k is a constant such as 60, according to Microsoft. A page ranked first in one list and third in another scores 1/61 plus 1/63, or 0.032
+- Reranking. The reranker scores the best of the merged list against the query
+- Cut. The top few are displayed, or passed to a language model as source material
+Steps two to five are the core of retrieval-augmented generation (RAG), the method by which AI models answer from documents instead of memory. A test published by Anthropic in September 2024 shows the proportions. Its system retrieved 150 passages and kept 20 after reranking. The share of relevant passages missing from the final 20 fell from 5.7% to 2.9% with better retrieval, and to 1.9% once a reranker was added, according to the company.
+Limits, scores and prices
+Commercial rerankers are sold as an interface that accepts a query and a list of texts. Their limits show how narrow the second pass is.
+- Microsoft: The semantic ranker in Azure AI Search rescores only the top 50 results and grades them from 0 to 4
+- Google Cloud: Its ranking API accepts up to 1,000 records per request and returns a score between 0 and 1. A field named topN sets how many come back. Recent models read 1,024 tokens per record, tokens being the word fragments in which AI models count text
+- Cohere: Rerank 5 handles 32,000 tokens for the query and document combined
+Cohere's more accurate Pro model costs $0.05 per million tokens, according to the news site MarkTechPost. At that price, scoring 100 candidates of 500 tokens each uses 50,000 tokens and costs a quarter of a cent, or $2.50 per thousand searches.
+Quality is judged on the order of the list. Mean reciprocal rank, or MRR@10, looks at where the first relevant result sits among ten: position four earns 0.25, position one earns 1. A second measure, nDCG@10, gives credit for every relevant result and more of it near the top.
+From Carnegie Mellon to ChatGPT
+An early version had little to do with precision. In 1998 Jaime Carbonell and Jade Goldstein of Carnegie Mellon University proposed reordering results to reduce repetition, so that a list would not say the same thing ten times. In 2006 a team led by Microsoft described nested rankers, each one sorting only the best results of the one before.
+Google put the principle to work in RankBrain, launched in 2015. Pandu Nayak, a Google search executive, testified in the US antitrust trial in October 2023 that RankBrain looks at the top 20 or 30 documents, according to Search Engine Land. It was too expensive to run on hundreds or thousands.
+The modern form dates from January 2019. Rodrigo Nogueira and Kyunghyun Cho used BERT, a language model released by Google, to rescore passages and beat the previous best result by 27% on MS MARCO, a standard test, measured by MRR@10. Four years later another group showed that ChatGPT and GPT-4 could sort passages when simply asked to. This approach is called listwise, because the model sees many candidates at once. Cohere began offering reranking as a commercial interface in June 2023.
+Where marketers meet it
+AI search is the most visible case. In August 2025 the researcher Metehan Yesilyurt found a reranker named ret-rr-skysight-v3 in ChatGPT's configuration, along with a setting that favours fresh content. Such settings are snapshots and may have changed since.
+Google's AI products can take a shorter route. Court filings describe FastSearch, which grounds Gemini in web pages. It is quicker than Search because it retrieves fewer documents and leans on one main signal, and Google accepts that the results are of lower quality.
+Retail uses a commercial variant. Criteo's shopping service for AI assistants, announced in February 2026, finds products with a bi-encoder and then reorders them using sales data. The company claimed a 60% gain in relevancy from its own tests, but had no figure for the effect on sales.
+Advertising has the same funnel under other names. Meta's Andromeda cuts tens of millions of ads to a few thousand before larger models rank them.
+Control is uneven. On the buy side, advertisers and agencies are given no reranking setting by ChatGPT, Google or Meta. Retailers and publishers that run their own site search or archive assistant choose the model, the number of candidates and the cut-off.
+Where it falls short
+A reranker cannot rescue what the first pass missed. Microsoft says so plainly of its own product, which cannot go back to the full collection of documents. Rewriting a page to please AI models can therefore backfire at both stages. In one test covered by a survey of 45 studies, changes to body text alone cut presence in the top 20 by about 9%, and in the top 10 after reranking by 16%.
+Giving a reranker more to read is no cure. Researchers at Databricks and the University of Illinois found that quality rises at first and then declines as the candidate list grows. At the largest sizes, recall fell below that of plain retrieval in 53.3% of the academic tests and 44.4% of the corporate ones. One model placed a patent for a dishwashing device fourth in answer to a medical query.
+Speed is a second constraint. Ranking 100 documents with a conventionally tuned language model took 2.1 seconds in tests by Google DeepMind, whose BlockRank method cut that to 448 milliseconds.
+Manipulation is a third. A language model that sorts pages also reads them, including any instructions hidden inside. A February 2026 paper showed that such text can change the order, though some model designs resisted strongly.
+What reranking is not
+- Retrieval decides which documents are considered at all. Reranking only changes their order, or drops some
+- Reciprocal Rank Fusion merges lists by position. It never looks at the text
+- Ad Rank is the value Google Ads uses to place ads in an auction, and it includes the advertiser's bid. A relevance reranker has no bid to weigh
+- Re-ranking in recommender systems is a final layer of filters and rules for freshness, diversity or fairness, according to Google's developer course. It may involve no reading of text
+Recent developments
+Rerankers are starting to cut as well as sort. Cohere's Rerank 5, released on October 21, 2026, can return only the relevant passages inside each document. Its scores are calibrated, meaning that one threshold should work across different queries. The benchmarks are the company's own.
+Security work has moved to the same point in the chain. A paper by Google researchers, submitted in November 2026, puts a filter between retrieval and the model that writes the answer. It reduced rigged pages in the top ten by 83% in tests, and does not say whether any Google product uses it.
+Disclosure lags behind. An OpenAI help page that appeared in December 2026 names relevance, recency and intent as factors in ChatGPT search. It gives no weights, and it does not mention reranking.
+Timeline
+- 1998: Jaime Carbonell and Jade Goldstein publish a reranking method that reduces repetition in results
+- 2006: A Microsoft-led team describes nested rankers that sort progressively shorter lists
+- 2015: Google launches RankBrain
+- January 13, 2019: Nogueira and Cho submit their paper on passage reranking with BERT
+- April 20, 2023: A paper shows that ChatGPT and GPT-4 can act as rerankers
+- June 28, 2023: Cohere lists its rerank interface in its release notes
+- October 2023: Pandu Nayak testifies about RankBrain in the US antitrust trial
+- September 19, 2024: Anthropic publishes test results for retrieval with a reranker
+- November 18, 2024: Researchers at Databricks and the University of Illinois report that long candidate lists can harm quality
+- August 2025: A reranking model is identified in ChatGPT's configuration
+- October 2025: Google DeepMind researchers publish BlockRank
+- December 11, 2025: Cohere releases Rerank 4, with a limit of 32,000 tokens
+- February 18, 2026: A study documents prompt injection against language models used as rankers
+- October 21, 2026: Cohere announces Rerank 5
+Related PPC Land coverage
+- Explaining retrieval-augmented generation - The wider process in which a reranker trims the candidates
+- ChatGPT configuration files reveal sophisticated search ranking mechanism - The settings that named a reranking model and a freshness score
+- OpenAI names three ChatGPT search ranking factors. Authority isn't listed - What the company discloses about how results are ordered
+- Google DeepMind develops efficient document ranking method through attention optimization - BlockRank and its speed tests
+- AI Mode, FastSearch, and the antitrust case that exposed how Google works - The faster, lighter search behind Google's AI answers
+- Criteo's AI shopping service outperforms text-based rivals by 60% as commerce data trumps semantic matching - Product reranking based on sales
+- What ChatGPT actually searches for: 5 million fanout queries analyzed - Sub-queries and how their results are merged
+- Survey of 45 studies finds GEO rewrites can cut a page's AI retrieval 16% - Evidence on page edits and visibility after reranking
+- Google researchers' filter cuts rigged pages reaching AI by 83% in tests - A filter placed before the answer model
+- Andromeda - The first stage of Meta's ad selection
+Summary
+Who: Search engines, AI assistants, retailers and publishers with their own search tools run rerankers. Cohere, Google Cloud and Microsoft are among those that sell them.
+What: A second sorting of search results, in which a slower model scores a short list of candidates against the query.
+When: Described in research by 1998, in its present form since January 2019, and offered as a commercial interface since June 2023.
+Where: Between the first retrieval of documents and the results page or the AI model that writes an answer.
+Why: The most precise models are too slow and costly to run on every document, so they are kept for the few that matte

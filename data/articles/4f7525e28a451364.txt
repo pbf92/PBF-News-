@@ -1,0 +1,80 @@
+URL: https://ppc.land/reconciliation/
+TITLE: Reconciliation
+OUTLET: PPC Land
+
+Reconciliation is the process of comparing the records that a buyer, a seller and their technology suppliers each keep of the same advertising campaign, then agreeing on one set of numbers for payment. It exists because digital ads are counted several times, by machines that share neither a clock nor a method. The seller's system says ten million ads ran. The buyer's says nine million. Only one invoice can be paid.
+The work sits after delivery and before payment, and usually follows the calendar month. It involves matching what was planned, what was bought and what was delivered, then aligning the money so that supplier invoices and client bills reflect what happened.
+Several counts of one campaign
+A directly sold campaign leaves at least three records. The order, often called an insertion order, states the price, dates and volume. The publisher's ad server, the software that selects and delivers ads, logs what it sent out. The agency's own ad server logs what it saw arrive. A verification company may add a fourth count.
+The logs differ for ordinary reasons. Systems count at different moments in the loading of an ad. Time zones cut the day in different places. Invalid traffic, meaning activity from bots and other sources that should not be billed, is removed by different filters. Ad blockers and slow connections stop some ads between one server and the next.
+Google's guide to report discrepancies in Ad Manager, its publisher ad server, puts the acceptable gap at less than 2% when the ad comes from its own Campaign Manager 360, and less than 20% when it comes from another company's server.
+How it works, step by step
+- Choose the referee. The order names the controlling measurement, the system whose count will be used for billing.
+- Collect. At the end of the period, each side exports delivery and cost for every line item, the unit of an order that carries its own price and dates.
+- Align. Reports are set to the same dates, time zone, currency and line items.
+- Compare. Gaps are measured line by line. Small ones are accepted, large ones are investigated.
+- Deduct. Non-billable delivery comes out, such as invalid traffic or ads shown in the wrong country.
+- Settle. The invoice is corrected, a credit is issued, or the seller runs free ads, known as a makegood.
+On the buy side, the job belongs to advertising operations and media finance teams at agencies, often inside Prisma, the order and billing software owned by Mediaocean. Google's Display & Video 360, a demand-side platform (DSP) used to buy ads automatically, produces one invoice a month for connected Prisma customers. Prisma then sets booked budget against invoiced amount and highlights the difference.
+Publishers run the mirror image, checking their ad server against what each buyer or exchange reports. Figures seen during the month are provisional. Ad Manager earnings stay estimates until month end, when Google adjusts for invalid clicks and impressions. AdSense posts the finalized amount on the 3rd of the following month.
+The 10% rule
+Direct deals in the US have long leaned on one number. Version 3.0 of the standard terms from the Interactive Advertising Bureau (IAB) and the agency association 4A's, dated 2010, deals with it in section XIII(d). If the controlling count is the lower one and the gap exceeds 10% over the invoice period, the two sides must try to reconcile. Below that level, the controlling count simply stands.
+If the effort fails, the agency has two choices. It can treat the gap as under-delivery and seek a makegood. Or it can pay on the controlling count plus 10%.
+New contract language arrived in 2026. The IAB's Direct Buy Addendum, final in May, keeps the 10% trigger but drops the fixed 10% top-up. Parties may agree a reasonable adjustment, use the other source, or declare under-delivery. Where the order is silent, the system that renders the ad controls. What remains after deductions is called net qualified deliverables, and that figure is the basis for the bill. Use of the terms is voluntary.
+A worked example
+Take an order for 10 million impressions at a CPM, or cost per thousand impressions, of $5. The full price is $50,000. The publisher's server records all 10 million. The agency's server, which controls, records 8.7 million.
+The gap is 1.3 million, or 13% of the publisher's count. Under the 2010 terms, a failed reconciliation could end with payment on 8.7 million plus 10%, which is 9.57 million impressions, or $47,850.
+Now suppose the agency had counted 9.2 million. The gap is 8%, so nothing is triggered and the invoice is $46,000. The publisher earns less from the smaller discrepancy, a side effect of having a cliff at 10% (PPC Land calculation).
+Reconciliation in automated trading
+Programmatic buying, where ads are auctioned one at a time, replaces the single order with millions of small transactions. OpenRTB, the protocol most exchanges and DSPs use, separates three events. The win notice (nurl) says a bid won. The tracking pixel says the ad loaded. The billing notice (burl) says the exchange now considers the impression payable.
+The billing notice brings "minimal discrepancy" for display ads, according to the implementation guide from IAB Tech Lab, which maintains the protocol. Win notices, it says, should never be used to count impressions. The guide suggests retrying a failed call, for example every 10 seconds for a minute, and warns that the two sides may cut off decimals differently when prices are multiplied.
+Even so, the notice is not the last word. Google tells exchanges in its Open Bidding program not to reconcile against Ad Manager's billing notice, because it fires before later adjustments. They are pointed to the billed impressions metric, in reports run three days after the activity.
+Which log wins also changes. In direct buying, the buyer's server often controls. In exchanges, the seller's platform may: Criteo's Commerce Grid bills from its own logs, and a DSP's report does not override them unless a contract says so.
+Origin and evolution
+The problem is as old as third-party ad serving. The first industry terms, issued in 2001, did not cover discrepancies. Gaps of 5% to 10% were then typical, and DoubleClick had about 30 engineers working on them, according to an InternetNews report that April. Version 2.0 followed on April 29, 2002, with language on outside ad servers and the 10% line.
+Mobile widened the gap. An IAB paper from September 2013 put mobile discrepancies at anywhere from 5% to more than 50%. The billing notice was added with OpenRTB 2.5, announced on November 16, 2016.
+Why it matters
+Reconciliation decides what a CPM really was. It also shows how much of the supply chain can be traced. When the UK advertiser body ISBA and PwC tried to follow impressions from advertiser to publisher in 2020, they matched 12% and could not attribute 15% of spending. Their second study, published in January 2023, matched 58% and cut the unexplained share to 3%.
+Timing matters too. An agency that closes its books before the figures settle bills its client on a number that can still move.
+Limitations and criticisms
+- The threshold hides losses. James Curran, then chief executive of the data company Staq, argued in 2015 that gaps below 10% are in effect ignored, although 10% of a global industry is a large sum.
+- The base is undefined. The 2010 clause does not say which count the 10% is a percentage of. A gap of 1 million between 9.5 million and 10.5 million is 10.5% of one and 9.5% of the other.
+- Agreement is not accuracy. Two systems can match perfectly and both include fraudulent traffic.
+- Some sellers hold the only count. On large self-service platforms, the company that sells the ad also measures it and writes the bill.
+Reconciliation is not...
+- Discrepancy. That is the gap between two counts. Reconciliation is the work of explaining and settling it.
+- An audit. An auditor is independent and examines contracts, fees and data after the event. Reconciliation is routine and done by the parties themselves.
+- Identity reconciliation. PAIR, or Publisher Advertiser Identity Reconciliation, matches encrypted customer lists. No invoices are involved.
+- A non-GAAP reconciliation. In company results, this is the table linking a measure such as adjusted EBITDA to official accounting figures.
+Recent developments
+Amazon Ads opened a beta feed on December 24, 2026 that puts the gap in plain view. It delivers campaign cost after reconciliation with supply partners, next to the existing "cost as served". The settled figure usually arrives about a month later, and a date stays open to correction for 70 days.
+Software companies are automating the paperwork. Microsoft's search invoices have flowed electronically into Prisma since an announcement on November 4, 2026. The IAB, for its part, released Campaign Data Standards 1.0 for comment on May 14, seeking common names for placements and formats. "Every campaign ends up with its own version of the truth, and teams spend too much time trying to reconcile it," said Rachel Mervis, director of programmatic at the agency Quigley-Simpson.
+The counts themselves are about to shift. In February 2027, Google will bill display ads in Display & Video 360 and Campaign Manager 360 only once they begin to render. Its publisher tools change on February 17.
+Timeline
+- 2001: The first industry terms for internet advertising are issued, with no rule on discrepancies
+- April 29, 2002: Version 2.0 of the IAB and AAAA terms adds language on third-party ad serving
+- February 2010: Version 3.0 sets out the controlling measurement and the 10% threshold in section XIII
+- September 2013: An IAB paper finds mobile discrepancies of 5% to more than 50%
+- November 16, 2016: OpenRTB 2.5 is announced, with a billing notice
+- 2020: The first ISBA and PwC study matches 12% of impressions
+- January 18, 2023: The second study matches 58%
+- February 12, 2026: The IAB opens its draft Direct Buy Addendum for comment
+- May 2026: The final addendum keeps the 10% trigger; Campaign Data Standards 1.0 is released for comment
+- December 24, 2026: Amazon Ads opens a beta feed of reconciled campaign cost
+- February 2027: Google is due to bill display ads on begin to render
+Related PPC Land coverage
+- What did the ads really cost? Amazon's answer takes about a month - The beta feed that separates cost as served from reconciled cost
+- Microsoft search ad invoices now flow straight into Mediaocean's Prisma - Electronic invoices for search campaigns
+- Google drops unrendered ads from DV360 and CM360 billing in February 2027 - The coming change to billed display impressions
+- Google Ad Manager drops ads that never load from counts on February 17 - The same shift on the publisher side
+- Guideline and Mediaocean expand API to kill spreadsheet reconciliation - Linking media plans with actual buys
+- IAB's campaign data standards want to end the reconciliation nightmare - A shared vocabulary for campaign records
+- IAB's new contract framework addresses 15 years of advertising chaos - The draft terms on controlling measurement and billing
+- Insertion order - The contract that names the count used for billing
+- Explaining count-on-download - Why two systems count the same ad differently
+Summary
+Who: Advertising operations and finance teams at agencies, advertisers, publishers, exchanges and demand-side platforms. The IAB and the 4A's write the standard terms used in US direct buying.
+What: The comparison of separate records of one campaign, ending in an agreed figure for delivery and payment.
+When: Usually monthly, after delivery and before payment. The 10% line has been in industry terms since 2002.
+Where: Between ad servers, exchanges, buying platforms and billing software such as Prisma.
+Why: Every party counts for itself, the counts rarely match, and an invoice needs a single number.

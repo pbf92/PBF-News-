@@ -1,0 +1,74 @@
+URL: https://ppc.land/remarketing-list/
+TITLE: Remarketing list
+OUTLET: PPC Land
+
+A remarketing list is a group of people who have already visited an advertiser's website, used its app or otherwise dealt with it, stored so that they can be shown ads later or left out of them. The advertiser writes the rule for joining. The ad platform holds the list, adds and removes members automatically, and checks it whenever an ad opportunity comes up. Such lists exist because most visitors leave without buying or giving a name, and the list keeps them reachable.
+The members are not names but identifiers: browser cookies, mobile advertising IDs or signed-in accounts. Advertisers see an estimated head count, not the people. Microsoft Advertising still says remarketing list, Meta says website custom audience, and Google has called the same thing a "your data" segment since 2021, although its application programming interface (API), the channel software uses to manage campaigns, labels the object a UserList.
+What sits inside a list
+In version 26 of the Google Ads API, a list carries a unique name, a status of open or closed, a life span in days and two separate size estimates, one for Display and one for Search. A closed list gains no members and cannot be targeted. Google also closes lists itself, giving "unused" as the reason when nothing has used them for more than a year.
+Several kinds of list share that structure:
+- Rule-based lists admit anyone who meets a condition, such as opening a page whose address contains "basket".
+- Action-based lists collect everyone who triggered a chosen conversion or remarketing tag.
+- Combination lists join existing lists with the operators all, any or none.
+- External lists are built in Google Ad Manager and shared with an advertiser, who cannot edit them.
+- Customer and lookalike lists are stored the same way, though their members come from uploaded records or from modelling rather than from visits.
+How a list fills and empties
+The process starts with a tag, a snippet of code on the website, or a software development kit in an app. One tag can feed many lists. Each page load reports the page address and the referring address, and the advertiser can add its own values, such as a product price or category.
+Next comes the rule. Conditions compare text, numbers or dates and are grouped with "and" and "or". Google's flexible rules have two sides, people to include and people to exclude, and each condition can have its own lookback window in days. The platform subtracts the second group from the first.
+Membership then runs on a clock. Google adds a visitor within seconds and removes that visitor when the membership duration ends, unless a new qualifying visit restarts the count. A new list begins empty. On Display only, Google can backfill it with matching visitors from the previous 30 days, and a fresh list can take 48 to 72 hours to populate fully.
+A size check follows. Below a minimum number of active members a list cannot serve, a floor that limits how narrowly ads can single people out.
+A hypothetical shop shows the arithmetic. It has 40,000 monthly visitors, of whom 2,000 open the basket page and 600 buy. A rule that includes basket visitors and excludes buyers, both over 30 days, leaves 1,400 people. If 60% of them accept personalised advertising, the list holds 840 members. A shop with a tenth of that traffic ends up with 84, too few for the ads to run.
+On the buy side, search managers and programmatic traders build and apply the lists. In Search campaigns, Google recommends the "observation" setting, which allows different bids for members without limiting who sees the ad. For Display and video it recommends "targeting", which confines delivery to the list. Display & Video 360, Google's buying tool for agencies and large brands, adds a recency filter: including a list at seven days and excluding it at one day reaches only people who visited two to seven days ago. Publishers keep lists too. In Ad Manager 360, a first-party segment needs 100 members before line items will serve to it, and a network can hold up to 20,000 lists.
+Limits by platform
+According to each company's documentation, as of late 2026:
+- Google Ads sets a default of 30 days and a maximum of 540, with at least 100 active members in the past 30 days on Display, Search and YouTube.
+- Google Analytics allows up to 540 days, and 100 audiences per standard property or 400 on the paid 360 version.
+- Microsoft Advertising accepts 1 to 180 days, with 30 as the default, and needs at least 300 people.
+- Meta accepts 1 to 180 days and up to 10,000 website audiences per ad account. It says an audience must reach "a certain size" but gives no figure.
+Some lists need no setup. Google creates "All visitors" and "All converters" by itself. Microsoft released three automatic lists globally in February 2022: visitors from the past 30 days, converters from the past 180 days, and a "smart" list of likely converters, the last for the US only at the time.
+Origin and evolution
+Google opened remarketing to all advertisers on AdWords, now Google Ads, on March 25, 2010. "Remarketing is a simple way to connect with users, based on their past interactions with your website," wrote Aitan Weinberg, then the product manager. His example was a basketball team running separate ads for people who visited its tickets page and its arena directions page.
+Search came next. Remarketing lists for search ads, or RLSA, entered beta in July 2012 and opened to all advertisers on enhanced campaigns from June 25, 2013, using the same tag and the same lists as Display. On November 24, 2014, Google brought rule-based lists to its API, so one site-wide tag could feed many lists defined by software.
+Lists also became raw material for modelling. Google built "similar audiences" from them until it stopped generating the segments on May 1, 2023 and removed them on August 1. In September 2021 the company renamed remarketing "your data". Its help pages moved in December 2025 to one minimum of 100 members on every network, down from 1,000 on Search.
+Why the list matters to marketers
+The list is where a remarketing budget is decided, because its rule and duration determine who is paid for. Timing carries much of the value. In a randomised experiment on more than 230,000 visitors to BuildDirect.com, a home improvement retailer, retargeted ads brought 14.6% more users back within four weeks, and about a third of the first week's effect came on day one. "If a user is not advertised to in the first week, advertising later might not be effective," wrote Navdeep Sahni and Sridhar Narayanan of Stanford, two of the three authors. The study covered one retailer, but it sits awkwardly with a 540-day maximum.
+Lists save money as well. Microsoft says its dynamic lists drop a customer within minutes of a purchase, which stops the shop from advertising an item already sold.
+Limitations and disputes
+The count is soft. A cookie is a browser, not a person, so someone with a phone and a laptop can appear twice or go missing. Google says sizes in Analytics and Google Ads will typically differ for the same audience. Its documents also disagree on the minimum: the help centre says 100 for Search, while the API guide still said about 1,000 in December 2026.
+Consent shrinks it. From July 21, 2025, Google switched off remarketing for advertisers that did not meet its consent rules in Europe. Visitors who refuse tracking should never join.
+Some advertisers are barred. Google counts these lists as advertiser-curated audiences, which cannot be used to promote products in sensitive interest categories. Its policy names 21 of them.
+Control is loosening. In Performance Max, Google's automated campaign type, audiences are signals rather than limits on delivery, so adding a list does not confine spending to its members.
+What a remarketing list is not
+Customer Match list. Customer Match starts from contact details the advertiser already holds, such as hashed email addresses. A remarketing list starts from behaviour recorded by a tag.
+Lookalike segment. Lookalike modeling uses a list as a seed to find strangers who resemble its members. The list itself contains only people who came.
+In-market segment. The platform builds in-market segments from activity across its own services. An advertiser can select one but cannot write its rule.
+Suppression audience. A suppression audience is defined by its use, not its source. The same list of recent buyers becomes one as soon as it is applied as an exclusion.
+Recent developments
+December 2026 brought two legal developments. Germany's Federal Court of Justice ruled on December 17 that storing or reading anything on a visitor's device needs consent, with two narrow exceptions, and published its full reasons on December 22. The case did not concern advertisers, but remarketing tags work the same way as the code at issue. Also on December 17, US senator Ron Wyden introduced a bill to prohibit targeted advertising. Its text is not public; a 2023 version would have covered retargeting site visitors. This Congress ends on January 3, 2027.
+Sellers, meanwhile, are filling lists with people who saw an ad rather than visited a site. Amazon's help pages, revised by December 9, say ad exposure remarketing set up in the targeting card needs no minimum size and no processing wait. StackAdapt, an ad buying platform, said on October 27 that advertisers can retarget viewers of ChatGPT ads on connected TV and display, without giving a window or a minimum list size.
+Timeline
+- March 25, 2010 - Google opens remarketing to all AdWords advertisers.
+- July 2012 - Remarketing lists for search ads enter beta.
+- June 25, 2013 - Google announces RLSA for all enhanced campaigns.
+- November 24, 2014 - Rule-based user lists arrive in the AdWords API.
+- October 2016 - Stanford publishes the BuildDirect retargeting experiment as a working paper.
+- September 2021 - Google renames remarketing "your data".
+- February 2022 - Microsoft releases auto-generated remarketing lists globally.
+- May 1, 2023 - Google stops generating similar audiences from advertisers' lists.
+- August 1, 2023 - Similar audiences are removed from all campaigns.
+- July 21, 2025 - Google disables remarketing for advertisers that breach its European consent rules.
+- December 2025 - Google's help pages set one minimum of 100 members on all networks.
+- October 27, 2026 - StackAdapt announces retargeting of ChatGPT ad viewers.
+- December 9, 2026 - Amazon's revised help page is live, stating no minimum size for ad exposure audiences.
+- December 17, 2026 - Germany's Federal Court of Justice rules on consent for device storage; Ron Wyden introduces a targeted advertising bill.
+Related PPC Land coverage
+- Google slashes audience targeting thresholds to 100 users across all networks - The single minimum list size for Search, Display and YouTube.
+- Microsoft Ads releases auto-generated remarketing lists globally - Three lists Microsoft creates without setup.
+- Microsoft launches dynamic Remarketing lists and in-market audiences in France & Germany - Product-level lists that update within minutes of a purchase.
+- Google Ad Manager's Audience menu returns to Inventory after a 60-day overlap - How publishers build and limit their own segments.
+- Google to sunset Similar Audiences in DV360 and Google Ads - The end of audiences modelled from advertisers' lists.
+- Google disables conversion tracking for non-compliant EU advertisers - Remarketing switched off where consent rules were not met.
+- Google edited its ad targeting rulebook six times in under a year - Which audiences count as advertiser-curated.
+- Google Ads rules out targeting by interest in its four banned categories - The sensitive categories that block remarketing lists.
+- Germany's cookie ruling leaves advertisers one basis for tracking: consent - The December 2026 judgment and what it means for tags.
+- Wyden revives a ban on targeted ads with 17 days left in Congress - The US bill whose 2023 version would have covered retarge

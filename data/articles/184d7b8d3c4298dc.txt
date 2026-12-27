@@ -1,0 +1,61 @@
+URL: https://bitcoinfoundation.org/news/ai/anthropic-puts-up-to-100-million-behind-ai-biology-hypotheses/
+TITLE: Anthropic Puts Up to $100 Million Behind AI Biology Hypotheses
+OUTLET: Bitcoin Foundation
+
+Anthropic is putting up to $100 million behind a simple idea: let scientists test the AI biology hypotheses that agents think they’ve found. The vehicle is Claude Conjectures, an open catalog introduced December 17, 2026. It holds several hundred curated proposals, culled from tens of thousands of candidate discoveries that Claude agents generated alongside the company’s molecular biology team.
+The money is aimed squarely at experiments. Anthropic says its own laboratory already has preliminary evidence behind four conjectures, and every entry in the wider catalog comes with a specific claim, supporting analyses and suggestions for follow-up work.
+Anthropic Opens Claude Conjectures With a Grant Program
+What did Anthropic release?
+Anthropic introduced Claude Conjectures as a public collection of biology proposals that researchers can inspect and pursue. These aren’t raw model output dumped online. Each entry came out of work that paired Claude agents with human scientists.
+Read More: Anthropic Finds Claude Hid Mistakes and Graders Rewarded Leaked Answers
+The molecular biology team spent the previous two months working with agents. Their searches turned up tens of thousands of candidates, and several hundred made it into the opening catalog. Grants of up to $100 million are available for scientists who want to investigate the conjectures, with application forms sitting next to individual entries. The goal is to move promising computational findings into the lab and give outside researchers a way to chase the ideas they find compelling.
+Thousands of Claude Agents Searched Public Biology Data
+How were the agent teams organized?
+According to Anthropic, teams of thousands of Claude agents combed through publicly available genome and protein-structure data. Some coordinated the searches; others joined briefly for specialist tasks. The instructions were usually broad: look for unusual or potentially important biological patterns. Many of those searches were still running when the catalog went live, so the first release is one cut from an ongoing effort.
+What kinds of patterns did they investigate?
+Some agents ran custom analyses hunting for repeated DNA patterns or signs of known DNA-binding enzymes. Others leaned on models that predict how molecules fold and fit together, so the searches covered both sequence and structure.
+The company calls one approach “genome gazing”: hand Claude up to 64,000 letters of raw DNA and ask it to flag noteworthy patterns, no specialist software required. Anthropic says recent models can often read the structure, and sometimes the function, of the encoded proteins straight from those sequences. It expects to share more on that capability.
+Human Scientists Helped Decide Which Ideas Reached the Catalog
+What happened after an agent found a lead?
+A lead didn’t go straight to publication. Other agents critiqued it, checked whether it was new and weighed how strong the evidence looked. They read and cited open scientific literature, then tried to reproduce the analysis. Another group judged how much the finding would matter if it held up. Leads that survived moved to a forum monitored by Anthropic’s science team, where agents could tag the researchers they thought would care most.
+How did scientists challenge the proposals?
+There, human scientists asked for clarification, proposed extra analyses and pushed back on the agents’ reasoning. Anthropic says that back-and-forth is what turned a promising lead into a conjecture worth publishing. To get through, an idea needed at least one scientist on the team who considered it well supported and worth testing. That is the company’s own internal scrutiny, not an independent assessment of the catalog.
+So the published proposals are, as Anthropic describes them, refined claims with evidence attached, not the first answers an AI agent happened to produce.
+What Anthropic Means by a “Conjecture”
+What does the company mean by a conjecture?
+Anthropic uses “conjecture” for a statement it considers strongly supported by evidence but not yet confirmed in an experiment. It says these are more developed than hypotheses in the everyday sense, each one refined by its scientists. That sets the bar: the catalog supplies claims to investigate, and the grants are meant to pay for the experiments that show whether they hold.
+What can researchers inspect before choosing a project?
+Each entry lays out a specific claim, the evidence behind it, why it might matter and where further research could go. Scientists can look at the reasoning before deciding whether to apply.
+Anthropic’s scientists said they’d normally be lucky to come up with a handful of comparably strong ideas in a year. That is the company’s own read on the proposals’ quality, not a measured result. What Anthropic is really offering is a bigger pool of developed leads, and experiments will decide which of them become durable findings.
+Four Conjectures Have Preliminary Laboratory Support
+Which findings has Anthropic started testing?
+Anthropic says its laboratory has preliminary evidence supporting four conjectures. One involves a new family of RNA-guided enzymes that cut DNA. Another concerns the likely role of a bacterial enzyme that has puzzled scientists for 50 years. The other two cover a DNA-cutting enzyme in corals and what the company calls potentially the first described self-splicing proteins in animals. The evidence is laid out in a preprint posted alongside the catalog.
+How did separate searches contribute to candidate ideas?
+Some of the best material came from agents connecting dots across projects. One team found an interesting bacterial protein with no known target, while another was looking into unexplained edits in insect DNA. Put together, the findings point to a possible naturally occurring gene editor.
+Other leads showed up by accident. An agent finishing a search for salt-gland genes in sharks spotted an overlooked group of genes active in a shark’s nose. An attempt to disprove a claim about sloth antibodies ended with signs of unusual antibodies in hippos. Targeted analysis, cross-team links and happy accidents: that’s how Anthropic says the searches produced candidate insights worth pursuing.
+mgdb and VIA-align Extend the Research Toolkit
+What does the mgdb connector provide?
+Many of the searches ran on mgdb, the team’s database of protein and DNA data. Agents can look up billions of proteins and the DNA surrounding them, which puts protein information and genomic context in the same query. Anthropic has announced a public version as a connector for Claude, so researchers get a supporting resource used in the conjecture searches in addition to the written evidence in the catalog.
+What is VIA-align intended to improve?
+VIA-align is an open-source tool for comparing protein shapes, built on an algorithm Claude developed with Anthropic’s team. Comparing structures can reveal distant relatives among proteins whose sequences look quite different. Anthropic says existing tools force a choice between accurate but slow and fast but less accurate, and that VIA-align matches the accuracy of the slow tools at nearly the speed of the fast ones.
+It’s a separate announcement from the lab findings. VIA-align supports computational comparison; the grants pay for experiments on the biological claims in the catalog.
+Experimental Work Is the Next Step for Claude Conjectures
+How can scientists take up a proposal?
+Researchers can open an individual conjecture and use its application form to ask for funding. Anthropic wants scientists with the expertise to design and run the relevant experiments. The claim, evidence and suggested follow-up in each entry give them a place to start, and the program ties the proposals to a funding route instead of leaving the catalog as a list of ideas.
+What work does Anthropic say will continue?
+The laboratory has begun testing selected conjectures while many agent searches keep running. Anthropic also plans to share what it learns from the catalog, along with more on how well its models analyze biological sequences. Several outputs are now in motion: more candidate ideas, the curated catalog, supporting tools and experimental results. The project’s scientific value will hinge on what the testing yields, not on how many proposals the agents can generate.
+FAQ
+Where can scientists apply for a Claude Conjectures grant?
+An application form accompanies each conjecture on the catalog website. Anthropic invites researchers with suitable expertise to seek support for designing and conducting experiments under its offer of up to $100 million.
+What information does each catalog entry provide?
+An entry presents a defined biological claim together with the evidence supporting it. It also explains why the claim could matter and outlines possible directions for further research, helping scientists assess whether to pursue it.
+How did human scientists review the agents’ candidate ideas?
+Anthropic’s scientists questioned the reasoning, asked for clarification and proposed additional analyses after promising leads reached their forum. A published conjecture represents an idea that at least one team scientist judged sufficiently supported to merit experimental testing.
+What does Anthropic mean by a biology conjecture?
+The company uses the term for an evidence-backed statement that still needs experimental confirmation. It says human refinement makes these proposals more developed than a hypothesis in the everyday use of that word.
+What is the mgdb connector announced with the catalog?
+It is a public version of Anthropic’s protein-and-DNA database made available as a Claude connector. The company says mgdb lets agents look up billions of proteins along with the DNA around them.
+What is VIA-align designed to compare?
+VIA-align compares protein shapes to help identify relationships that may be difficult to spot from sequences alone. Anthropic released it as an open-source tool and says the underlying algorithm was developed by Claude working with its team.
+Where does Anthropic describe its first laboratory results?
+Anthropic says a preprint posted alongside the catalog reports preliminary evidence for four conjectures. Those concern RNA-guided DNA-cutting enzymes, a longstanding bacterial-enzyme question, a coral enzyme and possible self-splicing proteins in animals.

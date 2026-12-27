@@ -1,0 +1,82 @@
+URL: https://ppc.land/responsive-search-ads/
+TITLE: Responsive search ads
+OUTLET: PPC Land
+
+Responsive search ads (RSAs) are text ads for search results that an advertiser supplies in pieces and the ad platform puts together. The advertiser writes a pool of headlines and descriptions. For each search, the system picks a few of them, sets their order and enters the result in the auction. The format exists because nobody can write a separate ad for every query: 15% of the searches Google sees each day are new to it, according to the company's August 2021 announcement. It has been the standard text ad in Google's Search campaigns since June 30, 2022, when its predecessor was closed to new ads.
+What goes in and what comes out
+An RSA is a container with fixed limits, set out on Google's help page:
+- Headlines: 3 to 15, each up to 30 characters
+- Descriptions: 2 to 4, each up to 90 characters
+- Display paths: two optional fields of up to 15 characters, added to the visible web address
+Characters in Chinese, Japanese and Korean count as two. Microsoft Advertising applies the same minimums and maximums, according to its developer documentation. Google is less consistent with itself. A separate specifications page puts the floor at one headline and one description.
+An ad group can hold three enabled RSAs. Since February 2024 a campaign can also lend up to three headlines and two descriptions to every RSA inside it.
+What the searcher sees is much smaller: at most three headlines and two descriptions. Only the first headline and the first description usually appear. The rest are not guaranteed, and since February 2024 an ad can run with a single headline.
+That gap between what is supplied and what is shown is the point of the format. Fifteen headlines can fill three positions in 2,730 different orders, and four descriptions can fill two positions in 12. Multiplied, that makes 32,760 possible full-length ads from 19 lines of text.
+A hotel, to take an invented case, might supply "Rooms in central Lisbon", "Free cancellation", "Breakfast included" and a dozen more. Someone searching for a flexible booking could see the first two together. Someone searching for a hotel with breakfast could see the first and the third.
+From query to ad
+- Matching. A search matches a keyword in the ad group, which makes the group's ads candidates.
+- Assembly. The system reads the query and the matching keywords, then builds combinations by relevance and expected performance.
+- Selection. It removes duplicates, checks for redundancy and scores what is left. The best combinations go forward.
+- Auction. The ad competes on Ad Rank, the score that decides whether and where it appears.
+- Learning. Results feed back into the model, typically within hours of a new line first being shown. More searches mean faster learning.
+Lines can also carry placeholders, known as ad customizers, that insert a price or product name. When several values exist, the most specific one wins, in the order keyword, ad group, campaign, account and default.
+On the buy side, advertisers and agencies write the lines and choose the keywords, budgets and bids. There is no equivalent decision on the sell side. The search engine owns the page, runs the auction and assembles the ad.
+In the Google Ads API, each line is an AdTextAsset object inside ResponsiveSearchAdInfo. An optional pinned_field ties it to a position, from HEADLINE_1 to DESCRIPTION_2. If the pins leave a position that nothing can fill, the API rejects the ad.
+What pinning costs
+Pinning makes a line appear in one position only. Text pinned to Headline 1, Headline 2 or Description 1 always shows. Text pinned to Headline 3 or Description 2 may not, which matters if it is a legal notice.
+The price is variety. Pinning one headline to the first position cuts the 32,760 full-length ads to 2,184, a fall of 93%. Pinning three headlines to that position, so that they rotate, leaves 4,752. Google says pinning "isn't recommended for most advertisers".
+Two newer settings override pins. A text disclaimer, introduced in April 2026 for regulated sectors, takes the first description line even if another description is pinned there. And in AI Max, Google's automation package for Search, pins "will not be respected" when text customization and final URL expansion are both switched on, according to Google's FAQ.
+Ad Strength and asset reports
+Ad Strength is a rating from Poor to Excellent, shown while an ad is being written. It reflects the number of headlines and descriptions, how different they are from each other and how closely they match the keywords. It now also checks for at least six sitelinks, the extra links under an ad. Uniqueness is measured with cosine similarity, a way of scoring how alike two pieces of text are. The rating "isn't used to calculate Ad Rank, Quality Score, or auction wins", according to Google.
+Reporting on single lines has changed. Google used to label each one Low, Good or Best. Its asset report page now calls that column deprecated and offers impressions, clicks, cost and conversions instead, for dates from June 5, 2025. Labels stopped arriving for Search campaigns on September 21, 2026, according to the data company Supermetrics. Google describes ratios such as cost per acquisition (CPA) at this level as directional only. A headline always runs next to other text, so its results belong partly to its neighbours. A separate combinations report lists the assembled ads.
+How the format took over
+Google presented RSAs in beta at its Marketing Live event in July 2018, in four languages, and claimed up to 15% more clicks for advertisers who let its systems test several creatives. Microsoft opened its own beta to all advertisers in September 2019.
+The replacement of fixed ads came in stages. RSAs became the default in Google Search campaigns on February 18, 2021. Six months later Google set the end date for creating expanded text ads, whose lines always appeared as written. It said advertisers who switched with the same text gained 7% more conversions on average at a similar cost. Microsoft followed on February 1, 2023. On both platforms, expanded text ads made before the cut-off were allowed to keep running.
+For marketers, the unit of work moved from the ad to the line. Copy has to make sense in any order, and a classic test of ad A against ad B gives way to reading asset reports. The format is also absorbing others. Call-only ads stop serving in February 2027, with RSAs carrying a phone number as the replacement.
+Where the evidence conflicts
+Google says advertisers who raise RSAs and sitelinks from Poor to Excellent see 15% more conversions on average, based on internal data from August 15 to 20, 2025.
+Outside studies point elsewhere. Adalysis, a software company, looked at more than 5,900 accounts. Where two RSAs in an ad group had different ratings, the higher-rated one won more impressions in 63% of cases but converted better in only 45%, according to Search Engine Journal. An April 2026 study of about 20,000 accounts by Optmyzr put CPA at $12.43 for ads rated Average and $28.68 for Excellent. Fully pinned ads cost $32.57, against $13.68 for partly pinned ones. These are correlations across different advertisers, and both companies sell tools for managing such ads.
+The number of lines is contested too. Google long encouraged filling every slot. Jyll Saskin Gales, a former Google employee who now coaches advertisers, favours 8 to 10 headlines and three descriptions. "Too many assets means your ad will take too long to learn and optimize - or never learn at all," she said.
+What it is not
+Expanded text ads had fixed headlines and descriptions, always in the same order.
+Responsive display ads apply the same idea to websites and apps, with images and logos as well as text.
+Dynamic Search Ads have no keywords. Google writes the headline from the advertiser's site, and the advertiser supplies the description.
+Asset groups are the equivalent container in Performance Max, which runs across all of Google's channels.
+Recent developments
+The borders of the ad are loosening. Since February 2025 Google can show up to two spare headlines as sitelinks, and Microsoft began doing the same on November 23, 2026, leaving out pinned ones. In the other direction, an update Google dated November 2026 lets a callout (a short selling point normally shown under the ad), a site name or a web address serve as a headline, one at a time. Pinning all three headline positions keeps them out.
+The authorship is shifting as well. In September 2026 campaigns that used automatically created assets began moving into AI Max, where Google writes extra headlines and descriptions from the landing page. Instructions for removing such lines in bulk came to light in December, although another Google help page still says this cannot be done.
+Timeline
+- July 10, 2018: Google presents responsive search ads in beta at Google Marketing Live
+- September 2018: Google begins widening access in English, French, German and Spanish
+- September 11, 2019: Microsoft's open beta for all advertisers is reported
+- February 18, 2021: RSAs become the default ad type in Google Search campaigns
+- August 31, 2021: Google announces the end of new expanded text ads
+- June 30, 2022: Last day to create or edit expanded text ads in Google Ads
+- February 1, 2023: Microsoft Advertising applies the same cut-off
+- February 1, 2024: Google allows RSAs to show a single headline and adds campaign-level headlines and descriptions
+- February 20, 2025: Google says up to two unused headlines can serve as sitelinks
+- June 5, 2025: First date covered by Google's full performance statistics for individual assets
+- April 30, 2026: Google announces text disclaimers for Search campaigns
+- September 1, 2026: Campaigns with automatically created assets begin moving into AI Max
+- September 21, 2026: Asset performance labels stop for Search campaigns
+- November 23, 2026: Microsoft starts showing unused headlines as sitelinks
+- November 2026: Google extends headline positions to callouts, site names and domain URLs
+- February 2027: Call-only ads are due to stop serving in Google Ads
+Related PPC Land coverage
+- Google releases comprehensive guide to responsive search ads optimization - The three-phase serving process, Ad Strength factors and pinning guidance
+- New Responsive Search Ads use machine learning to increase performance - The July 2018 beta launch
+- Google Search Ads get Smarter with New AI-Powered Asset Changes - Single headlines and campaign-level text from February 2024
+- The line under a Google ad can now be promoted to headline - Dynamic callouts in headline positions
+- Microsoft's spare ad headlines find a second job as sitelinks - Unused RSA headlines as extra links
+- Google Ads lets advertisers bin its AI-written copy in bulk - Removing generated headlines and descriptions
+- Can keyword-level ad text be tested? Google's answer depends on the language - Ad customizers for RSAs and custom experiments
+- Google Ads broad match campaigns face AI Max auto-upgrade on September 1 - What the upgrade means for pinned text and generated copy
+- Google phases out call-only ads by February 2027 in push toward automation - RSAs with call assets as the replacement
+- Google's AI creative push: Veo, text disclaimers, and the DSA countdown - How Ad Strength measures uniqueness, and how disclaimers interact with pins
+- Former Google insider reveals outdated advertising strategies - The debate over how many headlines to supply
+- Google Ads Study: RSA, ETA & Demand Gen creative trends from 1M+ Ads - Optmyzr's 2024 findings on Ad Strength and pinning
+- Explaining headline - The history of the search ad headline and its limits
+- Automatically created assets - The machine-written lines that can join an RSA
+Summary
+Who: Advertisers and agencies write the lines. Google Ads and Microsoft Advertising assemble, serve and report on them.
+What: A search ad built from 3 to 15 headlines and two to four descriptions, of which at most three headlines and two descriptio

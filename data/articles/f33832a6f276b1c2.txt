@@ -1,0 +1,74 @@
+URL: https://ppc.land/lead-form-creative-format/
+TITLE: Lead form creative format
+OUTLET: PPC Land
+
+The lead form creative format is one of three ways Google shows a contact form inside a search ad. In this version, a click on the ad's headline opens a form hosted by Google, not the advertiser's website. The person enters or confirms a name, email address or phone number and sends it without leaving the results page. It exists for advertisers whose main aim is to collect enquiries, and it removes a step where many are lost: loading a separate page and typing on a small screen.
+The term is Google's own. Its help pages use "creative format" and "lead form ad" for the same thing, and set it against two lighter versions, the button format and the extension format, in which the headline still leads to the website. In December 2026 Google attached spending and identity conditions to the headline version alone.
+One form, three ways to serve it
+The form is a separate object from the ad. Google calls it a lead form asset: a stored set of questions, texts and settings attached to a campaign or a whole account. Each level takes one form, and the campaign's form overrides the account's unless it is disapproved.
+The ad is a responsive search ad (RSA), the text ad type in which an advertiser supplies several headlines and descriptions and Google assembles them for each search. When the ad wins a place on the results page, the form can appear in one of the three formats. According to Google's page on lead forms in responsive search ads, "clicking the headline opens the lead form" in the creative format, whereas in the other two "clicking the headline opens your website."
+Google's instructions offer no switch for the creative format. It follows from the campaign's conversion goals, the actions a campaign is told to pursue.
+- Single-goal campaign. If "Submit lead form (Google hosted)" is the only conversion action, the creative format serves 100% of the time the ad is shown.
+- Multi-goal campaign. If that goal sits beside others, such as purchases or phone calls, the form may appear as a button, an extension or the creative format, or not at all. Google says auction dynamics, performance and other signals decide.
+Removing the goal from the campaign switches the behaviour off. The definition of the lead form asset in version 26 of the Google Ads API, the interface that software uses to manage accounts, has no field for choosing between the three formats.
+What the campaign needs
+General requirements cover all three formats: a good record of policy compliance, a business category that Google permits, and a link to a privacy policy, which appears at the end of the form.
+The creative format adds five more, listed on Google's setup page:
+- Spend: more than $1,000 in the account, or more than $15,000 across all accounts.
+- Identity: completed advertiser verification, Google's check of an advertiser's legal identity.
+- Ad type: responsive search ads. Older expanded text ads do not qualify.
+- Bidding: a conversion-focused strategy, meaning automated bidding that aims for completed actions, not clicks.
+- Goal: "Submit lead form (Google hosted)" among the campaign's conversion goals.
+Some categories are shut out at any budget. Google's lead form policy bars ads for sexual, alcohol-related, gambling-related, healthcare-related and political content, and excludes affiliate networks and lead generation businesses at Google's discretion.
+From headline click to customer database
+A form can hold up to 18 questions: as many as eight contact fields, four work fields, five custom questions and one age question. Google suggests seven or fewer. Name, email, phone number and postal code can be pre-filled for people signed in to a Google account. Custom questions come from a list of more than 130,000 approved in advance.
+The form has its own text, separate from the ad: a headline of up to 30 characters, a description, a business name, a call to action such as "Get quote" or "Book now", and a closing message. A background image, if used, must measure exactly 1200 by 628 pixels. A further setting chooses between more volume, the default with fewer steps, and more qualified, which adds steps.
+After sending the form, the person can continue to the advertiser's website or return to the results. The lead stays with Google until it is collected. It can be downloaded as a spreadsheet, emailed, pulled through the API, or pushed by webhook (an automatic message from one server to another) into a customer relationship management (CRM) system. Google stores leads for up to 60 days, while manual downloads reach back only 30. Each API record carries the campaign, ad group, time of submission and Google Click Identifier, which lets a later sale be matched to the original click.
+The cost sits at the click. When Google opened its first test of the forms, an opened form counted as a click and a submitted one as a conversion. A worked example shows the effect. If 200 people click the headline at $5 each, the campaign spends $1,000. If 30 of them submit the form, each lead costs $33.33, and the 170 who left are paid for as well. If the sales team accepts 12 of the 30, the cost per usable lead is $83.33. The figures are illustrative.
+On the buy side, the advertiser or its agency writes the form and sets the goal. On the sell side, Google runs the auction, hosts the form and holds the data. The format is not traded on open exchanges.
+From checkbox to conversion goal
+Google introduced lead form extensions as a test on Search on October 30, 2019. They worked only on mobile, and the form opened from its own call to action, not the headline. By August 2020 they were available globally on Search, YouTube and Discovery.
+The headline version arrived on February 10, 2021. Google product managers Katerina Daveynis and Saranath Raghavan announced that a tap on the headline could now open the form, controlled by a campaign setting worded "Always show the lead form when someone interacts with my ad." In September 2022 Google renamed ad extensions as assets, which is why "lead form extension" and "lead form asset" describe the same object.
+The checkbox was still being seen in July 2025, when PPC News Feed reported it as an apparently new setting. Google's current instructions tie the behaviour to conversion goals instead.
+The main route to access was once more than $50,000 in lifetime spend, a figure Google removed from its About lead form assets page in July 2026, as Search Engine Land reported.
+Why it matters
+The creative format changes who owns the first contact. With a normal search ad, the advertiser pays for a visit and controls what follows. Here, there is no landing page to load, test or measure, and no page view for the advertiser's analytics unless the person goes on to the site. That suits businesses with weak mobile sites better than offers that need explaining.
+For new businesses, the most direct lead format in search is closed on day one. The first $1,000 has to be spent on something else.
+Limits and open disputes
+Lead quality is the main objection. A form that arrives half filled in asks little of the person sending it, and Google acknowledges that its more volume design may attract people who are less interested. It has also stated that its invalid traffic filters do not stop fake leads on their own. Its remedies include text message passcodes and qualifying questions, though passcodes work only in Search campaigns.
+Google's documents disagree. As of December 27, 2026, the policy page still asked for more than $50,000 in total spend and described the $1,000 route as something for which reputable advertisers "may also be eligible." The setup page lists $1,000 as a plain condition. The British English RSA page still says the headline opens the website in a multi-goal campaign, while the US version allows the creative format there too.
+Performance Max is unclear. Lead forms run in Performance Max, Google's automated campaign type across its properties, but the page that explains the three formats lists them for Search campaigns and restricts the feature to responsive search ads.
+Google also leaves open whether the $1,000 is counted over an account's lifetime, how "all accounts" applies to agencies, and what a single-goal campaign shows when the account falls short.
+What it is not
+- Lead form asset is the form itself. The creative format is one of the ways that form is served.
+- Lead ads is the general name for ads that carry a form, and Meta's product name. LinkedIn's equivalent is Lead Gen Forms. Both run mainly in social feeds, not in answer to a search.
+- Submit lead form (website) is a separate conversion goal for forms on the advertiser's own site. It does not trigger the creative format, which requires the Google-hosted goal.
+- Creative format in general advertising use means the type of ad material, such as image, video or carousel. X, for example, lists four creative types for its own lead ads.
+Recent developments
+The eligibility section was absent from Google's setup page on December 11, 2026, and in place by December 20. Nine other language versions had not caught up by December 27. On December 16, Google closed its 2026 podcast series with an episode on lead volume against lead quality.
+The identity rule fits a wider pattern: verification is also among the signals that decide whether Google limits how often an advertiser's ads appear.
+Timeline
+- October 30, 2019 - Google announces a beta of lead form extensions on Search, on mobile only.
+- August 5, 2020 - Google says the extensions are available globally on Search, YouTube and Discovery.
+- February 10, 2021 - Google lets a tap on a Search ad's headline open the form directly.
+- June 30, 2022 - Expanded text ads can no longer be created or edited, leaving responsive search ads as the standard text format.
+- September 15, 2022 - Google renames ad extensions as assets.
+- July 6, 2025 - PPC News Feed reports the "Always show the lead form" checkbox in campaign settings.
+- June 1, 2026 - A Leads screen with 60 days of form data is reported in Google Ads.
+- July 2026 - Google removes the $50,000 lifetime spend figure from its main lead form help page.
+- December 11 to 20, 2026 - An eligibility section appears on the setup page, with spend and verification conditions for the creative format.
+- December 27, 2026 - Google's policy page still lists the $50,000 figure.
+Related PPC Land coverage
+- Google wants $1,000 of ad spend before a headline can open a form - The December 2026 eligibility section and the conflict between Google's own pages.
+- Google's answer to junk leads: SMS passcodes, custom questions and CRM data - The screening tools Google offers for leads collected through its forms.
+- Google Ads filters miss fake leads, so advertisers must add 3 form checks - Google's statement that its traffic filters do not prevent invalid leads by themselves.
+- Google Ads gets a native leads screen that bypasses the CRM tab - The built-in screen that sorts form leads and keeps them for up to 60 days.
+- Unqualified advertisers lose unlimited Google Ads impressions by 2028 - How verification and other account signals limit ad delivery.
+- Google Ads opens a beta for Lead Form Extensions on Search - The 2019 launch, including how clicks and conversions were counted.
+- X opens lead gen ads to all advertisers, 9 years after Twitter dropped them - A rival in-platform form and its four creative types.
+- Lead ads - The wider category of ads with built-in forms at Meta, LinkedIn and Google.
+- Lead Gen Forms - LinkedIn's pre-filled forms and their equivalents elsewhere.
+- Advertiser verification - The identity check required before the creative format can serve.
+Summary
+Who: Google operates the format. Advertisers and agencies running lead generation campaigns on Search use it, provided they are verified and have spent more than $1,000 in the account, or more than $15,000 across all accounts.
+What: A version of a responsive search ad in which a click on the headline opens a Google-hosted lea

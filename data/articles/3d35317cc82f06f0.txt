@@ -1,0 +1,78 @@
+URL: https://ppc.land/commission-bidding/
+TITLE: Commission bidding
+OUTLET: PPC Land
+
+Commission bidding is a way of buying advertising in which the advertiser names a percentage of the sale instead of a price per click, and pays that percentage only if the sale happens. The term belongs mainly to hotel advertising. A hotel tells a search engine or price-comparison site that it will hand over, say, 10% of a booking, and the platform decides how hard to compete for each traveller. The method exists because paying per click leaves the hotel carrying the cost of every visitor who looks and leaves, while a commission moves that risk to the platform.
+As of December 2026 the best-known version no longer runs. Google stopped serving hotel campaigns that used commission strategies on February 20, 2025, according to its help centre. The German price-comparison site trivago has gone the other way and is adding advertisers to its own version.
+How a percentage becomes a bid
+A commission rate does two jobs at once. It is the price the advertiser pays, and it is the raw material for the bid. The sequence runs as follows:
+- The advertiser sets a rate for a whole campaign. In Google Ads it could not be set for a single ad group or hotel.
+- A traveller searches for a hotel and dates, and the platform estimates how likely a click is to become a booking, and for how much.
+- The platform converts the percentage into a click-equivalent bid.
+- That equivalent competes in the same auction as ordinary cost-per-click (CPC) bids.
+- If the traveller books, a tracking tag on the hotel's site reports the value and currency, and the rate is applied.
+Both large operators describe step three. Google's August 2020 guidebook for hotels says the percentage is turned into an equivalent CPC bid. The annual report of trivago for 2025 says it calculates a CPC bid-equivalent from the potential booking value and the advertiser's input, and uses it for ranking.
+A simplified example shows the effect. Hotel A offers 10% on a USD 500 booking, and 2% of its clicks turn into bookings. Its click is worth 500 x 10% x 2%, or USD 1.00, to the platform. Hotel B offers 15% on the same price but converts only 1% of clicks, which makes its click worth USD 0.75. The lower commission wins. Price and website quality count as much as the rate.
+Per conversion or per stay
+Google sold two versions, and the difference was the moment of payment.
+Commissions (per conversion) charged at the time of booking. A USD 450 booking at a 12% rate cost USD 54, according to Google, and clicks that did not convert cost nothing. Later cancellations were the hotel's problem. Google suggested lowering the rate to compensate: a hotel aiming for 12%, with one booking in ten cancelled, would bid 10.8%.
+Commissions (per stay) charged only after the guest had checked out, so cancelled bookings were free. The price of that protection was paperwork, known as reconciliation. Hotels had to mark each booking as completed or cancelled within 45 days of the check-out date, and a stay ending on March 1 had to be settled by April 15. Any booking left untouched was billed at its original value. Where the hotel had kept a cancellation fee, the commission applied to that fee.
+Honest reporting affected the auction too. According to the 2020 guidebook, the quality score of a per-stay advertiser included a payment rate, which compared reported stays with the payments Google expected after cancellations.
+At trivago the same split carries the names gross CPA and net CPA, where CPA stands for cost per acquisition. When the net version was introduced for independent hotels in 2022, its minimum rate was set 20% above the gross one, so 5% became 6%, according to the hotel technology company Mirai. The uplift assumed that a fifth of bookings would be cancelled.
+Settings, fields and operators
+In the Google Ads API, the interface that software uses to manage campaigns, the strategy is called COMMISSION. Its single setting, commission_rate_micros, stores the rate multiplied by one million, so 106,000 means 10.6%. A second field chooses the version. The payment mode CONVERSION_VALUE bills on booking and GUEST_STAY bills on the stay, and both work only in hotel campaigns. Definitions for the strategy and both payment modes remain in version 26 of the API, although Google rejects new campaigns that use them.
+Microsoft Advertising documents a version of its own. Its developer guide lists a Commission strategy for hotel campaigns, with a rate charged "when someone books a hotel and stays there".
+Google advised at least 10 conversions a week per campaign, and a week's wait before judging results. On the buy side, the rate is usually set by a hotel's revenue manager or by an agency. A booking engine or connectivity provider supplies prices, availability and tracking. The platform does the bidding.
+Origin and evolution
+Google tested the Hotel Ads Commission Program with a small group of independent hotels in 2015 and widened it on September 22 that year, through six technology partners including Sabre, TravelClick and DerbySoft. The pitch was simplicity: small hotels could take part without managing click bids or budgets.
+In July 2018 hotel ads became a campaign type inside Google Ads, with prices managed through a new Hotel Center. The pandemic then made cancellations the industry's main worry. On May 12, 2020 Google said the per-stay version, until then a pilot, was open to all hotel partners worldwide. Rival trivago launched its commission model on October 1, 2020, according to Mirai.
+Google's Michael Trauttmansdorff, then group product manager for travel ads, expected pay-per-stay to be "a standard part of our hotel ads product for the foreseeable future", he told PhocusWire in June 2020. The product lasted less than five more years.
+Why Google ended it
+On February 6, 2024 Google announced that both commission strategies would be retired. It said they relied on third-party cookies, the small files that let one company recognise a browser across other sites, to establish that a stay had taken place. New campaigns were barred after April 30, 2024, and API requests to create one began to return an error.
+The final date moved. It was first set for October 31, 2024, then extended in August 2024 to February 20, 2025, with reconciliation of past stays running until November 30, 2025.
+The stated reason aged quickly. On April 22, 2025, two months after the switch-off, Google said it would keep third-party cookies in Chrome. The commission strategies did not return.
+Why it matters to marketers
+Commission bidding is the clearest test of who carries risk in performance advertising. Under CPC, the advertiser pays for traffic and hopes for sales. Under commission, the platform funds the clicks and earns only when they work.
+Hotels also have a ready comparison. Booking.com typically takes between 10% and 15% of the room price, so a commission bid could be judged directly against the cost of selling through an online travel agency. The idea survives elsewhere under other names. Google has offered pay-for-conversions billing on Display since December 2018, and its US local campaigns can now be charged per lead.
+Limitations and disputes
+- Control. The advertiser sets one number and the platform does the rest. Bookassist, a hotel technology firm, told clients in August 2025 that trivago's model costs hotels granular control over bids.
+- Attribution. A commission is owed on any booking the platform can claim. At trivago the window is 30 days after the click, according to Mirai, so a guest who would have booked anyway can still generate a fee.
+- Volume. Because the bid depends on expected bookings, a hotel that rarely converts produces a weak equivalent bid whatever rate it offers.
+- Permanence. Mews, a hotel software company, said the end of Google's version put "more financial risk on your hotel", in the words of its solution architect Jenna Decker.
+Accounts of the market also conflict. Bookassist and the agency Paraty Tech say trivago ended CPC for hotel campaigns on September 1, 2025, with a minimum net commission of 10%. In its results of November 3, 2026, trivago still said advertisers mainly bid per click, with CPA as an option. The first statement concerns hotel campaigns, while the second covers advertisers as a whole, including the large travel agencies that supply most of its revenue.
+Commonly confused terms
+- CPC% is also a percentage, but of the nightly room price, and it is charged on every click whether or not anyone books.
+- Target ROAS (return on ad spend) steers bids towards a revenue goal and still bills per click. A 16% commission matches a target of 625%, but a missed target is the advertiser's loss.
+- Cost per sale is either a metric or an affiliate pricing model, in which a publisher earns a commission without any auction.
+- Agency commission is the fee a media agency earns on spend, and has nothing to do with bids.
+Recent developments
+The hotel campaign itself is now being retired. On April 30, 2026 Google announced Search Campaigns for Travel, which fold hotel price feeds into standard Search campaigns. Notices on its help pages, reported on November 18, say hotel campaigns will migrate starting in the fourth quarter of 2026, with exact dates sent to each account.
+That removes more of the old toolkit. Enhanced CPC, one of the replacements Google recommended to commission users, is unavailable in the new campaigns, as is CPC%, according to Hospitality Net. Target ROAS and Target CPA remain. All of them charge for the click.
+Timeline
+- 2015: Google tests the Hotel Ads Commission Program with a small set of independent hotels
+- September 22, 2015: The program opens to more hotels through six technology partners
+- July 2018: Hotel ads become a campaign type in Google Ads
+- May 12, 2020: Commissions (per stay) opens to all Google hotel partners worldwide
+- October 1, 2020: trivago launches its commission model
+- 2022: trivago introduces net CPA for independent hotels
+- February 6, 2024: Google announces the end of both commission strategies
+- April 30, 2024: New commission campaigns are no longer accepted
+- August 2024: Google extends the final deadline by almost four months
+- February 20, 2025: Remaining commission campaigns stop serving
+- September 1, 2025: trivago moves hotel campaigns to commission only, according to Bookassist and Paraty Tech
+- November 30, 2025: Reconciliation of past Google stays closes
+- Fourth quarter of 2026: Google begins moving hotel campaigns into Search Campaigns for Travel
+Related PPC Land coverage
+- Google Ads sunsets Travel Commission bidding strategies - The February 2024 announcement, with the original deadlines and Google's suggested alternatives
+- Google merges travel ad formats into Search campaigns with AI Max - The consolidation that replaces standalone hotel campaigns
+- Google Hotel Ads is now available in Google Ads - The July 2018 launch of the hotel campaign type and Hotel Center
+- Google keeps cookies - The April 2025 decision to leave third-party cookies in Chrome
+- Explaining online travel agency - How agencies charge hotels, and where price-comparison sites fit
+- Cost per order - The metric and pricing model, including the hotel commission example
+- Cost per sale - Paying per transaction in ecommerce and affiliate marketing
+- Advertisers can now pay for conversions in Google Ads - The 2018 option for Display campaigns
+Summary
+Who: Hotels, online travel agencies and their technology partners set the rate. Google ran the best-known version, trivago operates one today, and Microsoft Advertising documents another.
+What: A bid expressed as a percentage of booking value, which the platform converts into a click-equivalent bid and charges only when a booking or stay takes place.
+When: Tested by Google in 2015 and switched off on February 20, 2025. The per-stay version opened to all Google hotel partners in May 2020, and the trivago model dates from October 2020.
+Where: In hotel search and price-comparison auctions, alongside 

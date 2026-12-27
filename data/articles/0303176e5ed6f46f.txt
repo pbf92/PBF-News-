@@ -1,0 +1,32 @@
+URL: https://www.tradingview.com/script/Qm1lmY4s-nLabs-Day-Range-Used/
+TITLE: nLabs Day Range Used — Indicator by slauek
+OUTLET: TradingView
+
+nLabs Day Range Used
+Shows how much of a usual day's range today has already made, and whether that is a lot or a little for this time of day.
+WHAT YOU SEE
+• A gold label: RANGE SO FAR, in price units and as a percentage of a usual day.
+• Two dashed lines while today is still smaller than usual: a usual day's range measured up from today's low and down from today's high.
+• A table by half hour with today's range so far, the usual range by that time, and the share of the final range that is normally done by then. Gold numbers in the column "Today" are larger than usual for that time.
+HOW IT IS CALCULATED
+1. The day is 09:30-16:00 New York. The script keeps the highest high and the lowest low and writes down the range (high minus low) at the end of each of the 13 half hours.
+2. A usual day is the average final range of the last 20 full days. The number of days can be changed. Days that close early are left out.
+3. "Usual by then" is the average range that those same days had made by that half hour. So 11:00 is compared with 11:00, not with a whole day.
+4. "Range done" takes, for every full day on the chart, the range made by that time divided by the final range of the same day, and shows the middle day (the median). The median is used so that a few extreme days don't pull it.
+5. On Nasdaq-100 and S&P 500 symbols (NQ, MNQ, ES, MES and the matching index CFDs) one more column shows "Range done" on 2,417 full days of 1-minute futures data, April 2017 to December 2026. These numbers are fixed values in the code. Example, NQ: 46% of the final range was done by 10:00 and 69% by 11:00.
+HOW TO USE IT
+Open a chart of 1, 2, 3, 5, 10, 15 or 30 minutes with normal candles. Look at the column "Today" in the morning: a gold number tells you that the day is already larger than usual for that hour, long before a daily average would show it. The percentage in the label tells you how far price has travelled compared with a whole usual day. The dashed lines are measurements, not targets: many days end smaller and many go past them. No signals.
+WHAT IS ORIGINAL
+Average-range tools such as ATR or ADR compare today with a whole day, so in the morning they always say that there is a lot of room left. This one compares today with the same time on past days, and shows separately how much of a day's range is normally finished by each half hour. The code is written from scratch and open.
+LIMITS
+• The script needs as many full days on the chart as you set for the average (20 by default). On a 1-minute chart that can be more than your plan loads; then use a higher timeframe.
+• The range of a day is not known before it ends. A day that is "100% done" at noon can still double.
+• The gap from the day before is not part of the range, because the day starts at 09:30.
+• The lines move while today makes new highs and lows.
+Past behaviour, not a forecast. Not investment advice.
+Naut Labs · nautlabs.io · hello@nautlabs.io
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
+Naut Labs · nautlabs.io · hello@nautlabs.io
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.

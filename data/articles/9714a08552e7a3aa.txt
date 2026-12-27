@@ -1,0 +1,85 @@
+URL: https://ppc.land/restatement-window/
+TITLE: Restatement window
+OUTLET: PPC Land
+
+A restatement window is the period after an advertising event during which a platform may still change the figures it has reported for it. While the window is open, yesterday's clicks, sales and costs are provisional. When it closes, the platform treats them as final. The window exists because speed and accuracy conflict. Advertisers want results within hours, but fake clicks, late purchases and supplier bills can take weeks to surface.
+The length is stated in days, and the window moves forward with the calendar. Amazon Ads puts the term in its developer documentation, where the main performance feed has a restatement window of 70 days. Other companies describe the same idea as data freshness, finalisation or reissue.
+Why a reported number moves
+There are four main causes, and the first three are routine.
+- Invalid traffic. Obvious robots are filtered as an ad is served, while subtler patterns are found later. For Sponsored Products, later checks "may result in adjusted and restated data within a 30-day timeframe, after which data is considered official and final," according to Amazon's methodology page
+- Late conversions. Someone clicks on Monday and buys on Saturday. Amazon's unified reporting files the sale under the date of the click or view, so Monday's row rises five days later
+- Settlement. The cost shown while a campaign runs may differ from the one agreed afterwards with the companies that supplied the ad space
+- Faults and relabelling. A counting error is repaired, or a campaign receives a new identifier
+These forces pull in different directions. Invalid traffic checks lower clicks, while late sales raise revenue. Optmyzr, a software company, pulled data for 14,991 Amazon campaigns on day one and again on day 17. In the top 5%, attributed sales for the same period had grown by at least 18.75%, according to its April 2026 article.
+How it works, step by step
+Amazon Marketing Stream, a service that pushes advertising data into a customer's own cloud storage, documents the process in detail.
+- First delivery. The platform sends a row for one hour of one campaign, with a version number in the field streamBatch.version
+- Revision. A late sale arrives. The platform recalculates the row and sends it again with a higher version. The two are matched by their key, meaning every descriptive field in the row, such as the hour and the campaign ID
+- Withdrawal. A row can also be cancelled. "A delete arrives as a record whose metric columns are all null while its key and dimension columns stay populated," Amazon's guide says
+- Overwriting. The receiving database performs an upsert: it inserts the row if it is new and replaces the old one if it exists. Amazon's instruction is to keep "the highest streamBatch.version per key"
+- Closing. Once the event is more than 70 days old, the row is left alone
+A hypothetical row shows what is at stake. It first reports sales of $1,000, then $1,180 after late purchases, then $1,150 after a cancelled order. A database that overwrites will show $1,150. One that stores all three versions and adds them up will show $3,330.
+Where corrections are not pushed, the buyer's software has to ask again, requesting a trailing stretch of days and replacing what it held. If a source can change for 70 days and the software re-reads only 30, any revision to days 31 to 70 is missed.
+How long it lasts
+No single length applies across the industry. Published figures as of December 2026 include:
+- Microsoft Advertising: data is "generally considered complete with books closed after 3 hours," according to its reporting guide, although invalid traffic can cause adjustments that take a week or more
+- Snapchat: metrics are finalised 48 hours after the day ends in the account's time zone, according to its developer documentation
+- Amazon display, video and audio: 72 hours for traffic data
+- Google Analytics: credit for key events can change for up to 12 days
+- Meta: figures in its reporting interface "do not change after 28 days of being reported," according to its guidance for developers
+- Campaign Manager 360 and Display & Video 360: Google keeps adding or updating data for 30 and 31 days respectively
+- Amazon Marketing Stream version 2: 70 days for the performance feed
+The clocks start at different moments. Snapchat counts from the end of the day, Meta from the reporting of the figure, Amazon's feed from the event itself.
+Windows can also stack. A purchase may be credited up to 14 days after the ad, and Amazon restates conversions one, seven and 28 days after the purchase. One date can therefore move for up to 42 days, according to Funnel, a data integration company.
+How far back a revision reaches is separate from how long it takes. When a brand adds products to its Amazon account, the previous 28 days are restated, but the corrections are processed over three weeks.
+Who sets it and who lives with it
+The party that counts the events decides the window, usually the platform selling or brokering the ads. On the buy side, the consequences fall to agencies, in-house analysts and the vendors whose connectors copy data into dashboards.
+Publishers have an equivalent. Earnings in Google Ad Manager are estimates until the end of the month, when revenue from invalid clicks and impressions is removed, according to Google's help page.
+Origin and evolution
+The practice is older than online advertising, and television has its own word for it: reissue. In October 2014 Nielsen disclosed that a software error had misattributed some viewing of US national networks since March 2 of that year. It said data back to August 18 would be reprocessed and reissued. That repaired a fault. It was not a standing window.
+Online advertising made revision routine. The Media Rating Council (MRC), the US body that audits audience measurement, includes a limit in its invalid traffic standard, updated on June 25, 2020. Adjustments for some sophisticated fraud found after a campaign has been reported must occur "within 14 days of the campaign's completion date," according to the standard, provided the historical data is available.
+Amazon Marketing Stream opened as a beta on June 21, 2022, sending hourly figures and then restating them. Version 2, generally available from September 30, 2026, lists the 70-day window among the specifications of its main dataset.
+Why it matters
+A comparison of last week with the week before sets provisional numbers against more settled ones. The newer week tends to look worse on sales, whatever the campaign did.
+Billing adds a complication. Google Ads does not simply rewrite the old month when it finds invalid clicks after the invoice. The click stays in the month in which it occurred, and the credit is applied to the following month. Reported cost and net cost then differ until the two are matched.
+Stored data can go wrong quietly. In August 2026 a user of Fivetran, which moves data between systems, wrote that its Amazon DSP connector never re-read old days. A manual refresh raised one month's total sales by 92%, according to the forum post. It is a single customer's account, not a measured average.
+Limitations and disputes
+"Final" has exceptions. Amazon says faults may lead to revisions within 90 days, well past its 72-hour and 30-day limits for ordinary traffic checks.
+Older errors may never be repaired. Google's Search Console overstated impressions from May 13, 2025 for about ten and a half months, and historical data was not restored.
+Disclosure is uneven. Amazon promises to notify advertisers of "material" restatements but gives no threshold on its methodology page. The MRC standard generally treats 5% of reported activity as material. A revised figure in an ordinary report may look exactly like an original one.
+Length is itself a trade-off. A long window catches more late sales and more fraud, but it outlasts the reporting calendar. On the first day of any month, every day of the previous month is still open under a 70-day rule.
+Restatement window is not...
+An attribution window. Also called a lookback window, this sets how long after an ad a sale can be credited to it. A longer one gives late sales more time to arrive.
+Reporting delay. This is the wait before the first figure appears. The restatement window covers what happens to that figure afterwards.
+A conversion adjustment. Here the advertiser makes the change, for example after a return. Google, whose API has supported this since June 2018, calls one type a restatement. It alters a conversion's value but not the count.
+A financial restatement. This is the correction of a company's published accounts.
+Recent developments
+Amazon has supplied most of the recent examples. On December 6, 2026 the company gave its oldest Sponsored Brands campaigns new ID numbers and rewrote 70 days of rows to match. The sales had not changed, only the label.
+On December 24 it opened two more feeds in beta, both with 70-day windows. One carries the settled cost of display, video and audio campaigns. "Reconciled cost for a date usually arrives about one month after the date, and the past 70 event days can be restated," the documentation says. By PPC Land's calculation, money spent on December 1, 2026 gets a settled figure around January 1, 2027, which could still move through February 9.
+Not every change is applied backwards. Amazon is altering how its geography reports assign a location to each impression, and data from before the rollout stays as it was.
+Timeline
+- October 2014: Nielsen discloses a ratings error and says it will reissue data back to August 18
+- October 2015: The MRC issues its first addendum on invalid traffic
+- June 6, 2018: Google announces conversion adjustments in its AdWords API
+- June 25, 2020: The updated MRC standard includes a 14-day limit for some adjustments made after reporting
+- June 21, 2022: Amazon Marketing Stream opens in beta
+- September 30, 2026: Version 2 of Amazon Marketing Stream becomes generally available, with a 70-day restatement window
+- December 6, 2026: Amazon restates 70 days of rows for its oldest Sponsored Brands campaigns
+- December 24, 2026: Amazon opens reconciled cost and audience feeds in beta, each with a 70-day window
+Related PPC Land coverage
+- What did the ads really cost? Amazon's answer takes about a month - The two beta feeds and the 70 days during which their figures can change
+- Amazon puts 30- to 180-day sales estimates in hourly ad data feeds - How versions and the restatement window work in the hourly feed
+- Amazon's oldest Sponsored Brands campaigns lose their 13-digit report IDs - A restatement caused by a new label
+- Adding ASINs to an Amazon brand restates the previous 28 days of data - A catalogue change that alters past figures
+- Google Ads documents Invalid Activity Credit Report for the first time - Why credits land in a later month than the clicks
+- Same clicks, fewer impressions: Google fixes its free hotel link count - Corrections that leave older data unrepaired or unexplained
+- Seen in Brazil, counted in the US: Amazon redraws its ad location reports - A reporting change that is not applied to past data
+- Amazon Marketing Stream - The feed whose hourly figures are revised after delivery
+- Unified reporting - Why a March 1 row can keep changing for up to 42 days
+- Explaining lookback window - The period in which a sale can be credited to an ad
+Summary
+Who: Platforms such as Amazon, Google, Meta, Microsoft and Snapchat set the window. Advertisers, agencies, publishers and data vendors work with figures that can change inside it.
+What: The period after an ad event during which the reported clicks, sales or costs can still be revised.
+When: As of December 2026, from about three hours at Microsoft Advertising to 70 days in Amazon Marketing Stream version 2.
+Where: In reporting interfaces, data feeds and the databases that copy from them.
+Why: Invalid traffic, late purchases and supplier settlements come to light after the first figure has been published.
