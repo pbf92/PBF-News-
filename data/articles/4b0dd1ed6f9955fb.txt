@@ -1,0 +1,33 @@
+URL: https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic
+TITLE: Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test
+OUTLET: Decrypt
+
+In brief
+- Researchers found a hidden component called Umber Finch that could inspect everything from administrator usernames to antivirus settings.
+- An offline Windows test produced a report containing 136 fields, although a live session requested just 26 checks.
+- Anthropic said it disabled the experiment, which it designed to catch people reselling Claude subscriptions.
+Anthropic's Claude Desktop app came with a hidden piece of software capable of counting your keystrokes, checking which antivirus you use, and looking up the name of your computer's administrator. It could even tell if you were running it inside a virtual machine.
+Users called it a literal spyware. Anthropic did damage control and called it a test.
+Did you know?
+You can now act on the news you read: Go long or short Anthropic, Nvidia, Microsoft and more with perpetual futures, all from your Decrypt Money Account.
+Independent developers behind LiteLoaderCC, an unofficial tool for customizing Claude Desktop, published their findings on Christmas Day after reverse-engineering an encrypted component buried inside the AI assistant's Windows application, internally named “Umber Finch.”
+When researchers ran the component offline, it performed 153 system queries and generated a report containing 136 fields. They found no individual setting that would let users opt out.
+“DUDE, this is literally the definition of spyware,” developer Hesam wrote on X. “You really don’t need arguments to support open source when they do this to themselves.”
+DUDE, this is literally the definition of spyware, and an Anthropic employee confirms this was tested on some of the accounts.
+apparently some Claude Desktop apps collected data about your mouse activity, open ports, antivirus settings, your administrator username and even your… https://t.co/LSy25reMUk pic.twitter.com/GuZ8hu6Jvd
+— hesam (@Hesamation) December 27, 2026
+On Sunday, Anthropic's Addy Osmani confirmed the company had deployed the software.
+“This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy,” Osmani wrote on X. “It didn’t read your chats and we’ve turned off the test.”
+What Claude could learn about your computer
+Reading conversations was hardly the concern that prompted the backlash. The list of checks included whether Windows Defender's real-time protection was active, which network ports were open, and whether users had encrypted their hard drives.
+The software could also retrieve public keys from the computer's security chip and count keyboard and mouse activity over five-second intervals. Collectively, those details can help create a digital fingerprint that identifies a computer even when someone switches accounts.
+Anthropic controlled which checks the app performed remotely. In one live Windows session, researchers observed the server requesting 26 checks, meaning the offline experiment doesn't establish that Anthropic received all 136 fields from customers.
+Security firm Alias Robotics also found a copy of Umber Finch on a Mac that matched all 255,597 bytes of the Windows component.
+“You should not have had to reverse-engineer our client to discover this,” developer Matthias Georgi wrote in a mock apology he suggested Anthropic should have issued.
+FTFY:
+We made a serious mistake.
+Over the past few days we ran a limited, temporary test on a small number of Claude Desktop accounts that collected detailed system information (hardware identifiers, network configuration, security settings, and some activity signals). We did… https://t.co/V3fqVUaYio
+— Matthias Georgi (@mgeorgi) December 28, 2026
+This isn’t the first time Anthropic slides malware or spies on its users. In July, Anthropic removed a separate hidden tracking system from Claude Code after a researcher discovered markers embedded in system prompts to flag suspected abuse.
+Osmani didn't disclose how many customers participated in the latest experiment or how long Anthropic would retain their data.
+“We’ll share more about how it works if we decide to make this part of our abuse prevention,” he wrote.

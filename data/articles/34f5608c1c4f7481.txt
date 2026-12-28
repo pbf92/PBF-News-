@@ -1,0 +1,18 @@
+URL: https://www.businessinsider.com/anthropic-claude-desktop-app-test-privacy-backlash-2026-12
+TITLE: Anthropic's push to catch Claude resellers sparks a privacy backlash
+OUTLET: Business Insider
+
+Anthropic is facing backlash for quietly testing a tool in its desktop app for its AI chatbot Claude that some critics have likened to spyware.
+Addy Osmani, who works on Anthropic's Claude Code team, said in an X post on Sunday that the company ran a test "on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy."
+In a reply to a post scrutinizing the test, Osmani said that Anthropic had shut the test down.
+"It didn't read your chats and we've turned off the test," Osmani wrote, adding, "We'll share more about how it works if we decide to make this part of our abuse prevention."
+Osmani said in a separate reply to another X user critic that he was not involved "in the set of changes here being made," saying he pushed to have them turned off as soon as he learned about them.
+"I've asked that we hold a higher bar in the future," Osmani said. "Genuinely care about developers having a good experience with us."
+Anthropic has been cracking down on Claude account abuse. In a September report, the company said it can require users to verify their identities if it suspects they're reselling access to Claude or using it from countries where the service is not offered, such as China.
+Representatives for Anthropic did not immediately respond to a request for comment by Business Insider on Monday.
+The backlash mounted after an X user under the handle @WildVariable01 shared an analysis that they said found the tool ran more than 150 system queries during an offline test of the Windows app.
+"Claude Desktop has a built-in device inspection module called Umber Finch. In offline testing of the Windows version, the module performed 153 system queries and generated a report containing 136 fields," the user wrote in a post detailing the types of data the tool checked.
+Items listed in the post among "user activity" included: "Number of keyboard actions within 5 seconds," "number of mouse actions within 5 seconds," and "user's permission groups."
+Gergely Orosz, the author of the tech-focused newsletter "The Pragmatic Engineer," said in an X post that the test "crosses a line."
+"Ant shipped a decrypted, uninspectable binary in Claude Desktop. This binary, upon decrypting (the key sent from Ant servers) turned into a spyware, collecting device information and sending to Ant. All of this in secret," he wrote.
+Orosz said he's since uninstalled the Claude desktop app.

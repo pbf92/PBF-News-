@@ -1,0 +1,51 @@
+URL: https://explainx.ai/blog/ai-scribes-doctors-surprise-bills-ucsf-jama-3044-coding-intensity-december-2026
+TITLE: AI Scribes at Your Doctor: Do They Raise Bills? $3,044 Study
+OUTLET: explainx.ai
+
+AI scribes, the tools that record a doctor visit and write the note, are now linked to higher billing, and the strongest evidence so far says the extra money goes to doctors and health systems first. A UCSF study found physicians who used a scribe billed 5.8% more relative value units, worth about $3,044 a year per physician. Insurer data also shows more visits coded at higher intensity. What no study has yet shown is how much more any single patient pays.
+Patient worries about surprise bills have followed the spread of these tools. This post sorts the evidence into what is measured, what is inferred and what is still open.
+What an AI scribe does at your visit
+An ambient AI scribe records the conversation, often on a phone, after the patient gives verbal permission. It turns the audio into a clinical note, filtering out small talk. The note usually flows into the electronic health record, where the doctor reviews and signs it. KFF Health News described one patient whose 30-minute checkup was recorded this way: her doctor went over the summary with her at the end, and she could read the note on her patient portal at home.
+Doctors like the tools. KFF Health News reported they let physicians focus on patients rather than keyboards, and that early studies suggest less burnout and less after-hours catch-up work. Robert Wachter of UCSF said the electronic record made doctors "grumpy, overworked data scribes," and that scribes make technology feel like it works for them.
+Time saved is the reason health systems buy these tools, and it is the reason the billing side effect is easy to miss.
+The UCSF study behind the $3,044 figure
+The number comes from a study in JAMA Network Open published January 9, 2026, led by A Jay Holmgren of UCSF with Cynthia Fenton and Robert Thombley. As Healthcare Dive reported, it used electronic record metadata from UCSF Health, covering about 1.2 million ambulatory encounters among 1,565 attending physicians from January 2023 to April 2025. Of those, 698 physicians, 44.6%, used AI scribes.
+The results, compared with non-adopters:
+- Relative value units: up 5.8%, or 1.81 more per week.
+- Revenue: about $3,044 more per physician per year, using the 2025 Medicare Physician Fee Schedule.
+- Visits: 0.80 more patient encounters a week, a 2.8% rise.
+- Denials: no difference in the share of denied claims, which the authors read as AI documentation meeting payer standards.
+The authors wrote that scribe adoption "was associated with increases in RVUs and encounters per week, with no evidence of increased denials." Note the word associated. The study is observational.
+Its limits are stated by the authors and reported by Healthcare Dive: data from a single health system, voluntary early adopters who may differ from other doctors, and metadata that may miss confounders. They also flagged an open question: whether higher RVUs reflect more clinical services, more accurate coding, or upcoding. That question is the one patients care about.
+A padlocked medical records folder shows where AI scribes doctors use store visit notes and billing data
+Why more thorough notes can mean higher codes
+Billing codes depend on what the note documents. A visit that mentions more problems, more history and more decision-making can support a higher-intensity code. An AI scribe captures more of the conversation, so notes get fuller.
+Healthcare Dive reported on two analyses from insurers and analysts in March 2026:
+- Trilliant Health looked at national claims for office visits at six large health systems that had announced scribe adoption. Visits shifted toward higher-intensity codes at all of them. High-intensity coding for new-patient visits rose 12 to 20 percentage points, and as high as 80% at one system. Allison Oakes of Trilliant called it a "double-edged sword," and said providers may have under-coded visits in the past.
+- Blue Cross Blue Shield Association and Blue Health Intelligence found maternity cases coded for acute posthemorrhagic anemia rose sharply, with many patients never receiving a transfusion or matching treatment, adding about $22 million in spending from 2023 to 2024. Luke Chalker of Blue Health Intelligence is quoted in the coverage on the finding. The group estimated about $2.3 billion in added spending overall.
+Our earlier post on Blue Cross and AI medical coding covers the insurer side of this fight. These figures come from insurers, who have an interest in the result, so read them as one side's analysis. Doctors such as Luann Racher of the University of Arkansas for Medical Sciences say the goal is "never to upcode, never to overcharge," and that clinicians there review notes before billing.
+Does this reach your bill?
+Here the evidence is thinnest. Oakes said patients are not necessarily getting more or better care, but may face higher bills from more intense codes. A Blue Health Intelligence speaker quoted by Healthcare Dive said higher coding affects members on high-deductible plans and, over time, their premiums.
+What is measured: doctor revenue per physician, claim coding shifts, insurer spending. What is not: a measured change in what a typical patient pays out of pocket. That is why the "surprise bill" stories are anecdotes with a plausible mechanism, not yet a finding.
+Two further points. First, the $3,044 is at Medicare rates, which is a yardstick; commercial payers pay different amounts. Second, a more accurate note is not a wrong note. If a visit really covered more, the higher code may be correct. The risk is notes that read as fuller than the care was.
+Accuracy and review: the safeguard that can wear down
+If a scribe invents a detail and the doctor signs it, the error can reach the billing code. Daniel Yang of Kaiser Permanente told KFF Health News hallucinations are "quite rare" but happen, for example a note claiming a neurologist referral or a two-week follow-up that the doctor never mentioned. Kevin Johnson of the University of Pennsylvania Health System said studies find scribe notes generally at least as good as traditional documentation.
+The catch is human vigilance. Wachter warned that "humans stink at maintaining vigilance over time," so the review step that is supposed to catch errors can weaken as doctors trust the tool. For more on this failure pattern in a different setting, see our piece on AI in mental-health care.
+Consent and privacy at the visit
+In the practices KFF described, scribes record only after verbal permission. Some doctors change how they work: Genevieve Melton-Meaux of the University of Minnesota said narrating sensitive exam findings can upset anxious patients, so she records those details after the visit.
+Recording rules vary by state and by health system, and the sources do not give a single legal rule. For wider context on recording devices and bystander consent, see our posts on the Amazon Bee wristband and consent and the Kalypta notetaker blocker.
+What to do as a patient
+- Ask at check-in whether an AI scribe is used and whether you can opt out.
+- Read your note in the patient portal and request a correction for anything the doctor did not say or do.
+- Check the code on your explanation of benefits. A level 4 or 5 visit for a short routine check is worth a question to your insurer or the billing office.
+- Ask for an itemized bill if a charge looks high.
+What it means for builders and health teams
+For teams building clinical tools, the lesson is that a documentation product is also a revenue product. If your scribe suggests codes, say so, test it against audits and publish denial and accuracy numbers. Payers are already studying coding shifts, and Healthcare Dive reports they are seeking guardrails when reimbursement rises without a clear change in care.
+Google's push into medical tools is another sign of the market's pace; see our post on Gemini healthcare skills and connectors. And for how note-taking gadgets are sold to consumers, see Pocket's AI note-taking devices.
+What is still open
+- Whether higher RVUs reflect more care, better coding, or upcoding.
+- Whether results hold outside one academic health system.
+- What patients pay out of pocket as a result.
+- Whether insurers will cut payment for scribe-era visits.
+Researchers have called for randomized designs and natural experiments to settle causation. Until then, treat both "scribes inflate bills" and "scribes only fix under-coding" as unproven.
+Details are accurate as of December 28, 2026. Study figures are from the cited reports; check the original JAMA Network Open paper for full methods.

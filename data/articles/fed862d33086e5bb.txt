@@ -1,0 +1,22 @@
+URL: https://www.xda-developers.com/people-are-accusing-claude-of-spying-on-their-computers-as-anthropic-removes-test-code-to-catch-resellers/
+TITLE: People are accusing Claude of spying on their computers as Anthropic removes test code to catch resellers
+OUTLET: XDA
+
+Summary
+- Claude Desktop’s Umber Finch reportedly monitored device activity, prompting spying and keylogging allegations.
+- Anthropic says it was a limited test to detect account farms and resellers, did not read chats, and was disabled.
+- The module was removed across desktop platforms, but users remain skeptical of Anthropic’s explanation.
+As AI companies push the frontier of what LLMs can do on our computers, they need to balance giving the AI enough power to be useful without handing over so much that it sparks a privacy scare. But how much is "too much" exactly?
+Claude users have unearthed a device-inspection module in Claude Desktop called "Umber Finch." While people say it's Anthropic harvesting data from its users, the company claims it was testing code deployed to catch AI resellers.
+People accuse Claude Desktop's Umber Finch of spying on users and keylogging
+It has since been removed from the app
+On X, user @WildVariable01 posted the data points they believe Claude Desktop was monitoring using Umber Finch. The list includes operating system details, CPU and GPU information, and current network and proxy settings. They also pointed to a GitHub project called LiteLoaderCC, which claims that Claude could count keyboard and mouse actions. As per the GitHub page (machine-translated from Chinese):
+                        From the data, we can see that Anthropic [orig. A/] has some pretty unhinged telemetry reporting:
+Keyboard and mouse count within 5s: I'm guessing Anthropic [orig. A÷] added this to detect whether a real human is logging in—if it's 0, there's a higher chance it's an account pool, something like that?
+The author of LiteLoaderCC then posted an update on the GitHub repo, claiming they publicly posted their teardown of Umber Finch around 2:00 AM (UTC+8) on December 27, and that Anthropic removed the module from version 20.3155.2 of Claude Desktop on December 28.
+The GitHub page then states that Anthropic did, in fact, remove Umber Finch "from both the Windows and macOS versions of Claude Desktop client 20.3155.2," and that it wasn't found in the Linux version either. However, it says that "Just because it's been removed now doesn't mean it won't be added back in the future."
+Anthropic claims that Umber Finch was "a test" to help catch LLM resellers
+Some people aren't convinced, though
+In response to the claims, Anthropic took to X to explain what Umber Finch is. Addy Osmani of Claude Code posted to explain that it was test code designed to catch people making lots of Claude accounts and selling access to its models, which Anthropic wants to crack down on.
+However, Claude users are not convinced. In a thread on the ClaudeAI subreddit, the top comments express distrust of the official explanation and accuse Claude Desktop of being spyware, with some people calling the keyboard and mouse monitoring essentially keylogging. One top comment at the time asks, "Imagine if a Chinese model did this," which is definitely food for thought.
+We have reached out to Anthropic and will update this piece with any correspondence.

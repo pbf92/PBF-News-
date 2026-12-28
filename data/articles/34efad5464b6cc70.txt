@@ -1,0 +1,17 @@
+URL: https://tech.yahoo.com/ai/claude/articles/cryptographer-calls-anthropic-over-claude-192500114.html
+TITLE: Cryptographer Calls Out Anthropic Over a Claude Study Backed by ‘1,600 Lines of Nothing’
+OUTLET: Yahoo Tech
+
+After auditing the 222 cryptography notes Anthropic published on Dec. 22, written by its AI, Claude, cryptographer Nadim Kobeissi said they contain results that are false and a computer-checked proof that established nothing meaningful.
+That proof "proved nothing at all," Kobeissi, the founder and director of Symbolic Software, said on Unchained in an episode recorded Dec. 23. He said "it was like a thousand six hundred lines of nothing."
+On Dec. 23, Kobeissi published ten examples he judged the worst.
+Get Unchained's crypto news in your inbox with the free Unchained Daily newsletter.
+What the Proof Checked
+The proof he singled out on the show accompanies a study reporting that 57% of the designs it classed as "special," such as those that disguise an easy math problem as a hard one, had been broken, against 7% of generic ones. The designs were entries in three competitions for encryption and digital signatures, and two AI models did the classifying without being shown the schemes' names.
+Kobeissi wrote that the models could still tell which schemes they were grading, identifying every one of the 125 competition entries, and that a scheme's reputation influenced its grade. The proof's 1,664 lines are written in Lean, a tool that checks mathematical proofs by computer. He wrote that they confirm the arithmetic, not whether the attacks on the designs succeeded or the grading was sound.
+The study's own files state that limit.
+'It Doesn't Exaggerate'
+Kobeissi said the audit relied heavily on AI agents and that he did not go through all the notes manually. "I did validate all of the results myself, and I cherry-picked ten of them," he said. His post says the firm went through all 222 notes and that some pure-math ones "check out cleanly."
+He also said of the repository and its documentation that "it has results that are false, but it doesn't exaggerate" the rigor of the research. He did not specify in that remark which results he meant. His post does fault the titles, saying they give an inflated picture of how secure the schemes would be in use.
+Anthropic said in the repository's introduction that the contents are "rough notes" presented "as is" and that it won't accept proposed changes or issue reports.
+As of Monday, Unchained had found no public response from Anthropic to the audit, and the repository showed no corrections.

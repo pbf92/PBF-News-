@@ -1,0 +1,19 @@
+URL: https://www.bankinfosecurity.com/anthropic-faces-spyware-allegations-over-claude-desktop-a-33831
+TITLE: Anthropic Faces Spyware Allegations Over Claude Desktop
+OUTLET: BankInfoSecurity
+
+Anthropic Faces Spyware Allegations Over Claude Desktop
+AI Lab Says Device Monitoring Program Was a Limited Test to Catch Account Farms
+Anthropic is being accused of installing spyware through its Claude Desktop for Windows. The artificial intelligence lab said it was conducting a limited test to catch account farms.
+See Also: AI in Banking: Breaking Down Silos Between Fraud, Security and Compliance
+Users found a program called Umber Finch embedded in Windows systems. A Chinese developer known as LiteLoaderCC first detailed the discovery.
+According to the developer, a locked file shipped inside Claude Desktop called umber-finch.bin did not contain keys to open it. After LiteLoaderCC developers signed in to Claude, they could access the file and decrypt it. The file allowed Claude Desktop to build a profile of the computer it sits on and its setup. It collected information such as the machine's identity, its security setup, network settings, Windows usernames and administrator status, keyboard and mouse activity while using Claude and any signs of tampering or automation. The program did not record which keys were pressed or where the mouse navigated.
+LiteLoaderCC developers said they rebuilt Claude's environment to run the program offline to understand what it scanned. The app made 153 system queries. It's unclear whether any of these queries were sent back to Anthropic. LiteLoaderCC said Anthropic banned his account.
+Other users on social media claimed they attempted similar scanning for the Claude Desktop version on macOS, but these could not be independently verified.
+Anthropic acknowledged the existence of the Umber Finch program and said it was an attempt to find account farms and resellers, which it previously said could lead to bypassing location limits and enable distillation.
+Addy Osmani, a member of the technical staff at Anthropic, posted on X that Umber Finch was a test that has since been closed.
+"This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy," Osmani said.
+He added the test didn't read any chats and that the frontier lab will "share more about how it works if we decide to make this part of our abuse prevention."
+ISMG reached out to Anthropic for additional comment.
+Anthropic has been accused before of adding "spy-like" tracking code after Alibaba banned its employees from using Claude. The Chinese company said Claude harvested user location data. Anthropic defended this by saying it was necessary because it does not allow the commercial use of its products in China.
+The frontier lab has also been very vocal about illicit distillation, saying that Chinese AI labs train their open-weight models using American frontier models like the Claude family of models.
