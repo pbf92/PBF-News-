@@ -1,0 +1,7 @@
+URL: https://www.scworld.com/brief/anthropic-removes-hidden-scanner-from-claude-desktop-app
+TITLE: Anthropic removes hidden scanner from Claude Desktop app
+OUTLET: SC Media
+
+Per Security Affairs, Anthropic has removed a hidden data collection feature from its Claude Desktop application following discovery by independent researchers.
+The component, identified as Umber Finch, was embedded within an encrypted file in the application. Researchers discovered that the scanner performed 153 system checks, gathering data across 136 distinct fields. The collected information included device identifiers, security chip keys, antivirus status, IP addresses, network port activity, usernames and system configuration details. While the tool monitored keyboard and mouse activity, there was no evidence it captured actual keystrokes. Anthropic representative Addy Osmani stated the feature was a test intended to identify account farms and unauthorized reselling of access to the platform. Following public scrutiny, the company removed the component in subsequent software updates. This incident marks the second time this year that Anthropic has removed undisclosed tracking code from its tools after external exposure. Critics have labeled the mechanism as spyware, raising significant concerns regarding user privacy and the transparency of the company's anti-fraud measures. Anthropic has not yet disclosed the full extent of the data collected or how long the information was stored.
+Source: Security Affairs

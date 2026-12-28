@@ -1,0 +1,21 @@
+URL: https://emergent.sh/news/openai-codex-cloud-live-iphone-app-previews
+TITLE: OpenAI Codex Cloud adds live iPhone app previews
+OUTLET: Emergent
+
+OpenAI Codex Cloud adds live iPhone app previews
+OpenAI has turned on live iPhone and iPad app previews inside Codex Cloud, letting users describe a change in ChatGPT on an iPhone and watch a working SwiftUI preview update next to the chat. The details come from OpenAI's own walkthrough and statements, as reported by 9to5Mac and relayed by AI Weekly.
+How the live preview works
+OpenAI's pitch, as quoted by 9to5Mac, is to "describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go." The preview runs in a browser rather than on a device, and AI Weekly reports that it works without installing Xcode.
+In OpenAI's walkthrough, a user working on a snowboarding game called Powderline typed "Add backflips to my iOS game." Codex edited Tricks.swift, added a Flip button, and gave the player 500 points for a successful mid-air flip. The user could then ask for the button to be repositioned and keep iterating in the same session.
+Who can use it
+According to 9to5Mac's account of OpenAI's statements, access is gated to "ChatGPT Plus, Pro, and Business users with Codex Cloud access." A qualifying plan alone is therefore not described as enough; Codex Cloud access is also part of the condition.
+- Eligible plans: ChatGPT Plus, Pro and Business
+- Additional requirement: Codex Cloud access
+What it does not do
+The limits matter for anyone planning a real project. Per 9to5Mac, the preview "supports a subset of Apple's SwiftUI," so some interface features may not render the way they would in a full Xcode build. Opening the preview link "won't install the app on your iPhone."
+Shipping still means "a Mac running Xcode to build, sign, and install the native app," in the words 9to5Mac quotes. In practice, Codex Cloud covers the early loop of describing, viewing and adjusting an app, while Apple's toolchain remains the route to a signed build and distribution.
+Context for builders
+AI Weekly places the feature in a busy period for agent-style coding tools and notes that Factory acquired Composite last week. For builders, the point is that this category is moving quickly and vendors are changing, so keep prototypes and project files portable rather than tied to one agent's workflow.
+For mobile work, the first check of a change has typically required a Mac, Xcode and a simulator or device. A browser preview moves that first check into a chat window on a phone, which could suit founders sketching an idea or developers reviewing a change away from their desk.
+What this means
+For founders and developers, the update lowers the cost of testing an iOS idea but does not remove the Apple toolchain from the path to the App Store. Treat the preview as a fast prototyping step. Before relying on it, check that the SwiftUI features your app needs actually render in the preview, and keep a Mac with Xcode available for signing and installing. Also confirm that your ChatGPT plan includes Codex Cloud access, and watch whether OpenAI widens SwiftUI coverage or adds on-device install later.

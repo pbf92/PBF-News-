@@ -1,0 +1,54 @@
+URL: https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/
+TITLE: Anthropic Faces Backlash After Confirming Claude Desktop Spying
+OUTLET: Search Engine Journal
+
+Claude Desktop reportedly examined 136 fields of computer information, and the same inspection was found on Mac. Anthropic says it has turned off the device snooping.
+The details emerged in a December 26 post on X by @WildVariable01, which described an offline examination of the Windows version of Claude Desktop. According to the post, a built-in module called Umber Finch performed 153 system queries and generated a report containing 136 fields.
+@WildVariable01 tweeted:
+“Claude Desktop has a built-in device inspection module called Umber Finch. In offline testing of the Windows version, the module performed 153 system queries and generated a report containing 136 fields.”
+The reported inspection covered a wide range of information, including:
+- Unique device identifiers, Windows installation information, and TPM security keys.
+- CPU, memory, graphics card, motherboard, and firmware information.
+- Network interfaces, local IP addresses, DNS settings, proxy configurations, and listening TCP ports.
+- Windows security settings, including Defender, Secure Boot, BitLocker, and third-party security software.
+- User activity indicators, including keyboard and mouse activity, computer idle time, and whether the screen was locked.
+- Virtual machine and cloud server characteristics.
+- Claude Desktop installation details, runtime environment, loaded modules, and debugging characteristics.
+The post also described a separate inspection mechanism associated with Claude Code’s command-line version. That mechanism reportedly collected information such as device and account identifiers, subscription type, working directory, Git activity, and process resource usage.
+Anthropic’s Explanation Leaves Out Important Details
+Anthropic employee Addy Osmani responded to the tweet, explaining that the device inspection was a test conducted on some Claude Desktop accounts.
+According to Osmani, the purpose was to identify account farms and people reselling access to Claude, activities that violate Anthropic’s policies.
+He tweeted:
+“This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention.”
+The explanation paints what happened as an inspection related to account abuse prevention, rather than analyzing users’ Claude conversations. However, Anthropic has not yet provided a detailed technical explanation of the information collected or how the data collection operated, such as whether this was widespread, limited to certain IP addresses, was triggered by specific circumstances and most important, whether privacy was protected in accordance.
+The person who made the original post subsequently tweeted that Anthropic’s snooping was not limited Windows devices, it was discovered to be embedded within the Mac desktop app as well.
+Backlash Against Anthropic On Social Media
+Backlash on X (formerly Twitter) was united with virtually no one taking Anthropic’s side on this issue. Many expressed their displeasure at the violation of customer trust and the appearance of spyware.
+@DigitalNomad66 responded:
+“Breaking customer trust is legit the worst thing a vendor can do.”
+@Tim_The_Sandman observed:
+“Why didn’t your privacy policy and/or TOS cover the amount of highly invasive data you collected with this stunt?
+Users have a right to know what invasive behaviors you potentially want to engage in so they can reject your service if the terms are abusive.
+It seems as though your company goes out of its’ way to violate the privacy and agency of users.”
+@FurkanGozukara agreed:
+“So basically Spyware”
+Was Anthropic’s Surveillance GDPR Compliant?
+Many who responded to Addy Osmani of Anthropic questioned whether this was a violation of privacy laws.
+@purpleprompt explained this concern in a tweet:
+“Was this actually GDPR compliant, Addy?
+I know exactly what Anthropic is trying to achieve here. Persistent hardware fingerprinting, cross-account correlation, detecting virtual machines, proxies, automation and identifying users across multiple accounts, even after reinstalling the application.
+Is it Legally justified?
+Why would you need to inspect Windows activation status, TPM public keys, BitLocker status, antivirus configurations, local usernames, environment variables, listening TCP ports and even keyboard and mouse activity?
+Was this really just a limited test to catch account farms and resellers, or is it the tip of the iceberg?
+Is Anthropic planning to roll out device fingerprinting more broadly? 🤣
+How does this comply with the GDPR’s data minimization principle under Article 5(1)(c)? What was your legal basis under Article 6? And how did you address Article 5(3) of the ePrivacy Directive?
+What data actually left the device, how long was it retained, and were European users informed beforehand?
+“It didn’t read your chats” is a pretty interesting response to questions nobody was asking.
+Calling it a “test” doesn’t magically exempt you from European privacy laws”
+@Tim_The_Sandman expressed a similar concern:
+“Why didn’t your privacy policy and/or TOS cover the amount of highly invasive data you collected with this stunt?
+Users have a right to know what invasive behaviors you potentially want to engage in so they can reject your service if the terms are abusive.
+It seems as though your company goes out of its’ way to violate the privacy and agency of users.”
+Takeaway
+Anthropic’s explanation addresses why it was snooping on users’ computers but leaves important questions unanswered about the extent of the surveillance and whether it complied with privacy laws. The backlash on social media shows how this was a violation of privacy that many users took for granted. It also shows AI companies the importance of balancing users’ need for transparency and privacy against the AI companies’ necessity to protect their systems from unintended usage.
+Featured Image by Shutterstock/gguy

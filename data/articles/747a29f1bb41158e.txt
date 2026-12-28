@@ -1,0 +1,83 @@
+URL: https://ppc.land/creative-scoring/
+TITLE: Creative scoring
+OUTLET: PPC Land
+
+Creative scoring is the practice of giving an advertisement a number or a grade for how well it is made, usually before any money is spent on showing it. "Creative" is the trade's word for the ad itself: the picture, the film, the headline. Some scores count how many rules an ad follows. Others forecast how well it will do. The practice exists because there are too many ads to judge one by one. A recent CreativeX sample held 8.5 million ads from 2,931 brands, about 2,900 for each brand over 20 months.
+There is no common scale. Vidmob, CreativeX, System1 and DAIVID all sell scores, and each has its own method. An 80 from one says nothing about an 80 from another.
+Three ways to score an ad
+- Rules. Software checks the ad against a list. Does the brand appear in the first second? Is there sound? The result shows how well the ad complies, not how well it sells. Vidmob, whose product is called Creative Scoring, says it "does not take media performance into consideration".
+- Prediction. A model studies past ads whose results are known. It then looks for the same traits in a new ad and forecasts the outcome.
+- People. A panel watches the ad and reports what it felt. System1 turns those emotions into a rating from 1.0 to 5.9 stars.
+The categories overlap. DAIVID's software scores ads on 39 emotions with no panel at all. The company says it learned from tens of millions of human responses to earlier ads.
+How the number is worked out
+Rule-based scoring is the easiest to follow. Vidmob's help pages describe four steps.
+- The ad goes in. It is uploaded before launch, which the trade calls pre-flight, or pulled from an advertising account once it is running, which is called in-flight.
+- Software describes it. Computer vision models tag what they see and hear, such as a logo, a face or the tempo of the music.
+- Each rule returns pass or fail. The rules differ by platform. In Vidmob's list the brand should appear within one second on Meta, two on LinkedIn and three on X.
+- The passes are weighted. The advertiser gives each rule between 0 and 100 points. A rule worth zero is still checked but does not count.
+An invented example shows what the weights do. A video for Meta is checked against five rules: movement or text in the first three seconds, the brand in the first second, visible text, sound and an approved shape. The advertiser cares most about the brand, so that rule gets four points and the others one each, eight in total. The logo turns up in the third second.
+The ad has passed four rules out of five, or 80%. It has earned four points out of eight, so its weighted score is 50%. Both figures are correct, and Vidmob's software interface returns both, one as adherencePercent and the other as score.
+The gap matters because scores are usually turned into labels. By default CreativeX calls an ad "Excellent" at 100%, "On Track" from 60% and "Needs Work" below that. On those bands the same video is on track by one count and needs work by the other.
+Scores can also be attached to money. CreativeX's quality spend rate is the share of a media budget that went to ads rated Excellent.
+Who uses it, and when
+The buyers are mostly brands and their agencies. Vidmob recommends scoring twice, once on an early draft and again on the finished ad. Vodafone uses CreativeX before and after campaigns, with 80 as its baseline. Anne Stilling, the telecoms group's global director of brands and media, told AdExchanger in July 2024 that the score is "more an instrument that fosters continuous learning than it is the verdict".
+On the selling side, platforms supply much of the rulebook. YouTube's advice to advertisers, known as ABCD for attention, branding, connection and direction, is the basis of Vidmob's checklist for Google's ad tools. In September 2024 Google released an open-source program that checks a video for 23 such features. Companies that sell ad space therefore help to define what a good ad is.
+A vendor's score has no role in the ad auction, where platforms use live estimates of their own, such as how relevant an ad is to a search. It can still decide which ad gets that far. The Ad Context Protocol, an open standard for buying advertising through artificial intelligence (AI) agents, has a request called get_creative_features that lets a buyer's agent have an ad scored. Its documentation gives the example of a brand consistency score from 0 to 100, with anything below 80 rejected.
+From copy tests to computer vision
+Grading ads is a century old. In 1923 the psychologist Daniel Starch proposed that an ad must attract attention, arouse interest, be believed, be remembered and produce a response. A decade later he launched a service that measured which print ads readers recognised. In 1982 agencies published PACT, a set of shared principles for testing ads.
+The recent change is in speed. In November 2018 System1 began rating new TV ads in the US and the UK, typically by the day after they aired. In May 2020 CyberAgent, a large Japanese advertising company, started selling ads that were delivered only if software scored them above the client's best current ad. In June Kantar launched Link AI, which replaced the panel with a model trained on its old tests and promised a forecast in 15 minutes or less. A year later VidMob, as it was then written, announced a product that joined automated audits, "creative scoring" and media results.
+What the evidence shows
+One independent test involved no software at all. In a study published in 2016, J. Scott Armstrong and three colleagues had people with about an hour's training rate 96 pairs of US print ads against 195 principles of persuasion. Their combined scores picked the better-remembered ad 74.5% of the time. Conventional copy testing managed 57%, and a coin would manage 50%. Memory is not the same as sales, however.
+Studies involving vendors report similar rates:
+- In 2017 Realeyes and Mars used facial expressions to sort 149 ads by their effect on sales, and were right 75% of the time.
+- In 2025 Vidmob and Kellanova, the maker of Pringles, reported 83% accuracy on 443 Meta ads. The outcome was a three-second view, not a purchase.
+- In September 2026 Vidmob and Kroger, a US grocer, reported 81% on 1,934 ads, this time for online shopping conversions.
+Why it matters for marketers
+Kroger's history explains the appeal. About half of what it had spent on Meta and on Display & Video 360, Google's ad-buying tool, went to ads in the weaker tier.
+Feedback normally comes late. In an April survey of 111 US marketers by EMARKETER and the ad technology company Perion, 41.4% said insights on creative arrived two to four weeks after launch. A score arrives before the bill.
+Scoring also exposes habits across a whole industry. In that CreativeX sample 95% of eligible ads worked without sound, but only 17% met a basic standard for text contrast.
+Where it fails or is disputed
+A pass is not an idea. Vidmob has compared basic scoring to checking that a car has wheels and brakes, and wrote that this "alone should not be the standard". CreativeX says a score "does not predict or guarantee an individual ad's performance".
+Correlation is not cause. In 2021 CreativeX found that a 10% higher score went with a 2% lower cost per thousand impressions. Careful advertisers may simply be better at both. Kroger plans a live trial of high-scoring against low-scoring ads but has set no date.
+Many tests produce flukes. The Kroger study tried 231 traits and kept 22 as guidelines. It mentions no correction for running so many tests.
+Labels slip. CreativeX's help pages define its Creative Quality Score as a grade for one ad in one place and as the share of all ads that meet every rule in another.
+Machines miscount. Vidmob's limit of ten words on screen includes any printed on the packaging.
+Creative scoring and its neighbours
+- A creative health score rates an ad that is already running and shows how worn out it is.
+- Creative testing compares versions of an ad with real people, by survey or in a live trial. Scoring can choose which versions are worth testing.
+- Ad Strength is Google's rating of how varied and complete the parts of a responsive ad are.
+- Meta's opportunity score runs from 0 to 100 but grades how a campaign is set up.
+Recent developments
+Scores are starting to run production. On December 18 CyberAgent began selling banners that software designs every day in principle, scores before launch and sends to the client only if they rate highly. The company reports about 1.5 times as many conversions in its own trial and gives no sample size.
+Prediction is spreading faster than proof. Bannerflow added attention forecasts in October with no validation data. DAIVID launched a tool on December 2 that ranks several ads and suggests edits in under five minutes, also without accuracy figures. Agencies are buying in too: Brunner acquired AdSkate, which tests ads on simulated audiences, in July.
+The size of the prize is clearer. On November 30 System1 and Ebiquity, a media consultancy, published a model of 320 UK campaigns. It predicted that the best-scoring ads would return 29% more than the weakest on the same spend. Both companies sell the services it supports.
+Scales have limits of their own. In System1's Christmas ranking of December 9, nine UK ads hit the 5.9-star ceiling, and a second score had to separate them.
+Timeline
+- 1923: Daniel Starch sets out what an advertisement must do to work in the Harvard Business Review.
+- 1933: Starch launches a syndicated service based on which print ads readers recognise.
+- 1982: Agencies publish PACT, a set of shared principles for copy testing.
+- 2016: Armstrong and colleagues publish their test of 195 persuasion principles in the European Journal of Marketing.
+- March 22, 2017: Realeyes and Mars report 75% accuracy in linking facial expressions to sales.
+- November 12, 2018: System1 launches its ratings of US and UK TV ads.
+- May 15, 2020: CyberAgent launches a service that scores new ads against the best one already running.
+- June 24, 2020: Kantar launches Link AI.
+- June 17, 2021: VidMob announces Brand Governance, with creative scoring as one component.
+- September 2021: CreativeX publishes its analysis of about 1 million ads.
+- September 10, 2024: Google releases its ABCDs Detector as open-source software.
+- August 20, 2025: Vidmob, Kellanova and MMA Global publish their study of 443 Meta ads.
+- March 1, 2026: The first release candidate of Ad Context Protocol 3.0 adds get_creative_features.
+- July 16, 2026: Brunner announces its purchase of AdSkate.
+- September 30, 2026: Kroger, Vidmob and MMA Global publish their study of 1,934 ads.
+- October 12, 2026: Bannerflow launches predictive attention scoring.
+- November 30, 2026: System1 and Ebiquity publish their model of 320 UK campaigns.
+- December 2, 2026: DAIVID launches its tool for comparing several ads.
+- December 3, 2026: CreativeX and ISBA, the UK advertisers' association, publish their report on accessible advertising.
+- December 18, 2026: CyberAgent launches daily banners chosen by predicted performance.
+Related PPC Land coverage
+- Half of Kroger's Meta and DV360 spend went to low-converting ads, study finds - the study of 1,934 ads, its 81% accuracy and the questions it leaves open.
+- CyberAgent's AI makes new banner ads daily. The price isn't on the menu - predicted scores used to pick banners for a daily subscription service.
+- DAIVID's AI tells advertisers which ads to back in under five minutes - emotion scores produced by software, with no accuracy figures or price.
+- Best ads beat the weakest by 29% on the same spend, System1 and Ebiquity find - what 320 UK campaigns suggest about creative and profit.
+- Coca-Cola's AI-made ad wins System1's Christmas ranking on a tiebreak - nine ads at the top of the scale and how they were separated.
+- System1 launches new ad ratings in the US and UK - the 2018 start of star ratings for TV ads.
+- Only 17% of ads meet a basic text contrast standard, C

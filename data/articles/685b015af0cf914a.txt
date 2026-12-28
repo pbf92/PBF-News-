@@ -1,0 +1,79 @@
+URL: https://ppc.land/brand-agent/
+TITLE: Brand agent
+OUTLET: PPC Land
+
+A brand agent is an AI assistant that a company runs in its own name to talk to customers. It answers questions about products, delivery and returns, recommends items from the company's catalogue and leads the shopper towards a purchase or a booking. It exists because people have grown used to asking chatbots for advice, and a shop with only a search box and a list of filters cannot answer "will this jacket keep me warm at minus ten?".
+What defines the category is whose side the software is on. "Unlike general-purpose AI assistants that browse the web on a shopper's behalf, these agents work for the brand," Microsoft wrote in December 2026. ChatGPT may suggest a competitor. A brand agent will not.
+The phrase is also a product name. Microsoft sells Brand Agents, DaVinci Commerce sells a DaVinci Brand Agent, and the two do quite different things. Other companies use other words for the same idea: Google and Meta say business agent, Salesforce says shopper agent.
+How it works
+Most brand agents are assembled from four parts.
+- Knowledge. The agent loads the product catalogue, prices, stock levels, shipping rules and return policy. The method of fetching the right facts at the right moment is retrieval-augmented generation.
+- Context. It sees what the visitor is doing: the page open, the items in the basket, the searches made.
+- Voice and rules. The company sets the tone, the subjects to avoid and the point at which a person takes over. Limits of this kind are known as guardrails.
+- Action. Through tool calling, it can add an item to the basket, check an order or book a visit.
+A conversation then runs like this. A visitor on a page for hiking boots asks whether they run small. The agent finds the size guide and return policy, says what they contain and suggests half a size up. The visitor asks for something cheaper. The agent searches the catalogue, offers two pairs and links to them. Payment usually happens on the shop's normal checkout.
+Where it appears
+The first home was the company's own website, in a chat window. That is no longer the only one.
+- On the site. Microsoft Clarity, a free analytics service, offers Brand Agents to stores built on Shopify or WooCommerce. The product is described as a beta, for websites and not mobile apps.
+- In search results. Google introduced Business Agent in January 2026, which lets a retailer answer questions inside Google Search. Lowe's, Michaels, Poshmark and Reebok were among the first.
+- In messaging. Meta opened its Business Agent on WhatsApp, Messenger and Instagram to companies of all sizes in June 2026.
+- Inside an advert. OpenAI's Sponsored Business Agents put a Start chat button on ChatGPT ads, which opens a conversation with an agent the advertiser wrote.
+- In a marketplace. Amazon places an assistant on some US Brand Stores that recommends from the brand's own range. There the marketplace runs it, and it stays on unless the brand asks Amazon to remove it.
+The further the agent moves from the company's own site, the less of the relationship the company controls. Advertisers using OpenAI's format, for instance, receive patterns across conversations, not the conversations themselves.
+Who sets it up, and what it costs
+On the company's side the work belongs to whoever runs the online shop. Microsoft's guide for Shopify describes installing an app, switching on a script and choosing the agent's settings, after which the software reads the catalogue by itself. That can take from minutes to hours, depending on its size. Merchandising teams supply the product details, customer service supplies the policies, and marketing decides the tone.
+Prices vary by supplier and are often provisional. Microsoft described its product as free during the beta in March 2026. Meta launched with a free tier and announced paid plans. OpenAI charges for the advert and nothing extra per chat.
+Success is measured by comparing visits with and without a conversation: how many ended in an order, how large the order was, and where people gave up. The unanswered questions matter too. A list of things the agent could not explain is, in effect, a list of gaps in the product pages.
+A second meaning: the agent that talks to other agents
+DaVinci Commerce uses the term for software that no shopper ever sees. Its product, launched in October 2026, writes detailed context for each item a brand sells and passes it to the AI assistants that people use for shopping. The aim is to be understood by somebody else's agent.
+The two meanings are converging. Since November, products from eligible stores that use Microsoft's Brand Agents can also appear in Copilot, Bing and MSN, because accepting the terms publishes the catalogue to Microsoft Merchant Center. One installation now serves people on the site and machines away from it.
+Origins
+Automated shop assistants are old. Scripted chatbots spread through retail sites and Facebook Messenger from about 2016 and mostly disappointed, since they understood only the questions their authors had foreseen. Language models removed that limit after 2022.
+Amazon showed what a retailer's assistant could look like at scale with Rufus, introduced in February 2024. The term brand agent gained currency soon after. In March 2025 Firsthand, a New York start-up, described its product as an AI-powered brand agent platform when it raised $26 million. Microsoft adopted the name on January 8, 2026, alongside checkout inside Copilot, and by December said that more than 30,000 businesses had adopted it.
+Why it matters for marketing
+A brand agent sits where several budgets meet: customer service, site search, sales and advertising. It also collects something that analytics tools rarely capture, the question a customer had before buying or leaving.
+The commercial claim is that people who use one buy more. During Thanksgiving week 2026, according to Microsoft, 6.4% of agent users bought something, against 4.1% of similar shoppers who did not use one. The study covered 19,962 stores. About 1 shopper in 36 used an agent at all. In a Salesforce survey published in November, 39% of shoppers said they had tried a brand's agent, and 80% of those called it a good experience.
+Limits and criticism
+Cause and effect. The same gap existed in the three weeks before the sales. Microsoft states that its figures are "observed differences, not proof that the agent caused them," since people who start a conversation may already be close to buying. The study includes no test in which some shoppers saw the agent and others did not.
+Claims without methods. Salesforce has also said that brands with their own agents grow online sales seven times faster than those without, a figure that clashes with its own earlier ratio of about 1.6. DaVinci's claim of 30% better discoverability came with no baseline.
+Partiality. An assistant that answers in a helpful, neutral voice while recommending only one company's goods is a salesperson. How clearly that must be disclosed is still an open question in most markets.
+Errors. An agent can state a wrong price or invent a return policy, and the company may be held to it. In a Canadian case decided in February 2024, a tribunal rejected the argument that a chatbot was a separate entity and held Air Canada liable to a passenger it had misled about fares.
+Data. Conversations pass through the supplier. Microsoft's terms for Brand Agents tell merchants to disclose that what customers type is shared with it.
+Not the same as
+- A personal shopping agent, such as ChatGPT or Meta's Muse, works for the consumer and compares sellers.
+- Agentic commerce is the wider trend of software taking part in purchases, on either side.
+- A chatbot in the older sense follows a script and has no view of the catalogue.
+- A brand ambassador or an AI influencer promotes a company in public and does not serve individual customers.
+Recent developments
+The category is spreading beyond retail. Microsoft added booking for local businesses in November, with connections to tools such as Square, Calendly and HubSpot. In a December 22 essay, the head of DaVinci Commerce argued that banks, insurers and travel companies come next, while conceding that a loan is harder to sell than a pair of shoes. It offered no customer example from those sectors.
+Timeline
+- February 1, 2024 - Amazon introduces Rufus, its shopping assistant.
+- February 14, 2024 - A Canadian tribunal holds Air Canada responsible for its chatbot's answer.
+- March 2025 - Firsthand raises $26 million for a brand agent platform.
+- January 8, 2026 - Microsoft launches Brand Agents for Shopify merchants.
+- January 11, 2026 - Google launches Business Agent.
+- June 3, 2026 - Meta opens Business Agent to companies worldwide.
+- October 5, 2026 - DaVinci Commerce releases DaVinci Brand Agent.
+- November 4, 2026 - Microsoft extends Brand Agents to product discovery and local bookings.
+- December 21, 2026 - Microsoft publishes results from Thanksgiving week.
+Related PPC Land coverage
+- Shoppers who used a store's AI bought more. They already did - Microsoft's holiday figures examined.
+- Microsoft Clarity puts Shopify and WooCommerce products in Copilot and Bing - The November extension.
+- Microsoft launches checkout inside Copilot as AI commerce battle intensifies - The first version of Brand Agents.
+- Clarity forecasts 100x agentic commerce by 2027 and gives no baseline - Adoption numbers and predictions.
+- Google launches protocol for AI agents to shop across platforms - The introduction of Business Agent.
+- Meta Business Agent brings AI customer service to WhatsApp globally - Agents in messaging.
+- ChatGPT ads get a Start chat button, but advertisers don't see the chats - An agent inside an advert.
+- Amazon's Brand Store AI assistant stays on unless brands opt out - A marketplace-run version.
+- DaVinci Commerce claims 30% AI discoverability lift, gives no method - The machine-facing meaning.
+- 76% of shoppers don't want AI agents buying for them, Salesforce finds - Consumer attitudes and disputed growth claims.
+- Firsthand's AI builds the landing page after the click, not before - An early user of the term.
+- AI agents can buy the sneakers. The loan is harder, DaVinci Commerce says - The case for service companies.
+- Amazon Unveils Rufus: Conversational AI Shopping Assistant Makes Debut - The retailer precedent.
+- Agentic commerce, retrieval-augmented generation, tool calling and guardrails - Terms used above.
+Summary
+- Who: Retailers and service companies run brand agents; Microsoft, Google, Meta, OpenAI, Salesforce and smaller firms supply the software.
+- What: An AI assistant that represents one company, answers from its data and helps customers buy or book.
+- When: The current generation dates from 2024 and 2025, and became widely available during 2026.
+- Where: On company websites, and increasingly in search results, messaging apps, marketplaces and adverts.
+- Why: Shoppers now expect to ask questions in their own words, and companies would sooner answer them than leave it to somebody else's assistant.

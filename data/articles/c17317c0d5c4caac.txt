@@ -1,0 +1,12 @@
+URL: https://www.techspot.com/news/115137-claude-desktop-app-had-secret-pc-scanner-anthropic.html
+TITLE: Claude's desktop app had a secret PC scanner, Anthropic now says it was just a test
+OUTLET: TechSpot
+
+A hot potato: Anthropic has an explanation for why Claude's desktop app was secretly inspecting some people's computers. The company says it was testing a way to catch resellers and account farms, and that nobody's chats were read. That test has since been switched off. But plenty of users are still upset, since they only learned of it after outside developers found the code.
+The explanation came from Claude Code engineer Addy Osmani, who replied on X on Sunday as the findings spread. He wrote that the company will only share more about how the tool works "if we decide to make this part of our abuse prevention." So the check could still come back in some form.
+Osmani later said he wasn't involved in the changes, and that he pushed to get them turned off as soon as he found out. That hasn't won over critics like cryptography researcher Nadim Kobeissi, who called the tool spyware and told people to uninstall Claude.
+The tool was an encrypted file that only worked with a key from Anthropic's servers. The developers behind LiteLoaderCC, an unofficial Claude plugin tool, got it running on an offline Windows machine and found that it could fill out a report with 136 fields. Those included the username, antivirus status and open network ports. Weirdly, it even counted key presses for five seconds, though it didn't log which keys they were.
+That's only what the code was capable of, though. In the one live session the developers captured, the server asked for just 26 checks. They didn't find anything that read chats, either, which lines up with Osmani's claim, although some commands couldn't be decoded.
+What Anthropic hasn't said is how many accounts were tested, or how long any data will be kept. Its privacy policy does mention gathering device details to prevent fraud, but it says nothing about antivirus software or keyboards.
+Resellers have been on the company's radar for a while. In July, it pulled hidden code from Claude Code that looked for signs of users in China, and called that an experiment against resellers, too. A month earlier, it had accused operators linked to Alibaba of using about 25,000 fake accounts to copy Claude's capabilities.
+The file is now gone from version 20.3155.2 of the desktop app, which arrived on Monday. But last week's 20.3155.1 release still has it.

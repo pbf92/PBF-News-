@@ -1,0 +1,62 @@
+URL: https://ppc.land/base-code/
+TITLE: Base code
+OUTLET: PPC Land
+
+Base code is the first of the two parts that make up most advertising tags: a short script, placed on every page of a website, that loads the ad platform's software and tells it which advertiser the site belongs to. The second part, usually called event code, runs only where something worth counting happens, such as a purchase or a sign-up. The split exists because the two jobs differ. Opening the connection is the same on every page, whereas what has to be reported changes from one page to the next.
+Meta, Pinterest, TikTok and Amazon all use the term. Google does the same thing under another name.
+What the few lines do
+A typical base code performs four steps, in under a second.
+It first creates a small function and a waiting list in the browser's memory. In Meta's case the function is called fbq, in Pinterest's pintrk. Any instruction sent before the main software has arrived is held in the list, so that nothing is lost while the page is still loading.
+It then fetches a larger file from the platform's servers. For Meta that file is fbevents.js. The request is asynchronous, meaning that the rest of the page does not have to wait for it.
+Next comes the identification. An "init" command carries the pixel ID or tag ID, a number that belongs to one advertiser. The number is the only part that differs between two shops using the same platform. Pinterest's instructions warn against copying its sample for this reason: the version in the advertiser's own account has the right number filled in.
+Finally, many base codes report a first event of their own, the page view. On Meta's version the line reads fbq('track', 'PageView'). A site that installs nothing else will therefore still tell Meta which pages were visited, from which domain and with what kind of device, according to Meta's documentation.
+Some versions add a fallback for browsers in which JavaScript is switched off. It is an invisible image, one pixel wide and one pixel high, whose loading is registered as a visit. The habit of calling the whole thing a "pixel" comes from this older method.
+Where it goes
+The usual place is the head, the section at the top of a page's source code that is read before anything is displayed. Meta recommends a position between the opening and closing head tags, partly because code placed there is less likely to be blocked by the browser or by other scripts. TikTok asks for the top of the header, and Pinterest for the head of every page, ahead of any event code.
+Order matters. An event that is sent to a function that does not yet exist produces an error, and the sale it was meant to record is lost. That is the reason for the rule that the base code comes first.
+Few advertisers paste it by hand today. Shop systems such as Shopify insert it when an account is connected. Many companies use a tag manager, a tool that adds third-party code to a site from a separate console, and the base code becomes a template with a single field for the ID. When OpenAI released a measurement pixel for ChatGPT ads on May 5, 2026, an analyst published a template for Google Tag Manager two days later. It loads the script and runs the init step once in each visit, however often the tag is triggered.
+A purchase, step by step
+A visitor clicks on an ad for a pair of boots and lands on a shop's website. The base code on the product page loads the platform's software, passes the shop's ID and reports a page view. The software reads the click identifier that the ad added to the web address and stores it in a cookie.
+The visitor adds the boots to the basket and pays. On the confirmation page the base code runs again and is followed by the event code: a purchase, with a value of 120, the currency and an order number. The platform now has what it needs, which is an advertiser, an action, an amount and a link to a click.
+Had the base code been missing from the confirmation page, the purchase event would have had nowhere to go. Had it been missing from the product page, the sale would have been reported without the click that led to it.
+How the split developed
+Early conversion tags came in one piece. An advertiser took a snippet for each action and placed it on the page concerned, and a different snippet for building audiences. Facebook had two such pixels, one for conversions and one for custom audiences. On October 14, 2015 it announced a single Facebook pixel that did both, with one base code for the site and nine standard events to be added to it.
+Google took a similar step in October 2017 with the global site tag, renamed the Google tag in 2022. Google Ads now asks for the tag on every page and for a separate "event snippet" on the conversion page. The names are different, but the division of labour is the same. Amazon followed in May 2023 with its Ad Tag, whose documentation uses the words base code and event code.
+Why it matters
+Everything an advertiser later learns from a website depends on this one piece of code. Audiences for retargeting, conversion counts and the signals that guide automated bidding all start with it. When it breaks, the ads continue to run and the site looks normal, which is why failures can go unnoticed for weeks.
+It is also the point at which a site opens its door to another company. Once the platform's file is loaded, that company can change its contents without any change to the site. The advertiser has installed a door, so to speak, and not a fixed piece of furniture.
+Limits and disputes
+Consent is the main dispute. Because the script contacts the platform's servers as soon as it loads, regulators and courts in Europe have asked whether it may run before the visitor has agreed. In March 2025 an administrative court in Hanover held that Google Tag Manager needed consent before it was loaded, and rejected the argument that it was essential to the site. The same logic applies to a base code. Pinterest includes a command to pass on the visitor's choice, and says that advertisers operating in the EU need legally valid consent before events are sent.
+Blocking is the second limit. Browser extensions recognise the addresses from which the scripts are loaded and stop them. For this reason platforms also offer server-to-server routes such as Meta's Conversions API, which do not depend on the browser.
+Duplication is the third. A site may receive the same base code twice, once from its shop system and once from a tag manager, and count each visit double. Google tells advertisers not to put more than one of its tags on a page.
+Documentation does not always help. The sample base code on Amazon's help page defines a function named aat, while its event examples call one named amzn. Pasted together without a check, they may report nothing at all.
+Not the same as
+- Event code: the instruction that reports a particular action. It relies on the base code and has no effect alone.
+- Tracking pixel: strictly, the one-pixel image itself. In everyday use the word covers the entire tag, base code included.
+- Tag manager container: a script that loads other companies' tags according to rules. It may deliver a base code but does not replace it.
+- Base code in software: the core of a program on which other versions are built, more often called the codebase. The expression has nothing to do with advertising.
+Recent developments
+Google is redrawing the line between the pieces. In October 2026 it changed the way its container snippets handle configuration commands, and declared unsupported the installations that combine a Tag Manager snippet with a loose configuration line. On November 17 it said that such sites would be upgraded in January 2027, and advised their owners to adjust the code before then. Many of those lines were pasted years ago by people who have since left.
+The case shows the weakness of a method that depends on copied text. The code is written by the platform, kept by the website and understood, in many companies, by no one in particular.
+Timeline
+- October 14, 2015: Facebook announces a unified pixel with one base code and nine standard events
+- October 2017: Google introduces the global site tag, later the Google tag
+- August 2, 2022: The global site tag is renamed the Google tag
+- May 29, 2023: Amazon introduces the Amazon Ad Tag, with a base code and event code
+- March 19, 2025: A court in Hanover rules that Google Tag Manager may not load before consent
+- May 5, 2026: OpenAI launches a measurement pixel for ChatGPT ads
+- October 8, 2026: Google changes how container snippets treat configuration commands
+- January 2027: Planned upgrade of unsupported Google tag installations
+Related PPC Land coverage
+- Explaining Meta Pixel - the best-known tag built from base code and events
+- Explaining site tag - the wider family of measurement code, including Google's
+- GTM template fills the gap left by OpenAI's ads pixel launch - how a base code becomes a template
+- Unsupported Google tag installs get the Tag Manager upgrade in January 2027 - what happens to outdated snippets
+- Google forces sites mixing GTM snippets and gtag('config') onto gtag.js - the October 2026 change behind it
+- German court clarifies cookie banner compliance requirements - the ruling on loading scripts before consent
+Summary
+Who: Ad platforms such as Meta, TikTok, Pinterest and Amazon write base code, and website owners or their agencies install it.
+What: The general part of an advertising tag, which loads the platform's script, names the advertiser's account and often reports a page view.
+When: Facebook's unified pixel of October 2015 made the division familiar, and Google and Amazon later adopted versions of it.
+Where: In the head section of every page of a website, or in a tag manager that inserts it there.
+Why: Loading and identification are the same on every page, so they are kept apart from the events, which are not.

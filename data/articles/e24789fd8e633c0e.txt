@@ -1,0 +1,74 @@
+URL: https://ppc.land/ad-transparency/
+TITLE: Ad transparency
+OUTLET: PPC Land
+
+Ad transparency is the disclosure of facts about an advertisement that the ad itself does not show: who is behind it, who paid, why a given person is seeing it and how widely it ran. The information takes two main forms, a notice attached to the ad and a public archive that anyone can search. It exists because targeted advertising is private by default. A newspaper ad is visible to every reader. An ad aimed at a chosen audience is visible only to that audience, so a rival, a regulator or a journalist may never know it ran.
+The term has a narrow and a broad use. In marketing research it means "disclosure of how consumers' personal information was used to generate ads", the definition Tami Kim, Katherine Barasz and Leslie John gave in the Journal of Consumer Research in 2019. Regulators and platforms go further, adding sponsor identity, spending and reach.
+What gets disclosed, and where
+Disclosure comes in layers.
+The label. A word such as "Sponsored" or "Ad" tells the viewer that the content is paid for.
+The ad-level notice. A menu or icon on the ad opens the details. Article 26 of the EU's Digital Services Act (DSA) requires online platforms to tell the viewer, for each ad and in real time, on whose behalf it is shown, who paid if that is someone else, and the main parameters used to select the audience. Google puts this in My Ad Center. Meta calls its version "Why am I seeing this ad?".
+The public archive. Article 39 adds a searchable repository for services with at least 45 million monthly users in the EU. It must hold seven items per ad: content, sponsor, payer, dates, targeting parameters including exclusions, commercial posts declared by users, and the number of people reached. Entries stay for a year after the last showing. The best known is Meta's Ads Library; PPC Land counted 15 such archives in March 2025.
+The political layer. Political ads carry the heaviest duties. The EU's political advertising regulation, the TTPA, requires a notice stating the amounts spent, the source of the money and the vote concerned, with records kept for seven years.
+Behind every layer sits advertiser verification, the identity check that supplies the name. Without it, a disclosure merely repeats what the account holder typed.
+How the data travels with a programmatic ad
+On a closed platform, the advertiser, the auction and the screen belong to one system. On the open web, a site often does not know who bought the space it is showing. IAB Tech Lab, the industry's technical standards body, published a specification in late 2023 that carries the DSA details inside OpenRTB, the protocol for automated bid requests and responses.
+- The sell side sends a bid request. An extension to the regulations object states whether DSA information is needed: a dsarequired value of 2 means bids lacking it are refused. A second field, pubrender, says whether the publisher can display the notice itself.
+- The buyer's demand-side platform (DSP) replies with a matching object in its bid. It can name the sponsor and payer and list the targeting parameters, and it sets adrender to show whether the buyer will draw the notice.
+- Mismatches are thrown out. The DSA module in Prebid.js, the open-source auction software many publishers run, removes bids with missing data or clashing rendering settings, according to Prebid's documentation.
+- One side displays the notice. When Google added a DSA control for publishers in February 2024, it told buyers that the publisher could not render, and blocked bids in which the buyer did not accept the task, according to Google's help page.
+IAB Europe, the trade body, wrote the policy side. Its guidelines sort targeting into broad types such as profiling, basic contextual advertising and precise location, and since December 2025 include standard texts in 24 EU languages.
+A worked example
+A simple case shows the layers. A shoe brand's agency buys Instagram ads aimed at women aged 25 to 44 in Germany and Austria. A user who opens the ad's menu can see the brand as beneficiary, the agency as payer and a summary of the targeting. The archive entry adds the creative, the dates, the selected ages, gender and countries, and the reach. Nothing shows the budget, the price per thousand impressions, the sales produced or the agency's margin. Had the ad promoted a candidate in a US election, spending would appear too, but as a band rather than an exact sum.
+From printed labels to searchable archives
+Disclosure rules predate the internet. A US law of August 24, 1912 required paid articles in newspapers sent by second-class mail to be marked "advertisement".
+Online, the first wave concerned data. US trade groups published principles for behavioural advertising on July 2, 2009, under pressure from the Federal Trade Commission, and the AdChoices icon followed in October 2010. On June 12, 2014, Facebook introduced ad preferences, a tool opened from any ad that explained why it had appeared.
+The second wave concerned sponsors. After Russian-linked accounts bought Facebook ads during the 2016 US election, both Google and Meta added "Paid for by" lines to US election ads in May 2018, and Facebook opened a political ad archive the same month. It covered all active ads from March 2019. Google opened its Ads Transparency Center to all verified advertisers in March 2023, with commercial ads kept for 365 days.
+Law came third. The DSA reached the largest platforms in August 2023 and smaller ones on February 17, 2024. Amazon fought the archive duty, arguing that it would expose confidential commercial information, and lost its main case at the EU's General Court on November 19, 2025.
+Why marketers care
+Archives have become research tools. A study for the European Commission by the consultancy AWO, released in October 2026, surveyed 50 advertisers and found that 48% knew the EU repositories existed. Some 26% had been hit by scam ads or ads infringing their intellectual property, yet none of those had used a repository to find them. Those who did use the archives were looking for ideas from competitors.
+Disclosure can also change results. Kim, Barasz and John found that it reduced an ad's effectiveness when it revealed that data came from outside the site, or had been inferred rather than volunteered. On a trusted platform, revealing acceptable practices had the opposite effect.
+Account details become public as well. Google has shown payer names since May 2025, drawn from payment profiles, so an agency wrongly verified as a direct advertiser could appear as the funder of a client's campaign.
+Where it falls short
+Incomplete data. The Federation of German Consumer Organisations (vzbv) tested the repositories of AliExpress, Amazon, Google, Meta, TikTok, X and Zalando in June 2026 and found that none fully complied. "Advertisements are regularly difficult to find and the information provided is sometimes incomplete or inaccurate," said Lina Ehrig, its head of digital and media. A 2026 study of 48,511 ad notices on Facebook, Instagram, YouTube and X found that they often left out key targeting details and did not always match the archives.
+Automation. When an algorithm picks the audience, the advertiser's settings explain little. In 2024, Jane Castleman and Aleksandra Korolova of Princeton University found that most of Meta's explanations for local ads made no reference to location targeting. They suggested that the shift to targeting by artificial intelligence (AI) was the cause.
+Scope. The AWO study found that no designated platform lists ads it places on other companies' sites, such as those sold through the Google Display Network.
+Withdrawal. Strict rules can empty the market they cover. Washington State obliges sellers of political ads to show buyer details on request. Its Supreme Court on June 18, 2026 upheld a judgment of $24.6 million in fines plus legal fees against Meta. The Digital Advertising Alliance, a trade group, had argued that the rules drove platforms to ban such ads in the state. Google and Meta stopped selling political ads in the EU rather than apply the TTPA.
+Not the same as
+Media transparency. This concerns money passing between advertisers, agencies and vendors. Meta's rule that buying tools must reveal spending to clients from February 2027 belongs here.
+Supply-chain transparency. The sellers.json file identifies who sells an impression, not who bought it.
+App Tracking Transparency. Apple's permission prompt governs whether an app may track a user. It says nothing about the advertiser.
+Recent developments
+Regulators now specify how archives must work. The European Commission fined X EUR 120 million on December 5, 2025, partly over its repository. Evidence-gathering for EU archive guidelines closed on December 2, 2026, with publication planned for the second quarter of 2028.
+Brazil moved faster. On November 25, 2026, its consumer regulator gave Google ten days from notification to publish run dates, reach and destination addresses, or pay R$200,000 a day. Platforms with more than five million users there must also report how many ads they refused by March 1, 2027.
+In the Washington case, Meta asked the US Supreme Court on November 13, 2026 to step in. The state's reply is due by February 16, 2027.
+AI is the newest item to disclose. New York and the EU began requiring labels on some synthetic content in mid-2026. In October, Resemble AI, which sells detection software, said only two of 3,379 AI-flagged files from Meta ads mentioned AI in the ad copy.
+Timeline
+- August 24, 1912: US Newspaper Publicity Act requires paid reading matter in newspapers using second-class mail to be marked "advertisement".
+- July 2, 2009: US trade groups publish self-regulatory principles for online behavioural advertising.
+- October 2010: The AdChoices icon launches.
+- June 12, 2014: Facebook introduces ad preferences, a tool opened from each ad that explains why it was shown.
+- May 2018: Google and Meta add "Paid for by" disclosures to US election ads; Facebook opens a political ad archive on May 24.
+- February 2019: The Journal of Consumer Research publishes the study by Kim, Barasz and John on ad transparency and effectiveness.
+- March 28, 2019: Facebook extends its archive to all active ads.
+- March 29, 2023: Google announces the Ads Transparency Center for all verified advertisers.
+- August 2023: DSA obligations begin for the largest platforms and search engines.
+- Late 2023: IAB Tech Lab releases the DSA transparency specification for OpenRTB.
+- February 17, 2024: The DSA applies to all online platforms.
+- March 27, 2024: The EU Court of Justice sets aside the suspension of Amazon's archive publication duty.
+- May 2025: Google begins showing payer names.
+- October 10, 2025: Most provisions of the EU political advertising regulation apply.
+- November 19, 2025: The EU General Court dismisses Amazon's main action.
+- December 5, 2025: The European Commission fines X EUR 120 million and accepts TikTok's commitments on its ad repository.
+- June 9, 2026: New York's synthetic performer disclosure law takes effect.
+- June 18, 2026: The Washington State Supreme Court upholds the judgment against Meta over political ad disclosure.
+- July 16, 2026: The Commission accepts X's action plan.
+- August 2, 2026: Transparency duties under Article 50 of the EU's AI Act begin to apply.
+- September 23, 2026: Brazil publishes an ordinance requiring public ad archives.
+- October 12, 2026: The Commission opens a pilot repository for online political ads.
+- November 13, 2026: Meta petitions the US Supreme Court in the Washington case.
+- November 18, 2026: vzbv reports that none of seven tested ad repositories fully complies with the DSA.
+- November 25, 2026: Brazil's consumer regulator opens proceedings against Google over its ad archive.
+- December 2, 2026: The Commission's call for evidence on ad repository guidelines closes.
+Related PPC Land coverage
+- EU plans ad library guidelines for 2028 as feedback window shuts - the text o

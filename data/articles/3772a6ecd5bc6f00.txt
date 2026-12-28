@@ -1,0 +1,23 @@
+URL: https://emergent.sh/news/researchers-flag-gaps-openai-perplexity-pacing-plan
+TITLE: Researchers Flag Gaps in OpenAI's Perplexity Pacing Plan
+OUTLET: Emergent
+
+Researchers Flag Gaps in OpenAI's Perplexity Pacing Plan
+OpenAI wants to use perplexity, a measure of how well a model predicts the next word in a text, as a shared speed limit on AI development. According to TechCrunch, researchers who have studied the idea since chief scientist Jakub Pachocki proposed it in November say it is useful but has serious blind spots.
+What perplexity measures
+Perplexity captures how surprised a model is, on average, by what actually follows across a large body of text. The less surprised it is, the lower the score. It is the objective models learn during pretraining, and OpenAI tracks a logarithmic version known as pretraining loss.
+Pachocki argued the measure has stayed informative about how fast models improve, while many other tests get outgrown. He wrote that at a log-perplexity of roughly 0.91, GPT-4 was good enough at step-by-step problem solving that researchers trained models specifically to do it, work that helped lead to reasoning models like o1. Below 0.8, OpenAI saw "transformative capabilities" in cybersecurity and math, and by around 0.76 one model produced "groundbreaking results" on open math problems.
+What OpenAI and Anthropic disclosed
+Alongside the proposal, OpenAI released years of internal measurements. Anthropic published its own figures less than two weeks later. According to the report, the disclosures include:
+- Three unreleased Anthropic models dating back to August, two of which outperformed Claude Fable 5.2 on the company's internal capability measure.
+- An unreleased OpenAI model from November with a log-perplexity of roughly 0.73, close to the 0.7 mark where Pachocki expects another capability leap.
+Anthropic co-founder Jared Kaplan said most of the Claude models the company released this year fell below the Biden administration's training-compute reporting threshold, which suggests compute is a weak proxy for capability. Perplexity measures the result of training instead.
+Where the measure falls short
+The sharpest problem is o1. A preliminary METR analysis found the base models behind GPT-4o and o1 finished pretraining with the same perplexity, roughly 0.904, despite o1's clear gains on math and coding. Perplexity is measured before post-training, where models are rewarded for correct answers, and before any extra inference-time work. METR noted o1 used far more tokens on a digital scratchpad than earlier models, and none of that shows up in the score.
+Aether researcher Joey Yudelson added that better pretraining and better post-training both improve with time, which makes it hard to separate their effects. Predictions are also fuzzy: Alek Westover of Redwood Research said Pachocki could not have said in advance at what number a model might solve a major open math problem.
+Comparing labs is another obstacle. Each company measures loss on its own internal codebase, using different units, so the shape of OpenAI's and Anthropic's curves can be compared but not the numbers. Even a cutoff like 0.7 would not translate cleanly across companies.
+Status of the proposal
+This is a proposal, not an adopted standard. Pachocki published it in November, and he acknowledged that releasing the scores "gives competitors a clearer picture of where we stand," a risk he said was outweighed by the urgency of shared safety measures. In September, Anthropic CEO Dario Amodei had separately proposed a plan to "pace the frontier," including a waiting period before a new frontier model is used to help build its successor. No agreement between the labs on a common limit has been reported.
+David Manheim of the nonprofit ALTER said the unreleased models are the notable part: "The models that people are using are not the most recent models."
+What this means
+For builders, the main lesson is that the models you can use today lag the labs' internal frontier, and that a single benchmark, even a well-regarded one, can miss large gains from post-training and extra reasoning compute. Do not treat pretraining scores as a guide to what an API model can do; test candidate models on your own tasks. Watch whether OpenAI, Anthropic and regulators converge on a common, comparable metric, since any agreed limit could affect how quickly new frontier models reach developers.

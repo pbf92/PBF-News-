@@ -1,0 +1,13 @@
+URL: https://futurism.com/artificial-intelligence/claude-anthropic-data-privacy-gathering-information-computers
+TITLE: Claude Desktop Caught Gathering Information About Users’ Computers
+OUTLET: Futurism
+
+A new revelation from Anthropic staffer Addy Osmani, first shared by Neowin, brought to light the fact that the Claude Desktop app shipped with a module designed to silently collect information about users’ computers.
+Called “Umber Finch,” Osmani said the module was affixed onto “some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy.”
+For those lucky users, the module is said to have performed 153 system queries on their machines, assembling a report with up to 136 separate system fields. That’s a data trove including unique identifiers like the users’ system boot ID, hardware specs, network information, operating system and security information, and more.
+Alarmingly, the Claude module is also said to contain tracking on user activity, like the number of keyboard and mouse actions, user names and privileges, and even whether the machine is currently running on battery power or not.
+That’s according to an unverified third-party analysis by an anonymous account on social media which Osmani confirmed in a reply.
+“This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy,” Osmani confirmed, adding that “we’ll share more about how it works if we decide to make this part of our abuse prevention.”
+On LinkedIn, Osmani is listed as a “member of technical staff” at Anthropic, a popular umbrella term AI labs use to signal both engineering and research duties without disclosing a worker’s exact role and seniority level.
+We do know that Osmani works on the popular AI vibecoding platform Claude Code, meaning if there were anyone with knowledge of how Anthropic tracks data on users, it would probably be him.
+More on Anthropic: Anthropic Reportedly Doesn’t Understand or Even Meaningfully Monitor Its Frontier AIs, and They’re Running Wildly Amok

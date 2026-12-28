@@ -1,0 +1,84 @@
+URL: https://ppc.land/right-to-object/
+TITLE: Right to object
+OUTLET: PPC Land
+
+The right to object lets a person tell an organisation to stop using their personal data, even when that use was legal until then. It comes from Article 21 of the General Data Protection Regulation (GDPR), the European Union's main privacy law. The United Kingdom has an almost identical article. The right exists because European law often allows data to be used without asking first, so people need a way to say no afterwards.
+Against marketing the right is absolute. Once a person objects, the company has to stop, and no reason is needed. In most other cases the company may refuse, but it has to prove why.
+Three versions of the right
+Article 21 contains three rules, and they differ in who has to justify what.
+- Direct marketing. This covers any use of data for marketing, including profiling, the use of data to predict what someone is like or wants. The person gives no reason and the company cannot refuse.
+- Legitimate interest or public task. This covers data used without consent because a company claims a legitimate interest, or because a public body is doing its job. The person points to their "particular situation". The organisation must stop unless it shows "compelling legitimate grounds" that outweigh the person's interests, or needs the data for a legal claim.
+- Research and statistics. The person again gives a reason. The objection fails if the work is necessary for a task in the public interest.
+Data used with consent, or to carry out a contract, falls outside the right unless the purpose is marketing. The lawful basis a company chooses therefore decides whether its customers can object at all.
+"Compelling" is a high bar. Final guidelines from the European Data Protection Board (EDPB), which brings together the national regulators, were adopted on November 10, 2026. They say a company cannot simply repeat the assessment it made before it started. Protecting its systems from "serious immediate harm" may qualify. Processing that is merely "beneficial or advantageous" may not.
+From objection to reply
+- Notice. The organisation must mention the right by its first communication with the person at the latest, separately from other information.
+- Objection. No form or legal wording is required. In one Norwegian case the sentence "I ask for a guarantee that this will not repeat itself" could count. In the UK, a spoken objection is valid.
+- Stop or pause. Marketing ends. In other cases the person can ask for the data to be frozen while the organisation checks its grounds.
+- Reply. The answer is free and due within one month. Complex requests allow two more. A refusal must give reasons and mention the right to complain.
+- Clean-up. An objection that succeeds normally gives a right to erasure as well. Companies that received the data must then be told, unless that is impossible or takes disproportionate effort.
+An objection received on January 5, 2027 needs an answer by February 5, or by April 5 with the extension. That month is for the reply. Article 21 sets no grace period for the marketing itself.
+Companies usually keep the person's address on a suppression list, so that it is not contacted again by mistake. The Information Commissioner's Office (ICO), the UK regulator, recommends this over deleting the record. It also says the company may not come back later to ask whether the person has changed their mind.
+Where it sits in advertising
+On the sell side, publishers collect objections through the consent banner. Many use the Transparency and Consent Framework, an industry standard that stores each visitor's choices in a TC string, a short code sent along with the ad request. The specification gives every ad tech company one bit for legitimate interest. A value of 1 means the visitor was informed. If the visitor objects, it must change to 0.
+The toggle covers less than it once did. Since version 2.2 of the framework, released in May 2023, companies can no longer use legitimate interest to build or use advertising profiles. For "special purposes" such as security and delivering the ad, the framework offers no objection.
+On the buy side, an objection has to reach the advertiser's customer database, its email tool and any customer list uploaded to an ad platform. Platforms run their own routes. LinkedIn, for example, has a switch in its settings and an objection form for training artificial intelligence (AI).
+Targeted ads are the big question. The EDPB now says that personalised advertising "may be equated with direct marketing" and that the marketing right applies whatever legal basis a company uses.
+Origin and evolution
+The right is older than the GDPR. A 1995 EU directive already let people object to direct marketing free of charge. For other uses, it was the person who had to show compelling grounds.
+The GDPR, which has applied across the EU since May 25, 2018, turned that around: the organisation now carries the burden of proof. It also named profiling and allowed objections "by automated means", for instance through a browser setting.
+Two rulings by the EU's Court of Justice filled in the details. In December 2023, in a case about the German credit bureau SCHUFA, it held that data must be erased after an objection unless overriding grounds justify keeping it, "exceptionally". In January 2025 it ruled that the right presupposes lawful processing. A company cannot defend an unnecessary use of data by saying that people are free to object.
+Why it matters for marketers
+Breaches of the right fall in the GDPR's higher fine tier, up to 20 million euros or 4% of worldwide turnover, whichever is higher. Recent cases show how ordinary the mistakes are.
+BBVA. A customer of the Spanish bank in Italy switched off marketing messages in the app and also told customer service. The app recorded the choice, but the system that sent the messages never received it. At least ten more arrived over seven months. Italy's regulator fined BBVA 5.508 million euros in September 2026, over one customer.
+SATS. The Nordic gym chain told members they could not refuse a check-in photo, because it was part of the contract. Norway's regulator disagreed in July 2026 and ordered it to accept objections.
+Meta. Tanya O'Carroll, a British campaigner, sued in 2022 over targeted ads on Facebook. The ICO backed the argument that such ads are direct marketing. Meta settled in 2025 and agreed to stop using O'Carroll's data for them, so no court ruled on the point. It still disputed the claim.
+Limitations and disputes
+It can be sidestepped. SATS admitted that it preferred the contract argument because, under legitimate interest, members "would then be able to exercise their right to object". Spain's regulator fined Openbank 1.5 million euros after a similar claim about sorting customers' payments into categories.
+It comes late. An objection works from the moment it is made. Ireland's regulator warns that data is "very difficult to remove" from a trained AI model, so people need the chance to object before training starts.
+Browser signals are unsettled. A Berlin court held in August 2023 that the old Do Not Track browser setting can be a valid objection, in a case against LinkedIn, which appealed. EU governments have since struck a plan for binding browser signals from a draft law.
+Some want limits. Alliance Digitale, a French advertising trade body, argues that an absolute right over AI would let fraudsters "opt-out of detection systems simply by objecting".
+Few cases are published. A study for the EDPB found 80 final cross-border decisions on the right to object up to January 2026, against 551 on erasure.
+Not the same as
+- Withdrawing consent. This ends a permission that the person gave. An objection stops something that nobody asked permission for.
+- The right to be forgotten. This removes data already held. An objection stops its use, though one often leads to the other.
+- Restriction. This freezes data for a time, for example while an objection is examined.
+- An opt-out. This is the general idea of refusing after the event. US state laws give opt-outs from the sale of data and similar uses, not a general right to object.
+Recent developments
+The main fight is over AI. In November 2025 the European Commission proposed letting companies rely on legitimate interest to build AI, with an unconditional right to object as a safeguard. The EU governments' position, agreed on October 21, 2026, keeps only the ordinary Article 21 right, which a company can override. The European Parliament has yet to take a position. Data protection authorities from Latin America, Spain and Portugal went the other way in May, when their model rules, which bind nobody, made objections to such AI systems unconditional.
+The UK restated the marketing rule this month. ICO guidance published on December 9 says the right is absolute "whatever lawful basis applies".
+Today PPC Land reported that PlayStation's privacy policy has allowed AI training on personal data since September 29. It offers players no switch. Those in the UK, the EU and Switzerland still have the right to object, though Sony can refuse in some cases.
+Timeline
+- October 24, 1995 - The EU adopts a data protection directive with a right to object in Article 14.
+- April 27, 2016 - The GDPR is adopted and moves the burden of proof to the organisation.
+- May 25, 2018 - The GDPR starts to apply.
+- August 21, 2019 - Version 2.0 of the Transparency and Consent Framework adds a signal for objections.
+- August 2023 - A Berlin court treats Do Not Track as a possible objection.
+- December 7, 2023 - The Court of Justice rules on objections in the SCHUFA case.
+- January 9, 2025 - The Court of Justice rules that the right presupposes lawful processing.
+- March 2025 - Meta settles with Tanya O'Carroll.
+- November 19, 2025 - The European Commission proposes an unconditional right to object to AI development.
+- July 15, 2026 - Norway's regulator orders SATS to accept objections.
+- September 3, 2026 - Italy's regulator fines BBVA 5.508 million euros.
+- October 21, 2026 - EU governments agree a position with only the general right for AI.
+- November 10, 2026 - The EDPB adopts its final guidelines on legitimate interest.
+- December 9, 2026 - The ICO confirms the absolute right in guidance on automated decisions.
+Related PPC Land coverage
+- Explaining GDPR - The law that contains Article 21.
+- Profiling - How data is used to predict interests and behaviour.
+- Explaining legitimate interest - The legal ground that most often triggers the right.
+- Lawful basis - The six grounds for using personal data in the EU.
+- Right to be forgotten - Erasure and removal from search results.
+- Explaining suppression audience - Lists of people an advertiser must leave out.
+- Explaining TC String - The code that carries consent choices and objections.
+- LinkedIn expands AI training to include user data starting November 3 - The settings and form for refusing.
+- Cross-site ad tracking will rarely pass legitimate interest test, EDPB says - The final guidelines of November 2026.
+- Norway forces SATS to let gym members object to check-in photos - A company that denied the right existed.
+- Spain fines Openbank EUR1.5m for spending categories customers couldn't refuse - A customer's objection that the bank turned down.
+- Ireland's DPC delayed or cancelled 9 AI launches in five years of reviews - What the regulator expects from AI objection forms.
+- Explaining DNT - The browser setting behind the Berlin ruling.
+- EU Council drops cookie signal after Google lobbying - The end of the plan for browser signals.
+- French ad industry draws a line in the sand on EU cookie overhaul - The case against an unconditional objection.
+- Opt-out - Refusal after the event in US and European rules.
+- EU Council agrees 4-month cookie re-ask wait for Digital Omnibus talks - The governments' position, including the AI clause.
+- Consent no longer unlocks health data under Ibero-American privacy model - The model rules with an unconditional objectio

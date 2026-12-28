@@ -1,0 +1,24 @@
+URL: https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption
+TITLE: Google Moves to Stop Gemini From Helping Users Break Encryption
+OUTLET: Decrypt
+
+In brief
+- Google has begun rolling out safeguards against cryptanalysis on Gemini Carbon and Neon.
+- The restrictions extend to mathematical research that could undermine the security of widely used cryptographic systems.
+- OpenAI and Anthropic announced similar measures earlier this month after discovering mathematical weaknesses in existing cryptography.
+Google has started restricting what its most advanced AI models can tell users about breaking encryption, joining OpenAI and Anthropic in trying to keep their increasingly capable chatbots from undermining the mathematical foundations of internet security.
+Google DeepMind announced Sunday that it had begun rolling out dedicated safeguards for Gemini Carbon and Neon targeting cryptanalysis, the field of research devoted to finding weaknesses in cryptographic systems. The company also plans to update its AI usage policy to explicitly prohibit users from employing its models to weaken widely used cryptography.
+Did you know?
+You can now act on the news you read: Go long or short Anthropic, Nvidia, Microsoft and more with perpetual futures, all from your Decrypt Money Account.
+“The use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography,” Google DeepMind wrote.
+The restrictions go well beyond asking Gemini to crack an encrypted message. Google also wants to prevent its models from helping researchers solve certain mathematical problems whose presumed difficulty makes modern cryptography secure.
+For Bitcoin holders, that matters, even if you are not a developer. Bitcoin relies on digital signatures to verify that whoever spends a coin has the authority to do so. A mathematical discovery that made it practical to forge those signatures could allow someone to spend another person's Bitcoin without ever getting hold of their private keys.
+Google didn't disclose any new cryptographic breakthrough in Sunday's announcement, or provide evidence that Gemini could compromise Bitcoin's signature system, so it is a preventive measure with a PR component sprinkled on top.
+Three AI labs, one cryptography scare
+Earlier this month, OpenAI and Anthropic jointly disclosed that researchers at both companies had independently discovered weaknesses in the mathematics underpinning some of the internet's cryptography while testing unreleased AI models.
+“The weaknesses are in the underlying mathematics and have always existed,” the companies wrote on December 5. They said the discoveries posed no immediate threat to the public and didn't affect the U.S. government's post-quantum cryptography standards, which use different mathematical principles to withstand attacks from future quantum computers.
+Neither company identified the affected algorithms. The discoveries didn't break RSA-2048, a widely used encryption standard, according to a Financial Times report.
+Both labs said they were tightening restrictions on their commercial and internal AI models to prevent them from helping develop new cryptographic attacks. They also moved up their own deadlines for adopting quantum-resistant cryptography by several years, targeting the first half of 2027.
+Google, meanwhile, still wants developers to use Gemini to help make that transition. The company said users can continue asking its models to migrate existing software to quantum-resistant cryptography, review code for security issues and study textbook cryptanalysis.
+Gemini will also continue helping mathematicians generate and verify proofs. Google cited its own work using AI to formally verify the security of Signal's messaging protocol as an example of research it wants to preserve.
+Google acknowledged that Gemini could occasionally refuse legitimate requests under the new restrictions. It said it was refining the safeguards to reduce those errors, but didn't specify when the rollout would be complete.

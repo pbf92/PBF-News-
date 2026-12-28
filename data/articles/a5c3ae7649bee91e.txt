@@ -1,0 +1,66 @@
+URL: https://ppc.land/customer-lifetime-value/
+TITLE: Customer lifetime value
+OUTLET: PPC Land
+
+Customer lifetime value (CLV), also written CLTV or LTV, is the revenue or, more strictly, the profit a business expects from one customer over the whole relationship. It exists because a first purchase says little about what follows. A subscriber paying $10 a month for three years brings in $360, while a bargain hunter who spends $60 once may never return. CLV reduces that difference to a single figure, and the figure sets a ceiling: the most a business can pay to win a customer without losing money.
+How the figure is built
+The textbook version needs three inputs: the margin a customer contributes each period, the probability that the customer stays for the next one, and a discount rate that converts future money into today's. With constant inputs and no end date, CLV equals margin multiplied by retention, divided by one plus the discount rate minus retention. In Valuing Customers, a paper by Sunil Gupta, Donald Lehmann and Jennifer Ames Stuart, a customer contributing $100 a year with 80% retention and a 12% discount rate is worth $250. Timing matters. That version starts counting a year from now; include a first $100 paid today and the same customer is worth $350.
+Online shops and software firms use shorter formulas. One multiplies monthly revenue by gross margin and divides by monthly churn, the share of customers who leave: $100 a month at a 25% margin and 5% churn gives $500. Another multiplies average order value by purchase frequency and expected lifespan. A shop whose buyers order 2.4 times a year at $40, and stay three years, arrives at $288 per customer.
+Three choices decide what any reported figure means.
+- Historical or predicted. Historical CLV adds up what a group of customers has already spent. Predicted CLV, usually shortened to pLTV, forecasts later spending from early signals such as first-week orders.
+- Revenue or profit. The $288 above is revenue. At a 25% margin it shrinks to $72. IAB Europe's December 2026 retail media guide accepts either, defining the metric as "the total revenue or profit" a customer generates.
+- Horizon. Some models never end, others stop at one, three or five years. App developers often quote day 30 or day 365.
+The result is usually set against customer acquisition cost (CAC). Three to one is the ratio most often quoted, a rule of thumb rather than a standard. Even vendors state it loosely: a November 2026 guide from the data company Funnel warned about a CAC-to-CLV ratio "below 1:3", wording that leaves the direction unclear.
+How it reaches an ad auction
+A bid request, the message that offers an ad slot to buyers, does not carry a CLV field. The figure arrives indirectly, as the value an advertiser attaches to a conversion, which automated bidding then tries to maximise. This is value-based bidding.
+Google Ads handles it through customer lifecycle goals. New Customer Value raises the value of a first purchase, High Value New Customer raises it further for buyers who resemble the advertiser's best ones, and New Customer Only bids for nobody else. Anyone who bought within the past 540 days counts as a returning customer under Google's automatic detection. Reports include a column called new customer lifetime value, yet it holds no forecast. Google defines it as "the conversion value adjustment corresponding to acquisition conversions": five first purchases with $25 assigned to each show as $125.
+Meta accepts the forecast itself. According to its developer documentation, last updated on July 9, 2026, advertisers send a field named predicted_ltv through the Conversions API, a server-to-server link. It can travel with the purchase or follow within seven days in a separate event called AppendValue. Meta's sample code pairs a $142.52 order with a predicted value of $678.90. Entry conditions apply: at least 100 conversions a week attributed to Meta for four weeks, at least five distinct values, and a highest value at least three times the lowest. App events are excluded.
+Microsoft Advertising added an acquisition goal to Performance Max in January 2026 and suggests valuing a new customer at 30% or more of average sale revenue.
+Google Analytics 4 offers a ready-made forecast, predicted revenue, covering the next 28 days for a recently active user. According to Google, the model needs at least 1,000 returning users who bought and 1,000 who did not. Four weeks is a short lifetime.
+On the buy side, analysts or customer relationship teams build the model, often in a data warehouse or a tool such as Klaviyo, which estimates lifetime value for each profile. Media buyers turn the output into conversion values and targets. Publishers on the sell side apply the measure to readers. A Norwegian bundle of 127 local newspapers had churn of 0.7% against 16.4% for single titles, a gap one industry report equated to 26 times the lifetime value.
+Origin and evolution
+Accounts of the term's age differ. One of the first uses appears in Database Marketing, a 1988 book by Robert Shaw and Merlin Stone, according to Wikipedia. A Meta white paper instead describes about 50 years of such analysis, which would place the start in the 1970s.
+The mathematics is better documented. In 1987, David Schmittlein, Donald Morrison and Richard Colombo published the Pareto/NBD model, which estimates from purchase timing whether a customer without a contract is still active. Paul Berger and Nada Nasr set out a family of CLV formulas in 1998. Gupta, Lehmann and Stuart then used customer value to estimate what listed companies were worth. Their 2004 study found that a 1% change in retention moved total customer value by almost 5%, against 0.9% for the same change in the discount rate, according to a 2006 review in the Journal of Service Research.
+Ad platforms came later. Google announced a new customer goal for Performance Max on April 26, 2022 and added high-value and win-back modes on April 8, 2025. Meta released LTVision, an open-source library for sizing the pLTV opportunity, on January 3, 2025. Airbnb turned the idea on its supply in March 2025, valuing listings and subtracting bookings they take from other hosts.
+Why it matters for marketers
+A bidding system told to find cheap conversions will find them, whether or not those customers come back. Acting on that is harder than knowing it. In Germany, 59% of advertisers know the CLV of customers won through affiliates, but only 10% use it as an active performance indicator for the channel, according to a 2026 trend report.
+Subscription apps show what the measure can change. Across 90 countries in 2025, the cost of an acquisition through Apple Ads varied 14-fold while first-year value varied 2.7-fold, according to the software firm Adapty. A paying subscriber in Guatemala cost $13.55, and first-year value there was $55.27. Early value can also mislead. RevenueCat found that apps built on artificial intelligence (AI) earned a median $30.16 per payer in the first year against $21.37 for others, yet kept 21.1% of annual subscribers against 30.7%.
+Limitations and disputes
+CLV is the output of a model, not an observation. Bill Gurley, a venture capitalist, warned against relying on it in a September 2012 essay. The inputs pull against one another, he argued: higher prices increase churn, and faster growth raises acquisition costs. He also objected that the team asking for budget often owns the calculation. "It's a Tool, Not a Strategy," he wrote.
+Bidding adds its own distortion. When Google tested a calculator that suggests new customer values in February 2026, search specialist Gianpaolo Lorusso said that inflating them "feels artificial and creates weird reporting where your revenue numbers don't match reality". Google Ads has had a column with unadjusted values since November 2025. Meta asks only that a prediction model be "validated in some way".
+Credit is contested too. A customer may have returned without seeing an ad, so assigning a full lifetime of spending to one campaign overstates its effect. Incremental return on ad spend tries to isolate the difference.
+The metric also puts a price on people. A shareholder complaint against Meta, reported in November 2026, cites an internal calculation that a 13-year-old's lifetime value "is roughly $270 per teen".
+Not the same as
+Average revenue per user (ARPU) covers one period, such as a quarter. CLV adds up many periods.
+Return on ad spend (ROAS) divides attributed revenue by ad cost, usually over days or weeks.
+Customer equity is the combined lifetime value of all of a company's customers.
+Loan-to-value ratio, also shortened to LTV, compares a loan with the asset securing it. It says nothing about customer value.
+Recent developments
+On October 22, 2026, Google moved percentage multipliers of 1.1x to 5x out of beta, so a $100 first purchase at 1.2x counts as $120. The method assumes that a customer's long-run worth rises with the first basket. Retention goals began reaching Search and Shopping at the same time, although Google's help page still listed re-engagement for Performance Max alone in late December 2026.
+Databricks announced a feature that passes predicted lifetime value to nine ad platforms on November 19, without a release date or price. Amazon names modelled CLV among the uses for custom models that advertisers train in its data clean room.
+Results are still hard to judge. In December, Google gave a Japanese award to a campaign for Leifras, a chain of children's sports schools, that estimated the lifetime value of each child's membership and bid on it. Conversions rose 15% in the first half of 2026. Google did not say compared with what, and the chain ended that period with 627 fewer members than a year earlier.
+Timeline
+- 1987: Schmittlein, Morrison and Colombo publish the Pareto/NBD model
+- 1988: Shaw and Stone's Database Marketing gives one of the first accounts of customer lifetime value
+- 1998: Berger and Nasr publish "Customer lifetime value: Marketing models and applications"
+- 2004: Gupta, Lehmann and Stuart publish Valuing Customers in the Journal of Marketing Research
+- 2005: Fader, Hardie and Lee link recency, frequency and monetary value scoring to CLV
+- September 4, 2012: Bill Gurley publishes his critique of the lifetime value formula
+- April 26, 2022: Google announces a new customer acquisition goal for Performance Max
+- January 3, 2025: Meta releases the LTVision library
+- March 26, 2025: Airbnb publishes its listing lifetime value framework
+- April 8, 2025: Google adds high-value and win-back customer modes
+- November 2025: Google Ads adds a column for original, unadjusted conversion value
+- January 2026: Microsoft Advertising adds a new customer acquisition goal to Performance Max
+- February 2026: Google tests a tool that suggests new customer values from a target ROAS
+- July 9, 2026: Meta updates its integration guidance for predicted lifetime value
+- October 22, 2026: Google moves percentage multipliers for new customer value out of beta
+- November 19, 2026: Databricks announces CustomerLake Conversions
+- December 3, 2026: IAB Europe publishes a retail media guide that defines customer lifetime value
+Related PPC Land coverage
+- Google Ads lets retailers multiply new customer values up to 5x - Reports the October 2026 multipliers and what they do to small and large baskets.
+- Google's new bidding trick calculates what first-time buyers are actually worth - Covers the February 2026 calculator and practitioners' objections to inflated values.
+- Google adds new customer lifecycle targeting options for advertisers - Details the acquisition and win-back modes and the new customer lifetime value column.
+- Google to introduce a new goal in Performance Max campaigns focused on new customer acquisition - Reports the first new customer goal in April 2022.
+- Google Ads introduces original conversion value metric for unadjusted performance data - Explains the column that shows values before adjustments.
+- Microsoft adds customer goals and automation across Per
