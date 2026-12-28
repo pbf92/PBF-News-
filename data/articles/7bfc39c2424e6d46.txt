@@ -1,0 +1,24 @@
+URL: https://aa.com.tr/en/world/anthropic-admits-to-collecting-extensive-user-data-through-claude-desktop-app/4173377
+TITLE: Anthropic admits to collecting extensive user data through Claude desktop app
+OUTLET: Anadolu Ajansı
+
+Anthropic admits to collecting extensive user data through Claude desktop app
+Company employee says test aimed to identify people reselling access to Claude in violation of usage policies
+Halis Sunnetci
+28 December 2026•Update: 28 December 2026
+ISTANBUL
+US artificial intelligence company Anthropic acknowledged Sunday that it had conducted a data collection test on some Claude desktop accounts after a Chinese developer revealed that the application was gathering extensive information about users' computers and activity.
+The developer, posting under the username WildVariable01 on US social media platform X, said Sunday that an examination of the Windows version of Claude Desktop had revealed a built-in device inspection module called Umber Finch.
+According to the developer, the module performed 153 system queries during offline testing, generating a report containing 136 data fields.
+The information included unique device identifiers, hardware specifications, local IP addresses, proxy configurations, usernames and system security settings, including antivirus and disk encryption status.
+The module also counted keyboard and mouse actions within Claude's application window over five-second intervals and collected information about computer idle time and whether the screen was locked.
+Responding directly to the developer on X, Addy Osmani, a member of Anthropic's Claude Code team, acknowledged the test.
+"This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy," Osmani said.
+"It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention."
+In a separate post on Monday, Osmani said he had not been involved in introducing the changes but had pushed for them to be disabled as soon as he learned about them earlier that day.
+"I've asked that we hold a higher bar in the future," he added.
+Similar data collection found on macOS
+In a subsequent post, the Chinese developer said an examination of the macOS version of Claude Desktop revealed similar data collection capabilities, identifying 70 items across nine categories.
+The developer noted that while the application counted keyboard and mouse actions, no evidence had been found that it recorded the content of keystrokes or mouse coordinates.
+Despite Anthropic's announcement that it had disabled the test, the developer said the module remained embedded in the application and appeared capable of being remotely activated without requiring a software update.
+The company has not disclosed how many accounts were subjected to the test, the full extent of the data collected or what happened to the information gathered.

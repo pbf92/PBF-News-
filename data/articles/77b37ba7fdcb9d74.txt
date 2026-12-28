@@ -1,0 +1,29 @@
+URL: https://ukrmedia.news/en/science-tech/anthropic-claude-opus-pretraining-block-backlash/
+TITLE: Anthropic restrictions on new Claude Opus spark industry backlash from Nvidia, Hugging Face, and developers
+OUTLET: UkrMedia News
+
+A major controversy has erupted in the global artificial intelligence industry surrounding Anthropic. After announcing new restrictions in its upcoming flagship model, Claude Opus, to protect against the leak of so-called compute multipliers, the developer simultaneously made an exception for its own internal research. This decision drew a sharp reaction from Nvidia, Hugging Face, Yann LeCun, Elon Musk, and the open-source community, which responded by launching the #DeClaude campaign and a new MIT + NO CLAUDE license.
+Key takeaways:
+- Starting with the next Claude Opus model, Anthropic will block AI assistance in pre-training research for LLMs, including data, architectures, tokenizers, optimizers, and scaling laws.
+- The restrictions do not apply to Anthropic’s own internal research models, a move critics have termed a unilateral market blockade.
+- The policy faced opposition from Nvidia, Hugging Face head Clément Delangue, Yann LeCun, Elon Musk, and Epic Games CEO Tim Sweeney.
+- The developer community published the MIT + NO CLAUDE license, which gained nearly 9,900 stars on GitHub over the weekend.
+What Anthropic plans to restrict and why
+The policy was outlined on December 18, 2026, by Anthropic co-founder and head of responsible scaling Sam McCandlish in an official company statement. The restrictions will take effect with the “next Opus model,” though Anthropic has not yet disclosed its exact name, release date, or pricing.
+The measures involve blocking queries related to the pre-training of large language models (LLMs), covering training data preparation, tokenizer creation, architectural modifications, optimizers, and scaling laws. Blocked queries will be redirected to an older model, effectively capping external capabilities at the level of Claude Opus 5.5. At the same time, using Claude for other scientific tasks, such as financial modeling or recommendation systems, remains unchanged.
+The company’s primary argument centers on compute multipliers—algorithmic improvements that enable the training of more powerful AI with fewer chips. Anthropic argues that such breakthroughs could spread rapidly through scientific publications or engineer migration, accelerating the emergence of dangerous models and allowing Chinese competitors to narrow the gap. The company also noted that in November it voluntarily delayed its own next major pre-training cycle by at least six weeks.
+Why Nvidia, Hugging Face, and the open-source community revolted
+The greatest outrage was sparked by the fact that the filter does not apply to Anthropic’s own internal research models. Critics saw this as a classic case of pulling up the ladder: a company that grew on open research is now restricting access to other players just as its valuation surpassed $2 trillion and its stock entered the Nasdaq-100 index. Notably, Anthropic recently showcased the scientific potential of AI by reporting that Claude had come close to proving the Riemann hypothesis.
+The industry’s reaction was swift and severe:
+- Nvidia: The company’s official account posted a clip of CEO Jensen Huang’s interview with the caption, “Attempts to restrict research surprise us,” which garnered over 1.3 million views in eight hours.
+- Hugging Face: Platform CEO Clément Delangue called Anthropic’s move “a very bad decision that makes the world significantly more dangerous” by concentrating technological power in a narrow circle.
+- Yann LeCun: Meta’s former chief AI scientist backed calls for a boycott with a short phrase on the social network X: “Time to declaude.”
+- Elon Musk and Tim Sweeney: Musk supported Nvidia’s stance, while Epic Games CEO Tim Sweeney directly labeled the restrictions anti-competitive, adding that no one believes the safety explanations.
+- Developers: An alternative license, MIT + NO CLAUDE, appeared on GitHub, prohibiting the use of code by Anthropic. The repository gathered around 9,900 stars over the weekend.
+What this means for the AI market in 2027
+Anthropic’s precedent marks the first time a major proprietary lab has so openly demonstrated the ability to unilaterally determine what scientific research is permitted for its paying users. Despite the successful promotion of corporate products—including the launch of the Claude Meetings assistant for Google Meet video calls—such a policy creates serious reputational risks and strengthens the position of open-weight models.
+Over the coming months, a key intrigue will be whether Anthropic reconsiders exceptions for its own teams under market pressure and whether other players in the “big three” adopt a similar restriction model.
+Frequently asked questions
+What is a compute multiplier in the context of Claude Opus? It is an algorithmic improvement that allows artificial intelligence models to perform the same work or deliver higher quality while using fewer chips and computing resources.
+Will Anthropic ban the use of Claude for general programming or science? No. The restrictions apply exclusively to research on the pre-training of large language models, including architectures, tokenizers, optimizers, training data, and scaling. Financial models, recommendation systems, and other areas remain accessible.
+Has the new Claude Opus model with this restriction already been released? No. As of December 28, 2026, Anthropic has unveiled the policy itself but has not named the exact version of the future model or its release date.

@@ -1,0 +1,25 @@
+URL: https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/
+TITLE: Anthropic Confirms Claude Desktop Spying Was A Test
+OUTLET: Search Engine Journal
+
+Claude Desktop reportedly examined 136 fields of computer information, and the same inspection was found on Mac. Anthropic says it has turned off the device snooping.
+The details emerged in a December 26 post on X by @WildVariable01, which described an offline examination of the Windows version of Claude Desktop. According to the post, a built-in module called Umber Finch performed 153 system queries and generated a report containing 136 fields.
+@WildVariable01 tweeted:
+“Claude Desktop has a built-in device inspection module called Umber Finch. In offline testing of the Windows version, the module performed 153 system queries and generated a report containing 136 fields.”
+The reported inspection covered a wide range of information, including:
+- Unique device identifiers, Windows installation information, and TPM security keys.
+- CPU, memory, graphics card, motherboard, and firmware information.
+- Network interfaces, local IP addresses, DNS settings, proxy configurations, and listening TCP ports.
+- Windows security settings, including Defender, Secure Boot, BitLocker, and third-party security software.
+- User activity indicators, including keyboard and mouse activity, computer idle time, and whether the screen was locked.
+- Virtual machine and cloud server characteristics.
+- Claude Desktop installation details, runtime environment, loaded modules, and debugging characteristics.
+The post also described a separate inspection mechanism associated with Claude Code’s command-line version. That mechanism reportedly collected information such as device and account identifiers, subscription type, working directory, Git activity, and process resource usage.
+Anthropic Explains The Purpose Of The Test
+Anthropic employee Addy Osmani responded to the tweet, explaining that the device inspection was a test conducted on some Claude Desktop accounts.
+According to Osmani, the purpose was to identify account farms and people reselling access to Claude, activities that violate Anthropic’s policies.
+He tweeted:
+“This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention.”
+The explanation establishes that the inspection was related to account abuse prevention, rather than analyzing users’ Claude conversations. However, Anthropic has not yet provided a detailed technical explanation of the information collected or how the inspection mechanism operated.
+However, the person who made the original post subsequently tweeted that Anthropic’s snooping was not limited Windows devices, it was discovered to be a part of the Mac version as well.
+Featured Image by Shutterstock/gguy

@@ -1,0 +1,60 @@
+URL: https://ppc.land/ttpa/
+TITLE: TTPA
+OUTLET: PPC Land
+
+TTPA is the shorthand for Regulation (EU) 2024/900 on the transparency and targeting of political advertising. It sets a single set of rules, across all 27 member states, for any paid message that comes from a political actor or is designed to influence an election, a referendum, a vote or a law-making process. Each such advertisement must carry a label and a transparency notice naming who paid, how much and which vote it concerns, and the use of personal data to target or deliver it is sharply restricted. The regulation exists because political advertising moved online faster than national election law, which was written for posters, newspapers and broadcast slots. After the Cambridge Analytica revelations of 2018, the European Commission concluded that 27 national regimes left voters unable to see who was trying to persuade them, and left foreign money with easy routes in.
+What counts as political advertising
+The definition is the centre of gravity. Under Article 3, a political advertisement is the preparation, placement, promotion, publication, delivery or dissemination of a message, normally for payment or as part of an in-house campaign, that is either by, for or on behalf of a political actor, or "liable and designed to influence" the outcome of an election or referendum, voting behaviour, or a legislative or regulatory process at EU, national, regional or local level. Parties, candidates, office-holders and campaign organisations are political actors. Purely private or commercial messages are out, as are official information about how to vote and unpaid editorial content.
+The second limb is where marketers trip. A message from an energy company about a draft climate law, or from a charity about a ballot initiative, can qualify although no party is involved. That is why the industry speaks of issue ads, and why scope, rather than labelling mechanics, has driven most of the commercial response.
+Duties fall on three roles. The sponsor is the person or entity on whose behalf an advertisement is placed. The political advertising publisher brings it to the public: a broadcaster, a news site, a social platform, an out-of-home operator. Between them sit political advertising service providers, a category broad enough to take in agencies, consultancies, ad networks and, depending on their role, ad tech intermediaries.
+How the transaction works
+It starts with a declaration. Under Article 7, a provider must ask the sponsor to declare whether a service is for political advertising, and the sponsor must answer accurately. The declaration travels with the order, alongside what the publisher needs to build the notice: sponsor identity, controlling entity, amounts paid and the vote or process concerned.
+Platforms turned this into API fields. Google added contains_eu_political_advertising to the Campaign object, made it mandatory for new campaigns from September 3, 2025, and stopped campaigns that declared EU political content from serving in the EU on September 22. Because Google chose not to carry such ads, a "yes" blocks the campaign rather than opening a compliance workflow.
+At delivery, Article 11 requires a clear label and a transparency notice, embedded or one click away. The notice gives the sponsor's name and contact details, any controlling entity, the dissemination period, the amounts spent on the advertisement and the wider campaign, the source of funds (public or private, inside or outside the EU), the vote or process concerned, whether targeting techniques were used and a link to the European repository. Commission Implementing Regulation (EU) 2025/1410 of July 9, 2025 fixed the format, template and technical specifications of labels and notices, applying from October 10, 2025.
+Records follow. Providers must keep the information for seven years, and publishers must answer requests from authorities, journalists, researchers, election observers and political actors. Germany's digital association, the Bundesverband Digitale Wirtschaft (BVDW), translated this into practice for insertion-order sales, with a six-phase process from enquiry to archiving and a publisher response time of under two days; its April 2026 guide explicitly excluded programmatic buying.
+Targeting: the strictest part
+Article 18 governs targeting and ad-delivery techniques that process personal data. Online, they are allowed only when three conditions are met together: the controller collected the data from the person directly; the person gave explicit consent, separately, to its use for political advertising; and the technique involves no profiling based on the special categories of data in Article 9 of the General Data Protection Regulation (GDPR), such as political opinions, religion, ethnic origin, health or sexual orientation. Data of people known with reasonable certainty to be at least one year under voting age may not be used.
+This rules out most of what programmatic advertising relies on. Third-party audience segments, lookalike audiences, broker data and inferred interests fail the collection test, the consent test or both. Contextual placement, which needs no personal data, remains. Where targeting is used, Article 19 requires an internal policy and records of the techniques, parameters and data sources, published alongside the advertisement. Even routine settings are unsettled: IAB Polska's July 2026 guide took only a provisional position on frequency capping pending European Data Protection Board guidelines.
+Foreign money and penalties
+Article 5 adds a timing rule. In the three months before an election or referendum, political advertising services may not be provided to sponsors who are third-country nationals or entities established or controlled outside the EU. Article 5(1), which bars member states from restricting providers on grounds of where they are established, applied from April 9, 2024.
+Fines are set nationally but capped in the regulation. Under Article 25, they can reach 6% of the annual income or budget of a sponsor or provider, or of a publisher's annual worldwide turnover, whichever is higher. Data protection authorities supervise Articles 18 and 19; other duties sit with authorities each member state designates.
+Origin and evolution
+The Commission announced the initiative in its European Democracy Action Plan of December 2020 and proposed the regulation on November 25, 2021. Negotiators reached a provisional agreement in trilogue on November 6, 2023, which the Commission welcomed the next day. Parliament approved the text on February 27, 2024 and the Council on March 11. It was signed on March 13, published in the Official Journal on March 20 and entered into force on April 9, 2024. Most provisions applied from October 10, 2025.
+The Commission circulated draft guidance in July 2025, and the final guidelines, Communication C/2025/5514, are dated October 10, 2025, the day most rules began to apply. Implementing Regulation (EU) 2026/818, adopted on April 9, 2026, set the data structure, metadata, authentication and application programming interface (API) for the European repository.
+Why it matters for marketers
+The headline effect was withdrawal. Google announced on November 14, 2024 that it would stop serving political advertising in the EU, and from September 22, 2025 allowed only official electoral communications. Meta announced its exit on July 25, 2025, citing "an untenable level of complexity and legal uncertainty", and stopped political, electoral and social issue ads across the EU on October 6, 2025. PPC Land described the result as regulation killing digital political advertising in the EU on its largest channels.
+The exit did not remove the problem for brands: a corporate campaign about a regulatory debate can be refused if a classifier reads it as political, and on those platforms there is no compliant route. Smaller players took the opposite bet. Azerion committed on November 27, 2025 to keep carrying EU political advertising, with identity checks, labelling, a public repository and contextual targeting only. "We believe that democratic discourse should not vanish in the face of regulatory uncertainty," said Sebastiaan Moesman, its chief strategy officer.
+Limitations and disputes
+Scope is the most contested point. Platforms and agencies argue that "liable and designed to influence" leaves too much to judgement, and that fines of 6% of global turnover make over-blocking rational. Civil society groups counter that the exits reduced transparency, because political messaging moved into organic posts, influencer content and channels outside the labelling regime.
+There is a fairness problem too. With the cheapest, most measurable channels closed, incumbents with large organic followings gain on challengers. Researchers question whether the foreign-sponsor ban can be enforced when payments cross borders easily, and whether national authorities have the resources to supervise. The consent model, meanwhile, makes targeting technically possible but commercially marginal, since few users grant separate consent.
+Not to be confused with
+DSA ad repositories. Article 39 of the Digital Services Act (DSA) requires very large online platforms to keep repositories of all their ads. The TTPA adds political-specific content and a central EU repository; the two overlap but are separate laws.
+Platform political ad policies. Meta's special ad category for issues, elections and politics and Google's election ads verification are company rules. The TTPA is binding law that applies whether or not a platform carries political ads.
+TPPA. Usually the Trans-Pacific Partnership Agreement, a trade treaty, and unrelated to advertising.
+GDPR special-category rules. The GDPR already restricts processing of political opinions. The TTPA goes further, banning profiling on such data for political ads and adding the separate-consent requirement.
+Recent developments
+On October 12, 2026, the Commission launched a pilot of the European repository for online political advertisements, open for voluntary use. The obligations attached to it apply only from an official deployment date still to be announced, and Commissioner Michael McGrath hosted an implementation dialogue on November 4. Even LinkedIn, which bans political advertising, will reject EU-targeted campaigns created without a politicalIntent declaration with a 400 error from December 15, 2026. As of November 2026, neither Google nor Meta has resumed political advertising in the EU.
+Timeline
+- December 3, 2020: Commission publishes the European Democracy Action Plan
+- November 25, 2021: Commission proposes the regulation
+- November 6, 2023: Provisional trilogue agreement
+- February 27, 2024: European Parliament approves the text
+- March 11, 2024: Council adopts the regulation
+- March 13, 2024: Regulation (EU) 2024/900 signed
+- March 20, 2024: Published in the Official Journal
+- April 9, 2024: Entry into force; Article 5(1) applies
+- November 14, 2024: Google announces it will stop EU political ads
+- July 9, 2025: Implementing Regulation (EU) 2025/1410 on labels and transparency notices adopted
+- July 25, 2025: Meta announces its EU exit
+- September 3, 2025: Google Ads API requires the EU political advertising declaration on new campaigns
+- September 22, 2025: Google stops serving declared EU political campaigns
+- October 6, 2025: Meta stops political, electoral and social issue ads in the EU
+- October 10, 2025: Most provisions apply; Commission guidelines C/2025/5514 dated
+- November 27, 2025: Azerion commits to keep carrying EU political ads
+- April 9, 2026: Implementing Regulation (EU) 2026/818 on the European repository adopted
+- April 13, 2026: BVDW publishes its insertion-order compliance guide
+- July 28, 2026: IAB Polska publishes its political advertising guide
+- October 12, 2026: Pilot of the European repository launches
+- December 15, 2026: LinkedIn begins rejecting EU campaigns without a political declaration
+Related PPC Land coverage
+- Met

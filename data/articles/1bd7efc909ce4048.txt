@@ -1,0 +1,38 @@
+URL: https://www.cryptopolitan.com/anthropic-spyware-claims-claude-desktop/
+TITLE: Anthropic fights ‘spyware’ claims again after users find hidden check in Claude Desktop
+OUTLET: Cryptopolitan
+
+Anthropic fights ‘spyware’ claims again after users find hidden check in Claude Desktop
+- Anthropic has turned off an undisclosed device check that ran on some Claude Desktop accounts, after a public teardown showed it could build a 136-field report on a Windows machine.
+- An employee said the test targeted account farms and resellers and did not read chats.
+- It follows the removal of a hidden check in Claude Code on July 1, and Anthropic says it will share more if it takes the latest test further.
+Anthropic is back in the criticism lane after an employee at the AI company confirmed late on Sunday, December 27, that the firm had turned off a previously undisclosed device check in the desktop version of its Claude model.
+For those counting, the December disclosure is the second such check that has turned up in Anthropic’s products in the last six months.
+The earlier case was discovered in Anthropic’s Claude Code in late June, when a Reddit user found hidden code that had been present since the 2.1.91 version released on April 2. Per reports, the hidden code looked for two Chinese time zones and compared proxy addresses with a list of Chinese domains and AI labs
+What did Anthropic say about hidden Claude device check?
+Writing on X in defense of his employer, Addy Osmani, who works on Claude Code, explained that the check, called umber-finch, was “a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude,” which he called a violation of Anthropic’s policy.
+Osmani stressed that the check “didn’t read your chats,” adding that they have already turned off the test. He also promised that the company would “share more about how it works if we decide to make this part of our abuse prevention.”
+In a follow-up post, Osmani noted that he had pushed for the changes to be switched off once he learned of them and that he had not been involved in making the decision in the first place.
+He said he had asked that “we hold a higher bar in the future.”
+In both cases, employees at the Claude maker framed the pulled checks as trial measures targeted at resellers. However, those explanations have not done much to quell the momentum of critics asking whether its fraud prevention rationale justifies the checks it is running without user authorization.
+Which information did Claude Desktop access with hidden check?
+Details of the umber-finch check appeared in a teardown published on GitHub. Its authors decrypted the module and ran it offline on Windows, where it made 153 system queries and built a 136-field report.
+The 136 fields only showed the data the module gathered in the test, not exactly what it took from every user. In a live session captured by the authors, Anthropic’s server requested 26 checks, and fields it did not name were not collected.
+The authors of the report noted that they do not have access to Anthropic’s server code or to users’ account data. The 136 figure has not been verified by Anthropic either.
+The Anthropic check reportedly counted key presses and tracked mouse movements within Claude’s window for 5 seconds. However, it did not record what users typed during those sessions.
+According to Anthropic’s privacy policy, the company automatically receives technical data including device type, operating system, IP address, time zone setting and device identifiers.
+Anthropic’s fraud prevention explanation
+In the European Union, Article 5(3) of the ePrivacy Directive allows access to information stored on a user’s device only with consent or where necessary for specific purposes. European Data Protection Board guidelines say device fingerprinting falls within its technical scope.
+Those guidelines, adopted in October 2024, do not address when the exemptions from consent apply, saying that requires case-by-case analysis.
+Privacy consultant Alexander Hanff cited the same article in April, when he called Claude Desktop “spyware” over browser files it installed without disclosure.
+Anthropic is also among the companies sued by four US states over high-risk AI development, as Cryptopolitan reported on December 16.
+Don’t just read crypto news. Understand it. Subscribe to our newsletter. It's free.
+FAQs
+What is umber-finch in Claude Desktop?
+Umber-finch is a device-check module found in Anthropic's Claude Desktop app. In an offline Windows test, it made 153 system queries and produced a 136-field report covering items such as loaded software, proxy signs and user names.
+Did Anthropic's Claude Desktop check read user chats?
+Anthropic employee Addy Osmani said the Claude Desktop test did not read users' chats. He said it ran on some accounts to catch account farms and people reselling Claude access, and that it has been turned off.
+Has Anthropic used hidden checks in Claude before?
+Yes. On June 30, 2026, a Reddit user found concealed code in Claude Code that checked for Chinese time zones and proxy addresses. An Anthropic engineer called it an experiment against resellers and distillation, and its removal was merged July 1.
+Hannah Collymore
+Hannah is a writer and editor with nearly a decade of blog writing and event reporting experience in the crypto space. At Cryptopolitan, Hannah contributes to the news page, reporting and analyzing the latest developments in DeFi, RWA, crypto regulation, AI and frontier tech industries. She graduated from Arcadia university with a degree in Business Administration.
