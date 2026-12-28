@@ -1,0 +1,84 @@
+URL: https://ppc.land/on-device-processing/
+TITLE: On-device processing
+OUTLET: PPC Land
+
+On-device processing means that a phone, computer or browser works on data itself instead of sending it to a company's server. The raw material stays where it is, whether that is a photo, a voice command or a record of the ads a person has seen. Only an answer travels, and sometimes not even that.
+It exists because copying personal data to a server creates a risk for both sides. The company has to protect what it collects, and the person has to trust the company. Working locally is also fast, and needs no connection. In advertising the term mostly describes one task: finding out whether an ad led to a sale without learning who bought.
+What stays and what leaves
+Every version has an input, a calculation and an output. The question is which of them crosses the network.
+The middle row is easy to miss. The device does the work, but the company decides what is worked out and sent.
+Many products mix the two. A new Apple Watch feature, released for testing in November 2026, can show the last 15 seconds of a conversation as text. The owner's iPhone turns the sound into words and throws the sound away. If the owner then asks the Siri assistant about the text, that text goes to Apple's servers.
+How a phone credits an ad
+On iPhones, Apple's rules make it hard to follow a person from an ad to an app. Google's answer is called on-device conversion measurement. Uri Gilad of Google set out the steps in a webinar published in December 2026.
+- A person taps an ad. The publisher's server makes a note of the click.
+- Later the person opens the advertiser's app and buys something. The phone makes a note of that.
+- The phone scrambles a temporary code for that purchase with a key of its own, and sends only the beginning of the result.
+- Many recorded clicks share that beginning. The server sends back the whole group.
+- The phone finds the right click in the group and confirms that there is a match.
+The publisher learns that one of its ads worked. It does not learn on whose phone.
+The product comes in two versions. One starts from the email address or phone number a person used to sign in to the app. The other uses short-lived technical data, such as the time and details derived from the internet address. The second is switched off for people in the European Economic Area, the UK and Switzerland. It needs version 11.14.0 or later of Firebase, Google's software kit for apps.
+Google says the first version cut the cost of each sale or sign-up by a median 19%, among advertisers whose users mostly log in. The figure is the company's own and covers only its own ad space.
+Where else advertising uses it
+- Website sales. The Meta Pixel is code that tells Meta what happens on a shop's website. Since November 12, 2026 it has measured some purchases on the customer's own device. The setting is on unless the advertiser turns it off, but does nothing for people in the EU or the UK.
+- Audiences. An app can work out on the phone that its user likes cars, and pass on only the name of the group. IAB Tech Lab, an industry standards body, promoted the idea to publishers in November 2025.
+- Browsers. A draft standard from the World Wide Web Consortium (W3C) lets the browser itself remember ads and match them with sales. Websites receive totals for groups of people.
+- Age checks. Software can guess an age from a selfie on the phone and report only whether the person is old enough. The British privacy regulator counted this among the careful habits it found when it reviewed 14 providers in 2026.
+In each case a platform writes the code, the advertiser installs it or leaves it switched on, and the publisher supplies the record of clicks.
+From fingerprints to ad auctions
+The idea reached the public through a fingerprint. When Apple put a reader into the iPhone 5s in September 2013, it promised that the print would stay in a sealed part of the chip, "never stored on Apple servers".
+In April 2017 Google described federated learning, a way to improve its phone keyboard without collecting what people type. Each phone learns from its own data and sends back a summary of the changes. In 2021 iPhones began to process the sound of Siri requests on the phone by default, and Android gained a closed-off area with no direct access to the network for jobs such as live captions.
+Advertising made the boldest attempt. Google's Privacy Sandbox ran whole ad auctions inside the browser and worked out people's interests there. On October 17, 2025 Google retired most of it, citing low adoption.
+Does local work escape the rules?
+Apple's app store says yes. Developers must list the data their apps collect. Data "processed only on device" does not count as collected. A result that is calculated from it and sent away has to be judged separately.
+The European Union says not necessarily. Under the ePrivacy Directive, storing or reading information on somebody's device usually requires consent. The rule also covers a result worked out on the device and then sent to a server, according to guidelines adopted in October 2024 by the European Data Protection Board, which brings together the national regulators. The same board likes the method. Its June 2026 summary for carmakers says: "Prioritise local processing."
+Illinois says it depends on the copy. The state requires written consent before a company collects face data. Samsung and Apple both sell phones that group photos by the faces in them. A lawsuit against Samsung failed on appeal on August 7, 2026, because nothing suggested that the company could reach the data. The face files, the court said, "remain parked within the confines of the user's own personal device". On September 30 a judge refused to apply that reasoning to Apple. Since July 2024 Apple has also copied the face data of some users, encrypted, to its own servers. That one change, the judge wrote, may mean that Apple controls the data on the phones as well.
+Why it matters to marketers
+The method fills part of the hole left by signal loss, the disappearance of cookies and other identifiers. Sales that no server could connect with an ad can be counted again. Reported results may therefore rise although nothing extra has been sold.
+There is a price. A platform that counts on the device has no list of buyers to show. An advertiser can compare the total with its own orders, but not check a single case.
+Nor does the method replace consent. European regulators "have been basically saying the same rules apply", said Peter Craddock, a partner at the law firm Osborne Clarke, in the same webinar.
+Where it falls short
+The label may cover only part of the journey. Meta tells advertisers that measurement happens on the customer's device "instead of exclusively on Meta servers". Its servers remain involved.
+Outsiders cannot easily check it. IAB Europe, a trade body, wants independent certification for such tools, but its guide names no scheme.
+Fraud is harder to spot. In the W3C draft, the record of ads seen exists only on the device. No server can search it for fakes, the authors concede.
+The device can be set to work against its owner. In August 2021 Apple planned to have iPhones check photos for known images of child abuse. It dropped the idea in December 2022, and later warned of "a slippery slope of unintended consequences".
+The user pays for the machine. A researcher found in 2026 that Chrome had stored a 4-gigabyte artificial intelligence model on computers without asking.
+It can be reversed. Some of Amazon's Echo devices had a setting that handled voice requests inside the machine. Amazon withdrew it on March 28, 2025, saying new features relied on its servers. In October 2026 Chrome moved a scam detector from the device to Google's servers.
+Not the same as
+- On-device AI. An artificial intelligence model that runs on the user's hardware. It is one kind of on-device processing. Matching a sale with an ad needs no model.
+- Edge computing. Work done close to the user, for example on a computer in a shop. The machine usually belongs to a company.
+- End-to-end encryption. It protects data that travels. On-device processing is meant to make the trip unnecessary.
+- Private Cloud Compute. Apple's sealed servers for tasks too big for a phone. The data does leave the device.
+Recent developments
+The next test comes in court. On December 16, 2026, the judge in the Illinois case refused to let Apple appeal early, holding that data the company cannot read is still data it can possess. The order leaves open what applies to face data that never leaves the phone. A jury is due to hear the case from April 12, 2027.
+In Europe the board recommended on-device processing again in October, this time for smart glasses. EU governments want a report on privacy-enhancing technologies, the family of tools to which on-device processing belongs, within 12 months of adopting their next set of digital rules. It is to cover data stored on people's devices.
+Timeline
+- September 10, 2013: Apple announces the iPhone 5s, with fingerprints kept in a sealed part of the chip
+- April 6, 2017: Google describes federated learning on its phone keyboard
+- June 7, 2021: Apple says the sound of Siri requests will be processed on the iPhone by default
+- August 2021: Apple announces a plan to check photos on iPhones for known images of child abuse
+- September 9, 2021: Google explains Android's Private Compute Core, which has no direct access to the network
+- December 2022: Apple abandons the photo check
+- July 2024: Apple begins copying some users' encrypted face data from their devices to its servers
+- October 7, 2024: The European Data Protection Board adopts final guidelines that cover results produced on a device
+- March 28, 2025: Amazon ends the setting that processed voice requests on some Echo devices
+- August 14, 2025: Google extends on-device conversion measurement on iPhones to technical event data
+- October 17, 2025: Google retires most of Privacy Sandbox
+- August 7, 2026: A US appeals court rules for Samsung in a case about face data kept on phones
+- September 30, 2026: A federal judge in Illinois declines to end the lawsuit against Apple
+- October 20, 2026: Google says Chrome's scam detection has moved from the device to its servers
+- November 12, 2026: Meta begins measuring some purchases on customers' devices
+- December 16, 2026: The Illinois judge refuses Apple an early appeal
+- April 12, 2027: Date set for the jury trial against Apple
+Related PPC Land coverage
+- EU credit for privacy tech could be five years away, IAB Europe panel warns - Google's step-by-step account of on-device measurement, and the lawyers' doubts.
+- Meta Pixel will count more conversions from Nov 12 unless advertisers opt out - What Meta told advertisers and what it left unexplained.
+- Google launches enhanced measurement tools for iOS app campaigns - The August 2025 extension of on-device conversion measurement.
+- Less permission, more math: IAB Europe's case for privacy tech - The trade body's guide, which uses Google's product as its first example.
+- IAB Tech Lab opens agentic framework and on-device AI for publishers - Audience groups worked out on the user's own device.
+- Chrome kills most Privacy Sandbox technologies after adoption fails - The end of ad auctions inside the browser.
+- Apple loses bid to end Illinois suit over faceprints in iPhone Photos - How the Photos app builds face data, and why the Samsung ruling did not help Apple.
+- Apple can't read the faceprints. A judge says it holds them anyway - The December 2026 order on encryption and possession.
+- Apple loses bid to delay Illinois faceprints trial set for April 12, 2027 - The trial date and the notice to Illinois users.
+- Chrome silently installs 4 GB Gemini Nano on your device, researcher warns - What local processing costs the owner of the computer.
+- Chrome adds suspicious-site warnings for 1 billion Enhanced Protection users - A task that moved from the device back to the server.
+- Apple blocks under-18s from Apple Watch fe

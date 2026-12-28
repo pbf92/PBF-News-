@@ -1,0 +1,77 @@
+URL: https://ppc.land/synthetic-data/
+TITLE: Synthetic data
+OUTLET: PPC Land
+
+Synthetic data is information produced by a computer program instead of being recorded from real people or events. A synthetic customer file has the same columns as a genuine one, with plausible ages, postcodes and purchases. The customers do not exist.
+It is used when real data is missing, secret or too risky to pass around. A developer needs a file to test software. A model needs examples that nobody has collected. A company wants to show a partner what its records look like without exposing its customers.
+Most of the trouble comes from one assumption: that invented data must be both harmless and correct. It can fail on either count.
+Where it comes from
+The European Data Protection Supervisor, which oversees privacy in the EU's own institutions, sorts synthetic data by its starting point: real datasets, the knowledge of analysts, or a mix of the two.
+- Built from rules. Somebody writes down how a market is supposed to work, and a program plays it out. An imaginary shop might have three advertising channels, a December peak and a fixed return on each channel. No real record is needed.
+- Built from real data. A program studies a genuine file, forms a statistical picture of it and draws new records from the picture.
+- Written by a language model. A newer route. The model receives a scenario and produces search queries, chats or scam messages to order.
+The output can replace a dataset in full or in part. A fully synthetic file contains no original row. A partially synthetic one keeps the real rows and swaps only the sensitive values. Market researchers also add invented respondents to a small real sample, known as boosting.
+A worked example
+The US National Institute of Standards and Technology (NIST) explains the second route with coffee. A chain has 5,729 sales on file: 3,481 pumpkin spice lattes, 1,394 ordinary lattes and 854 coffees.
+- The sales of each drink are counted.
+- A little random error is added to each count, so that no single purchase can be traced. The counts become 3,485.1, 1,382.3 and 859.8.
+- The counts are turned into shares: 60.8%, 24.1% and 15.0%.
+- Invented sales are drawn at those odds, as many as anyone wants.
+The new file has the right mix of drinks and knows nothing else. If younger customers prefer the pumpkin version, that link is gone, because only one column was counted. Counting drink and age together would keep it. The same sales would then be spread over many more boxes, and the added error would weigh more heavily in each.
+Whatever a generator failed to learn is missing from the copy, and nothing in the copy says so.
+More ambitious generators look for the links themselves. In a generative adversarial network, described in 2014, one neural network invents records while a second tries to tell them from real ones.
+Where advertising uses it
+Checking measurement. Nobody knows the true return of a real campaign. A simulated one comes with an answer key. In August 2026 the researcher Niklas Heusch built an imaginary retailer whose paid search returned 4.20 times its cost. A standard marketing mix model, which estimates returns from sales and spending history, reported 10.61. LiveRamp and the Marketing + Media Alliance simulated a campaign that earned $1.50 per dollar, then linked half of the matched users to the wrong person. The measured return fell to $0.43.
+Training models. Criteo said in December 2026 that it uses generated prompts in place of personal data to train the models that choose ads for chatbots, since people reveal private matters in conversation. Google trained a Chrome filter for scam notifications on examples written by its Gemini model, and checked it against real ones labelled by experts.
+Counting audiences. Aquila, a cross-media measurement service owned by the US Association of National Advertisers, relies on a framework of "virtual people" that generates synthetic data to match audiences across television and platforms.
+Planning on the publisher's side. News UK introduced a tool in 2026 that combines subscriber behaviour, reader panels and industry data, so that advertisers can simulate a campaign on a synthetic audience before buying.
+Showing samples. Google has to share search data with rivals in the EU. Candidates can first look at a free sample of 1,000 rows or, for a fee, a synthetic file of up to 10 million queries.
+Testing software. Copies of live customer files often end up in test systems because invented ones take longer to build. In December 2026 about 500 gigabytes leaked from an Alberta government test system that held real records among the fake ones.
+Invented does not mean anonymous
+A generator that has studied real people can give some of them away. The unusual are most exposed. One customer who spends 50 times the average leaves a mark on the statistical picture that a typical shopper does not.
+Theresa Stadler, Bristena Oprisanu and Carmela Troncoso tested a wide range of generators in a study first posted in November 2020. Synthetic data, they concluded, "does not provide a better tradeoff between privacy and utility than traditional anonymisation techniques". It was also hard to predict which details would survive.
+NIST reached a similar view in March 2025. Methods that lack differential privacy, a mathematical limit on how much an output can reveal about one person, offer "only informal privacy guarantees". The random error in the coffee example is what supplies that limit. A loose setting can still leave outliers exposed.
+Regulators have followed. Draft guidelines adopted by the European Data Protection Board (EDPB) on July 7, 2026 name synthetic data among the outputs that can be queried to learn something new about a particular person. Where that is possible and the finding is meaningful, the data fails the board's test for anonymity. Data protection authorities from Spain, Portugal and Latin America wrote in November 2026 that being synthetic "does not by itself imply" that the data behind it was anonymised.
+None of them is against it. In a separate draft, the EDPB asks AI developers to consider synthetic data instead of personal data. Article 4a, added to the EU's AI Act in July 2026, lets companies use sensitive personal data against bias in AI only if synthetic or anonymised data cannot do the job, among other conditions.
+The argument over model collapse
+A paper in Nature in July 2024 showed what happens when language models learn from the output of earlier models. After several rounds, a score that rises as a model gets worse at predicting real text went from 34 to more than 50. Rare cases vanished first. The authors called it model collapse, and found a decline even when 10% of the original data was kept.
+Matthias Gerstgrasser and colleagues disagreed about how likely that is. Collapse occurred in their tests when each generation of synthetic data replaced the real data. When it was added to the real data, collapse did not occur.
+What went into a model is becoming a matter of record. California's training data law obliges developers to state whether a system uses synthetic data generation, and the EU's template for general-purpose models lists it as a category.
+Origins
+The idea came from statisticians, not from AI. In 1993 Donald Rubin proposed that agencies could release invented records in place of confidential answers. Roderick Little suggested the partial version the same year. The US Census Bureau later built a synthetic file that joined survey answers to tax and earnings records too sensitive to publish. Researchers could send in their programs to be run on the genuine data, and not every synthetic result was confirmed. A 2024 report by the US National Academies counted just over 200 users and said the service had paused.
+Neural networks added pictures after 2014, and language models added text.
+Why it matters to marketers
+A synthetic number looks exactly like a measured one. Ofcom, the UK communications regulator, noted in December 2026 that the audience figures it takes from Ipsos iris come without confidence intervals, the usual statement of uncertainty, because the dataset is synthetic.
+Volume misleads as well. A survey of 200 people boosted to 1,000 rows still rests on 200 people. Kantar puts the accuracy of its own boosting at 94% to 95% of the real result, a figure from the company that sells it.
+Simulations have a narrower limit. They can show that a method fails under stated conditions, but not how often those conditions occur. LiveRamp's report said its figures still need checking against real campaigns.
+Terms often confused with it
+- Synthetic content. Pictures, voices or text made by AI for an audience. Synthetic data is made for software and analysts.
+- Synthetic respondents. Simulated people who answer surveys. They are one use of synthetic data, with their own evidence and disputes.
+- Modeled conversions. Estimates of sales that probably happened but could not be observed.
+- De-identified data. Real records with names and other identifiers removed.
+Recent developments
+Rules for measurement are on the way. The Media Rating Council, which accredits audience measurement in the US, said on November 10, 2026 that simulated and synthetic audiences will be covered by its AI standards. A first draft is planned for the first quarter of 2027. Market research has a separate effort. In November a body called the Synthetic Data Standard announced SDX-1, an audit of providers that covers fidelity, transparency and bias.
+On December 8, a new version of NIST's Privacy Framework warned that a poorly generated file "may skew distributions" and pass errors on to whatever is built with it. In Europe, comments on the EDPB's anonymisation draft closed on October 30. No final text had been published by late December 2026.
+Timeline
+- 1993 - Donald Rubin proposes fully synthetic records as a way to protect survey respondents. Roderick Little suggests partial replacement the same year.
+- June 10, 2014 - Ian Goodfellow and colleagues post the first paper on generative adversarial networks.
+- November 13, 2020 - Stadler, Oprisanu and Troncoso post the first version of their privacy tests on synthetic data.
+- May 27, 2023 - A preprint introduces the term model collapse.
+- 2024 - A US National Academies report calls the record of the Census Bureau's synthetic file mixed.
+- April 1, 2024 - Gerstgrasser and colleagues report that collapse is avoided when synthetic data is added to real data.
+- July 24, 2024 - The model collapse study is published in Nature.
+- March 2025 - NIST publishes Special Publication 800-226 on differential privacy, with a section on synthetic data.
+- July 7, 2026 - The EDPB adopts draft guidelines on anonymisation that mention synthetic data.
+- July 27, 2026 - The amended EU AI Act takes effect, with Article 4a on bias correction.
+- August 21, 2026 - Niklas Heusch posts a test of marketing mix models on an imaginary retailer.
+- October 30, 2026 - Comments close on the EDPB's draft guidelines on anonymisation.
+- November 4, 2026 - The Synthetic Data Standard's planned certification for market research providers, SDX-1, is reported.
+- November 10, 2026 - The Media Rating Council confirms that its AI standards will cover synthetic audiences.
+- November 16, 2026 - Google's samples of EU search data, one of them synthetic, become available.
+- December 8, 2026 - NIST publishes version 1.1 of its Privacy Framework.
+Related PPC Land coverage
+- MMM overstates paid search ROAS by 2.5 times, Zalando researcher finds - a measurement method tested against a simulated shop with a known answer.
+- LiveRamp study: identity errors cut campaign ROI 70%, killing profit - simulated campaigns used to show what bad matching does to results.
+- EU credit for privacy tech could be five years away, IAB Europe panel warns - includes Criteo's use of generated prompts to train ad models.
+- Google uses AI to fight scammers - a Chrome filter trained on examples written by Gemini.
+- Aquila partners with Samba TV f

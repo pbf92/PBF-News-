@@ -1,0 +1,86 @@
+URL: https://ppc.land/api/
+TITLE: API
+OUTLET: PPC Land
+
+An API, short for application programming interface, is a set of rules by which one computer program can ask another for data or tell it to do something. A dashboard that shows figures from Google, Meta and Amazon on one screen collects them through three APIs. No person logs in, and no page is opened. The rules exist so that two systems built by different companies can work together without either having to know how the other is made inside.
+For marketing the consequences are practical. Reporting software, bid management, product feeds and the scheduling of social media posts all rest on interfaces that belong to somebody else. The owner of the interface decides what can be asked, how often, by whom and at what price.
+What happens in a request
+Most APIs in use today work over the web, with the same technique that a browser uses to open a page. The difference lies in the reply. A browser receives a page made for the eye. A program receives bare data, arranged so that it can be processed.
+A request has a few fixed parts:
+- The endpoint is an address that stands for one function, for instance the list of campaigns in an account.
+- The method states the intention. GET reads something, POST creates it, PATCH or PUT changes it and DELETE removes it.
+- The credentials prove who is asking. A simple service uses a key, a long string of characters. Advertising platforms mostly rely on OAuth, in which an account owner grants limited access that can be withdrawn.
+- The parameters narrow the question, such as a range of dates.
+The server answers with a status code, a number that says whether the request succeeded, and usually with data in a text format called JSON. The code 200 means success, 401 that the credentials were not accepted and 429 that too many requests have been made.
+A worked example
+Google's advertising interface shows the pattern. To read yesterday's results for one account, a program sends this message:
+POST https://googleads.googleapis.com/v26/customers/1234567890/googleAds:searchStream
+Authorization: Bearer [access token]
+{ "query": "SELECT campaign.name, metrics.clicks, metrics.cost_micros
+            FROM campaign WHERE segments.date DURING YESTERDAY" }
+The address names the version (26, current in December 2026), the account and the function. POST is used although nothing is created, a reminder that platforms bend the conventions. One row of the reply looks like this:
+{ "campaign": { "name": "Winter sale" },
+  "metrics": { "clicks": "482", "costMicros": "361500000" } }
+Google states amounts in millionths of the account's currency, so the last figure means 361.50. A tool that skips the conversion overstates spending a million times. Rows arrive in batches of up to 10,000. An agency with 300 clients repeats the question 300 times, a matter of minutes for software and of many hours by hand.
+Styles of interface
+Four styles are common in marketing technology. SOAP is the oldest and wraps every message in strict, wordy code. REST is a looser style that assigns an address to each object and is the most widespread today. GraphQL, created by Facebook, lets the program describe exactly which fields it wants. gRPC, from Google, sends compact messages that people cannot read but machines handle quickly.
+A related form reverses the direction. With a webhook, a program does not ask again and again whether something has happened. It leaves an address, and the other side reports the event.
+Few developers write requests by hand. Platforms supply a client library, a package of finished code that takes care of sign-in, repetition and errors. Many also describe their interface in a file that software can read. The usual format, the OpenAPI Specification, began in 2011 under the name Swagger and reached version 3.2 in September 2025.
+Buy side and sell side
+Advertisers and agencies use APIs to create campaigns, change bids and fetch reports. Google, Meta, Amazon and Microsoft each run one for advertising. Purchase events and customer lists travel the other way, from the advertiser to the platform.
+Publishers use them to manage orders and ad units and to read revenue. The auction itself also runs from server to server: under OpenRTB, an exchange sends each bidder a message by POST and states how many milliseconds it will wait for an answer.
+Who sets the terms
+An API is a technical arrangement, but it is also a contract in all but name. Its owner controls access by several means.
+Approval. Many platforms examine a company before they let it in. Google moved decisions on access to its Ads API from developer tokens to Google Cloud projects in September 2026.
+Rate limits. They cap the number of requests in a given time. Google's Basic Access allows 15,000 operations a day. X accepts 100 new posts per user every 15 minutes.
+Versions. An interface changes over the years, and its release notes say how. Google issues four major versions a year, each of which lasts about twelve months. After the shutdown date, known as the sunset, every tool that has not been adapted stops working.
+Price. Access was free on most large platforms for a long time. That is no longer certain. Amazon announced in November 2025 that software companies serving its sellers would pay $1,400 a year plus fees by volume. X charges for every post that software publishes, and $0.20 if the post contains a link.
+From programming term to business model
+The idea is older than the internet. Programmers at Cambridge collected reusable routines for the EDSAC computer in 1951, so that common tasks did not have to be written afresh each time. The term itself appeared in 1968 in a paper on computer graphics presented at an American computing conference, according to Nordic APIs, a developer publication.
+The web widened its meaning. From 2000, companies began to open interfaces that anyone with an internet connection and permission could call. Roy Fielding described the principles behind REST in a dissertation that year.
+In advertising the starting point was January 27, 2005, when Google opened the AdWords API as a free trial. "Advertisers that try to manage these things by logging in to Google's Web interface are going to get gobbled up," Rob Wilk, then director of search marketing at the agency Avenue A/Razorfish Search, told InformationWeek at the time. A generation of bid management companies grew out of that opening. Its successor, the Google Ads API, was tested from 2018, and the old interface closed on April 27, 2022.
+The social networks first invited developers in and later narrowed the door. Facebook at one time let outside apps read data about a user's friends, even when those friends knew nothing of it. It announced the end of that access in 2014. A New Mexico judge found in October 2026 that favored business partners had been exempted without users being told. Meta plans to appeal.
+Courts have also dealt with the subject. In April 2021 the US Supreme Court ruled for Google in a dispute with Oracle over the copying of parts of the Java interface, and held that the copying was fair use.
+Why it matters to marketers
+The first effect is scale. Campaigns can be paused when stock runs out, and budgets moved at night, with nobody at a screen.
+The second is measurement. Browsers have restricted the small files and scripts that used to report purchases to advertising platforms. Many advertisers now send such events from their own servers, through interfaces known as conversions APIs.
+The third is dependence. A tool can show only what the platform releases. When figures from two tools disagree, the cause may lie in different versions of the same interface.
+Limits and criticisms
+The owner can change the rules at will. Meta blocked 47 commerce endpoints in July 2026 and offered no replacement. Fees that software companies pay tend to end up in their customers' subscriptions.
+Access can shield a dominant position. The European Union's Digital Markets Act obliges the largest platforms to give business users continuous, free access to the data that they generate, and an API is the usual way of doing so.
+Keys can be stolen. Whoever holds valid credentials can act in an account without knowing its password.
+A successful reply can still be wrong. The status code shows that the exchange worked, not that the data is complete. Late conversions and estimated values are passed on without comment.
+Adjacent terms
+A software development kit (SDK) is a set of tools for building on a platform and often contains a client library. In mobile apps the SDK is installed in the app, whereas an API is only addressed from it.
+A connector is a finished link between two products. It uses APIs in the background and spares the user from programming.
+The Model Context Protocol (MCP) is a standard by which artificial intelligence (AI) assistants find and use outside functions. An MCP server is often a layer on top of an existing API.
+Web scraping obtains data without an API, by reading web pages with software, and regularly leads to disputes.
+Recent developments
+The older generation of interfaces is being closed. Google declared its new Ad Manager API ready for general use on December 8, 2026 and set March 1, 2028 as the end of the SOAP version. Microsoft Advertising ends support for its own on January 31, 2027.
+The rules on social networks have been in motion too. PPC Land counted at least 40 changes to the rules for posting by software between December 2025 and December 2026.
+A new kind of caller has also appeared. AI agents, programs that carry out tasks on their own, need interfaces in order to act, and platforms are deciding which entrance they may use. On August 31, 2026 Google banned intermediaries that merely pass on access to its Ads API. From January 2027 it will bar agents and scripts from the screens of Display & Video 360, its buying platform, unless it has given permission. Automation through its official APIs stays allowed.
+Timeline
+- 1951: A library of reusable routines is introduced for the EDSAC computer at Cambridge
+- 1968: The term appears in a paper on remote computer graphics
+- 2000: Commercial interfaces on the web begin to spread, and Roy Fielding describes REST
+- January 27, 2005: Google opens the AdWords API as a beta
+- August 2011: Swagger, later the OpenAPI Specification, is first released
+- 2014: Facebook announces the end of outside apps' access to data about users' friends
+- April 5, 2021: The US Supreme Court decides Google v. Oracle on the copying of an interface
+- April 27, 2022: The AdWords API is switched off
+- November 3, 2025: Amazon announces fees for software companies that use its Selling Partner API
+- February 6, 2026: X introduces pay-per-use pricing for its API
+- July 29, 2026: Meta blocks 47 commerce endpoints with version 26.0 of its Graph API
+- August 31, 2026: Google bans programmatic proxies from its Ads API
+- December 8, 2026: Google releases its new Ad Manager API for general use and sets an end date for the old one
+Related PPC Land coverage
+- A link on X now costs 20 cents if software posts it - A year of changes to the publishing interfaces of 11 networks
+- Google gives Ad Manager publishers until March 2028 to move off its old API - The change from SOAP to REST
+- Google to AI agents: hands off DV360, use the service entrance - The ban on software that operates the buying platform's screens
+- Google bans programmatic proxies from Ads API access - The developer policies of August 2026
+- Google drops developer tokens from Ads API access decisions - The new way of granting access
+- Google cuts Ads API review time to hours with brand check - Faster approval for verified companies
+- Google Ads API shifts to monthly releases starting January 2026 - The current version calendar
+- Meta blocks 47 commerce endpoints as Graph API v26.0 lands today - Functions withdrawn without a successor
+- Meta faces 15% yearly interest on $25bn New Mexico penalty - The court's findings on what outside apps could collect
+- Microsoft Advert

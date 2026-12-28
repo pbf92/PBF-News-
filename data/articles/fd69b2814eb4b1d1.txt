@@ -1,0 +1,43 @@
+URL: https://www.markhub24.com/post/gemini-gains-access-to-campaign-management-in-google-ads
+TITLE: Gemini gains access to campaign management in Google Ads
+OUTLET: MarkHub24
+
+Gemini gains access to campaign management in Google Ads
+8 minutes ago
+4 min read
+Google's Gemini app can now pause or resume Google Ads campaigns and change daily budgets in eligible accounts. It asks the user to confirm each change first. Google's help documentation describes this, and Search Engine Journal reported on it on December 23, 2026.
+What has changed
+Google calls the feature the Google Ads connected app in Gemini. Google's help page says it lets users check campaign status, review performance, and explore account-specific recommendations in natural-language chats. Connecting is optional and requires explicit consent.
+The new part is action-taking. Google says that in eligible accounts, users can ask Gemini to help with supported updates, such as pausing or resuming a campaign or adjusting a daily budget, "and more." Google also says the supported actions vary by account and may change over time.
+Search Engine Journal says Gemini's help page has covered a Google Ads connection since at least October 7, as a way to get personalized advice. The Google Ads help page carries no date and describes making changes from chat as well. Because of this, the exact launch date is not clear from the sources I found.
+What users can do
+Google's documentation lists these uses:
+Ask how ads are performing and get a plain-language summary.
+Find out which campaigns are running and why others are not, for example because of a disapproved ad, a billing problem, or a paused status.
+Review recommendations and follow direct links to the right page in Google Ads.
+Make supported changes from chat in eligible accounts.
+For tasks Gemini does not support, it points the user to the relevant page in Google Ads. Google suggests mentioning "Google Ads" or typing @Google Ads in the prompt so that Gemini invokes the connected app. Its example prompts include asking Gemini to pause a named campaign.
+Safeguards
+Google says Gemini lists what will change and asks for confirmation before applying any update. It adds that the user remains responsible for reviewing and managing their account settings.
+Changes made through Gemini appear in the Change history page under Campaigns in Google Ads. Disconnecting Google Ads from Gemini does not pause running campaigns or undo changes the user already confirmed.
+Google also warns that Gemini is AI and can make mistakes. Older chats may show outdated metrics, so Google advises starting a new chat for current data and checking important details in Google Ads.
+Eligibility and limits
+To connect, Google lists these requirements:
+You must be 18 or older, in a location where both Google Ads and Gemini are available.
+You must use a personal Google Account linked to your Google Ads account. Work and school accounts are not supported.
+The Keep Activity setting in Gemini must be on.
+You must use Gemini on desktop or mobile web.
+Account access in Gemini matches the user's Google Ads permissions. Search Engine Journal says the Standard and Admin access levels are the ones that can edit campaigns. It also reports that Gemini's help page lists English as the only supported language.
+Google's page does not say what makes an account eligible for campaign changes, according to Search Engine Journal.
+How it relates to Ask Advisor
+Google already offers Ask Advisor, a beta assistant inside the Google Ads interface. Google describes it as an agentic conversational experience built with Gemini capabilities. It can answer questions, help troubleshoot performance or policy issues, and suggest creatives. It can also implement suggested changes with the user's approval.
+Search Engine Journal notes that Ask Advisor can already pause campaigns and alter daily budgets with approval. The difference is that Gemini offers these actions in a separate app outside Google Ads.
+Open questions
+Search Engine Journal raises an unresolved accountability question. At Google Marketing Live in May 2025, advertisers asked how AI actions would be recorded in Change history. Google's then Director of Product Management for Google Ads, Pallavi Naresh, could not confirm whether such actions would be attributed only to the advertiser's username or to both the advertiser and the AI agent.
+Google's pages say Gemini actions are recorded in Change history. Neither the Change history help page nor the Google Ads page says what the User column shows for a change made through Gemini, according to Search Engine Journal.
+I found no information on how many advertisers have access, on a rollout schedule, or on performance results from the feature. I found no official statistics, so I have included none.
+Other tooling
+Separately, Google has released an open-source, self-hosted Google Ads MCP server for developers. It lets agents such as Gemini CLI connect to the Google Ads API. Its documentation describes the mode as read and partial mutate, covering asset creation, video uploads, label management, negative keywords, and shared negative sets. These changes use propose-and-confirm validation, and the server can also be set to read-only. This is a developer integration and a different product from the consumer-facing connected app.
+Google's Gemini app can now pause or resume Google Ads campaigns and change daily budgets in eligible accounts. Users must confirm each change first, and the changes appear in Change history.
+Users need a personal Google Account linked to Google Ads, Keep Activity turned on, and Gemini on desktop or mobile web. Access follows their Google Ads permissions, and Gemini can make mistakes.
+Google's pages don't say how Gemini changes are attributed in Change history. I found no rollout data or performance statistics.
