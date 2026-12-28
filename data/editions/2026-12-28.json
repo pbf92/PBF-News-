@@ -1,0 +1,598 @@
+{
+ "date": "2026-12-28",
+ "type": "weekday",
+ "read_minutes": 4,
+ "before_open": [
+  {
+   "time": "Today",
+   "what": "No BLS releases scheduled; no Fed events readable from the Fed calendar page",
+   "detail": "Next BLS: metro-area employment, Wed 30 Dec, 7:00 AM PT",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "time": "6:30 AM",
+   "what": "Trump press conference on the Cuba strikes, at the cash open",
+   "detail": "9:30 AM ET from Mar-a-Lago",
+   "url": "https://thehill.com/homenews/administration/6303604-trump-defends-cuba-military-strikes/"
+  },
+  {
+   "time": "Overnight",
+   "what": "US strikes Cuba; US stock futures lower",
+   "detail": "Reuters also cites looming chip curbs",
+   "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+  },
+  {
+   "time": "Overnight",
+   "what": "Iran rules out talks unless sanctions and naval blockade are lifted",
+   "detail": "Oil risk",
+   "url": "https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/"
+  }
+ ],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "US strikes military targets in Cuba; Russia and China condemn it",
+   "why": "This is a new conflict close to the US going into a thin holiday week, and it was already pushing stock futures down before the open.",
+   "points": [
+    "28 Dec: Trump says the US struck military targets in Cuba and destroyed weapons (Reuters); ABC describes a 32-bomb operation on a Havana shipyard.",
+    "Trump says Cuba had built up weapons that threatened the US; President Díaz-Canel rejects that justification and says the military is ready to respond.",
+    "Russia calls it an 'unprovoked act of aggression'; China 'strongly condemns' it and urges an immediate stop.",
+    "Reuters: US stock futures fell this morning on the strikes and looming chip curbs; Trump's press conference lands at 6:30 AM PT, the cash open."
+   ],
+   "next": "Trump press conference today, 28 Dec, 6:30 AM PT; watch for any Cuban response and war powers moves in Congress",
+   "confidence": "confirmed",
+   "impact": "high",
+   "thread": {
+    "id": "us-cuba-tensions-dec",
+    "name": "US-Cuba tensions",
+    "status": "changed",
+    "day": 3
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/americas/cubas-diaz-canel-rejects-us-justification-strike-says-military-ready-respond-2026-12-28/"
+    },
+    {
+     "name": "AP News",
+     "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/americas/kremlin-calls-us-strike-cuba-an-unprovoked-act-aggression-that-may-hurt-us-2026-12-28/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/china/china-strongly-condemns-us-strike-cuba-urges-immediate-stop-military-operations-2026-12-28/"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6303604-trump-defends-cuba-military-strikes/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5"
+    }
+   ],
+   "region": "US",
+   "desk": "world"
+  },
+  {
+   "headline": "OpenAI reported well behind its Q4 revenue targets as growth slows",
+   "why": "A direct risk to AI-linked shares and so to Nasdaq futures: suppliers were reported sharply lower premarket this morning. It also raises questions over OpenAI's IPO plans.",
+   "points": [
+    "Reports citing the Wall Street Journal say annualised revenue has stalled at about $50bn, nearly 20% below OpenAI's fourth-quarter target.",
+    "OpenAI's business product is reported 42% behind its internal Q4 revenue goal.",
+    "A Yahoo Finance headline on 28 December reported CoreWeave, Nebius and Oracle plunging premarket; size of the moves not checked.",
+    "These are internal targets from press reports, not audited figures."
+   ],
+   "next": "US cash open 6:30 AM PT today (28 December): watch whether the premarket fall in AI suppliers holds.",
+   "confidence": "reported",
+   "impact": "high",
+   "thread": {
+    "id": "openai-revenue-miss",
+    "name": "OpenAI revenue against targets",
+    "status": "new",
+    "day": 1
+   },
+   "sources": [
+    {
+     "name": "Blockspace (citing WSJ)",
+     "url": "https://blockspace.media/insight/openai-revenue-misses-q4-target/"
+    },
+    {
+     "name": "TechRepublic",
+     "url": "https://www.techrepublic.com/article/news-openai-business-product-revenue-target/"
+    },
+    {
+     "name": "Yahoo Finance (premarket)",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVlGQkVSTlF6b2RJNU9jdm5ESm5wdm4yN2pBMTc1aTFvSU03T25QeHlocVlkcFMtOFp1R0Z3Tkx4bTV4dFlVSlNvQUJwYy14ZmkzbHdyOWRZaTF6MERKWmNWcDBmNDV2S3FpbmxVV3gzQm5OSUtsT3pHbmh0ZE12ZDRkU0d1U19HeUxXVFZuNjBaZ0pnNUlpTEpLbEM?oc=5"
+    }
+   ],
+   "desk": "ai"
+  },
+  {
+   "headline": "Trump now says he won't sign chip export bill; it will become law without him",
+   "why": "The curbs still take effect on this account, so the overhang on Nvidia and Nasdaq remains, along with the risk of Chinese retaliation.",
+   "points": [
+    "AP headline in this morning's feed: Trump will not sign the chips export control bill, but it will become law without his signature.",
+    "This differs from last week, when Trump said he would sign despite trade-war concerns (CBS News).",
+    "The bill passed Congress unanimously (ABC7).",
+    "Reuters cites looming chip curbs, alongside the Cuba strikes, for this morning's fall in US stock futures."
+   ],
+   "next": "Veto window reported to close around 1 Jan 2027; watch for China's response",
+   "confidence": "reported",
+   "impact": "high",
+   "thread": {
+    "id": "nvidia-hearing",
+    "name": "Nvidia Senate scrutiny",
+    "status": "changed",
+    "day": 25
+   },
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law"
+    },
+    {
+     "name": "ABC7",
+     "url": "https://abc7.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/"
+    },
+    {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+    }
+   ],
+   "region": "US",
+   "desk": "world"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "United beat Forest 2-0 for their first clean sheet of the season",
+     "why": "A first shut-out, at home, in a relegation fight gives Pochettino something to build on; Wednesday's Sunderland game is the first test of whether it holds.",
+     "points": [
+      "Manchester United 2-0 Nottingham Forest at Old Trafford, Sunday 27 December.",
+      "ESPN's stats round-up records it as United's first clean sheet of the season and a rare Rashford goal.",
+      "Pochettino called it a step in the right direction and said United must stay calm.",
+      "Matheus Cunha was absent from the match."
+     ],
+     "next": "Manchester United v Sunderland, Wednesday 30 December.",
+     "confidence": "confirmed",
+     "impact": "high",
+     "thread": {
+      "id": "pochettino-era",
+      "name": "Pochettino era begins",
+      "status": "changed",
+      "day": 46
+     },
+     "sources": [
+      {
+       "name": "Manchester United",
+       "url": "https://www.manutd.com/en/news/report-manchester-united-2-nottingham-forest-0-dec-2026"
+      },
+      {
+       "name": "ESPN",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORGt4WXZDZXcwaElHSVhGa3pYcjZ4NTJVRWJjbVVjek9iaUMyQmh6WEpNbENnVi1tdlJvVzlRM1NyQ001cnFpcVN6Wm9POWtmU2pvYmFOUGwtd0VrclFfSkJUQmVRbjg1d0ZIR0V4LUJseHJCeURXMF9HdC1FSGtjN0xWbXF2T25NcDZOMzFRVFU0SkJlU1F3VFB6MXhHeWo0eWRWckFVdG9kSlRmM2F4cFJIelhPcTZ2aXgtYXpFLTEzYmxnZkxRZ0ZfMDhVbmFtYmVIVVZqVQ?oc=5"
+      },
+      {
+       "name": "Manchester United",
+       "url": "https://www.manutd.com/en/news/mauricio-pochettino-reaction-to-forest-win-dec-2026"
+      },
+      {
+       "name": "Manchester United",
+       "url": "https://www.manutd.com/en/news/how-to-watch-and-follow-united-v-sunderland-on-30-dec-2026"
+      }
+     ],
+     "desk": "united"
+    },
+    {
+     "headline": "Pochettino wants Rashford to stay and says he can be decisive",
+     "why": "With the January window days away, this points to Rashford being part of the survival plan rather than a sale, which also bears on how urgently United need a forward.",
+     "points": [
+      "ESPN reports on 28 December that Pochettino wants Rashford to stay at United.",
+      "United's own account of the post-Forest press conference is headlined 'Rashford can be decisive for us'.",
+      "The club also reports a new record from a Fernandes and Rashford link-up.",
+      "A manager's wish is not a settled future: nothing seen confirms a new contract or a decision on offers."
+     ],
+     "next": "January transfer window opens in the coming days; United play Sunderland on 30 December.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "united-january-striker",
+      "name": "January striker search",
+      "status": "changed",
+      "day": 7
+     },
+     "sources": [
+      {
+       "name": "ESPN",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0gycWo1eHBseTRiSHRYd0dEODZOTEkzV0pRclJ0SURpeE4zdGtzaGRwTHJwNEhVVkhpUHpiRmQ4UjNRZjlhWnp0UmotcDVia2hGczdhQXl6bWtKeU5TTzRBU20wMG8zRjU5QVdNMGlIS2lON3RaaXhDTjRGQjJVQ3E3OWliY3pXZzFybG9XZUg?oc=5"
+      },
+      {
+       "name": "Manchester United",
+       "url": "https://www.manutd.com/en/news/pochettino-press-conference-after-united-beat-forest-dec-2026"
+      },
+      {
+       "name": "Manchester United",
+       "url": "https://www.manutd.com/en/news/fernandes-rashford-link-up-sets-new-record-dec-2026"
+      }
+     ],
+     "desk": "united"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Serbia's student movement candidate wins presidential vote by a landslide",
+     "why": "A protest movement turning into an election winner is a notable political shift in the Balkans.",
+     "points": [
+      "27 Dec: Serbia held its presidential election.",
+      "The student movement says its candidate, Radomir Saicic, won (AP).",
+      "28 Dec: Reuters reports a landslide that underlines the movement's ascendancy."
+     ],
+     "next": "Official results and the government's response (no date in today's sources)",
+     "confidence": "confirmed",
+     "impact": "low",
+     "thread": {
+      "id": "serbia-presidential-2026",
+      "name": "Serbian presidential election",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/landslide-win-serbias-presidential-vote-underlines-student-movements-ascendancy-2026-12-28/"
+      },
+      {
+       "name": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5"
+      }
+     ],
+     "region": "Global",
+     "desk": "world"
+    }
+   ],
+   "note": "Lead stories: Cuba strikes and chip bill, see top. Markets angle folded into Before the open."
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "stories": [],
+   "note": "Searches found no confirmable new rule change from a watchlist firm; the brief held no firm or Discord posts, only an off-watchlist promo from an aggregator."
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Vendor study: 81% of NQ weekend gaps filled by Monday, but only 51% of the largest",
+     "why": "Gap size changes the odds sharply, so a blanket 'gaps fill' assumption is risky on Mondays. These are the author's own counts, not independently checked or a tested strategy.",
+     "points": [
+      "Naut Labs counted 391 fills in 485 Nasdaq-100 futures weekend gaps, April 2017 to December 2026; a fill means a return to Friday's last price by 1:00 PM PT Monday.",
+      "Fill rate by gap size: under 0.10%, 91.8% (233 gaps); 0.10–0.30%, 77.3% (150); 0.30–0.60%, 67.3% (55); over 0.60%, 51.1% (47).",
+      "Author's stated limits: no costs, no measure of how far price moved away before filling, and only 47 cases in the largest group.",
+      "The same author's open-code 'Day Range Used' script compares today's range with the same time of day; its fixed NQ figures put 46% of the final range done by 7:00 AM PT and 69% by 8:00 AM."
+     ],
+     "next": "Next weekend gap: Sunday 3 January 2027 reopen (3:00 PM PT)",
+     "confidence": "claim",
+     "impact": "low",
+     "thread": {
+      "id": "nq-session-stats",
+      "name": "NQ session statistics and tools",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "TradingView (Naut Labs idea)",
+       "url": "https://www.tradingview.com/chart/NQ1!/EXFolgfU-Do-weekend-gaps-fill-On-NQ-391-of-485-did-by-Monday-s-close/"
+      },
+      {
+       "name": "TradingView (Naut Labs script)",
+       "url": "https://www.tradingview.com/script/Qm1lmY4s-nLabs-Day-Range-Used/"
+      }
+     ],
+     "desk": "tradetech"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Claude Desktop ran an undisclosed device check; Anthropic says the test is now off",
+     "why": "If Claude Desktop is on your PC or Mac, it could inspect the machine without telling you. It comes days after Anthropic added saved website logins, so think about which machine and accounts you give it.",
+     "points": [
+      "A developer's teardown found a module, Umber Finch, that built a 136-field report in an offline Windows test, including device IDs, network settings and security software; Anthropic has not confirmed that list.",
+      "It counted key presses and mouse actions in Claude's window over five seconds, but the teardown found no sign it recorded what was typed.",
+      "Anthropic's Addy Osmani said on 27 December it was a test on some accounts to catch resellers and account farms, did not read chats, and has been turned off.",
+      "The developer says the module is still in the app and could be switched back on remotely (their claim); Anthropic has not said how many accounts were tested or what happened to the data."
+     ],
+     "next": "Fuller explanation from Anthropic: no date given; it has promised detail only if the check becomes permanent.",
+     "confidence": "confirmed",
+     "impact": "high",
+     "thread": {
+      "id": "claude-desktop-device-check",
+      "name": "Claude Desktop device check",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Anadolu Ajansı",
+       "url": "https://aa.com.tr/en/world/anthropic-admits-to-collecting-extensive-user-data-through-claude-desktop-app/4173377"
+      },
+      {
+       "name": "Digital Trends",
+       "url": "https://www.digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode/"
+      },
+      {
+       "name": "Search Engine Journal",
+       "url": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/"
+      }
+     ],
+     "desk": "ai"
+    }
+   ],
+   "note": "OpenAI revenue miss leads the edition, see top."
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "quiet",
+   "stories": [],
+   "note": "Checked: nothing new from a core source clears the bar; unconfirmed (PPC Land only): Meta's Q5 ad-cost guidance, and California's synthetic-performer ad law SB 1050 taking effect 1 January 2027."
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Rowan Williams: Christianity is 'a very bad candidate for nationalist mythology'",
+     "why": "A former Archbishop of Canterbury makes a theological case against using the faith as a national badge, a live argument in the UK after this month's Tommy Robinson carols row. It is his view, and others in that debate disagree.",
+     "points": [
+      "In an Observer interview, reported on 28 Dec, Williams called far-right attempts to take up Christianity 'baffling'.",
+      "He warned against 'instrumentalising the Christian story to serve a national story', citing the New Testament.",
+      "He said Britain is multi-faith and that 'Christian country' is an almost meaningless term.",
+      "In the 2021 census, 46.2% in England and Wales identified as Christian, down from 59.3% in 2011."
+     ],
+     "next": "No dated follow-up announced",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "uk-christian-nationalism-debate",
+      "name": "UK debate on Christianity and nationalism",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/williams-canterbury-christianity"
+      }
+     ],
+     "desk": "faith"
+    }
+   ],
+   "note": "City of David water channel coverage skipped: already run on 16 Dec."
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Phone use of 4+ hours a day linked to more severe back pain and headache in Japanese study",
+     "why": "A practical flag on phone time, though it shows association only. Computer and tablet use did not show the same pattern after adjustment.",
+     "points": [
+      "JAMA Network Open study, published 10 Dec, followed 13,919 people in Japan for 28 months.",
+      "4+ hours a day on a smartphone vs 1 hour or less: 39% higher relative risk of severe back pain and 33% higher of severe headache.",
+      "Mild limb or joint pain was about 15% higher in the heavy-use group.",
+      "Coverage seen did not give baseline rates, so the absolute risk is unknown."
+     ],
+     "next": "No dated follow-up; trials would be needed to show that cutting phone time reduces pain",
+     "confidence": "reported",
+     "grade": "C",
+     "study": "Observational cohort from two online surveys (Sept 2022 to Jan 2025), n=13,919 in Japan; self-reported use and pain, cannot show causation.",
+     "impact": "low",
+     "thread": {
+      "id": "smartphone-pain-jamano",
+      "name": "Smartphone use and pain",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Medical Dialogues (JAMA Netw Open study)",
+       "url": "https://medicaldialogues.in/amp/mdtv/neurology-neurosurgery/videos/new-study-explores-connection-between-smartphone-use-and-headaches-back-pain-186130"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "US emergency doctors ask Rockstar to remove GTA VI's hospital violence",
+     "why": "It is the most organised professional-body complaint about the game in today's coverage; so far it is a request, with nothing to suggest the game will change.",
+     "points": [
+      "The American College of Emergency Physicians, which says it represents 38,000 members, published the letter on 15 December; it drew wide coverage on 27 December.",
+      "It asks Rockstar to remove missions encouraging violence in hospitals or against health workers and make hospitals safe zones.",
+      "It also asks Rockstar to publicly acknowledge violence against health care workers.",
+      "IGN's report gives no Rockstar response."
+     ],
+     "next": "Any Rockstar reply; no date set.",
+     "confidence": "confirmed",
+     "impact": "low",
+     "thread": {
+      "id": "gta6-hospital-letter",
+      "name": "Doctors' GTA VI complaint",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "IGN",
+       "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar"
+      }
+     ],
+     "desk": "gaming"
+    },
+    {
+     "headline": "Dataminer finds a 'Reduce Vignetting' setting hidden in GTA VI's files",
+     "why": "If the dark screen-edge effect bothers you on PS5, a fix looks to be in the works, though Rockstar has not announced it.",
+     "points": [
+      "Dataminer Tex2 posted the find on 26 December; the setting's description says it softens camera vignetting.",
+      "The files suggest Rockstar could switch it on remotely, without another download, according to Tex2.",
+      "Rockstar's last published patch notes, dated 8 December, do not mention it."
+     ],
+     "next": "Rockstar's next patch notes or a remote switch-on; no date given.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "gta6-vignette-setting",
+      "name": "GTA VI vignette setting",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "ScreenRant",
+       "url": "https://screenrant.com/gta-6-latest-update-hidden-feature/"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Far-UVC lamps could disinfect occupied rooms, but real-world proof is still thin",
+     "why": "A possible third tool against airborne infection alongside ventilation and filtering, already on sale to consumers before the evidence is settled.",
+     "points": [
+      "Far-UVC (222 nm) penetrates skin and eyes less deeply than the 254 nm light used in older germicidal systems.",
+      "A 2024 Scientific Reports study found a 99.8% cut in airborne mouse norovirus in an animal-care room with unusually strong ventilation.",
+      "A preliminary 2026 Danish nursing-home study had mixed results: fewer hospital-treated infections in one facility, no clear reduction in another.",
+      "Open concerns include ozone by-products; MIT Technology Review puts bare bulbs at about $200 and portable devices around $600."
+     ],
+     "next": "No dated catalyst; watch for independent trials in occupied buildings",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "far-uvc-indoor-air",
+      "name": "Far-UVC for indoor air",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "MIT Technology Review",
+       "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+      },
+      {
+       "name": "Scientific Reports study (PMC)",
+       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10954628/"
+      }
+     ],
+     "desk": "expand"
+    }
+   ],
+   "note": "Nature feed failed to fetch; MIT Technology Review is marked Unsure, so the story also cites the underlying peer-reviewed study."
+  }
+ ],
+ "watching": [
+  {
+   "thread": "ukraine-talks",
+   "line": "Russian strikes killed 4 and brought new blackouts to Kyiv (AP, 28 Dec); Slovakia's Fico met Putin in Moscow."
+  },
+  {
+   "thread": "iran-us-strikes-dec",
+   "line": "Iran says no talks with the US unless sanctions are lifted and the naval blockade ends (Reuters, 28 Dec)."
+  },
+  {
+   "thread": "united-injuries",
+   "line": "Cunha missed the Forest win; check his status before Sunderland on 30 December."
+  },
+  {
+   "thread": "estonia-orthodox-moscow-ties",
+   "line": "State deadline falls today (28 Dec); no outcome seen yet."
+  },
+  {
+   "thread": "congo-ebola",
+   "line": "Confirmed cases in Congo have topped 14,000, the government says (AP, 27 Dec)."
+  }
+ ],
+ "close_threads": [],
+ "expand": {
+  "headline": "Far-UVC lamps could disinfect occupied rooms, but real-world proof is still thin",
+  "why": "A possible third tool against airborne infection alongside ventilation and filtering, already on sale to consumers before the evidence is settled.",
+  "points": [
+   "Far-UVC (222 nm) penetrates skin and eyes less deeply than the 254 nm light used in older germicidal systems.",
+   "A 2024 Scientific Reports study found a 99.8% cut in airborne mouse norovirus in an animal-care room with unusually strong ventilation.",
+   "A preliminary 2026 Danish nursing-home study had mixed results: fewer hospital-treated infections in one facility, no clear reduction in another.",
+   "Open concerns include ozone by-products; MIT Technology Review puts bare bulbs at about $200 and portable devices around $600."
+  ],
+  "next": "No dated catalyst; watch for independent trials in occupied buildings",
+  "confidence": "reported",
+  "impact": "low",
+  "thread": {
+   "id": "far-uvc-indoor-air",
+   "name": "Far-UVC for indoor air",
+   "status": "new"
+  },
+  "sources": [
+   {
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+   },
+   {
+    "name": "Scientific Reports study (PMC)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10954628/"
+   }
+  ],
+  "desk": "expand"
+ },
+ "generated_at": "2026-12-28T13:29:20Z",
+ "updates": [],
+ "status": {
+  "story": 8,
+  "quiet": 2,
+  "failed": 0
+ }
+}
