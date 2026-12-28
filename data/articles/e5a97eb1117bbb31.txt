@@ -1,0 +1,65 @@
+URL: https://ppc.land/biometric-data/
+TITLE: Biometric data
+OUTLET: PPC Land
+
+Biometric data is information produced by measuring a person's body or behaviour closely enough to tell that person apart from everyone else. A fingerprint reduced to a map of ridge points, a face turned into a string of numbers and a voice stored as a voiceprint are the standard examples. The label exists for two reasons. Companies wanted an identifier that cannot be forgotten or lent to a colleague, and lawmakers wanted stricter rules for an identifier that cannot be replaced once it leaks. What counts depends on the law being applied: the same selfie can be ordinary personal data in one place and regulated biometric data in another.
+How a body becomes a record
+The sequence is much the same for a face, a finger, a voice or a way of walking. It starts with capture, when a camera, microphone or scanner records a sample.
+Extraction comes next. Software measures the sample and writes a template, a compact digital description of the features that set one person apart. Apple's Photos app gives a sense of the scale. Court papers show that it crops each detected face and runs the crop through a neural network, which returns a faceprint of 128 decimal numbers. None of the 128 is a distance between two points on the face, yet faceprints of the same person sit close together and those of strangers sit further apart.
+The template is then stored against a name, an account number or a device. It may stay on a phone, sit on an employee badge or go to a central server, and that choice decides much of the legal risk later.
+Comparison is the working step. A fresh sample produces a fresh template, the software scores the similarity between the two, and a threshold set by the operator turns the score into a yes or a no. Neither answer is certain. A higher threshold lets in fewer impostors and turns away more genuine people. One-to-one comparison, or verification, asks whether someone is the person who enrolled. One-to-many comparison, or identification, searches a whole database to find out who someone is.
+Deletion closes the cycle, and some laws put a clock on it. Illinois requires destruction once the purpose is met or within three years of the last interaction, whichever comes first. Texas allows one year after the purpose ends.
+One selfie, three legal answers
+In the European Union, the General Data Protection Regulation (GDPR) sets a high bar. Data is biometric when it results from specific technical processing of physical, physiological or behavioural characteristics and allows or confirms unique identification. An ordinary photograph therefore falls outside until software processes it for that purpose. Once it does, the data joins the special categories in Article 9, where processing is banned unless an exception such as explicit consent applies.
+Illinois works from a list. Its Biometric Information Privacy Act (BIPA) names retina and iris scans, fingerprints, voiceprints and scans of hand or face geometry. Photographs are excluded by name, as are height, weight, hair colour and eye colour. Anything derived from a listed identifier and used to identify someone is covered too, however it is stored. Companies need a public retention schedule, a written release before collection and consent before most disclosures. Selling the data is prohibited.
+California reaches furthest. Its privacy law covers characteristics that are used, or intended to be used, to establish identity, and extends to images of a face or recordings of a voice from which a template can be extracted. Gait, typing patterns and identifying sleep, health or exercise data are listed as well.
+The selfie is thus excluded in Illinois, conditional in Europe and potentially covered in California before any software has touched it.
+The EU AI Act of 2024 repeats most of the GDPR wording but drops the requirement that data allow or confirm unique identification, while telling readers to interpret the term in the light of the GDPR.
+From a grocery checkout to the statute book
+Measuring bodies is older than computing. In 1858 the British administrator William Herschel had contracts in India marked with handprints, according to Biometric Update. Fingerprint classification followed in the 1890s, and automated systems in the second half of the 20th century.
+American law on the subject owes much to a failed payments start-up. Pay By Touch took its first fingerprint payment in 2002, then went bankrupt holding prints from about three million customers, according to David Kalat of the consultancy BRG. No evidence emerged that the database was sold, but the prospect moved Illinois to act. BIPA was signed on October 3, 2008. Its findings mention fingerprint trials at Chicago grocery stores, petrol stations and school cafeterias, and observe that a social security number can be changed while a biometric cannot.
+Europe gave biometric data its own definition when the GDPR was adopted in April 2016, with effect from May 25, 2018. In the United States, the large sums came through litigation. Facebook's 650 million dollar BIPA settlement was approved in February 2021, and Meta agreed to pay 1.4 billion dollars to Texas in July 2024, both over photo-tagging.
+Federal regulators have taken a position as well. The Federal Trade Commission (FTC) issued a policy statement in May 2023, when Samuel Levine, then head of its consumer protection bureau, said biometric surveillance had "grown more sophisticated and pervasive". The federal children's privacy rule was amended in 2025 to count voiceprints, gait patterns and facial templates as personal information.
+Where advertising meets the body
+Marketers rarely target by fingerprint. The exposure sits in the tools around a campaign.
+In-store screens are the clearest test. Under guidelines from the European Data Protection Board, the panel of EU privacy regulators, a shop camera that only estimates age and gender to pick an advert, and creates no identifying template, stays outside Article 9. A camera that stores templates to recognise returning shoppers across several billboards falls inside it, and needs explicit consent from everyone it captures, passers-by included.
+Virtual try-on maps the face to place make-up on it. Charlotte Tilbury agreed to a 2.925 million dollar settlement in Illinois over its tool, without admitting wrongdoing.
+Attention and brain research records eyes, skin and brain signals. In Spain, 1,316 paid volunteers wore brain-sensing headsets during advertising studies, and the company behind them was fined 8,000 euros over consent, contracts and its risk assessment.
+Voices and faces as assets came later. Triton Digital applies a podcast host's voiceprint to generate host-read adverts sold programmatically. Meta compares faces in suspected scam adverts with public figures it has enrolled.
+Inside the automated auction, what travels is normally a flag rather than the data. The US National section of the Global Privacy Platform, the consent signal format from the standards body IAB Tech Lab, has a sensitive data field with one position per category, and biometric data is the seventh. A publisher's consent tool writes 0 for not applicable, 1 for no consent or 2 for consent. On the sell side, the open-source auction software Prebid reads that value. Its US compliance module treats anything other than zero as a reason to strip user data and device identifiers from the bid request, so the buyer's platform sees an impression with less attached. Google's AdSense documentation names only the opt-outs from sale, sharing and targeted advertising among the fields it reads.
+Where the category is contested
+A stolen password can be reset; a stolen iris pattern cannot. Engineers answer with templates that are irreversible, unlinkable and revocable. Spain's data protection authority, the AEPD, says such designs improve security but leave the legal status unchanged.
+Spain also shows how the line between verification and identification has shifted. FC Barcelona was fined 500,000 euros over a poor risk assessment, but a separate Article 9 count was dropped after the club pointed to older official guidance that placed authentication outside the special category. Yoti, an age verification supplier, made a similar argument, lost, and was fined 950,000 euros in March 2026.
+Possession is disputed too. Apple argued that it cannot hold faceprints it is unable to decrypt. Judge Nancy J. Rosenstengel disagreed on December 16, writing that control "does not require an entity to understand the contents of the data".
+What the term does not cover
+- Facial recognition is a technology. Biometric data is what it creates, stores and compares.
+- Special category data is the wider EU legal class, which also includes health, religion and political opinions. Biometric data enters it only when used to identify someone uniquely.
+- Facial age estimation guesses how old a face looks without asking whose it is. The UK regulator accepts that estimation used purely for categorisation is not special category data.
+- Device fingerprinting borrows the word but involves no body. It combines browser and hardware settings to recognise a machine.
+Recent developments
+The Apple case is set for a jury trial on April 12, 2027. Notices are due to go out to Illinois users, for whom the company counted about 8.7 million Apple IDs in 2022. On December 1, an Illinois appeals court found that a payroll vendor could be in possession of hand-scan templates kept on its servers for an employer. The reasoning matters to any supplier that stores data for a client.
+EU law may loosen on one point. The Digital Omnibus, proposed in November 2025, would allow one-to-one verification where the person keeps sole control of the data or of the means to unlock it. Governments kept the exception in their October 2026 position, according to an analysis of the Council text. The European Parliament had yet to adopt its own as of December 2026.
+From January 1, 2027, data brokers registering in Vermont must state whether they collect biometric data, giving media buyers a public record to check a supplier against.
+Timeline
+- 1858 - William Herschel has contracts in India marked with handprints.
+- 1890s - Fingerprint classification systems are developed.
+- 2002 - Pay By Touch processes its first fingerprint payment.
+- October 3, 2008 - Illinois signs the Biometric Information Privacy Act.
+- April 1, 2009 - The Texas statute on capturing biometric identifiers takes effect in its present form.
+- April 27, 2016 - The European Union adopts the GDPR, which defines biometric data.
+- May 25, 2018 - The GDPR begins to apply.
+- January 25, 2019 - The Illinois Supreme Court rules in Rosenbach v. Six Flags that a procedural violation alone supports a claim.
+- January 29, 2020 - European data protection authorities adopt their final guidelines on video devices, including the in-store advertising example.
+- February 26, 2021 - Facebook's 650 million dollar settlement in Illinois is approved.
+- May 18, 2023 - The FTC issues its policy statement on biometric information.
+- July 30, 2024 - Texas announces its 1.4 billion dollar settlement with Meta.
+- August 2, 2024 - Illinois limits damages to one recovery per person.
+- November 19, 2025 - The European Commission proposes the Digital Omnibus, with an exception for one-to-one verification under the person's control.
+- March 10, 2026 - Spain's fine of 950,000 euros against Yoti is announced.
+- April 22, 2026 - Compliance deadline for the amended US children's privacy rule.
+- October 21, 2026 - EU governments agree their position on the Digital Omnibus.
+- December 1, 2026 - An Illinois appeals court revives claims against Paylocity over hand-scan templates.
+- December 3, 2026 - Spain's AEPD publishes a new guide on biometric access control.
+- December 16, 2026 - A federal judge refuses Apple an early appeal over encrypted faceprints.
+- January 1, 2027 - Vermont's expanded data broker law takes effect.
+- April 12, 2027 - Jury trial date in the 

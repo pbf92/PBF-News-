@@ -1,0 +1,80 @@
+URL: https://ppc.land/knowledge-cutoff/
+TITLE: Knowledge cutoff
+OUTLET: PPC Land
+
+The knowledge cutoff is the date on which the training material of an artificial intelligence (AI) model ends. What happened before it may be known to the model. What happened after it is not, unless somebody supplies the information. The limit exists because a model is trained on a fixed collection of text and then frozen, so its memory describes the world as it stood at that time. The terms training cutoff and knowledge cut-off usually mean the same thing.
+The gap can be long. Google released two voice models on December 16, 2026 whose documentation lists a knowledge cutoff of January 2025. Working from memory alone, they would miss almost two years of news, prices and product launches.
+Why a model stops learning
+A large language model (LLM), the kind of software behind ChatGPT, Claude and Gemini, learns by reading a vast body of text and adjusting billions of internal numbers, called weights. When that work is done, the weights are fixed. Conversations with users do not update them.
+Several steps separate the last page collected from the first customer:
+- Collection ends. Crawlers and licensed feeds stop adding to the set.
+- Cleaning. Duplicates, spam and unwanted pages are removed.
+- Pre-training. The model reads the collection and its weights take shape.
+- Post-training. Smaller sets of examples teach it to answer questions, follow instructions and refuse some requests. A little newer material can slip in here, as OpenAI acknowledged in its GPT-4 report.
+- Testing and release.
+Gracenote, which sells film and television data, says a delay of at least six months should be assumed before recent content can influence a leading model's weights.
+Reading the date
+Developers state the cutoff in their technical documentation, usually as a month and a year. Three examples from late 2026 show how much the distance to release varies:
+- GPT-6.3 Astra (OpenAI). Released on December 11, with a cutoff of May 18, 2026. The gap is just under seven months.
+- Gemini 4 Argon (Google). Released on October 13, with a cutoff of March 2026. More than six months.
+- Claude Opus 5.6 (Anthropic). Released on December 21, with a cutoff of October 2026. About two months.
+A newer model is not always better informed. GPT-6.2 Sol came out on November 17, 2026, more than three weeks before GPT-6.3 Astra, yet OpenAI's comparison page gives it the later cutoff, June 1.
+Some developers publish two dates. Anthropic separates the reliable knowledge cutoff, up to which a model's knowledge is "most extensive and reliable", from the training data cutoff, which marks the end of all the data used. For Claude Sonnet 4.6 the two were August 2025 and January 2026, five months apart. Recent events are thinly covered in any collection, because most of what will be written about them does not exist yet.
+What happens past the edge
+A model asked about something newer than its cutoff can do one of three things: admit that it does not know, answer from older memory as if nothing had changed, or look the matter up.
+Gracenote's test, published in June 2026, shows the first two. An older model, Claude Sonnet 4.0, with a declared cutoff of January 2025, was asked about 2,600 film and television titles without access to outside data. It invented every measured detail for 506 of them, or 19.5%. For titles from 2026 the rate reached 96% in South Korea and 95% in the Netherlands. Asked about "GOAT", a film of that year, it replied that it had no reliable information.
+Looking things up is called grounding: the product fetches documents at the moment of the question and writes from them. Products also give the model hidden instructions stating its cutoff and the current date. Anthropic's published version tells Claude to offer its latest pre-cutoff information, note that it may be outdated and point to web search.
+Search does not run every time. According to Semrush, which studied records of US browsing, the share of ChatGPT queries using web search fell from 46% in late 2024 to 34.5% in February 2026. Ahrefs found the background queries that feed an answer in only 14.4% of 66.6 million responses from August and September 2026, all given to people who were not logged in. The two studies count different users in different ways, but both suggest that most answers rest on memory.
+Origin and evolution
+Researchers described the problem before the public met it. A paper by Angeliki Lazaridou and colleagues, first posted in February 2021, showed that language models grew steadily worse at handling text written after their training period. Making them bigger did not solve it.
+ChatGPT turned the limit into a common annoyance. It was launched on November 30, 2022 on a model that had finished training early that year. GPT-4 followed on March 14, 2023, although most of its data stopped in September 2021, 18 months earlier. On September 27, 2023 OpenAI restored web browsing to ChatGPT and said it was no longer limited to data before that date. Six weeks later GPT-4 Turbo moved the cutoff itself to April 2023. "We are just as annoyed as all of you, probably more, that GPT's knowledge about the world ended in 2021," said Sam Altman, OpenAI's chief executive, at the launch.
+Models sold under one name can differ. Meta's Llama 3, released in April 2024, came in two sizes with cutoffs nine months apart, March and December 2023. Google's Gemini 4 Argon stops at March 2026, but Gemini 4 Live, a voice model released on December 2, 2026, stops at January 2025.
+Regulation came next. The European Commission's form for describing training content, published on July 24, 2025, asks for the latest date on which data was collected, and whether training continues after it. Google's entry for Gemma 4, on the European market since April 2026, answers January 2025. The EU's AI Office has been able to enforce the duty since August 2, 2026.
+Why it matters for marketers
+Old advice. Advertising platforms rename and retire features faster than models are replaced. In a WordStream test of five AI tools, published in July 2025, 20% of answers about paid search were inaccurate. Meta AI and Google's AI Overviews still referred to Enhanced CPC, a bidding option that the study said Google had phased out in October 2024.
+Brands. What a model learned before its cutoff can steer even a live search. The consultant Suganthan Mohanadasan recorded the queries ChatGPT wrote for itself in July 2026. In 21 of 27 conversations the first query already contained brands the user had never typed. Everything came from a single account, so personal history may explain part of it. A company founded after the cutoff has no such memory to draw on.
+Code. Teams that build campaign tools with AI meet the same problem. Google opened a service in February 2026 that feeds current developer documentation to AI assistants, re-indexed within 24 hours, so that they need not rely on potentially outdated training data.
+Limitations and disputes
+The edge is blurred. Johns Hopkins University researchers examined RedPajama, an open dataset gathered up to early 2023. Models trained on it knew Wikipedia best as it stood in 2019, because more than 80% of the Wikipedia pages collected were older copies. Google gives a similar warning about Gemini 3.8 Flash: March 2026 overall, but January 2025 in some subjects.
+Models misstate their own date. The University of Lodz tested 35 models in 2025. OpenAI gives June 2024 for its open model gpt-oss-120b. The test placed the real boundary in September 2023, and the model itself claimed September 2021.
+The date says little about skill. Waldek Mastykarz of Microsoft gave GPT-5.6 Luna 749 programming tasks on two Microsoft products and saw it pass 122. Successes and failures were scattered on both sides of the cutoff.
+The remedy is contested. OpenAI told a New York court in September 2026 that web browsing was added to ChatGPT in early 2023 to deal with a knowledge cutoff. The news publishers suing the company claim that browsing makes infringing copies of their articles.
+Disclosure is patchy. AIAL, a research group, counted 39 European training summaries on August 7, 2026 and estimated that 20 more were missing. Reports can clash as well: Amazon's documentation for its Ergo model says May 2026, while one news report said June.
+Not the same as
+- Release date. The day a model goes on sale, in recent cases two months to almost two years after the cutoff.
+- Token limit. How much text a model can handle in one request, however old or new.
+- Retirement date. The day a developer switches a model off.
+- Agent memory. Notes kept about a user or a task, stored outside the model and open to change at any time.
+Recent developments
+What a model sees before the date matters as much as the date itself. Paul Kinlan, who leads Chrome developer relations at Google, reported in July 2026 that the training crawlers of OpenAI and Anthropic did not run JavaScript, the code many sites use to display their text. Pages built that way can be missing from a model however long they have been online. The test covered one setup. "The defaults are in a lot of ways kind of encoded into the models right now," Kinlan said on a podcast published on November 23, referring to the web tools that models recommend.
+ChatGPT, meanwhile, shows more of the live web. The share of its conversations with at least one link to an outside site rose from about 10% to 47.8% between early October and November 14, 2026, according to Peec AI, which gave no sample size.
+Timeline
+- February 3, 2021 - Lazaridou and colleagues post their paper on how language models age.
+- September 2021 - Most of the data used for GPT-4 ends.
+- November 30, 2022 - ChatGPT is launched.
+- March 14, 2023 - OpenAI announces GPT-4, 18 months after its cutoff.
+- September 27, 2023 - OpenAI restores web browsing to ChatGPT.
+- November 6, 2023 - GPT-4 Turbo moves the cutoff to April 2023.
+- March 2024 - Johns Hopkins University researchers publish their study of effective cutoffs.
+- April 18, 2024 - Meta releases Llama 3 in two sizes with two cutoffs.
+- July 24, 2025 - The European Commission publishes its template for training summaries.
+- November 2025 - The University of Lodz publishes its test of 35 models.
+- August 2, 2026 - The EU's AI Office gains powers to enforce the disclosure duty.
+- September 21, 2026 - Microsoft publishes Mastykarz's test of cutoff against skill.
+- October 13, 2026 - Gemini 4 Argon is released with a cutoff of March 2026.
+- December 2, 2026 - Gemini 4 Live is released with a cutoff of January 2025.
+- December 11, 2026 - GPT-6.3 Astra is released with a cutoff of May 18, 2026.
+- December 16, 2026 - Google releases two more voice models with a cutoff of January 2025.
+- December 21, 2026 - Claude Opus 5.6 is released with a cutoff of October 2026.
+Related PPC Land coverage
+- Google bills its full-duplex voice AI $0.09 a minute, silence included - Two voice models released with a cutoff almost two years old.
+- Training data - The material whose last date sets the cutoff.
+- LLM - How large language models are built and why they do not learn from chats.
+- Explaining grounding - Answers written from documents fetched at the time of the question.
+- Gracenote data shows AI hallucinates 1 in 5 streaming titles completely - What a model says about titles it never read about.
+- Google prices Gemini 4 Argon at $2 per million tokens, paid users only - The October 2026 release of Google's model.
+- One in five AI responses for PPC strategy contain inaccuracies, study finds - Outdated features and benchmarks in advertising answers.
+- Brands named in ChatGPT's own query win mentions 33x more often - How a model's memory shapes the searches it runs.
+- Google quietly hands AI assistants the keys to 40 million docs - Current documentation as a remedy for old training data.
+- Amazon makes its 1.1 trillion-parameter Ergo model free to download - A model with two reported cutoffs.
+- Google's Gemini 4 Live cuts spoken reply delay to 0.39 seconds - A 
