@@ -1,0 +1,84 @@
+URL: https://ppc.land/clean-room-analytics/
+TITLE: Clean room analytics
+OUTLET: PPC Land
+
+Clean room analytics is the work of asking questions of data that belongs to more than one company, inside a system that answers about groups of people and never about one person. A retailer knows who bought. A streaming service knows who saw the advertisement. Neither will hand its list to the other, so the question "did the people who saw it buy more?" is run as a query inside a data clean room, and only totals come out.
+The clean room is the place. The analytics is the work done there, and it has become a trade of its own. Amazon's partner directory lists clean room analytics as one of eight services an agency can have validated, next to campaign management and campaign reporting. According to Amazon, the badge requires at least two certified staff and recent campaign activity.
+The questions it answers
+Most queries fall into five types.
+- Overlap counts the people two lists share. When New York Times Advertising compared its readers with a wealth manager's clients in late 2025, about one in four of the clients turned out to be Times readers.
+- Reach and frequency counts how many different people saw a campaign, and how often. In an example from Amazon's own guide, conversions grew faster than cost up to four ads per person per day and slower after that, so the suggested daily cap is four.
+- Attribution decides which ads share the credit for a sale. Amazon Marketing Cloud (AMC), the company's clean room for advertisers, added four custom models in March 2022: first touch, last touch, equal weight and position-based.
+- Incrementality asks whether the sale would have happened without the ad. It needs a comparison group of people who were not exposed.
+- Modeling uses matched records to train a system that scores or finds similar people.
+How a query runs
+Each company first loads its table with names and email addresses replaced by coded IDs, and the system matches the IDs that refer to the same person. An analyst then writes a query in SQL (Structured Query Language), the standard language for databases, or picks a ready-made template.
+The query is checked before it runs. AMC refuses SELECT *, the command that returns every column. The user ID can be used to join tables and count people, but it can never appear in a result. In AWS Clean Rooms, the general-purpose service from Amazon's cloud arm, each data owner attaches an analysis rule to its table. One such rule, called aggregation, allows only counts, sums and averages and a single type of join.
+The calculation itself runs on individual records. A second check then looks at every row of the answer and asks how many people stand behind it. Rows that pass go to a storage folder or a dashboard.
+On the buy side, the queries are written by analysts at brands, agencies and specialist vendors. On the sell side, publishers and retailers decide which columns can be used and which templates are allowed. Someone also pays for computing time. AWS's price list gives the example of a three-minute query run three times a day, which costs $9.60 a day or $3,504 a year as of December 2026, before storage and identity matching.
+What goes missing from the answer
+The second check is what separates this work from ordinary analysis. Each system sets a minimum number of people per row.
+Sources: Amazon Ads, Google, AWS, December 2026.
+Amazon's guide shows the effect with purchases by postal code. The query returned 95 rows. In 91 of them the postal code was visible, and in four it was blank, although the purchases were still counted.
+Google's version can hide more. In its example, three campaigns reached 400, 45 and 6 people. The second and third fall below 50 and disappear. A line called the filtered row summary adds them together, and because 51 people clear the bar, the total still adds up.
+A minimum alone does not protect anyone, because two safe answers can be compared. If a campaign shows 400 people in one report and 401 in the next, the difference describes one person. Google's system removes the second row in that case. Since November 2023 it has offered another method, noise injection, which adds random amounts to the totals. Google recommends it, with a caveat: its accreditation from the Media Rating Council, the US body that audits ad measurement, does not cover queries run that way.
+How the work changed
+Google opened the Ads Data Hub beta in May 2017, and Amazon announced the AMC beta in January 2021. Both assumed a user who could write SQL.
+The next step was to remove that requirement. Amazon released a SQL generator in January 2025 and opened AMC to sponsored ads advertisers that September. In November 2025 it added an assistant that writes analytics queries from a plain-language request, though a person must still approve them. LiveRamp followed in March 2026 with software agents that answer measurement questions typed in plain language.
+Control moved too. Until August 13, 2026, a company on AWS that wanted a minimum on free-form queries had to approve templates and review code by hand. Now the minimum is a setting.
+Why it matters to marketers
+Large platforms rarely hand out records of who saw which ad, so person-level questions have to be asked on their terms. Joining sources is the main attraction. In August 2026, LiveRamp added Meta campaigns to a report that counts each person once across social, streaming TV, programmatic and audio.
+Paying for a clean room has not always meant analyzing much in it. In an IAB survey from November 2022, now four years old, 26% of 129 clean room users applied it to attribution and 23% to return on ad spend, while 47% named privacy and compliance.
+Where it fails
+Unmatched people are invisible. The same survey put average match rates between 39% and 52%, depending on who ran the clean room. That matters most when the missing people differ from the rest. In simulations published in July 2026, losing about 1% of ad views reversed the ranking of channels when the loss fell on buyers, while losing 20% at random left it unchanged. LiveRamp, which co-wrote the study, sells identity matching.
+A clean query is not proof of cause. A March 2026 paper by Ovative Group and Albertsons, with Kellogg School professors, recalculated 42 campaigns on the grocer's own sites while changing only the method. Incremental return varied 6.5 times on average (2.5 times at the median), and 83% of the campaigns could flip from positive to negative.
+Duplicates inflate totals. Under file rules the IAB Tech Lab published in November 2026, a sales lead with two emails and two phone numbers becomes four rows. A simple sum would report a lead valued at 50 as 200.
+Often it is not needed. The IAB said in September 2026 that nine of 14 common commerce uses, attribution and incrementality among them, can often be handled with existing tools when one company holds all the data.
+Privacy depends on the settings. Most clean room services "are not privacy preserving" by default, according to the US Federal Trade Commission's staff.
+Not the same as
+A data clean room is the environment. Clean room analytics is the use made of it, and a room can also serve only to move an audience list.
+Audience overlap analysis is one type of query among several.
+Platform reporting shows totals the platform has chosen. It cannot be joined to a brand's own sales file.
+Media mix modeling estimates the effect of each channel from totals over time, such as weekly spend and sales. It needs no personal data and often no clean room.
+Recent developments
+Amazon has changed its clean room several times since October. On October 8, 2026 it added more than 80 SQL functions, including a type of join that finds people who saw an ad and did not buy. AWS Clean Rooms rejects that kind of query when the purchase table is protected by a minimum.
+On October 27 most AMC ad records moved from a 13-month limit to as much as five years, with history loaded back to June 2023. A fix on November 2 ended a mismatch in which two ways of counting new customers gave different totals. In December, tools for training custom models on AMC data entered open beta in North America.
+The next change concerns price. Amazon's own paid data sets are free to query until December 31, 2026, and the offer did not say what they will cost afterwards.
+Timeline
+- May 24, 2017: Google announces the Ads Data Hub beta
+- January 5, 2021: Amazon announces the Amazon Marketing Cloud beta
+- February 2022: Google starts limiting how often the same Ads Data Hub data can be queried
+- March 25, 2022: Amazon Marketing Cloud adds custom attribution models
+- October 4, 2022: Google turns on filtered row summaries by default for new analysis queries
+- March 21, 2023: AWS Clean Rooms becomes generally available
+- November 9, 2023: Ads Data Hub adds noise injection as an alternative to difference checks
+- November 13, 2024: US Federal Trade Commission staff publish their note on data clean rooms
+- January 2025: Amazon releases a SQL generator for Amazon Marketing Cloud
+- September 16, 2025: Amazon Marketing Cloud opens to sponsored ads advertisers
+- November 11, 2025: Amazon's Ads Agent starts writing analytics queries
+- March 3, 2026: LiveRamp deploys agents that query cross-media measurement data
+- August 13, 2026: AWS adds minimum group sizes to custom queries
+- September 2026: The IAB publishes Data Clean Rooms in Commerce
+- October 8, 2026: Amazon Marketing Cloud gains more than 80 SQL functions
+- October 27, 2026: Most Amazon Marketing Cloud ad records become available for up to five years
+- November 3, 2026: IAB Tech Lab publishes final guidelines for loading conversion events into clean rooms
+- December 16, 2026: Amazon's custom models interface enters open beta
+- December 31, 2026: Free querying of Amazon's own paid data sets ends
+Related PPC Land coverage
+- Explaining clean room - What a data clean room is, who runs the main ones and how the category developed.
+- Explaining audience overlap analysis - How shared audiences are counted and why the choice of denominator matters.
+- NYT Advertising's first clean room deal beat cookies by 61% - A publisher and a bank compare customer files through Decentriq.
+- Amazon adds AI agent for Marketing Cloud analytics queries - Plain-language requests turned into SQL that a person approves.
+- LiveRamp deploys live AI agents for audience building and cross-media measurement - Agents from Newton Research and SemantIQ go live in March 2026.
+- Brand marketers gain de-duplicated Meta measurement in LiveRamp clean room - Meta campaigns join a cross-channel report.
+- LiveRamp study: identity errors cut campaign ROI 70%, killing profit - Simulations of what missing and wrongly matched people do to results.
+- IAB Tech Lab clean room rules allow unhashed emails under technical controls - The final file guidelines and the four-row example.
+- IAB says 9 of 14 commerce use cases often work without a clean room - A framework for deciding when a clean room is worth the cost.
+- Amazon Marketing Cloud picks up more than 80 new SQL functions - What the October 2026 additions allow and what stays blocked.
+- Amazon Marketing Cloud's memory stretches from 13 months to 5 years - Which records are kept longer and which are not.
+- Amazon Marketing Cloud's new-to-brand count stops arguing with itself - Why two queries for the same metric returned different totals.
+- Amazon lets advertisers train their own AI on its ad data, 30 days at a time - The custom models interface and its limits.
+- Amazon now lets AMC users query 1P paid features for free until end of 2026 - The offer on Amazon's own data sets and what it left open.
+Summary
+Who: Analysts at brands, agencies and measurement vendors write the queries. Publishers, retailers and platforms such as Amazon, Google and Meta supply data and set the limits, and companies such as LiveRamp, AWS and Snowflake run the systems.
+What: The analysis of data from two or more companies inside a data clean room, covering overlap, reach and frequency, attribution, 

@@ -1,0 +1,20 @@
+URL: https://arxiv.org/abs/2612.41563
+TITLE: Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework
+View PDF HTML (experimental)
+            Abstract:Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored.
+Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensemble (MLBE-LLM) framework for literature screening using non-alcoholic fatty liver disease (NAFLD) as a case study.
+Materials and Methods: A benchmark of 999 records was constructed from a systematic review of serum ferritin and NAFLD, with 20 few-shot examples and 979 evaluation records. Four local LLMs were evaluated using self-verification and multi-prompt bagging. The framework incorporated hierarchical multi-LLM aggregation and eight meta-learning classifiers trained on 32 bag-level predictions and evaluated using nested cross-validation.
+Results: Multi-prompt bagging improved precision, specificity, F1-score, and F2-score across all LLMs, reducing workload by 68.9-77.5%. Multi-LLM aggregation achieved a recall of 0.950 versus 0.800-0.900 for single-LLM bagging, reducing workload by 58.6%. Meta-learning improved precision (0.129-0.164), specificity (0.910-0.936), and F2-score (0.333-0.422), but reduced recall (0.550-0.700). AdaBoost achieved the highest F1-score (0.264) and F2-score (0.422), reducing workload by 91.2%. XGBoost achieved the highest ROC-AUC (0.911).
+Conclusions: Bagging and multi-LLM aggregation enhance screening without additional labeled data. Meta-learning improves precision and specificity without additional LLM inference but requires labeled training data and reduces recall. These findings highlight trade-offs among screening sensitivity, workload reduction, and annotation effort.
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

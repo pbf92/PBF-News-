@@ -1,0 +1,17 @@
+URL: https://arxiv.org/abs/2612.41482
+TITLE: ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill
+View PDF HTML (experimental)
+            Abstract:Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representations before downstream layers. Its score combines channel-mean $\Delta$, selective-update energy, and proximity to the final autoregressive readout, while a calibration-only KL sweep selects the earliest behaviorally safe pruning layer. At 10% FLOP reduction on Mamba-1 2.8B, ReBound reaches 68.0% average lm-evaluation-harness accuracy, only 0.62 points below baseline, and raises WikiText-103 continuation perplexity by only 0.61%. A complete seven-way score ablation shows that the full $\Delta+E+P$ score is best, and calibration generalizes across architectures, with sharp safe-layer transitions at L44 for Mamba-1 2.8B and L52 for Mamba-2 2.7B. On five LongBench tasks, ReBound preserves long-context quality substantially better than $\Delta$-only DTP on both architectures. Measured hardware performance at a separate, approximately 14.8% prefill-FLOP-reduction operating point gives $1.15\times$ latency speedup and $1.157\times$ throughput improvement; measured benefits depend on the batch size, sequence length, and pruning budget. These results show that Mamba token compression should preserve the final readout rather than rely on local token importance alone.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

@@ -1,0 +1,73 @@
+URL: https://ppc.land/dayparting/
+TITLE: Dayparting
+OUTLET: PPC Land
+
+Dayparting is the practice of dividing the day into blocks of hours and treating each block differently: showing an ad only in some of them, paying more in some than in others, or changing the message. It exists because audiences are not constant. The people listening to the radio at 7am, searching at noon and watching television at 9pm differ in number, in mood and in what they are likely to buy. Radio stations were pricing time this way by the 1930s. Online platforms offer it as a setting, usually called ad scheduling.
+How dayparting works
+The basic unit is the daypart, a named run of hours. In television the names are fairly standard. Amazon's forecasting tool for TV plans recognises seven: all day, early fringe, late fringe, prime time, weekday daytime, weekday morning and weekend daytime. Prime time in the US typically means 8pm to 11pm, or 7pm to 10pm in the Central and Mountain zones, and fringe covers the hours before and after it. The edges are not fixed. A Nielsen article from 2011 put traditional prime time on Mondays to Fridays, while Vivvix, an ad tracking firm, counts Monday to Saturday and starts Sunday's at 7pm.
+Digital platforms drop the names and use a grid. The advertiser picks days, start times and end times, and the campaign competes for ad space only inside them. A week has 168 hours. Weekday office hours, 9am to 5pm, make up 40 of them, or 24%.
+In Google Ads each entry holds a day, a start and an end, set to the quarter-hour. A campaign can have six entries a day, and a slot that crosses midnight has to be split in two. Running from 9pm to 6am every night therefore takes 14 entries: one ending at 6am and one starting at 9pm, for each of seven days. An entry can also carry a bid adjustment, which raises or lowers the bid by between -90% and +900%.
+Other systems are coarser. Meta's programming interface accepts only whole hours, in blocks of at least one hour, and only for campaigns with a lifetime budget rather than a daily one. Amazon's sponsored ads have schedule bid rules that raise bids at chosen hours, with no documented setting that lowers them.
+Whose clock
+A schedule means little without a time zone. Google Ads uses the account's, not the customer's. Suppose an account set to New York time runs ads from 8am to 6pm. In Los Angeles they appear from 5am to 3pm, so the campaign runs before breakfast and goes dark before the working day ends.
+Some tools offer a choice. Display & Video 360 (DV360), Google's buying tool for large advertisers, can follow the viewer's time zone or the advertiser's, though on YouTube only the advertiser's. In live auctions the information travels with each request to bid. OpenRTB, the common format for those requests, has a field named utcoffset that gives local time as minutes ahead of or behind Coordinated Universal Time.
+Mistakes here are quiet. Amazon lists requests that fall outside dayparting hours among the reasons a deal stops bidding, and its schedules follow either the viewer's or the account's time zone, depending on a choice made at setup.
+Who sets it
+On the buy side, media buyers at advertisers and agencies set hours in an ad platform or a demand-side platform (DSP), the software used to bid for ads across many publishers. On the sell side, publishers do the same. Google Ad Manager, which many use to run their ad space, lets them limit a booking to certain hours in the publisher's time zone or the user's.
+Sellers also charge for it. Daypart is one of the dimensions that move a price away from the base rate. Since September 2020, buyers have been able to sponsor a daypart on a publisher's site through programmatic guaranteed deals, which are agreed in advance and delivered automatically.
+Origin and evolution
+Radio got there first. A 1933 report by the National Association of Broadcasters said a growing number of stations had three or more classes of time, and that some sold very early mornings and late nights at a third of the top rate. The word itself reached general readers later. Word Spy, a dictionary of new usage, traces "dayparts" to The Washington Post of January 25, 1979, by when it was old trade jargon.
+Web publishers borrowed the idea in the early 2000s. In June 2002, NYTimes.com gave American Airlines all its major ad positions from 9am to 10am Eastern, Monday to Wednesday. In February 2003 the Online Publishers Association defined five online dayparts and found that weekday daytime, 8am to 5pm, was the largest.
+Search engines made it self-service. Google released ad scheduling on June 16, 2006; Microsoft's adCenter already had it. Facebook opened it to developers on August 13, 2014. Amazon added schedule bid rules on November 6, 2023.
+Automation then began to take the decision over. Google scheduled the end of DV360's bid multipliers, which let buyers raise or lower a fixed bid by date and time, for May 2025, and pointed users to automated bidding instead.
+Why it matters
+The simplest use is operational. Jordan Fry, chief executive of RevAmp, described a client whose ads run only when a sales team is available to answer calls. Fast-food chains cut their schedules around breakfast, lunch, dinner and late night. Buyers of digital billboards combine hours with triggers such as the weather.
+Scheduling also changes what a budget means. In 2026 Google began pushing campaigns with switched-off days towards the full monthly limit, 30.4 times the daily budget. A campaign on $100 a day that ran Monday to Thursday used to spend about $1,700 a month. It can now reach $3,040, 79% more, with no change to its settings. The first accounts moved on March 1, while Google's help page gives June 1. Schedules that only switch off hours are not affected.
+For some products the clock is the law. Since January 5, 2026, UK rules have kept ads for identifiable less healthy food and drink off television between 5.30am and 9pm, with an exemption for small and medium-sized companies. Paid online ads for the same products are banned at any hour. Platforms add windows of their own. Amazon confines every UK gambling ad to the hours from 9pm to 6am, nine hours in 24. On Twitch in Spain, betting ads get four, from 1am to 5am.
+Limitations and disputes
+Thin data. Splitting results across 168 hours leaves little in each. An hour with four clicks and no sale shows only what happened to those four clicks, Dii Pooler, chief executive of Pooler Digital, wrote in Search Engine Land on September 3, 2026. Older evidence is modest too. A 2005 study by Atlas, an ad technology company, put midday conversions 35% above average, but it covered six advertisers over three months.
+Credit goes to the click. In Amazon's hourly data feed, a sale on Tuesday can raise Monday's 9am figure. An hour that looks productive may be when people browse, not when they buy.
+Effects spill over. A 2005 paper by Gerard Tellis and three co-authors found that the effect of TV ads mostly faded within eight hours, and that morning ads had their peak effect in later hours. Cutting the morning could therefore weaken the afternoon.
+Overlap with automation. Google's automated bidding already weighs the day and hour in the user's own time zone. It respects a schedule's hours but ignores its percentages. Closing an hour removes the campaign from those auctions altogether, Pooler noted.
+Dayparting and adjacent terms
+- Flight: the start and end dates of a campaign. Dayparting picks hours inside them.
+- Budget pacing: the speed at which money is spent. Narrower hours force a campaign to spend faster or to spend less.
+- Bid modifier: a percentage applied to a bid. Time of day is one trigger among several, including device and location.
+- Watershed: the 9pm line on British television before which some content and ads are barred. It is a rule; dayparting is a way to comply with it.
+Recent developments
+Dayparts are being written into the systems that software agents use to buy media. Version 3.3 of AdCP, the Ad Context Protocol, released on December 3, 2026, lets them be set to the minute as an experimental feature. OpenProposal 1.0, published on December 17 by IAB Tech Lab, the standards arm of the Interactive Advertising Bureau, makes daypart one of three settings a buyer's agent can change without the seller's assent, within limits the seller declares. On December 15 the measurement company iSpot added dayparts to the media plans its artificial intelligence (AI) tool recommends.
+Hours are also sold as a product. Meta's Ads Super Burst, which moved towards general release on October 15, books a window of 3 to 24 hours on Facebook and Instagram.
+Restrictions keep multiplying. In December Amazon set Fire TV hours for alcohol ads in nine countries, from 9pm to 6am in the US and from 8pm to 2am in the UK. The policy does not say in which time zone. Australia's broadcasting regulator recommended on November 12 that TV networks drop the exemptions letting alcohol ads run alongside daytime sport.
+Timeline
+- 1933: A National Association of Broadcasters report describes radio stations with three or more classes of time.
+- January 25, 1979: The Washington Post prints "dayparts" in a quotation from a CBS executive, the earliest use found by Word Spy.
+- June 2002: NYTimes.com sells an hour of the morning to American Airlines.
+- February 2003: The Online Publishers Association defines five online dayparts.
+- June 16, 2006: Google releases ad scheduling in AdWords.
+- August 13, 2014: Facebook opens ad scheduling to developers.
+- September 2020: Google Ad Manager adds sponsorship by daypart to programmatic guaranteed deals.
+- November 6, 2023: Amazon launches schedule bid rules for Sponsored Products.
+- May 2025: Date set by Google for removing bid multipliers, including date and time, from Display & Video 360.
+- January 5, 2026: UK limits on TV and on-demand ads for less healthy food and drink take effect.
+- March 1, 2026: Google starts changing budget pacing for the first accounts with ad schedules; its help page gives June 1.
+- November 15, 2026: Amazon's gambling policy limits all UK gambling ads to 9pm to 6am.
+- December 3, 2026: AdCP 3.3 adds dayparts set to the minute, as an experimental feature.
+- December 17, 2026: IAB Tech Lab publishes OpenProposal 1.0.
+- December 21, 2026: Amazon's alcohol policy page is updated with Fire TV hours for nine countries.
+Related PPC Land coverage
+- How much does streaming add to TV? Amazon now forecasts it in 6 more markets - The seven TV dayparts Amazon uses, and what it leaves unpublished.
+- Bid modifier - How percentage adjustments work, including those tied to a schedule.
+- Spend more, says Amazon. Spend less, it rarely says - Why Amazon's schedule rules only push bids up.
+- Twenty ways a programmatic deal goes quiet on Amazon - Daypart and time zone settings among the reasons a deal stops bidding.
+- Rate card - Where daypart sits among the factors that set a price.
+- Google introduces sponsorship by day part or percent of share of voice in PGs - The 2020 launch of daypart sponsorships in guaranteed deals.
+- Google to remove bid multipliers from DV360 in May 2025 - The end of manual date and time bidding in Google's DSP.
+- Google Ads budget pacing with ad scheduling: what the March 1 change actually does - Worked examples of how scheduled campaigns can spend more.
+- Daily budget - The two start dates given for the pacing change, and who is affected.
+- QSR - Why fast-food advertising is planned around mealtimes.
+- IAB Australia releases comprehensive guide for programmatic DOOH buyers - Hours, weather and other triggers for digital billboards.
+- Amazon gives its UK junk food ad rules a page of their own - The legal hours for less healthy food ads on TV, streaming and online.
+- Amazon forces UK gambling ads into a 9pm to 6am window on every placement - Gambling ad hours by country.
+- Amazon Marketing Stream - How hourly ad data is delivered and why the figures move later.
+- Flight - Campaign dates, pacing and the difference from ad scheduling.
+- AdCP 3

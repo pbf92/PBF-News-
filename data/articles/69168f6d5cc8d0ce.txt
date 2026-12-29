@@ -1,0 +1,74 @@
+URL: https://ppc.land/content-adjacency/
+TITLE: Content adjacency
+OUTLET: PPC Land
+
+Content adjacency is the position of an advertisement relative to the content next to it: the article it sits in, the posts above and below it in a feed, the scene before a commercial break. The term exists because two people can see the same ad in the same app on the same day and get entirely different neighbours. Advertisers use adjacency to judge what a placement was worth, and whether it should have been bought at all.
+Adjacency is a measurement before it is a judgement. It records what was beside the ad. Whether that neighbour was harmful, harmless or ideal is a separate decision.
+How adjacency is counted
+Every measurement needs a unit. The Media Rating Council (MRC), the US body that audits media measurement, defined adjacency in September 2018 as "the degree of physical distance in which ads are placed in relation to specific content". According to its supplement on content-level brand safety, the units should be "discrete pieces of content", such as an image, a video or a song. An ad with zero units between it and a given post is directly adjacent. So is an ad that can be viewable on screen at the same moment as that post.
+The Global Alliance for Responsible Media (GARM), a group of advertisers, agencies and platforms, turned the idea into a table in June 2022. Its Adjacency Standards Framework sets a minimum for each format:
+- Feed: one item on either side of the ad, written as +/- 1.
+- Stories: one item on either side, also +/- 1.
+- In-stream video: +/- 0, because the video that carries the ad is itself the neighbour.
+- In-stream audio: a stretch of programme as long as the ad. A 30-second spot is judged on 30 seconds of audio on each side.
+Livestreams were left out, and comments on videos and stories were not a focus.
+The counting rule matters more than it looks. Suppose 1% of the posts in a feed were unsuitable and scattered at random. Checking one post on either side would flag 2% of ads. Checking two on either side would flag 3.9%, and five would flag 9.6%. The feed and the ads are identical in all three cases, yet the reported problem grows almost fivefold.
+From the web page to the feed
+On a web page, adjacency can be assessed before the ad is bought. The bid request, the message that offers an ad slot to buyers, can carry the page address and a description of the content. A demand-side platform (DSP), the software used to buy ads, checks both against the advertiser's rules. According to the OpenRTB 2.6 specification, the standard behind most of these requests, the Content object "describes the content in which the impression will appear". It has no standard field for the items on either side of an ad, and the word "adjacent" does not occur in the text as of December 2026.
+A feed works differently, because it is assembled for one person at the moment of scrolling. Only the platform knows what comes next. The work is therefore split three ways:
+- The platform classifies and places. Its systems label each post, then decide which ad goes between which posts. Meta offers three settings - Expanded, Moderate and Limited - and Expanded is the default, according to AdExchanger.
+- The advertiser or agency sets limits. X lets an account name up to 4,000 keywords and 2,000 author handles to stay away from. On page titles, Microsoft Advertising accepts up to 1,000 blocked terms. TikTok filters by tier but, according to its help page, "can't guarantee" the result.
+- A verification firm checks afterwards. Companies such as DoubleVerify, Integral Ad Science (IAS) and Zefr score the neighbours of ads already shown.
+Meta's documentation shows what that third step looks like. According to its Feed Verification API page, each row of the log is one ad impression, carrying an identifier for the post above and another for the post below. The distance field is "currently always 1". The log covers Facebook, Instagram and Threads hour by hour, and arrives about nine hours late on average. If the neighbouring post is private, its identifier is blank.
+Where the idea came from
+Broadcasters sold adjacencies long before the web did. A McGraw-Hill student glossary defines one as a "commercial placement that immediately precedes or follows a specific television, cable, or radio show". The TVB, which represents US local television, has a different definition: a commercial that "immediately follows or precedes another on the same TV station". Either way, it was something to buy.
+The web turned it into something to avoid. In early 2017 The Times of London reported ads from large brands running beside extremist YouTube videos, and more than 250 advertisers suspended spending, by one count. The MRC supplement followed in 2018 and the GARM table in 2022. Twitter, now X, introduced keyword-based Adjacency Controls in December 2022. A month later it let DoubleVerify and IAS classify the tweets directly above and below an ad.
+Meta opened its feeds to similar checks in March 2023. By October 2024 it had moved a step earlier, accepting block lists that are updated hourly and stop an ad from being placed beside listed content in the first place.
+Why it matters to marketers
+The case for caution rests on surveys. In DoubleVerify's 2025 study of 22,000 consumers, 16% considered social platforms generally unsuitable for ads. The share rose to 32% when people judged specific content with an ad beside it. IAS found that 28% of 529 US adults would view a brand favourably beside a deepfake, against 55% beside AI-generated content in general. Both companies sell the tools that check.
+Good neighbours carry a price as well. TikTok's Pulse Core places ads next to the top 4% of trending videos it considers brand-safe. NBCUniversal said in December 2026 that matching ads to scenes gave one car campaign six times the conversion lift of a typical car brand on its service. It did not publish the benchmark.
+Where it is contested
+Does a bad neighbour hurt? Sometimes. In two experiments published in 2021, ads beside offensive posts made people more likely to speak badly of the brand, but only when they found the ad intrusive. News is a different case. A 2024 survey of 49,990 US adults put purchase intent among Gen Z at 65% beside coverage of the Middle East conflict and 69% beside sport, a gap that Stagwell called statistically insignificant. Stagwell, a marketing group, owns the pollster, HarrisX.
+Who can check? Outside firms depend on data supplied by the platform they are checking, and the MRC treats adjacency measurement as optional. Meta won MRC accreditation for brand safety in its feeds in June 2025, then left the annual audit. MRC chief executive George Ivie told MediaPost: "we informed our members, revoked accreditation, and removed Meta from our site as accredited."
+Does a low rate settle it? X has cited tests in which more than 99% of measured impressions appeared beside acceptable content. In November 2023 the watchdog group Media Matters reported that big brands' ads were running next to antisemitic posts. X sued, arguing in its complaint that ads from IBM, Comcast and Oracle appeared alongside the cited content "for only one viewer". A placement can be both rare and real. On December 17, 2026 an appeals court threw out an order for the group's donor records without ruling on the placements themselves.
+Who sets the distance? The MRC defines the term but gives no minimum. GARM, which did, closed in August 2024 after X sued it, and its parent, the World Federation of Advertisers, agreed in July 2026 not to restart it. In April 2026 the US Federal Trade Commission sued WPP, Publicis and Dentsu over shared brand safety standards. The +/- 1 table is still online, credited to GARM, with livestreams still missing.
+What it is not
+- Brand safety is the floor: content that no advertiser should fund. Adjacency supplies the evidence that the floor was breached.
+- Brand suitability is one advertiser's own choice of lawful content to appear beside.
+- Contextual advertising picks a subject on purpose before buying. Adjacency describes where the ad ended up.
+- Competitive separation keeps rival ads apart. It concerns ad next to ad, not ad next to content.
+Recent developments
+In a chatbot, the neighbour is a private conversation. OpenAI's ad policy, updated on December 21, 2026, says each placement is assessed on "the content it would appear alongside and the surrounding context". It now keeps ads away from sensitive health, legal and financial subjects even when a question is general. Outside firms cannot check individual cases: IAS and DoubleVerify are running pilots in a controlled setting, without access to the chats.
+Amazon uses the term as a rulebook. Its Content Adjacency Policies block nine categories for every advertiser, and it says less than 0.1% of impressions on the outside websites it covers fall on unsafe pages. That figure had been submitted to the MRC, but not accredited, when Amazon published it in November 2026.
+Software agents could end up negotiating the distance itself. AdCP, an open protocol for automated ad buying, lets a seller declare how many posts, scenes or seconds around an ad it will vouch for. A sample product in its documentation promises two posts on each side, twice the minimum GARM set.
+Timeline
+- March 2017: Advertisers suspend YouTube spending after reports of ads beside extremist videos
+- September 2018: The MRC publishes its supplement on content-level brand safety, with a definition of adjacency
+- June 2019: The World Federation of Advertisers founds GARM
+- January 2021: GARM forms an adjacency working group
+- June 2022: GARM publishes the Adjacency Standards Framework
+- December 2022: Twitter introduces Adjacency Controls
+- January 2023: DoubleVerify and IAS begin classifying tweets directly above and below ads
+- March 2023: Meta launches feed inventory filters and outside verification with Zefr
+- November 20, 2023: X sues Media Matters over its reports on ad placement
+- August 2024: The World Federation of Advertisers closes GARM
+- October 2024: Hourly block lists arrive on Facebook and Instagram
+- June 2025: The MRC accredits brand safety in Facebook and Instagram feeds
+- October 2025: The loss of that accreditation becomes public
+- April 15, 2026: The Federal Trade Commission sues WPP, Publicis and Dentsu
+- November 16, 2026: Amazon publishes its brand safety method, built on its Content Adjacency Policies
+- December 17, 2026: The Fifth Circuit vacates the order for Media Matters donor records
+- December 21, 2026: OpenAI widens the topics that ChatGPT ads stay away from
+Related PPC Land coverage
+- Grok is now a brand safety tool - X's playbook, with the limits of its Adjacency Controls.
+- Microsoft lets advertisers block ads next to 1,000 page titles - A word filter for page titles and its overblocking problem.
+- Twitter integrates DoubleVerify and IAS for brand safety - The first outside checks of tweets above and below ads.
+- IAS and DoubleVerify expand Brand Safety controls on Meta platforms - Pre-screening arrives in Facebook and Instagram feeds.
+- DoubleVerify study reveals advertisers face mounting brand suitability concerns - Survey results on how nearby content affects ads.
+- Only 28% of US consumers rate a brand favorably beside a deepfake, IAS finds - Attitudes to ads next to AI content and deepfakes.
+- TikTok Pulse suite targets brand-safe trends with new creator and AI tools - Ad products that sell a place next to popular videos.
+- NBCUniversal claims 146% conversion lift as live ad package moves to social - Scene-level placement and the missing benchmarks.
+- IAS quietly extended X to profiles just as Grok became a brand safety tool - Which parts of X are measured and which are not.
+- X loses bid for every Media Matters donor's name and home address - The December 2026 appeals ruling.
+- WFA disband GARM following Antitrust Lawsuit from Elon Musk's X - The end of the group behind the +/- 1 table.
+- FTC sues WPP, Publicis, and Dentsu over brand safety collusion - The 

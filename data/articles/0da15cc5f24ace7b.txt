@@ -1,0 +1,84 @@
+URL: https://ppc.land/read-only-mode/
+TITLE: Read-only mode
+OUTLET: PPC Land
+
+Read-only mode is a setting that lets a person, a program or an artificial intelligence (AI) agent look at the data in a system without changing any of it. In an advertising account, that means campaigns, costs and results can be seen, while budgets, bids and ads stay out of reach. It exists because most work on an account needs only reading, while writing is what can spend money or break a campaign.
+The setting has become a selling point as platforms open their accounts to AI assistants. X, which began promoting its own connection on December 28 with an endorsement from Elon Musk, offers a separate read-only address for advertisers who only want reports. Anyone using it gets an assistant that can answer questions about a campaign and cannot launch one.
+What happens when it is on
+Most of these connections use the Model Context Protocol (MCP), an open standard that lets AI software use outside services. The platform runs a server, and the server offers a list of actions called tools. One tool might fetch last week's spend. Another might raise a budget.
+X's version shows the mechanics clearly. The normal address is ads-api.x.com/mcp. Adding ?read_only=true to the end switches the mode on, and X's documentation describes three effects.
+- The list gets shorter. Tools that create, change or delete anything are left out, so the assistant does not know they exist.
+- The server refuses. If the assistant asks for a missing tool anyway, the call fails, even when the user has granted permission to make changes.
+- The assistant is told. On connecting, it receives a note saying that the session is read-only.
+The second effect is the one that counts. A shorter list and a polite note only influence what the software tries to do. A refusal decides what it can do.
+Four places to put the lock
+Suppose an agency wants an assistant to write a Monday report on a client's account, and nothing more. The restriction can sit in four places, and they are not equally strong.
+- The user's role. The assistant signs in as someone who can only view. In Google Ads, a user with read-only access can see campaigns and run reports but not edit. Software connected through that login inherits the limit.
+- The permission. When a user connects an app, a sign-in standard called OAuth records what the app may do, in units known as scopes. X has one for reading ads and one for changing them. Leaving out the second gives an assistant that can browse and analyze only.
+- The server. The program between the assistant and the account blocks changes, as in X's read-only mode. GitHub, where software developers store code, calls its equivalent a "strict security filter" that overrides every other setting.
+- The label. Each tool can carry a tag, readOnlyHint, that says it changes nothing. This is a claim, not a lock. The protocol's maintainers warn that a server can declare a tool read-only "and delete your files anyway".
+The first two are attached to the login or its permission, so the platform enforces them whatever the software tries. The third holds only while the connection goes through that server with that setting. The fourth relies on trust.
+When the description outlives the setting
+Google's server for Google Ads shows why the location matters. It was released in October 2025 as a read-only product with two tools. On November 2, 2026 a new version added four tools that can change an account, switched on by default. For at least a week afterwards, Google's guide still called the server "strictly read-only".
+No user had to approve anything new. Google Ads has a single OAuth scope that covers reading and writing alike, so the permission granted in 2025 already allowed changes. Only the choice of tools had made the product read-only, and that choice was altered in an update.
+Google's guide has since been corrected. It now describes a "configurable read-only mode", reached by switching off three groups of tools in a settings file: labels, assets and criteria. The third group handles negative keywords, the terms an advertiser does not want to appear for, and arrived with the next version in December. Budgets and bids remain beyond the server's reach in any mode.
+Google does things differently elsewhere. Its Ad Manager software for publishers has had a read-only scope since March 27, 2026, which allows reading data and running reports but not writing.
+Where the platforms stand
+As of December 2026, the main advertising services fall into three groups.
+- Reading only. Microsoft Advertising's server offers tools that "never modify account data". Adform published 29 read-only skills, or sets of instructions for AI agents, in July. One carries the line "it reports; the trafficker fixes".
+- Writing, with a read-only option. X and Google are here. Meta allowed changes from the first day in April. It has since added rules that let an account start in a "read-only or approval-required posture" and open up later.
+- Writing through a third party. Supermetrics, a data company, lets an assistant build campaigns on several platforms, with new ones paused by default.
+An old idea with a new user
+View-only logins are much older than AI agents. In February 2010 Google announced that the "reports" level in AdWords, as Google Ads was then called, would become read-only access. Such users could open the campaign pages and look at figures, not only download reports.
+Twitter, now X, learned early that reading needs limits too. Until 2011, an app given access to an account could also open the user's private messages. That May the company said that apps with read or read-and-write permission would lose access to direct messages unless the user agreed to a separate, third level.
+What changed after 2025 is who holds the login. A person with too much access usually has to decide to misuse it. An AI agent can be steered by text it happens to read, an attack known as prompt injection. The security group OWASP gives the example of an assistant that reads a malicious email and forwards private messages. One of its remedies is a read-only scope.
+Why it matters to marketers
+An assistant that misreads a report wastes an hour. One that misreads an instruction and has write access can spend a month's budget before anyone looks. Read-only mode removes the second outcome while keeping most of the benefit, since reporting, checking and comparing need no power to change anything.
+It also simplifies approval. A client or a legal department can judge "it can look, but not touch" far more easily than a list of 101 tools, the number X's setup guide now gives. The phrase is useful only if someone has checked which of the four locks stands behind it.
+What it does not stop
+Leaks. Reading is enough to steal. In a case described by Cloudflare, a single read-only token removed more than 28 GB of data in roughly 10 hours. An assistant that can see client margins can repeat them.
+Prompt injection. Supabase, a database company, recommends read-only mode, yet says that hidden instructions remain the main concern even with it on. The developer Simon Willison takes a slightly brighter view. He wrote in July 2025 that the setting removes "one leg of the trifecta", his name for the three conditions that make such a theft possible, because the database can no longer be used to pass the data out. Other connected tools still could.
+Blunt sorting. X decides what counts as reading by the type of web request a tool sends. Its audience size estimator uses the wrong type, so it disappears in read-only mode although it changes nothing.
+Drift. As Google's case shows, a tool approved as read-only can become something else after an update.
+Commonly confused with
+- Draft or paused by default. New campaigns are created but do not run until someone activates them. The software can still write, and may be able to change ads that are already live.
+- A dry run tests a change without carrying it out. Google's server does this first for every write, then waits for a second call.
+- Human in the loop means a person approves each action. The ability to act is still there.
+- Least-privilege access is the wider principle of granting only what a task needs. Read-only mode is one way to apply it.
+- A read-only phase is a step in closing a product. Amazon's old report pages become read-only on January 18, 2027 and are deleted on January 31. Here nobody chose the setting, and it is a warning to move.
+Recent developments
+The direction of travel is toward writing. X launched its server in August with 23 tools and added read-only mode on November 10. By mid-December its setup guide listed 101. Google moved from two reading tools to a mix of both in just over a year.
+An unannounced Google server for Search Console, spotted in December, went the other way and offered two tools, both read-only. As more servers gain the power to act, read-only is turning from the starting point into an option that has to be selected.
+Timeline
+- February 1, 2010: Google announces read-only access for AdWords users who previously had reports access
+- May 18, 2011: Twitter announces a separate permission level for apps that need direct messages
+- March 26, 2025: The Model Context Protocol adds tool labels, including the read-only hint
+- October 7, 2025: Google releases its Google Ads server as a read-only product
+- March 27, 2026: Google announces a read-only scope for the Ad Manager API
+- April 29, 2026: Meta opens its ad system to AI assistants with the ability to make changes
+- June 17, 2026: Microsoft Advertising moves its read-only server to an open pilot
+- July 11, 2026: Adform publishes 29 read-only skills
+- August 24, 2026: X launches its advertising server with 23 tools
+- November 2, 2026: Google's server gains four tools that can change an account
+- November 10, 2026: X adds a read-only mode to both of its servers
+- December 14, 2026: The next version of Google's server adds negative keyword tools
+- January 18, 2027: Amazon's old report pages are due to become read-only
+Related PPC Land coverage
+- Elon Musk's way to advertise: tell an AI, skip the clicking - X's promotion of its ad server and what the read-only address leaves out.
+- X Ads MCP gives Grok and Claude Code 23 tools to run ad campaigns - The launch and the permissions that separate reading from writing.
+- A link on X now costs 20 cents - if software posts it - Records the November change that added read-only mode.
+- Google Ads MCP server gains 4 write tools, still can't change budgets - How a server described as read-only stopped being one.
+- Google releases open source MCP server for Ads API integration - The original read-only release.
+- Google left a Search Console door open for AI. Mueller expects it to shut - An unannounced server with two read-only tools.
+- Adform gives AI agents 29 read-only skills to query FLOW DSP - A release built around not making changes.
+- Meta opens its ad system to Claude and ChatGPT with new AI connectors - The contrasting case, with changes allowed from the start.
+- Supermetrics lets Claude build ad campaigns on 6 platforms, paused by default - Writing through a third party, with a pause as the safeguard.
+- The front door held. The hackers used the test site, Cloudflare says - Includes the theft of data with a read-only token.
+- Amazon's January ad fee change slips to April. The report deletion does not - The dates for Amazon's old report pages.
+- Explaining MCP - The protocol behind most of these connections.
+- Explaining prompt injection - The attack that makes write access risky.
+- Human in the loop - Approval by a person, the main alternative safeguard.
+- Least-privilege access - The wider principle behind the setting.
+Summary
+Who: Advertisers, agencies and developers choose it. Platforms such as X, Google, Meta and Microsoft decide whether and how it is offered.
+What: A setting that allows data to be viewed and blocks every change. It can sit in the user's role, the app's permission, the server or, least reliably, a label.

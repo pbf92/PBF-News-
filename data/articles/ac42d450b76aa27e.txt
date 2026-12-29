@@ -1,0 +1,84 @@
+URL: https://ppc.land/budget-pacing/
+TITLE: Budget pacing
+OUTLET: PPC Land
+
+Budget pacing is the process that decides how fast an advertising budget is spent. Software compares the money already gone with the money that should be gone by that moment, then makes the campaign bid more or less eagerly to close the gap. It exists because ad auctions run by the million and have no sense of time. Left alone, a popular campaign can burn a month's money in a morning, while an unpopular one can reach its last day with most of its budget unspent.
+Pacing does not decide how much to spend or which campaign gets the money. Those choices come first. Pacing only governs the speed.
+How a budget becomes a bid
+The process starts with a budget and two dates. The period between them is called a flight. In Amazon's system for display, video and audio ads, the work has three steps:
+- Daily target. The flight budget is divided by the number of days. A budget of $10,000 over ten days gives roughly $1,000 a day.
+- Short targets. Each day is cut into intervals of a few minutes, and busy hours get a larger share.
+- Correction. Every few minutes the system checks what has been spent and what remains. Bidding becomes more aggressive if the campaign is behind, less so if it is ahead.
+The correction can work in two ways. With throttling, the campaign keeps its price but sits out some auctions, rather like a shopper who visits only every third stall. With bid adjustment, it enters them all and changes what it offers. Meta's standard pacing is of the second type: the ad enters every relevant auction and the bid moves during the day.
+All this happens inside the buying platform, before a bid leaves it. The website selling the space sees only the outcome: a bid, a lower bid or silence.
+The settings and their sums
+Most platforms offer three speeds under slightly different names.
+Even aims for a steady rate. Ahead runs a little fast at first, as insurance against ending with money left over. ASAP, short for "as soon as possible", drops the restraint and spends whatever the auctions will take.
+The definitions are precise, and they differ. For that same $10,000 over ten days, the target for the first day would be:
+- $1,000 under Flight Even in Display & Video 360, Google's demand-side platform, the software used to buy ads across many sites.
+- $1,200 under its Flight Ahead setting, defined as 1.2 times the even figure.
+- $1,030 under Amazon's Even profile, which adds 3%.
+- $1,150 under Amazon's Pace Ahead, which adds 15%.
+Targets are then recalculated. If a campaign on Flight Even spends nothing on the first day, the second day's target rises to $1,111, because $10,000 now has to fit into nine days. Google's Daily ASAP setting works at ten times the even hourly rate. At that speed, and with steady traffic, a day's money would last less than two and a half hours.
+Google Ads shows less of this. Advertisers enter an average daily budget, and the system may spend up to twice that amount on one day and 30.4 times that amount in a month. Meta's margin is up to 75% above the daily figure, balanced over a week, according to the consultant Jon Loomer.
+Software that manages campaigns sets the same options through code. In the Display & Video 360 interface for developers, a pacingPeriod field takes the value daily or flight, and a pacingType field takes ahead, ASAP or even.
+Checking the pace
+People also use the word for a measurement. The usual sum divides the share of budget spent by the share of time elapsed. A campaign with $30,000 for 30 days that has spent $9,600 after 12 days has used 32% of its money in 40% of its time. It is pacing at 80%. To finish on budget it must now spend $1,133 a day instead of $1,000.
+On the buying side, this check falls to media buyers, usually at agencies. It is often done by hand. A survey of more than 170 US agencies and in-house teams, published in March 2026 by the software company Fluency, found that 87% still paced budgets manually. Fluency sells automation, so it has an interest in the result.
+Publishers pace too, but in impressions, meaning the number of times an ad is shown. Google Ad Manager's default setting may run up to 5% above the goal as a safeguard, and its frontloaded option starts as much as 40% ahead.
+Where it came from
+Budget pacing has been offered by the big internet platforms "since their inception", according to a 2023 paper by Santiago Balseiro and six co-authors, most of them at Google. Papers on the engineering appeared about a decade earlier. In 2013 Google researchers described a system for budget-limited search ads, and the ad tech company Turn published a method for smooth spending in real-time auctions. LinkedIn followed in 2014. Its system aimed to use up each daily budget in 22 hours and lifted all restraint for the last two, a trick now known as a fast finish.
+Then came a narrowing of choice. Google Ads used to offer accelerated delivery, which spent as fast as possible. Google argued that it raised click prices early in the day or used up the money in the earliest time zones. After a delay, it was removed from Search and Shopping campaigns from October 7, 2019. Microsoft did the same from November 1. Google's other campaign types followed in 2020.
+In November 2024 Google also withdrew Flight ASAP for insertion orders, the top-level budgets in Display & Video 360. Campaigns that used it were moved to Flight Ahead.
+Why it matters to marketers
+A change in pacing can alter a bill without anyone touching the budget. The clearest case came in 2026. Google Ads campaigns that ran only on certain days used to spend roughly their daily budget on each of those days. Google then began to aim for the full monthly limit whatever the schedule. A campaign on $100 a day, Monday to Thursday, went from about $1,700 a month to as much as $3,040. The first accounts were told March 1, while Google's help page gives June 1.
+Pacing also shapes results. A budget that runs out at noon misses the evening's buyers. One that is forced out in the last days of a flight tends to buy whatever is left, often at higher prices.
+Where it falls short
+Pace and performance can conflict. Spending the whole budget and hitting a target cost are different goals. Amazon asks advertisers to rank them. If performance comes first, its system may leave money unspent on purpose. Balseiro and his colleagues showed that a common design, in which a bid is set for the target return and then lowered for the budget, "could badly violate the constraints".
+Experts disagree on method. Yahoo's researchers chose throttling in 2015, arguing that small changes to a bid can cause large and unpredictable swings in spending. Meta relies on bids.
+Costs arrive late. Where advertisers pay for a sale and not a view, charges can land after the budget has gone. Researchers at the delivery company DoorDash reported that its large advertisers overshot their goals by nearly 25% in the first week of June 2024.
+Caps can backfire. Amazon plans around daily caps but treats weekly and monthly ones as a wall. The campaign keeps its planned speed until it hits the limit, then stops.
+The platform gains when more is spent. After the 2026 change, the performance marketer Louis Halton Davies called it "another change to increase Google's revenue from ad spend". Google said it was aligning pacing with the monthly limits advertisers already expected.
+Not the same as
+- Budget allocation: the decision about which channel or campaign gets the money. Pacing starts once that is settled.
+- Dayparting, or ad scheduling: fixed hours or days when ads may run. Pacing works inside those hours.
+- Frequency capping: a limit on how often one person sees an ad. It can slow spending, but controlling spending is not its purpose.
+- Bid shading: a reduction in the offer to avoid overpaying in a first-price auction, where the winner pays what it bid. The reason is price, not time.
+Recent developments
+Platforms are moving from steady pacing to pacing that follows demand. Google announced the idea for Search and Shopping on May 7, 2026. Its product page now says demand-led pacing covers all Search campaigns, spending more on peak days and less on slow ones within the existing limits.
+OpenAI built its version in one summer. ChatGPT ads gained automatic pacing within the day around the end of July, and pacing for total budgets followed about a month later. Its help centre now sets the limits at twice the daily budget in one day and seven times in a week.
+In November Microsoft said its rebuilt bidding model makes budgets "pace more evenly throughout the day", but gave no figure.
+December brought more detail. Google Ad Manager's notes of December 14 said frontloaded campaigns are now judged against a frontloaded schedule, not a flat line. Amazon's 3% and 15% margins, which PPC Land found on a German help page in mid-December, also appear in the English guide, last updated on December 9.
+Timeline
+- February 2013 - Google researchers present a system for pacing budget-limited search ads at the WSDM conference.
+- May 14, 2013 - Turn publishes its method for smooth budget delivery in real-time auctions.
+- August 2014 - LinkedIn describes its pacing system, including the fast finish, at the KDD conference.
+- June 18, 2015 - Yahoo publishes its throttling-based approach, called smart pacing.
+- October 4, 2017 - Google lets a day's spending reach twice the daily budget.
+- October 7, 2019 - Google Ads begins moving Search and Shopping campaigns from accelerated to standard delivery.
+- November 1, 2019 - Microsoft Advertising begins the same move.
+- April and May 2020 - Google ends accelerated delivery for Display, Video, App and Hotel campaigns.
+- November 2024 - Flight ASAP pacing is removed from insertion orders in Display & Video 360.
+- March 1, 2026 - Google starts pacing scheduled campaigns towards the full monthly limit for a first group of accounts. Its help page gives June 1.
+- May 7, 2026 - Google announces demand-led pacing.
+- July 2026 - OpenAI tells advertisers that daily budgets for ChatGPT ads will pace automatically within the day.
+- August 31, 2026 - The week in which OpenAI announces pacing for total budgets.
+- November 18, 2026 - Microsoft announces a rebuilt bidding model that it says paces budgets more evenly through the day.
+- December 9, 2026 - Latest update of Amazon's pacing guide, with margins of 3% and 15%.
+- December 14, 2026 - Google Ad Manager's release notes describe a new way of measuring progress for frontloaded campaigns.
+Related PPC Land coverage
+- Google Ads budget pacing with ad scheduling: what the March 1 change actually does - Worked examples and reactions to the 2026 change.
+- Google targets hidden conversions with new bidding and budgeting tools - The announcement of demand-led pacing.
+- ChatGPT ad budgets lose fixed daily caps 9 weeks after OpenAI set them - Seven-day averages and pacing within the day.
+- OpenAI drops 25,000-user floor for ChatGPT ad exclusion audiences - The update that added pacing for total budgets.
+- Google Ad Manager drops blackout days from campaign progress scores - How publishers' pacing scores are now calculated.
+- Amazon will drop its Sponsored Brands cost controls on March 1, 2027 - Includes the pacing margins on Amazon's German page.
+- Microsoft rebuilds its bid model, citing 10% more value per click - The November 2026 upgrade and its pacing claim.
+- 71% of ad agencies say manual work is putting campaigns at risk - Survey figures on manual pacing.
+- DV360: Flight ASAP pacing to be removed in November 2024 - The pacing options that remained.
+- Google to sunset accelerated delivery in Google Ads' search and shopping campaigns - Google's reasons in August 2019.
+- Google postpones Accelerated Delivery sunset to October - The revised date.
+- Microsoft Advertising to depreciate Accelerated Budget - Microsoft's matching decision.
+- Daily budget - The average figure behind pacing in Google Ads.
+- Flight - The dates from which pacing is calculated.
+- Under-delivery - What happens wh

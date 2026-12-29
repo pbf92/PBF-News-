@@ -1,0 +1,15 @@
+URL: https://tech.yahoo.com/ai/claude/breaking-news/article/what-claudes-hidden-umber-finch-scanner-collected-and-why-anthropic-pulled-it-153738227.html
+TITLE: What Claude's hidden 'Umber Finch' scanner collected, and why Anthropic pulled it
+OUTLET: Yahoo Tech
+
+Anthropic says it has removed a hidden test from Claude for Desktop that some users had identified as possible spyware. According to a developer who posted the findings to Github, the "Umber Finch" module could track a lot of activity and information about a Claude user's computer, including keystrokes and mouse clicks, open ports and hardware identifiers.
+Anthropic said in a blog post that the code was a "fraud prevention test" that it ran across less than 10% of accounts between Dec. 15 -and 27. The test was designed to allow the company to identify accounts that were behind a spike in "account abuse" in recent months. That included bulk creation of fake accounts to be resold, the company said.
+Addy Osmani, a member of the technical staff at Anthropic, said in a Dec. 27 X post that the test was limited and didn't read users' chats. Some users pushed back, however, saying the company should have provided more notice about the scope of the data being collected. After public outcry, Anthropic suspended the test and said it's deleting information that was collected.
+Osmani apologized in a Dec. 29 post on X, saying people had "every right to be upset based on the code they found and the lack of communication from us."
+"You shouldn't have to rely on extra tools or scripts to understand how Claude is using your data," Osmani added. "I don't think that's right and you deserve a better developer experience."
+I want to say that we're sorry.
+This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were.
+People have every right to be upset… https://t.co/ijcoJjHZPL
+— Addy Osmani (@addyosmani) December 29, 2026
+Anthropic said in its post that an automatic update to Claude Desktop would remove the inactive code, or users can update their version of the software manually.
+"Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why," the company said. "While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect."

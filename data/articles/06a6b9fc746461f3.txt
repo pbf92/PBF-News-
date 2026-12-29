@@ -1,0 +1,17 @@
+URL: https://arxiv.org/abs/2612.41599
+TITLE: A Tractable Circuit Zoo
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:A Tractable Circuit Zoo
+View PDF HTML (experimental)
+            Abstract:Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in our understanding in recent years with the introduction of new representation languages and powerful techniques for their analysis, but results in the area remain scattered with no unified picture of the state of things. We present an online Tractable Circuit Zoo, a website cataloging known representations and giving a systematic view of their relations in terms of succinctness and tractability. The Zoo is complete with thorough references to the literature, performs simple automated reasoning (e.g., using the transitivity of succinctness), and has an interface for open-source contributions. While building the Zoo, we found that a number of open problems may be solved using known techniques. Specifically, we prove unconditionally that (i) numerous languages do not support polynomial-time bounded conjunction, bounded disjunction, or existential quantification, (ii) fixing a vtree can lead to an exponential increase in the size of structured decomposable circuits, (iii) free binary decision diagrams (FBDDs) are not more succinct than compressed sentential decision diagrams (cSDDs), and (iv) the quasipolynomial simulation of structured circuits by ordered binary decision diagrams can be modified to guarantee that circuits respecting the same vtree are mapped to decision diagrams respecting the same variable order. In this paper, we describe the website and its features, give the central definitions underlying the Zoo, and prove the new results that are included in it.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
