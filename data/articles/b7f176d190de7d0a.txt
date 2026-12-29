@@ -1,0 +1,26 @@
+URL: https://www.aa.com.tr/en/world/anthropic-removes-claude-desktop-data-collection-tool-following-privacy-concerns/4174884
+TITLE: Anthropic removes Claude Desktop data collection tool following privacy concerns
+OUTLET: Anadolu Ajansı
+
+Anthropic removes Claude Desktop data collection tool following privacy concerns
+AI company says fraud prevention test affected fewer than 10% of personal accounts using Claude Desktop, pledges to delete collected data
+Halis Sünnetci
+29 December 2026•Update: 29 December 2026
+İSTANBUL
+US artificial intelligence (AI) company Anthropic announced Tuesday that it had updated its Claude Desktop application to remove code used in a fraud prevention test that collected extensive information about users’ computers.
+In a statement, Anthropic said the test ran from Dec. 15 to 27 and affected fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop, while Team, Enterprise and API accounts were excluded.
+The company said the test aimed to combat growing account abuse, including the mass creation of fake accounts and the resale of access to banned users or individuals in unsupported regions, but acknowledged that the code was broader than necessary.
+“While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect,” the company said.
+Anthropic said it had disabled the test for all users and was deleting the collected data, except where retention was legally required.
+According to the company, the information collected included hashed device identifiers, hardware specifications, system and security settings, network configurations, regional settings and details about remote access and device management.
+Anthropic maintained that the test did not read users’ chats, documents or anything they typed.
+The company also disclosed that it had disabled a similar test on its iOS and Android apps, with the associated data being deleted and the code set to be removed in upcoming updates.
+Developer reveals extensive data collection capabilities
+The controversy emerged Sunday when a Chinese developer, posting under the username WildVariable01 on US social media platform X, disclosed the existence of a built-in device inspection module called Umber Finch in the Windows version of Claude Desktop.
+The developer said the module performed 153 system queries during offline testing, generating 136 data fields, and was capable of monitoring keyboard and mouse activity, computer idle time and screen lock status.
+Similar capabilities were subsequently identified in the macOS version, although the developer found no evidence that the application recorded keystroke content or mouse coordinates.
+Anthropic urged users to update Claude Desktop to remove the inactive code and pledged greater transparency in future tests.
+Anthropic employee apologizes over lack of transparency
+In a post on X on Tuesday, Addy Osmani, a member of Anthropic’s Claude Code team, apologized for the lack of transparency surrounding the test, acknowledging that users had every right to be upset.
+“Humans here decide what we ship and this change shouldn't have gone out the way it did,” Osmani said, adding that the company was strengthening its internal review process for software releases.
+“I know some of you trust us less now. I get it and an apology won't fix that alone,” he said, pledging to prioritize rebuilding users’ trust in the new year.

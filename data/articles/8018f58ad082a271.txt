@@ -1,0 +1,81 @@
+URL: https://ppc.land/model-weights/
+TITLE: Model weights
+OUTLET: PPC Land
+
+Model weights are the numbers an artificial intelligence model learns during training. Saved to disk, they are the model: a set of files that, loaded into suitable software and hardware, produces the answers, images or predictions the system is known for. They exist because training is slow and expensive, and its result has to be kept somewhere.
+The term has moved from engineering into law, trade policy and contracts. That is because weights behave like any other file. They can be copied perfectly, sent across a border, leaked, licensed or stolen, and the original owner still has them afterwards.
+Who holds the weights therefore decides a great deal: who can run a model, who can alter it, and who can switch it off.
+What a weight does
+A weight says how much one signal should count. Take a toy model that scores an ad. It multiplies "the search matches the product" by 2.0, multiplies "the person visited the shop before" by 0.5, adds the two and subtracts 1.0. The 2.0 and the 0.5 are weights. The 1.0 is a bias, a fixed adjustment, and is usually counted among the weights in everyday speech.
+If both signals are present, the score is 1.5. Raise the second weight to 1.5 and the score becomes 2.5, so returning visitors now matter more. Nothing else in the program has changed.
+A large language model repeats that arithmetic across billions of weights arranged in layers. Nobody types them in. Training starts from random values and nudges them, over and over, to shrink the gap between the model's output and the right answer. When training ends the values are fixed, and using the model, known as inference, only reads them.
+What is in the file
+Three things are needed to run a model: the weights, a short description of how the layers fit together, and software that does the calculation. The last two are often public and small. The weights are the bulk.
+Size follows from simple arithmetic. At the common 16-bit precision each weight takes two bytes. Amazon's Ergo has 1.1tn of them, so the full version comes to about 2.2 terabytes. Storing each number more coarsely, a step called quantisation, brings the smallest official version down to 626 gigabytes.
+The files are tiny next to what went into them. Stable Diffusion's early weights took up 3.44 gigabytes, against about 220 terabytes for the image collection behind them.
+Format matters too. Older weight files often use pickle, a Python format that can run hidden code when it is opened, according to Hugging Face, a public library of models. Its alternative, safetensors, stores only the numbers and a description of them.
+Closed, open and in between
+Access to weights comes in three broad forms.
+- Closed weights stay on the developer's servers. Customers send a request and get an answer back. The developer can change the price, update the model or retire it.
+- Open weights can be downloaded by anyone. The holder can run the model privately, train it further on company data, or compress it for a smaller machine. By December 25, Ergo's page listed 23 further-trained versions and 39 compressed ones, less than a month after release.
+- Conditional weights can also be downloaded, but the licence limits their use. This is now a common commercial arrangement.
+Two December releases show how the conditions work. Amazon lets anyone run Ergo free of charge, but a company that sells access to it and has more than $20m in annual revenue needs a separate agreement. Mistral requires a paid licence for its Mistral 5 previews from groups with more than $1bn in revenue, and from any business that hosts models for others, whatever its size.
+Origin and evolution
+The word is older than modern AI. A 1986 paper in Nature by David Rumelhart, Geoffrey Hinton and Ronald Williams described a method that repeatedly adjusts the weights of the connections in a network to reduce its error. Descendants of that method still train today's models.
+For decades the weights themselves interested few people outside research. That changed in February 2019, when OpenAI held back the largest version of its GPT-2 model over fears of misuse. It published those weights on November 5 of the same year.
+Meta provided the next lesson. On February 24, 2023, it offered its LLaMA models to approved researchers only. About a week later someone posted a download link on the forum 4chan. Meta sent takedown requests, but copies had already spread.
+Governments then took an interest. In July 2024 a US Commerce Department agency advised monitoring the risks of open weights rather than restricting them. Six months later the department placed the weights of the most powerful closed models under export control, while exempting published ones. The rule was never enforced. It was formally removed, along with its legal definition of model weights, on November 19, 2026.
+How weights are protected
+A stolen password can be changed. Stolen weights cannot be called back, and the thief can strip out the safety limits.
+A 2024 study by RAND, a US research group, counted 38 distinct ways to attack them, from phishing emails to break-ins and compromised suppliers. It set out five security levels. Level 1 stops amateurs, level 3 stops criminal groups and rogue insiders, and level 5 is meant to resist the most capable states.
+Size itself is one defence. Over a connection of one gigabit a second, Ergo's 2.2 terabytes would take about five hours to copy. Anthropic said in May 2025 that it limits how fast data can leave the systems holding its weights, so that a transfer of that kind stands out.
+Theft does not always need the file. In 2024 researchers recovered one layer of two older OpenAI models for less than $20, simply by sending questions through the public interface. A looser method, distillation, trains a new model on the answers of another and never touches its weights.
+Why it matters for marketers
+Cost and dependence. Open weights allow a company to change host without changing model. The search engine Ecosia left Mistral for open-weight models run by a hosting firm. "We've roughly cut our costs in half while improving quality and performance," said Christian Kroll, its chief executive, who gave no baseline.
+Customer data. A model held in-house can process customer records without sending them to an outside supplier. A company that trains it further on those records, however, may leave traces of them in the new weights.
+Transparency claims. Publishing an algorithm is not the same as publishing its weights. X released the code that ranks its feed in January 2026, but left out the trained weights. Outsiders could read the recipe without knowing how much each ingredient counted.
+Limitations and disputes
+Do weights contain what they learned from? Courts disagree, partly because the evidence differed. In Munich, judges found that models which could reproduce song lyrics stored those lyrics in their weights, and that this counts as copying. In London, the Court of Appeal ruled on December 10 that Stable Diffusion's weights hold no copy of Getty Images' photographs. Lord Justice Arnold added that the "article" in the relevant law "means a tangible object", which a download is not.
+Are weights personal data? European privacy regulators say a model trained on personal data cannot always be considered anonymous, and that an authority may order an unlawful model erased. Hamburg's regulator has argued that language models do not store personal data. In the US, the photo app Everalbum had to delete facial recognition models under a 2021 settlement.
+Should powerful weights be published at all? In July, 77 organisations including Nvidia and Meta signed a letter defending open weights. They argue that openness spreads competition and helps defenders. Critics answer that a published model cannot be recalled if a danger comes to light.
+They explain little. Holding every number does not tell anyone why a model gave a particular answer.
+Not the same as
+- Parameters are all the learned numbers, meaning weights plus biases. The two words are mostly used interchangeably. "Parameters" tends to appear when size is discussed, "weights" when files are.
+- Training data is the material a model learned from. Weights are the result, and downloading them does not bring the material along.
+- Source code is the set of instructions people write. An open-source licence for code says nothing about the weights.
+- Algorithm weightings, such as the importance a search engine gives to links, are often set by people. The word is the same, but the numbers may not be learned.
+Recent developments
+Security is under scrutiny. The Financial Times reported on December 4 that reviews placed Anthropic and OpenAI at or just below RAND's level 3, short of what a capable state could defeat. Neither company has confirmed the rating.
+Lawmakers have followed. A bill introduced by Senator Mark Kelly on December 16 would make developers explain how they secure weights before a large training run. Another would require sites such as Hugging Face to register people who download certain foreign models, with fines of up to $50,000. A third would shift liability to whoever substantially changes a model's weights. All three lapse on January 3, 2027, unless passed.
+China is moving as well. A draft published on October 16 would restrict exports of weights for its largest models, with an easier route for open releases.
+Timeline
+- 1986 - Rumelhart, Hinton and Williams describe training a network by adjusting its weights.
+- February 2019 - OpenAI withholds the largest GPT-2 model.
+- November 5, 2019 - OpenAI publishes the full GPT-2 weights.
+- February 24, 2023 - Meta offers LLaMA to approved researchers; the weights leak about a week later.
+- May 30, 2024 - RAND publishes its study on securing model weights.
+- July 30, 2024 - A US agency advises monitoring open weights rather than restricting them.
+- December 17, 2024 - European privacy regulators adopt their opinion on AI models.
+- January 13, 2025 - US export controls on closed weights take effect, with compliance due from May.
+- November 11, 2025 - A Munich court finds song lyrics stored in OpenAI's models.
+- October 16, 2026 - China publishes draft export limits covering weights.
+- November 19, 2026 - The US formally removes its export control on weights.
+- December 1, 2026 - Amazon releases the weights of Ergo.
+- December 10, 2026 - The Court of Appeal in London rules for Stability AI against Getty Images.
+- December 16, 2026 - Senator Kelly introduces bills covering weight security.
+Related PPC Land coverage
+- Amazon makes its 1.1 trillion-parameter Ergo model free to download - File sizes and licence terms of a large open-weight release.
+- Mistral 5 is free to run, until revenue passes $1bn - How a licence can limit downloadable weights.
+- Getty loses UK appeal against Stability AI over Stable Diffusion downloads - Why the court found no copy in the weights.
+- Hugging Face could face $50,000 fines over anonymous Chinese AI downloads - A US bill on registering downloads.
+- Kelly bill would let federal examiners halt AI model training for 72 hours - Proposed duties on weight security.
+- Blumenthal bill would make AI developers pay when agents harm third parties - Who answers for a modified model.
+- Anthropic faces open-weights ban accusations as 77 firms sign letter - The argument over publishing weights.
+- Ecosia drops Mistral AI for open models, citing a 1-year quality gap - A customer switches to open weights.
+- How X's algorithm silently kills your links without explicitly penalizing them - Code published without its weights.
+- AI privacy tests on 1,000 records can miss several exposed people, RISE finds - What shared weights may reveal about individuals.
+- Model parameters - What a count in billions says about cost and quality.
+- Explaining regurgitation - When a model repeats its training material.
+- Explaining inference - What happens when the weights are used.
+Summary
+Who. Produced by AI developers such as OpenAI, Meta,

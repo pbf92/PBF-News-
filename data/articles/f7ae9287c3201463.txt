@@ -1,0 +1,74 @@
+URL: https://ppc.land/hmac/
+TITLE: HMAC
+OUTLET: PPC Land
+
+HMAC is a short code calculated from a message and a secret key, sent along with the message so that the recipient can check it. If the code matches, the message came from someone who holds the key and nobody has altered it on the way. The letters stand for hash-based message authentication code, although US standards prefer "keyed-hash".
+It exists because data that arrives over the internet carries no proof of origin. Anyone who learns the web address where a shop receives its order notices can send a false one. A plain hash, the fixed-length fingerprint produced by formulas such as SHA-256, does not help, because the forger can calculate that too. HMAC adds the one ingredient the forger lacks.
+How the check works
+Both sides must hold the same key before anything is sent. It is usually a long random string, copied once from a settings page. After that:
+- The sender runs the message and the key through the HMAC formula and gets a code, often called a tag or a signature.
+- The message and the code travel together. The key does not travel.
+- The recipient repeats the calculation on the message that arrived, with its own copy of the key.
+- It compares the two codes. A match is accepted and anything else is rejected.
+Take a conversion report that reads "order=1001&value=49.90" and the key "harbour-lane-42". With SHA-256 inside, the HMAC starts 0fabd223 and runs to 64 characters. Change the value to 99.90 and it starts 783a3fad. Nothing in the second code hints at how small the edit was, and without the key nobody can produce the right one.
+The message itself stays readable. HMAC proves origin and integrity but hides nothing.
+Inside the formula
+The obvious shortcut is to put the key in front of the message and hash the two together. With many common hash formulas, SHA-256 among them, that is unsafe. An attacker who has seen one valid code can add text to the end of the message and work out a new valid code, without ever learning the key. The trick is known as a length extension attack.
+HMAC closes the gap by hashing twice. The key is first padded to a fixed block, 64 bytes for SHA-256. One altered version of that block is hashed with the message. A second version is then hashed with the result. The outer pass covers the inner one, so there is nothing to extend.
+Any suitable hash can be used, and the name records which: HMAC-SHA256 is the usual choice today, while HMAC-SHA1 and HMAC-MD5 survive in older systems. According to the original specification, the key should be random and at least as long as the hash output, which means 32 bytes for SHA-256. The code may be cut short to save space, but the authors recommend keeping at least 80 bits.
+Where advertising uses it
+Order and lead notices. A webhook is an automatic message that one system sends another when something happens. Shopify attaches an HMAC to each one it delivers over the web, calculated from the raw message and the app's client secret.
+Calls to ad platforms. An access token, the long code that lets software act on an account, can be stolen. Meta therefore accepts an extra value called appsecret_proof, which is an HMAC of the token made with the app's secret. A developer can make it compulsory, so that a stolen token is useless by itself. Meta also signs the data deletion requests it passes to developers with HMAC-SHA256.
+Auction prices. When a bidder wins an impression through Google's Authorized Buyers, the winning price can come back through a web address that others may see. Google hides it with one HMAC and protects it with another. Each bidder has two keys of 32 bytes. The first produces a mask that covers the price, and the second produces a four-byte check. This is an unusual case in which HMAC also conceals.
+Publisher identifiers. The IAB Tech Lab's Trusted Server, software that publishers run on their own domains, builds its Edge Cookie from an HMAC of the reader's IP address and a secret chosen by the publisher, plus six random characters. Here the code is not checking a message. It turns an address into a label that outsiders cannot recreate.
+The key decides who can recognise the label. The project's design document says publishers that share a passphrase will get the same code for the same reader, while those with different ones get unrelated codes. Whether sites can be linked comes down to who has been given a password.
+Few marketers handle any of this directly. On the buying side it falls to the developer who connects the shop or runs the bidder. On the selling side it is the platform or the publisher's technical staff.
+From a 1996 paper to a federal standard
+Mihir Bellare, Ran Canetti and Hugo Krawczyk presented the design at the Crypto conference in 1996. Engineers were already mixing keys into hashes in improvised ways, and the three supplied a version with a mathematical argument behind it. Their specification for the internet, RFC 2104, followed in February 1997.
+The US standards body NIST adopted HMAC as FIPS 198 on March 6, 2002, and issued the current edition, FIPS 198-1, in July 2008. It now wants to withdraw that text and move the content to a new document, SP 800-224. A draft appeared on June 28, 2024. As of December 2026 NIST's project page still describes the final version as expected. The proposal moves the text to a new home and does not retire the method.
+The design has aged better than the hashes inside it. Collisions, meaning two files with the same fingerprint, can be produced for MD5 in seconds. Yet a 2011 review found that attacks on HMAC-MD5 did not indicate a practical vulnerability, while advising against it in new designs. The secret key denies an attacker the free hand that collision-hunting needs.
+What it does not protect
+Either side could have made it. Because both hold the same key, a valid code cannot show which of them wrote the message.
+Copies pass the test. A genuine message sent twice is genuine twice. Common practice is to put a time and a unique number under the code. Google's price scheme carries a timestamp for this reason.
+The key is everything. It has to be stored at both ends, and whoever copies it can forge messages freely.
+Small mistakes break it. The recipient must check the exact bytes that arrived. Software that opens the data and writes it out again may move a space, and then a genuine message fails. The Standard Webhooks specification calls this a very common failure. GitHub warns of the opposite problem: an ordinary comparison of the two codes can leak clues through its timing.
+Short codes are weaker. Google's four-byte check has about 4.3 billion possible values. The 80 bits recommended in 1997 allow some 280 trillion times as many. The price it guards is a few characters in a tracking address, and Google says the scheme was designed to add as little length as possible.
+It does not make data anonymous. A plain hash of a phone number can be undone by trying every number. With an HMAC that fails as long as the key stays secret. But the key holder can still link each code to a person, so under European law the result is pseudonymised, not anonymous.
+This also explains why ad platforms do not use HMAC for customer lists. Matching works only if advertiser and platform get the same code from the same address. A hashed email made with plain SHA-256 meets that test for every platform at once. A secret key would have to be shared with each of them.
+Not the same as
+- Hash. A fingerprint made without a key. Anyone can calculate it, so it can reveal damage but not forgery.
+- Salted hash. A hash with extra text mixed in. The salt is normally stored beside the result, as in password storage, and is not a secret. An HMAC key must be.
+- Digital signature. Made with a private key and checked with a public one. Anyone can verify it and only one party can create it. An HMAC is faster and simpler, but works only between parties that trust each other with the same secret.
+- Encryption. It hides the content and can be reversed with the key. An HMAC cannot be turned back into the message.
+Recent developments
+Belgium's data protection authority put the term in front of a wider public on December 18. It calculated that a hashed national ID number can be recovered in about 0.003 seconds, because only some 36.5 million combinations exist. Where an organisation has to keep the number in coded form, the authority prefers an algorithm such as HMAC. It added that the result is still personal data.
+In one corner of advertising the shared key is losing ground. The Ad Context Protocol, a standard for AI agents that buy and sell advertising, treats HMAC as a deprecated fallback for its webhooks in the 3.x versions. Its working documentation says version 4.0 will remove it in favour of public-key signatures. No date for 4.0 had been set in December. The likely reason is practical: agents that have never met have no safe moment to exchange a secret.
+An older question is still open. Google's price scheme, on a page updated on December 15, 2026, relies on HMAC with SHA-1. NIST wants SHA-1 phased out by December 31, 2030. The deadline applies to US federal systems, not to ad exchanges, and the known SHA-1 collisions do not break HMAC. Google's page mentions no replacement.
+Timeline
+- 1996: Bellare, Canetti and Krawczyk present HMAC at the Crypto conference
+- February 1997: RFC 2104 publishes the specification
+- March 6, 2002: NIST adopts HMAC as FIPS 198
+- July 2008: FIPS 198-1 replaces the first edition
+- March 2011: RFC 6151 advises against HMAC-MD5 in new designs
+- September 2021: The second version of ads.cert, a proposed way to authenticate ad requests, appears; its published code uses HMAC
+- December 15, 2022: NIST sets December 31, 2030 as the end date for SHA-1
+- June 28, 2024: NIST releases the draft of SP 800-224
+- June 23, 2025: NIST asks for comments on withdrawing FIPS 198-1
+- December 18, 2026: Belgium's data protection authority recommends HMAC over plain hashing for coded national ID numbers
+Related PPC Land coverage
+- Belgium's hashed ID numbers can keep a secret for 0.003 seconds - Why short numbers are easy to recover from a plain hash.
+- IAB Tech Lab's Trusted Server is ready for publishers hit by Safari blocks - How the HMAC-based Edge Cookie is generated.
+- Webhook - The automatic messages that HMAC most often protects.
+- Digital signature - The public-key alternative and its uses in advertising.
+- Explaining pseudonymisation - How European regulators treat coded personal data.
+- Hashed email - The unkeyed method behind customer list matching.
+- Password hashing - How salts work and why passwords need slow formulas.
+- Authorized Buyers - The Google programme that returns encrypted winning prices.
+- Meta enhances Developer Platform with new user data deletion requirements - Signed deletion requests for app developers.
+- AdCP 3.3 lets AI agents buy TV spots and print alongside programmatic - The protocol version before the planned removal of HMAC.
+Summary
+Who. Designed by Mihir Bellare, Ran Canetti and Hugo Krawczyk, and standardised by NIST. Platforms such as Shopify, Meta and Google use it with developers, bidders and publishers.
+What. A code calculated from a message and a shared secret key, which shows that the message came from a key holder and was not altered.
+When. Presented in 1996, specified for the internet in 1997 and a US federal standard since 2002.
+Where. In webhooks, ad platform requests, auction price notices and some publisher identifiers.
+Why. A plain hash can be calculated by anyone, so it cannot expose a forger. Adding a secret key makes the check meaningful, for as long as both sides keep the key to themselves.
