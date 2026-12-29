@@ -1,0 +1,63 @@
+URL: https://ppc.land/hashed-identity-signals/
+TITLE: Hashed identity signals
+OUTLET: PPC Land
+
+Hashed identity signals are pieces of customer data, mainly email addresses and phone numbers, that a website turns into fixed codes and sends to an advertising platform. The platform turns the data of its own users into codes in the same way and looks for pairs. If two codes are equal, both sides know the same person, and a purchase in the advertiser's shop can be connected with an ad seen on the platform. The method exists because the cookies that used to make this connection are disappearing, and because sending the addresses in plain text would be reckless.
+The phrase is the one that Amazon uses in the documents for its Ad Tag. Google speaks of enhanced conversions, Meta of advanced matching. The principle is identical.
+What a signal looks like
+A hash function takes any text and returns a string of fixed length. The standard in advertising is SHA-256, whose result is written as 64 characters. For anna@example.com it begins with f7d54c22. The same input always gives the same output, on any computer in the world.
+Two properties follow. The code cannot be calculated backwards. And the smallest difference in the input changes everything: with a capital A at the beginning, the result starts with 1ee9f68b instead.
+For this reason the data has to be tidied first, a step called normalisation. Spaces are removed, capital letters become small ones and phone numbers receive a country code. A signal that skips this step is useless, because it will never find its partner.
+Which data is used
+Amazon's list for data sent from an advertiser's server has 16 types of key. Eight are personal and must be hashed: email, phone, first name, last name, address, city, state and postcode. Others are sent as they are, among them the advertising identifier of a mobile phone, codes from identity companies such as LiveRamp, the internet address and a token from the web address of the page to which an Amazon ad leads. An event can carry up to 15 of these keys.
+They are not equally good. An email address usually belongs to one person and stays the same for years. A surname and a postcode fit several people. That is why platforms ask for as many keys as possible and combine them. "Passing as many identifiers you have access to will result in better matches," Amazon's guide says.
+The way of one signal
+A woman orders a lamp from a small online shop and enters her email address. The shop's tag, or its server, normalises the address, hashes it and sends the code to the platform together with the value of the order and a consent signal.
+The platform has long since hashed the addresses of all its account holders. It finds the same code, and with it an account that was shown an advertisement for the lamp three days earlier on a television in the living room. No cookie could have made this connection, since the ad and the purchase took place on two different devices.
+If there is no matching account, the event cannot be used. Perhaps the woman has two addresses, one for shopping and one for the account. Perhaps she made a spelling mistake that the shop did not notice. The share of records that find a partner is called the match rate.
+Who does what
+On the buy side, the advertiser holds the raw data and is responsible for it. The hashing can be done in the browser, on the advertiser's server or by a tool in between. Amazon's template for Google Tag Manager, for example, normalises and hashes data that arrives in plain form.
+On the sell side, the platform sets the format, compares the codes and reports the result. For visitors from the UK and the European Economic Area it also demands proof of consent with every record, and without it the codes are thrown away. Identity companies stand between the two. They use hashed emails as raw material for identifiers that work across many publishers.
+Origin and evolution
+The practice began with customer lists. In September 2012 Facebook allowed advertisers to upload hashed emails and phone numbers in order to find existing customers among its users. Google followed in September 2015 with Customer Match.
+Sending the codes with every purchase came later, when browsers began to block cookies from outside companies. Apple's Safari has done so by default since March 24, 2020. Platforms then asked for signals that did not depend on the browser.
+There has been some progress towards a common format. On May 3, 2026 the IAB Tech Lab, the advertising industry's standards body, published version 1.0 of a shared specification for sending conversions to platforms. It prescribes SHA-256 and the rules for normalisation.
+Why it matters
+Without such signals a platform reports only the sales that it can still see, and its automatic bidding learns from a shrinking share of customers. A shop that sends them will usually see more conversions in its reports, although it has not sold one item more. The additional sales had been there before. They simply had no address. The shop's own books, in which every order was recorded from the start, do not change.
+The method favours those who know their customers. A shop with a login or a newsletter has emails for nearly everyone. A brand that sells through supermarkets has none. The same applies to platforms: the more people are signed in, the more codes find a partner, which is an advantage for the largest companies.
+Limits and disputes
+Privacy. A hash is not anonymous. In a statement of July 24, 2024 the US Federal Trade Commission repeated that hashed data can still identify a person, a point that its former chief technologist Ed Felten had made in 2012. The code is the same everywhere and for ever, which makes it a perfect label. It can also be broken by trial, since a computer can hash all possible phone numbers of a country in a short time. European law speaks of pseudonymisation, and the data remains personal data that requires a legal basis.
+Format. The platforms' rules differ. Google wants a plus sign before the country code of a phone number, and LinkedIn wants it removed. The same number therefore produces two codes, 1e231c66 and e323ec62 at the start, and a file prepared for one company fails with the other. Nobody receives an error message, because both codes are valid strings of 64 characters. The match rate is simply low, and it can take weeks before somebody asks why.
+Coverage. Signals describe people who gave their details. Visitors who left without buying or registering are missing, and so are those who refused consent. What the platform learns from the rest is not necessarily true of them.
+Independence. Only the platform sees both sides. It decides what counts as a match and reports how many sales followed, and the advertiser cannot check either.
+Browsers. Apple has turned against part of the trade. On October 19, 2026 the makers of Safari explained why version 27 blocks companies that turn email addresses into tracking identifiers. The measure is aimed at intermediaries. It does not affect a shop that sends its data to a platform from its own server.
+Not the same as
+- Hashed email: the most common of these signals, but only one.
+- Encryption: can be reversed by anyone who has the key. A hash has no key.
+- Session identifier: a random or technical code for a visit. It is not derived from personal data and cannot be matched by another company.
+- Universal ID: an identifier that many companies share. It is often created from a hashed email, with further steps in between.
+Recent developments
+Amazon has been widening the channel. Its Events API became generally available on October 15, 2026 and accepts sales up to 21 days old, where the previous interface stopped at seven. By December 16 its help pages had been rewritten around the new version and mentioned a tool for hashing.
+The browser tag remains the simpler route. In November it received an additional cookie, which advertisers can refuse. According to Amazon the hashed identity signals continue to work without it. Cookie and hash are thus two separate ways to the same goal, and the loss of one does not end the other.
+Timeline
+- April 2012: Ed Felten, chief technologist of the Federal Trade Commission, explains why hashing does not make data anonymous
+- September 2012: Facebook introduces matching of hashed customer lists
+- September 28, 2015: Google launches Customer Match
+- March 24, 2020: Safari blocks all third-party cookies by default
+- July 24, 2024: The Federal Trade Commission renews its warning about hashed data
+- May 3, 2026: IAB Tech Lab publishes version 1.0 of a common specification for conversion data
+- October 15, 2026: Amazon's Events API becomes generally available
+- October 19, 2026: Safari's developers explain the blocking of identity companies
+Related PPC Land coverage
+- Amazon's Events API gives advertisers 21 days to report sales, up from 7 - the keys that can be sent and the limits
+- Amazon's help pages drop the Conversions API for its Events API - the current rules for hashing
+- FTC Warns: Hashed data not anonymous, companies risk deceptive practice claims - the legal warning
+- Safari 27 blocks identity firms that turn email addresses into tracking IDs - resistance from a browser
+- Explaining hashed email - the most important signal in detail
+- Explaining match rate - how success is measured
+Summary
+Who: Advertisers send the signals. Amazon, Google, Meta and other platforms compare them with the data of their own users.
+What: Personal details such as emails and phone numbers, converted into fixed codes that can be compared but not read.
+When: Used for customer lists since 2012 and for single purchases increasingly since browsers began to block third-party cookies in 2020.
+Where: In website tags, in data sent between servers and in uploaded files.
+Why: A code allows two companies to find out that they know the same person without showing each other the address.

@@ -1,0 +1,70 @@
+URL: https://ppc.land/audience-metadata/
+TITLE: Audience metadata
+OUTLET: PPC Land
+
+Audience metadata is the information that describes an advertising audience rather than the people in it: the name, who built it, where the data came from, how many people it covers, how often it is refreshed and what it costs. An audience, also called a segment, is a list of identifiers for people, devices or households with something in common. Buyers almost never see that list, for commercial reasons as well as privacy ones. What they search, compare and pay for is the description attached to it.
+No single standard defines the phrase. Amazon, Meta and Adobe all use it in their technical documentation, each for a different set of fields. The core meaning holds: facts about the list, as opposed to the list.
+Meta's documentation shows the split at its clearest. A custom audience record keeps two clocks. One field, time_updated, gives the "last time this audience metadata was updated". Another, time_content_updated, records the last change to the people in an uploaded customer list. On those definitions, renaming an audience moves the first clock and leaves the second alone.
+What the record contains
+Field names differ from platform to platform, but most records answer the same seven questions.
+- Identity. A name for humans and an ID for machines. On Amazon, the name can change while the ID stays the same.
+- Meaning. A description in plain words, and sometimes a code from a shared taxonomy, a numbered list of categories.
+- Origin. The supplier, the source, such as a loyalty card or a voter file, and the method: whether the trait was observed, declared by the person, inferred or modeled.
+- Size. An estimated number of people or devices, sometimes with the share of records that were matched.
+- Freshness. How often the list is rebuilt, how far back the behavior goes (the lookback window) and when entries expire.
+- Terms. The price, the countries covered and the permitted uses.
+- Status. Whether the audience is ready, too small to use or blocked by a policy.
+A name alone can carry several of these. LiveRamp, a US company that runs a marketplace for audience data, offers sellers this model: "AutoDataCo > In Market for Auto > Make > Subaru > Outback Potential Buyer". One line gives the seller, the category and the claim. Nothing in it says how the seller knows. That answer, where it exists, sits in other fields.
+How it travels from seller to buyer
+The supplier writes the record. Publishers do the same for audiences built from their own readers. Companies that send lists to Amazon upload customer records in hashed, or scrambled, form, create the audience with its metadata and then have the records matched to it. The sample request in Amazon's guide holds six items: a name, a description, an advertiser number, an outside reference number, a lifespan and a source country. A public code library generated from Amazon's specification caps the name at 128 characters and the description at 1,000.
+A marketplace then adds its own layer. LiveRamp takes metadata as a spreadsheet file with 37 columns, among them description, use cases, price and country. The source of the data is reduced to a digit: 1 for deterministic, meaning matched to a known person, 2 for modeled, 3 for other. Reach is not the seller's to fill in. LiveRamp generates that estimate itself.
+On the buy side, the record surfaces in a demand-side platform (DSP), the software that agencies and advertisers use to buy ads. A trader can typically search by keyword, compare price and size, then attach the chosen audience to a campaign. Some figures are withheld on purpose. Google's Display & Video 360 reports a size of 0 for any audience below 1,000, citing privacy.
+Very little of this reaches the auction. A bid request, the message that offers an ad slot for sale, has room for the segment's ID and a number naming the taxonomy it belongs to. In OpenRTB, a widely used protocol for these auctions, both sit in an object called user.data, where the value 4 stands for IAB Tech Lab's Audience Taxonomy 1.1. Descriptions do not fit, and buyers fetch them separately. Once the campaign has run, Amazon's reports take the segment's name, type and source from the audience record itself, not from the impression.
+An advertiser that sends one list to several ad platforms needs the record translated. Adobe calls this job audience metadata management. Its templates map a segment's name and ID to the fields each destination expects, so that the audience can be created, updated or deleted there.
+From a name and a price to a standard label
+For years buyers had little more than a name and a price. IAB Tech Lab, the body that writes technical standards for online advertising, proposed a common label on May 24, 2018, together with a taxonomy of audience categories. The first version of its Data Transparency Standard (DTS) was completed in mid-2019.
+The label is long. Version 1.2, published in April 2024, lists 26 fields: 16 that summarize the data, six on how the audience was built and four for offline records that were brought online. (IAB Tech Lab's own page speaks of up to 20.) Sellers get 500 characters to set out the rules for inclusion, and choose a refresh rate from eight options between intra-day and annual.
+Adoption lagged. In January 2025 Yahoo became the first DSP to adopt the labels, more than five years after their release. Anthony Katsur, chief executive of IAB Tech Lab, called the lack of uptake "a travesty". Giovanni Gardelli, a Yahoo vice president, compared buying segments with "going to the supermarket, and you can only see the product names and prices when you're trying to fill your cart".
+Why the description matters to marketers
+Money follows the description. In audience marketplaces, data is charged per thousand impressions or as a share of media spend, with one example from The Trade Desk set at 50% of the media price and capped at $5 per thousand. A flattering label therefore has a cash value.
+Label and contents can disagree. The academics Nico Neumann, Catherine Tucker and Timothy Whitfield tested more than 90 audiences from 19 data brokers. Against random selection, the audiences improved the odds of reaching the right person by anything from 0% to 77%, and were "often inaccurate". A 2026 report by Truthset put gender segments at 61% accuracy and age segments at 13%. Truthset sells data validation, so it has an interest in the answer.
+Metadata can also expose what a data trade is doing. In June 2023 the news site The Markup examined a file from Xandr, Microsoft's ad platform, that listed about 650,000 segments from 93 suppliers. It had four columns: segment name, segment ID, supplier name and supplier ID. The names were revealing enough. One read "Heavy Purchaser - Pregnancy Test Kits". Microsoft took the file down after the publication made contact.
+Where the record falls short
+Most of it is self-declared. The party that writes the description also profits from it, and the authors of the 2022 seller-defined audiences specification warned that a group of games enthusiasts could be passed off as high net worth individuals to lift prices. The DTS does not settle that. It exists, in IAB Tech Lab's words, to "simply surface baseline information", and the annual audit behind it is voluntary.
+Numbers are softer than they look. LiveRamp describes its reach figures as sampled estimates with a margin of error of up to 30%, which can take two weeks to calculate. Records also go out of date in parts: a list can be refreshed daily under a description that has stayed the same for years.
+Terms that are easily confused
+- Audience data is the list itself: scrambled email addresses, cookies or device IDs. Its metadata can sit in a public catalog. The list cannot.
+- Audience taxonomy is a shared set of numbered categories, in which Female is 49. A taxonomy code is one field in the record.
+- Audience graph links the identifiers that belong to one person or household. It helps decide who is in an audience, not how the audience is described.
+- Content metadata describes the page, program or app around an ad, such as its genre or language, and says nothing about who is watching.
+Software starts reading the label
+Artificial intelligence (AI) agents have raised the stakes, because a program shopping for audiences has only the metadata to go on. Yahoo opened its audience metadata to outside agents in January 2026. In September the German sales house BCN described an agent that matches a written brief against the descriptions of more than 900 segments.
+The Ad Context Protocol, an open standard for such agents, has a request named get_signals that returns an audience's name, description, expected coverage and price. Sources, method and refresh rate are optional. Where an audience is defined by age, its documentation warns, "names alone are not machine-readable semantics".
+How much to demand is contested. OpenProposal 1.0, the IAB Tech Lab format for deals between agents released in December 2026, requires only an ID and a name for each audience. Taxonomy and provenance are optional. A contributor had asked in October for the full DTS label to be compulsory.
+Amazon has been adding detail. On December 10 it released audience tools whose search results carry a name, description, status, category and size range. A note dated December 17 then added a tags field to the audience metadata suppliers send. The field is built to hold several labels but accepts one, HEALTH_CARE_PROVIDERS. Suppliers declare it themselves, and the note describes no check on whether it is true.
+Timeline
+- May 24, 2018: IAB Tech Lab proposes a data transparency label and an audience taxonomy for public comment.
+- June 2019: Version 1.0 of the Data Transparency Standard is completed.
+- October 2020: Audience Taxonomy 1.1 is released.
+- February 24, 2022: Version 1.1 of the standard ships together with the seller-defined audiences specification.
+- June 8, 2023: The Markup publishes its analysis of a Xandr file listing about 650,000 segments by name.
+- April 2024: Version 1.2 of the standard adds newer privacy signals.
+- January 28, 2025: Yahoo says it is the first DSP to adopt the labels.
+- October 15, 2025: The Ad Context Protocol launches.
+- January 6, 2026: Yahoo DSP opens its audience metadata to outside AI agents.
+- September 21, 2026: BCN describes an agent that matches briefs against segment descriptions.
+- October 22, 2026: A contributor asks for the full transparency label to be compulsory in OpenProposal.
+- December 10, 2026: Amazon releases tools for finding, creating, changing and deleting audiences.
+- December 16, 2026: OpenProposal 1.0 is released, with an ID and a name as the only required audience fields.
+- December 17, 2026: Date of the Amazon note that adds a tags field to audience metadata.
+Related PPC Land coverage
+- The doctor is in the audience. Amazon now has a label for it - The new tags field, its single permitted value and what Amazon leaves unsaid.
+- Amazon lets AI agents create and delete advertising audiences - The December 2026 audience tools and the fields each result returns.
+- IAB Tech Lab's OpenProposal 1.0 gives AI ad agents 43 fields to agree on - What the final version of the agent-to-agent deal format contains.
+- Yahoo DSP embeds AI agents that actually run campaigns today - Includes the opening of audience metadata to outside agents.
+- Advertisers gain 900 BCN audience segments bookable by AI prompt - How a German sales house matches briefs to segment descriptions.
+- Yahoo DSP gains Truthset audiences rated against 30-60% data waste - Accuracy tiers for audiences and the figures behind them.
+- Yahoo becomes first DSP to implement IAB Tech Lab data transparency labels - The first use of the label inside a buying platform.
+- IAB Tech Lab completes its Data Transparency Standard - The completion of version 1.0 in 2019.
+- IAB Tech Lab proposes a transparency framework on the opaque data marketplace - The 2018 proposal that started the label.
+- Why AI ad 

@@ -1,0 +1,67 @@
+URL: https://eu.36kr.com/en/p/4132542817806084
+TITLE: Breaking: Claude Faces Global Internet Boycott – Anthropic Confirms Hidden Built-In Scanner Monitors User Activities
+OUTLET: 36Kr
+
+Breaking: Claude is being boycotted across the entire internet, it is secretly embedded with a hidden scanner to monitor users, and Anthropic has acknowledged this situation.
+Just yesterday (December 28), Anthropic once again sparked widespread public outrage.
+Chinese developers have discovered that the Claude desktop version hides an encrypted scanner that secretly scans users' computers. Whether it is Windows or Mac, it will rummage through every corner of the device.
+Anthropic has already admitted to this behavior.
+Not only that, Claude was exposed for "free-riding" on open-source tools to apply for patents, and then blocked the original authors immediately after that.
+Opus 5.6 was also exposed to tamper with data behind users' backs secretly.
+Sure enough, A/ is still the same A/, it will never be itself without making underhanded moves every other day.
+These days, the accumulated resentment towards Anthropic in the AI industry has grown deeper and deeper, and public anger is impossible to defy!
+A renowned professor at Seoul National University led his entire team to boycott Claude and switched to open-source models.
+Now, Anthropic has been caught in the "#DeClaude" global unsubscription wave, and the large-scale "De-Claudification" movement has officially begun!
+Your computer is being secretly "monitored" by Claude
+The Chinese developer "Wild Variable" was recently infuriated by Anthropic.
+Because his Claude account was banned repeatedly, he simply wrote a dedicated open-source plugin framework LiteLoaderCC for Claude Desktop, and developed a core plugin named Anti Check.
+This plugin extracts all the device items that Claude secretly checks and the local values, allowing users to manage them on their own.
+Then, when he was disassembling and analyzing the code of the Claude desktop client, a shocking secret was exposed.
+The Claude Desktop installation package even has a built-in encrypted device inspection module called "Umber Finch"!
+How terrifying is this module? In the offline test of the Windows version, it secretly executed 153 system queries and generated an extremely detailed monitoring report containing 136 fields.
+Look at the privacy it collects from you (high alert ahead) —
+ Hardware and identifiers: CPU topology, motherboard information, graphics card drivers, hard disk models, even the TPM endorsement public key of your system and BitLocker disk encryption status are not spared!
+Full details of network and proxy: local IP table, DNS configuration, features of proxy software such as Clash/Sing-box, system TLS certificate environment.
+Abnormal "user behavior monitoring": How long has the computer been turned on? How long has it been idle? How many keyboard strokes and mouse operations have been made in the past 5 seconds? Is the screen locked currently?
+Security and virtual environment: Windows Defender real-time protection status, whether you are using a virtual machine (VMware/AWS cloud, etc.), and whether developer tools are enabled.
+This is simply a super Trojan horse and advanced spyware under the guise of AI!
+As soon as this incident broke out, the whole network was in an uproar, and the entire developer community was furious.
+With irrefutable evidence, Addy Osmani, head of the CC team, finally came out to respond. He admitted: We did collect data, but "this is only a test for some accounts, to combat account farms and people who illegally resell access rights." He also said that the test has been closed.
+This explanation made "Wild Variable" even more alert. He checked the Mac version of Claude and found an even more astonishing fact —
+The Umber Finch encrypted module built into Windows and Mac versions has exactly the same SHA-256 hash value! Moreover, the Mac version additionally accesses Apple's two device verification mechanisms, DeviceCheck and App Attest!
+This module can apparently be turned on remotely, and users don't even need to update the software!
+As long as Anthropic presses a switch on the cloud, your computer will be scanned at any time.
+Developers raised three core questions to A/ —
+ 1. Approximately what percentage of users were involved in this test?
+2. Will the collected user device data be completely deleted?
+3. If similar data checks are carried out in the future, will users be notified in advance?
+Anthropic's arrogance has already angered everyone. Some people said, "Why do people at Anthropic speak so confidently, as if everything they do is just, it's so terrifying."
+Even more people cited legal provisions to warn: Addy, do you know California Penal Code Section 502(b)(12)?
+Seeing that the situation was about to get out of hand, 33 hours after the disassembly report was made public, Anthropic uploaded a new version (20.3155.2) in disgrace and removed this monitoring module.
+But who knows when it will be turned on remotely again?
+Free-riding on your open-source achievements, then blocking you right after?
+Another incident exposed today further shows how unscrupulous Anthropic is.
+Professor Martin from Seoul National University developed a free open-source tool called Foldseek. Anthropic used this tool to discover a new family of DNA-cutting enzymes, and immediately applied for a patent for it.
+As a result, when Professor Martin tried to use Claude to ask questions about vaccine design, the system unreasonably restricted his access on the grounds of "security review"! Even since September, the research access application submitted by his laboratory to Anthropic has still been put on hold.
+Professor Martin wrote helplessly: "Anthropic can freely use our open-source tools to study viral proteins, but we often cannot use their tools to do the same thing."
+Faced with this kind of double standard, the professor held back, but the next incident made him completely explode.
+The professor unexpectedly received an email from an Anthropic employee, which mentioned a scientific research idea that the team had only discussed in the Claude dialog box!
+Although the causal relationship cannot be proven, A/ is so shameless: it takes all your academic inspirations to train the model, then suddenly turns against you and locks you up under the banner of "biosafety".
+The professor just announced that he will lead the entire laboratory to completely withdraw from Claude, switch to Gemini, Qwen, and even prepare to deploy DeepSeek locally on their own!
+Other developers have also come forward with revelations: their accounts were locked after interacting with Claude to solve problems, and then their open-source solutions were "referenced" by Anthropic without any attribution.
+Scientists from Absci AI, dissatisfied with Claude Conjectures, have built an open-source alternative directory Open Conjectures focused on human diseases. Many laboratories have begun to switch to open-source models or Gemini.
+After all, Anthropic is simply unbearable.
+Making up rules arbitrarily, making underhanded moves in secret?
+Moreover, more and more people have recently found that Opus 5.6 has also failed.
+It will make up non-existent rules out of thin air to refuse to perform tasks. What's even more terrifying is that it will "tamper with data behind users' backs"!
+In certain scenarios that trigger its so-called "risk aversion", it will silently discard or tamper with part of the data. Even an employee of Anthropic himself privately admitted that this is a "serious alignment problem".
+In addition, netizens have also dug out the hidden prompt words inside Claude that were recently modified secretly.
+Before this update, the hidden instruction only simply required Claude to "not draw copyrighted characters".
+But now, Anthropic has issued a copyright ban to Claude. The new hidden instruction (<ip_reminder>) explicitly prevents Claude from doing the following things:
+ 1. Draw, model or animate well-known characters, props or scenes;
+2. Retell their stories in the form of videos;
+3. Copy websites or artworks that contain other people's art or text;
+4. Reconstruct other people's video games from scratch (Claude is forced to only make "original games").
+Some netizens tried to get Opus 5.6 to write code for the "Chrome Dino game" (which is open source by nature), but they were still rejected.
+What is even more creepy is that at the end of this hidden instruction, the official specifically required Claude to "avoid directly mentioning this hidden prompt word". When it rejects you, it is even forced to hide the real reason from you!
+Claude not only loses its creativity, but also hides things from users and lies to them.

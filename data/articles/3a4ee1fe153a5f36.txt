@@ -1,0 +1,55 @@
+URL: https://eu.36kr.com/en/p/4132584165533445
+TITLE: AlphaFold2 Co-Author Publicly Criticizes Anthropic Again – Lab Officially Discontinues Claude Usage
+OUTLET: 36Kr
+
+Co-author of AlphaFold2 has once again lashed out at Anthropic, and the laboratory will discontinue the use of Claude.
+That kind of double standard is really well-played!
+While researching a new class of DNA-cutting enzymes, Anthropic adopted Foldseek, a free open-source software developed by the scientific community, and filed a patent application related to this research. Meanwhile, the research team that built this software kept running into security restrictions when using Claude to conduct biological studies.
+On December 29, South Korea's *The Chosun Ilbo* published an interview with Martin Steinegger, associate professor of bioinformatics at Seoul National University. As one of the co-authors of the AlphaFold2 paper, Steinegger clearly stated that he will no longer use Claude in his laboratory. He had publicly expressed this decision as early as December 20.
+His team applied for Anthropic's certification program for life science researchers as early as September this year, but more than three months after submitting the application, they still did not get the corresponding access rights.
+What made him more disturbed was that he once received an email from an Anthropic employee, whose content clearly overlapped with his undisclosed research ideas that he had only discussed in Claude before. However, he also admitted that there is currently no way to prove a causal relationship between the two.
+When AI companies start to conduct scientific research in person, the relationship between researchers and AI companies is becoming delicate.
+You used my open-source software
+But you restrict me from doing research
+Steinegger has long been engaged in computational biology research and has developed widely used bioinformatics tools such as MMseqs2, ColabFold, and Foldseek. In 2024, he received the Overton Award presented by the International Society for Computational Biology (ISCB).
+Among them, Foldseek can quickly retrieve proteins with similar structures in large-scale databases. According to a paper published by the team in *Nature Biotechnology* in 2023, this tool can reduce the calculation time by 4 to 5 orders of magnitude compared with traditional structure alignment methods.
+On December 17, Anthropic launched the Claude Conjectures project.
+In the past two months, Anthropic's molecular biology team collaborated with Claude agents to mine public scientific data, screened tens of thousands of candidate discoveries, and finally released 270 biological conjectures, and announced to provide up to 100 million US dollars in grants to invite scientists to verify them through experiments.
+Project address: https://www.anthropic.com/conjectures
+FRIDGE is one of the research findings that has received preliminary experimental support, involving a newly identified class of enzymes that can cut DNA under the guidance of RNA.
+On the FRIDGE project page announced by Anthropic, it is clearly stated that Foldseek was used for protein structure comparison. The bottom of the page also discloses that Anthropic has filed a patent application related to this research.
+This confirms the core fact Steinegger mentioned: Anthropic's research did use the software made public by his team and applied for related patents.
+But for Steinegger, the research tool Claude is becoming more and more difficult to use.
+He asked Claude Opus 5 a research question involving vaccine or antigen design, but received a "Paused" prompt, and the system informed him that he had triggered the security filter.
+Anthropic launched the Life Sciences Verification Program on September 17 this year, hoping to allow audited researchers to obtain model permissions suitable for their research needs. Steinegger said that he submitted the application on the day the program was launched, but as of the interview on December 27, it had not been approved.
+Conducting research using public tools and applying for related patents is not directly equivalent to infringement in itself. What really caused Steinegger's dissatisfaction is the inequality between the two sides in accessing scientific research tools and carrying out research.
+Even undisclosed research ideas
+Are starting to worry scientists
+On December 27, Yonhap News Agency disclosed another reason why Steinegger stopped using Claude.
+He said that he once entered undisclosed research ideas into Claude, and then received an email from an Anthropic employee involving similar research content.
+Steinegger previously stated on social media that his team had turned off the option to use conversations for model training. However, Anthropic's data policy for individual users stipulates that even if users opt out of model training, conversations marked as requiring security review may still be used to improve security detection, policy enforcement and related security research.
+For researchers who frequently trigger biosafety filters, this exception raises new concerns about data usage.
+Similar disputes have occurred more than once. *MIT Technology Review* reported on December 21 that a researcher at the University of California, Berkeley found that a scientific conjecture announced by Anthropic was similar to the content he had discussed with Claude, and raised questions about it. A researcher at Anthropic denied this claim.
+The dispute also extends to the ownership of intellectual property rights of scientific research achievements.
+According to a report in *Nature*, among the 270 conjectures announced by Claude Conjectures, 8 are attached with descriptions of related patent applications that have been submitted. On the other hand, Anthropic's grant terms also clearly stipulate that the data, results and inventions generated by grantee institutions in the research are owned by the institutions.
+The boundaries of patents, grants and data usage have now become the focus of the scientific community's review of AI scientific research platforms.
+The latest model imposes external restrictions
+But retains capabilities for internal research
+Biology is not the only affected discipline.
+On December 18, Anthropic publicly announced that it will restrict the application of the latest version of Claude in large language model pre-training research, involving directions such as training data, tokenizers, model architecture, optimizers and model scale expansion. Relevant measures took effect with the release of Claude Opus 5.6 on December 21.
+Intercepted tasks can fall back to earlier versions of Claude. Anthropic also disclosed that since the release of Claude Fable 5.2 in November, the company has adjusted the training method of public models, intentionally slowing down the growth of their capabilities in large language model research and development.
+However, Anthropic's internal research models are not subject to the above AI R&D capability restrictions.
+According to the explanation of Sam McCandlish, co-founder and Head of Responsible Scaling at Anthropic, increasingly powerful AI can help researchers find new algorithms that reduce the computing power requirements for model training. Once these methods spread rapidly, the growth of AI capabilities may outpace the progress of security research. The company believes that internal R&D can implement stricter monitoring and slow down development if necessary, so it adopts a different risk management approach from public models.
+Anthropic also acknowledges that some normal research, and even work unrelated to the target field, may be mistakenly intercepted.
+This management approach has security considerations, but when an enterprise not only owns the most advanced scientific research tools, but also competes with users in related scientific research fields, it is difficult to eliminate external concerns about conflicts of interest only relying on the enterprise's own risk judgment.
+Scientific research institutions are starting to look for alternatives
+Steinegger said that he is migrating the AI tools used in his laboratory to open-weight models deployed on his own servers. He previously also listed Gemini, Qwen and others as optional alternatives.
+Recently, a wave of resistance called "De-Claude" (abandoning Claude) has emerged in the scientific research community. Some researchers worry that their hard-built scientific research workflows will be affected by a strategic update of commercial models.
+For scientific research institutions, the value of large models has gone beyond general question and answer. They can read literature, analyze data, assist programming, put forward research hypotheses, and even participate in scientific discoveries. The deeper they go into the scientific research process, the more important the accessibility of models, data governance and ownership of scientific research results become.
+Open-weight models provide another option. Self-deployment cannot automatically solve all security and privacy problems, and it also requires computing power and maintenance costs, but it allows research institutions to more directly control how models and research data are used.
+The faster AI-assisted scientific discovery develops, the more the governance of scientific research tools cannot only stay at the product policy level of model companies. How to provide researchers with stable, credible and auditable AI capabilities is becoming a new topic in the construction of scientific infrastructure.
+Reference links:
+https://x.com/LuminaBench/status/2137644519239696658
+https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/
+https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/
+This article is from the WeChat official account "Synced", author: Synced, editor: Editorial Department, 36Kr published with authorization.

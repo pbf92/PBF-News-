@@ -1,0 +1,78 @@
+URL: https://ppc.land/multimodal-ai/
+TITLE: Multimodal AI
+OUTLET: PPC Land
+
+Multimodal AI is artificial intelligence (AI) that can take in several types of information, such as text, images, sound and video, and relate them to each other in one task. Each type is called a modality. Some systems also produce more than one. The technology exists because much of what people see and hear is never written down. Software limited to text cannot look at a photograph of a shoe, read a chart on a slide or notice an irritated tone of voice.
+The word has reached marketing reports. Since September 24, 2026, Google's Search Console has offered site owners a search type called "multimodal", which counts results reached through a photo or a screenshot.
+How it works
+Computers handle numbers, not pictures or sounds. A multimodal model therefore starts by turning every input into the same currency.
+- Splitting. Text is cut into tokens, short pieces of words. An image is cut into small squares, a recording into brief slices, and a video into still frames plus its soundtrack.
+- Encoding. Each piece becomes a list of numbers that stands for its content. Training brings related items together, so a picture of a red shoe and the words "red shoe" end up with similar numbers.
+- Combining. The model weighs all the pieces against one another. That is how the word "this" in a question can be tied to one object in a photograph.
+- Answering. The model produces its output, most often text.
+Inputs can be joined at different points. In early fusion, according to IBM, all types share a common representation from the start. In late fusion, separate models handle each type and only their results are merged. A late-fusion safety tool, for example, would score a video's pictures, speech and caption on their own, then combine the three scores.
+ChatGPT's first voice mode shows what separate parts can cost. One model turned speech into text, a second wrote the reply and a third read it aloud. With GPT-4 the chain took 5.4 seconds on average and lost the speaker's tone along the way, according to OpenAI. GPT-4o, announced on May 13, 2024, was a single model trained on text, images and sound. Its average reply took 0.32 seconds.
+What goes in and what comes out
+A model's inputs and outputs rarely match. Google's Gemini 4 Argon, released on October 13, 2026, accepts text, images, audio, video and PDF files, but returns only text. Meta's Muse Video 2 works in the other direction. It takes a written prompt with up to 20 images, five videos and five audio files for reference, and returns a clip of up to 30 seconds with sound.
+Every input is billed in tokens. Google's documentation sets out the exchange rates:
+- Image. 258 tokens for a small picture, or for each tile of 768 by 768 pixels in a larger one.
+- Audio. 32 tokens per second.
+- Video. About 100 tokens per second at the default low resolution and about 300 at high resolution.
+At those rates a 30-second ad uses about 9,000 tokens in high resolution. Gemini 3.8 Flash, the model in Google's examples, will cost $1.50 per million input tokens from January 1, 2027, double the present rate, so one viewing would come to about 1.4 cents. An hour of video in high resolution, or three hours in low, fills a context window of 1 million tokens, the most the model can hold at once. Other developers count differently. Anthropic divides pictures into squares of 28 by 28 pixels, so an image of 1,000 by 1,000 pixels costs 1,296 tokens.
+Low prices come from skipping. By default Gemini looks at one frame of video per second. In footage shot at 24 frames a second, 23 of every 24 are never seen, and a logo shown for half a second can fall between two samples. Google itself warns that fast action might lose detail.
+Origin and evolution
+One of the earliest examples was speech recognition that watched the speaker's lips as well as listening, according to a 2017 survey by Tadas Baltrusaitis, Chaitanya Ahuja and Louis-Philippe Morency. It was inspired by the McGurk effect: people who hear "ba-ba" while watching lips form "ga-ga" believe they heard "da-da".
+The current generation began on January 5, 2021, when OpenAI presented CLIP. The model learned to match pictures with captions from 400 million pairs collected online. On April 28, 2022, DeepMind showed Flamingo, which joined a vision model to a language model and could answer questions about images after seeing a handful of examples.
+Products followed. GPT-4 was described as multimodal on March 14, 2023, although its image input was not yet open to the public. OpenAI announced voice and image input for ChatGPT on September 25 of that year. Google introduced Gemini on December 6, 2023 as "natively multimodal", meaning trained on several types from the start instead of stitched together from parts. The launch was marred by a demonstration video that seemed to show a live conversation. Google admitted that it had been made with still images and typed prompts.
+In search, Google's AI Mode began to accept images on April 7, 2025.
+Why it matters for marketers
+Search. People increasingly ask with a camera. Google Lens passed 50 billion queries a month in 2026, up from nearly 20 billion in October 2024. Search Console shows which pages appeared for such searches, but not what the person was looking for.
+Placement. An ad can be matched to a scene instead of a programme title. In June 2025 Magnite, which sells ad space for publishers, added technology from Anoki that reads pictures, dialogue and music in streaming television.
+Brand safety. In October 2025 the Media Rating Council, a US body that audits measurement, restricted the phrase "brand safety" to services that examine images, video and audio. Checking text and keywords is no longer enough to use the label.
+Measurement. YouTube's brand pulse report, announced on October 9, 2025, looks for logos, product shots and spoken mentions, including those no brand has paid for. "If a creator uses or mentions your product in passing, we recognize it and capture it," said Romana Pawar, senior director of product management for YouTube Ads.
+Creative. Google Ads makes video from text and pictures in Asset Studio. Other tools judge finished work. Google's ABCDs Detector, released in September 2024, checks a YouTube ad for 23 features, with a warning that human review may still be needed.
+Limitations and disputes
+Seeing is still weak. "When we turn images into token representations, we inherently lose some information from the image," Ani Baddepudi, product lead for Gemini's vision features, said in July 2025. Researchers at Auburn University and the University of Alberta gave four leading models simple tasks in 2024, such as counting where lines cross. The average score was 58.57%, against an expected 100% for people. Newer systems still struggle. On a separate test of basic perception, published by Moonshot AI in 2026, none of the leading models reached 60%.
+Ads are hard to read. A 2025 study called AdsQA used 1,544 video ads. Its best model, Gemini 2.5 Pro, scored 35.9 on the strict scale, against 51.3 for people. Questions about how an ad persuades were the most difficult.
+Pictures can carry orders. In March 2021 a paper note reading "iPod" was enough to make CLIP take an apple for a music player. In August 2025 the security firm Trail of Bits hid instructions in images that became readable only when the software shrank them, and used them to extract calendar data through a Google tool. A 2026 experiment with AI shopping agents changed nothing but a product's picture. The product had been chosen 10% of the time. That rose to 76.67%, although showing a low customer rating cut it to 23.33%.
+The word is stretched. Google has used it in at least two ways. Its May 2026 report said more than one in six AI Mode searches in the US were multimodal, counting voice, image and video. Search Console counts only searches that include an image. By the first measure a spoken question qualifies even though it uses a single modality.
+Access varies. Meta said in July 2024 that it would withhold its next multimodal model from the EU, blaming the "unpredictable nature of the European regulatory environment".
+Not the same as
+- Large language model. Software trained on text to predict more text. Many now accept images too, but size does not make a model multimodal. Amazon's Ergo, with 1.1 trillion parameters, handles text only.
+- Generative AI. Software that creates content. A multimodal system may create nothing, for instance when it only labels scenes in a film.
+- Optical character recognition. Turning pictures of text into characters. It is one narrow task that multimodal models have absorbed.
+- Multichannel marketing. Reaching customers through several media. The word there describes the campaign, not the software.
+Recent developments
+December 2026 brought several releases. OpenAI said on December 11 that GPT-6.3 Astra could for the first time "perceive motion and sound directly", catching details that transcripts and single frames may miss. A day earlier, Google's Search Live had begun to show lists, steps and links on screen while it speaks. On December 21 two Nielsen units presented a system that describes television scene by scene, with LG as its first partner. The test has no published date.
+Samsung today said that televisions would need "multimodal intelligence" to understand life at home. Its editorial did not say which inputs that would involve, and mentioned no camera, microphone or sensor.
+Timeline
+- May 26, 2017 - Baltrusaitis, Ahuja and Morency publish their survey of multimodal machine learning.
+- January 5, 2021 - OpenAI presents CLIP, which matches pictures with captions.
+- April 28, 2022 - DeepMind presents Flamingo.
+- March 14, 2023 - OpenAI announces GPT-4, with image input still closed to the public.
+- September 25, 2023 - OpenAI announces voice and image input for ChatGPT.
+- December 6, 2023 - Google introduces Gemini as a natively multimodal model.
+- May 13, 2024 - OpenAI announces GPT-4o, one model for text, images and sound.
+- July 17, 2024 - Meta says it will withhold its next multimodal model from the EU.
+- April 7, 2025 - Google's AI Mode starts to accept images.
+- August 21, 2025 - Trail of Bits publishes its hidden-image attack.
+- October 9, 2025 - YouTube announces its brand pulse report.
+- October 18, 2025 - The Media Rating Council restricts the phrase "brand safety".
+- May 19, 2026 - Google reports that more than one in six US AI Mode searches are multimodal.
+- September 24, 2026 - Search Console gains a multimodal search type.
+- October 13, 2026 - Google releases Gemini 4 Argon.
+- December 11, 2026 - OpenAI releases GPT-6.3 Astra with direct audio and video understanding.
+- December 28, 2026 - Samsung sets out its case for "multimodal intelligence" in televisions.
+Related PPC Land coverage
+- Google Search Console gains Lens and Circle to Search data, without queries - The multimodal search type and what it leaves out.
+- Explaining tokens - The units in which AI models read and bill.
+- Thirty seconds, sound included: Meta's new video model heads for ad tools - What Muse Video 2 accepts, returns and costs.
+- Context window - How much a model can hold at once.
+- Google expands multimodal capabilities in search with AI Mode rollout - The arrival of image questions in AI Mode.
+- Queries over 15 words have tripled on Google, Search chief Liz Reid says - Google's 2026 figures for Lens, voice and image searches.
+- Magnite partners with Anoki to enable scene-level targeting in CTV - Matching ads to moments in streaming television.
+- MRC restricts property-level ad verification from brand safety claims - Why checking text alone no longer counts as brand safety.
+- YouTube introduces brand pulse report to measure paid and organic impact - Finding brands in pictures and speech.
+- Asset Studio - Google's workspace for making images and video for ads.
+- Google unveils ABCDs detector to automate YouTube ad assessment - An AI check of finished video ads.
+- Google reveals Gemini 

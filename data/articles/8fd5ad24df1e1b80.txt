@@ -1,0 +1,74 @@
+URL: https://ppc.land/webhook/
+TITLE: Webhook
+OUTLET: PPC Land
+
+A webhook is an automatic message that one piece of software sends to another when something happens. A person submits a lead form, an order is paid, an email bounces: the system that noticed the event posts a short data file to a web address chosen in advance by whoever wants to know. It exists because the alternative is to keep asking. Without a webhook, a program has to call the other system every few minutes to find out whether anything has changed, and most of the time the answer is no.
+The word sounds more technical than the object. At bottom it is a web address that waits for news.
+Marketers meet it most often in lead generation, where it carries a name and phone number from an advertising platform to a sales team within seconds. The arrangement works in silence, and it also fails in silence.
+How a webhook works
+Two parties are involved. The sender is the platform where the event occurs. The receiver is the business, or a tool acting for it, that runs a small program at a public web address known as an endpoint.
+- Registration. The receiver gives the sender its address, for example https://example.com/hooks/leads, and picks the events it wants to hear about. A shared secret, a kind of password, is usually set at the same time.
+- Event. Something happens, such as a form submission.
+- Delivery. The sender makes an HTTP POST request, the same type of web request a browser uses to submit a form. The body, called the payload, is normally written in JSON, a plain-text format of labelled values.
+- Verification. The receiver checks a signature in the message header to confirm who sent it.
+- Acknowledgement. The receiver answers with a status code. Anything from 200 to 299 means the message arrived. Any other answer, or no answer in time, counts as a failure.
+- Processing. The receiver does its own work with the data, ideally after it has replied.
+The order of the last two steps matters. GitHub, the code-hosting service, allows 10 seconds for a reply before it cuts the connection and records a failure. Shopify, which runs online shops, allows five. A program that writes to a database, sends an email and then answers may run out of time even though everything worked.
+Payloads come in two sizes. A full one contains all the data. A thin one contains only an identifier, which the receiver uses to fetch the record. Meta's lead forms use the thin type: the message carries fields such as leadgen_id, form_id, ad_id and created_time, and the identifier is then exchanged for the answers. Google's lead forms use the full type, posting the answers themselves.
+What it looks like in advertising
+Google's documentation shows the shape of a lead delivery. The advertiser pastes a webhook address and a key into the lead form settings, and each submission arrives as JSON.
+- lead_id is a unique reference, used to spot duplicates, because Google does not promise to deliver each lead only once.
+- user_column_data is the list of answers, such as name, email address and phone number.
+- campaign_id and form_id show where the lead came from.
+- gcl_id is the Google Click Identifier, which allows a later sale to be tied back to the ad click.
+- google_key repeats the advertiser's key, so that the receiver can reject messages from anyone else.
+- is_test marks a trial message.
+Google has since added a "Phone number verified" field for leads that passed a check by text message, which appears in webhook deliveries as well as in downloaded files.
+Leads are one use among many. On WhatsApp's business platform there is no inbox, and incoming customer messages arrive as webhooks that the company's own software must display. The email platform Iterable streams events such as opens, bounces and complaints the same way. Zapier, which links thousands of apps, uses webhooks where an app offers them and checks at intervals of up to 15 minutes where it does not. Online shops send them when an order is placed, paid or refunded.
+Origin and evolution
+The name came from Jeff Lindsay, a software developer who published an essay called Web hooks to revolutionize the web on May 3, 2007. Web hooks, he wrote, "are essentially user defined callbacks made with HTTP POST". Callbacks, in which one program leaves a number for another to ring, were an old idea in computing. Lindsay's proposal was to do it over the ordinary web, with addresses supplied by users.
+It spread without a standard. Payment companies, code hosts and shop platforms each built a version, with different headers, different signatures and different rules for retrying. The CloudEvents project of the Cloud Native Computing Foundation wrote that despite widespread use "there is no formal definition for Web Hooks", and supplied one, including a handshake in which a receiver agrees to be contacted.
+A second attempt, Standard Webhooks, sets out common headers named webhook-id, webhook-timestamp and webhook-signature. The specification recommends payloads under 20 kilobytes, a reply window of 15 to 30 seconds and repeated attempts over several days when delivery fails. Its example schedule runs from five seconds after the first failure to more than three days.
+Why it matters for marketers
+Speed is the first reason. A lead that reaches a call centre in seconds can be phoned while the person is still thinking about the subject. One that waits for a nightly download cannot.
+Retention is the second. Platforms do not keep leads for ever. Meta holds them for 90 days and Google for up to 60. If a webhook stops working and nobody notices until the window has closed, the contacts are gone, although the advertising that produced them has been paid for.
+Measurement is the third. The click identifier in the payload is what later allows a business to report that a lead became a customer. A system that stores the name and drops the identifier has thrown away the link between spending and revenue.
+Limitations and disputes
+Delivery is not guaranteed. GitHub does not resend failed messages on its own, and leaves the receiver to ask for them again. Google tries again only if the receiver reports a fault of its own, with a code in the 500s. Shopify makes up to eight further attempts in four hours, and if failures persist the subscription is removed, so a shop can stop hearing about its orders altogether. Iterable's documentation states that delivery and order are not guaranteed and that duplicates are possible.
+Duplicates. A receiver that did its work but answered too late will be sent the same event twice. Unless it compares identifiers, one buyer becomes two in the reports. The technical word for coping with this is idempotency: processing a message a second time changes nothing.
+Forgery. An endpoint is public, so anyone who learns the address can post to it. The usual defence is a signature. The sender combines the message with the shared secret to produce a code, known as an HMAC, and the receiver repeats the sum and compares. A timestamp prevents an old message from being captured and replayed. Google's lead webhook takes a simpler route and includes the key in the message itself, which proves less because anyone who sees one delivery has the key.
+Overload. A thousand events in a minute mean a thousand requests. A receiver sized for ordinary days can fail during a sale, which is when the messages matter most.
+Visibility. Webhooks appear in server logs as traffic from outside. In November, Google documented that its APIs-Google client, which delivers webhook notifications, ignores the robots.txt file that site owners use to turn away crawlers. The reasoning is that the owner asked for the messages.
+How it differs from adjacent terms
+- An API, or application programming interface, is a set of requests a program can make when it chooses. The receiver of a webhook does not choose the moment. The Standard Webhooks authors call it a "reverse API".
+- Polling is the repeated asking that webhooks replace. It is slower and wasteful, but it recovers by itself after a fault, so careful systems use both.
+- The Conversions API runs in the opposite direction. A business sends its own events to an advertising platform. A webhook usually brings the platform's events to the business.
+- A tracking pixel also reports an event as it happens, but it runs in the visitor's browser and can be blocked there. A webhook passes between servers.
+Recent developments
+AI agents have given webhooks new work. A task handed to an agent may take minutes or hours, and holding a connection open for that long is impractical. The Agent2Agent Protocol lets a client register a webhook and be told when the result is ready. Google's Universal Commerce Protocol uses them for updates over the life of an order.
+Advertising standards have followed. Version 3.3 of the Ad Context Protocol, covered in December, tells receivers to limit the size of incoming messages before checking the signature, so that an oversized file cannot tie up the server. Their absence is also noticed. When Amazon Web Services opened a preview of Claude agents running inside customers' own data centres that month, webhooks were among the features left out.
+The maintenance is being automated too. Meta's developer server for AI agents launched in June 2026 with one thing it could change: webhook subscriptions. An agent can list them, repair them and send a test. It is an odd reversal for a message designed so that nobody would need to check.
+Timeline
+- May 3, 2007 - Jeff Lindsay publishes the essay that gives web hooks their name.
+- June 2015 - Facebook introduces lead ads, whose submissions can be collected by webhook.
+- 2019 - Google introduces lead form extensions in Search as a beta.
+- June 30, 2026 - Meta announces a developer server that lets AI agents manage webhook subscriptions.
+- November 2026 - Google documents that its webhook delivery client ignores robots.txt.
+- December 2026 - Version 3.3 of the Ad Context Protocol adds size limits for webhook receivers.
+Related PPC Land coverage
+- Explaining lead ads - The fields in Meta's lead webhook and the 90-day limit on stored leads.
+- Google's answer to junk leads: SMS passcodes, custom questions and CRM data - Verified phone numbers now show up in webhook deliveries.
+- Google Ads gets a native leads screen that bypasses the CRM tab - Where leads sit when no webhook collects them.
+- WhatsApp Business - A messaging platform whose incoming messages are all webhooks.
+- Explaining Iterable - Email and app events sent out as webhooks, with stated limits on delivery.
+- Explaining Zapier - Instant triggers by webhook compared with timed checks.
+- Google documents 12 existing bots that ignore robots.txt - Includes the client that delivers Google's webhook notifications.
+- AdCP 3.3 lets AI agents buy TV spots and print alongside programmatic - New rules for webhook receivers and signatures.
+- Meta launches Developer Tools MCP, cutting dashboard logins to zero - An agent server whose first write permission covered webhooks.
+- AWS puts Claude inside customers' own data centres - A preview that arrived without webhooks.
+Summary
+Who. Platforms such as Google, Meta, Shopify and GitHub send webhooks. Advertisers, agencies, shops and the tools that connect their systems receive them.
+What. A webhook is an automatic HTTP message, usually in JSON, sent to a chosen web address when an event occurs.
+When. The name dates from May 2007. Efforts to agree a common format came later and remain voluntary.
+Where. It passes from server to server, between the system where something happened and the one that needs to know.
+Why. It replaces constant checking with a single message at the right moment. The price is that a failure can go unseen until the data has expired.

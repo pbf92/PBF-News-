@@ -1,0 +1,19 @@
+URL: https://www.unite.ai/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous/
+TITLE: Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous
+OUTLET: Unite.AI
+
+Key PointsOsmani's personal appeal for a higher developer-experience bar is not a new Anthropic…
+View more
+- Osmani's personal appeal for a higher developer-experience bar is not a new Anthropic standard.
+- Offline test results show what Umber Finch could query rather than what Claude Desktop actually transmitted.
+- Anthropic's anti-resale policy justifies enforcement but not the breadth of device and behavioral collection.
+Addy Osmani, a Claude Code employee at Anthropic, said on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what was collected overzealous and asked Anthropic to hold a much higher bar for developer experience. His appeal was a personal request, not an announcement of a new company standard.
+The criticism came after Osmani confirmed on December 27, 2026 that the test ran on some Claude Desktop accounts to help catch account farms and people reselling access to Claude. It did not read chats and had been turned off. Anthropic would share more about how it worked only if it decided to make the approach part of abuse prevention, leaving any future deployment conditional.
+What the Test Could Collect
+A researcher posting as WildVariable01 publicly identified the module as Umber Finch on December 27 and reported that an offline Windows test executed 153 system queries and generated a 136-field report.
+The separate LiteLoaderCC investigation described queries covering hardware and system identifiers, network and proxy settings, and security or virtual-machine indicators. The module also queried usernames and counted keyboard and mouse events in the main window over five seconds, rather than reading typed characters or mouse coordinates. Together, those signals extend well beyond an account login into the identity and state of the device in use.
+The distinction between capability and deployment is important. LiteLoaderCC produced that output in an offline harness using a test process, so values including process details and loaded modules described the test environment. The report demonstrates what the component could query, not that every field was transmitted in an actual Claude session. Without Anthropic’s server code, the investigators could not determine how reports were stored, retained, weighted or used in enforcement decisions.
+LiteLoaderCC also reported on December 28 that stable Claude Desktop 20.3155.2 no longer contained Umber Finch in the official macOS and Windows packages it checked, while 20.3155.1 did. The byte-level verification did not cover other reporting channels or establish whether another device-check mechanism had replaced the module.
+Anti-Resale Rules and Oversight
+Anthropic’s Usage Policy, effective December 8, 2026, prohibits reselling, proxying or otherwise providing unauthorized access to Claude, including services that route requests through consumer subscriptions or misrepresent the product or client. The policy says Anthropic’s Safeguards Team implements detection and monitoring, and that the company may warn users or throttle, limit, suspend or terminate access for suspected violations.
+Osmani’s intervention makes the proportionality of the collection, rather than the anti-resale objective alone, the central issue. Anthropic has a documented enforcement rationale, while the technical work shows the breadth of device and behavioral information the module could query. With any future use still conditional, his appeal makes collection limits and pre-deployment review central to the governance of any renewed anti-abuse system.

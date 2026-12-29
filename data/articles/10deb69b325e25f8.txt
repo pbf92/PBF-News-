@@ -1,0 +1,28 @@
+URL: https://www.trendingtopics.eu/umber-finch-claude-desktop-spyware-allegations/
+TITLE: Spyware Allegations: What Claude Desktop’s Secret Module Could Do
+OUTLET: www.trendingtopics.eu
+
+This finch sang quite a lot: Anthropic’s Claude Desktop app contained an encrypted module called Umber Finch that could inspect users’ computers and send the results to Anthropic. Users were never told. It was uncovered by LiteLoaderCC, an unofficial project built around an add-on tool for Claude, which published its analysis on GitHub. The word “spyware” has been making the rounds ever since. Anthropic first switched the module off and then removed it from the app.
+What Umber Finch Could Do
+The file, umber-finch.bin, shipped with the app but could not be read without a key. About 30 seconds after login, Anthropic’s server could send that key and start the check. In an offline test on Windows, the developers counted 153 system queries and a report with 136 fields, including:
+- Device identifiers: hardware IDs and keys from the TPM security chip, which can be used to recognize a computer.
+- Security status: antivirus software, disk encryption and Secure Boot.
+- Network: open ports, proxy and DNS settings.
+- User account: Windows usernames and administrator rights.
+- Input: the number of keystrokes and mouse events in the Claude window, measured over five seconds.
+The file was found in the versions for Windows, macOS and Linux, but was only tested in practice on Windows.
+Why Critics Call It Spyware
+- Secrecy: The module was encrypted and unannounced. Anthropic’s privacy policy does mention device data and fraud prevention, but not the check in the desktop app.
+- No choice: Users were not asked for consent, and the developers found no dedicated setting to turn the check off.
+- Remote trigger: Anthropic’s server decided whether and when to run the check.
+- Scope: Antivirus software and open ports have little to do with a chatbot.
+Nadim Kobeissi of security firm Symbolic Software sees it as undisclosed tracking that violates the reasonable expectations of computer owners. He and A.I. critic Gary Marcus openly call it spyware.
+What Anthropic Says
+The company has not yet issued a detailed statement. The case was confirmed by Addy Osmani, who works on Claude Code at Anthropic, in a post on X: it was a test on some accounts to catch account farms and people who resell access to Claude, which is prohibited. Chats were not read, he said. In a second post, he wrote that he had not been involved himself and had pushed for the test to be turned off.
+The background: such accounts can be used to get around country restrictions and to query models on a massive scale in order to train rival A.I. systems. U.S. providers mainly accuse Chinese competitors of this practice, known as distillation.
+The Case Against the Spyware Label
+The module counted keystrokes, but according to LiteLoaderCC it recorded neither the characters typed nor the position of the mouse. By that account, it was not a keylogger. The developers also found no query for chats, although they could not decode every command. Nor could the module be used to control a computer remotely.
+The widely cited 136 fields also come from the offline test and show what the module was able to query. In the only documented live session, the server requested 26 checks, and part of the response was encrypted. The source also has an interest of its own: LiteLoaderCC develops a tool designed to evade detection by Anthropic, and the project’s account was banned. Software company Valletta was able to confirm independently that the file was included in two Windows versions from December and is missing from the latest ones.
+What Remains Unclear
+Anthropic has not said how many accounts were affected, which data was actually transmitted, how long it is stored and whether any accounts were banned as a result. In the E.U., users who want to know can request access to their own data under the G.D.P.R. Older versions still contain the file, and updating to the current version removes it.
+The affair comes at a bad time for Anthropic. Shortly before Christmas, developers called for a boycott under the hashtag #DeClaude because Claude no longer helps with certain A.I. research. Rivals struggle with transparency, too: Mistral informed users about a cyberattack only after 50 days.
