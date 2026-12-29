@@ -1,0 +1,457 @@
+{
+ "date": "2026-12-29",
+ "type": "weekday",
+ "read_minutes": 4,
+ "note": "Prop desk had no Discord posts to check this run; the Fed-minutes preview moved into Before the open.",
+ "before_open": [
+  {
+   "time": "Today",
+   "what": "No BLS releases scheduled",
+   "detail": "Next BLS item: metro-area employment (November), Wed 30 Dec 7:00 AM PT",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "time": "Overnight",
+   "what": "Asia shares gained on hopes Cuba tensions will be brief",
+   "detail": "Follows Monday's lower Wall Street close; the dollar held firm on safe-haven demand; Monday close: S&P 500 7,419 (-0.16%), Nasdaq 25,091 (-0.38%)",
+   "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
+  },
+  {
+   "time": "Overnight",
+   "what": "Oil edged up on Hormuz tanker attacks",
+   "detail": "Had settled lower on Monday",
+   "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
+  },
+  {
+   "time": "Wed 11:00 AM",
+   "what": "FOMC minutes (tomorrow, 30 Dec)",
+   "detail": "8–9 December meeting; futures priced about an 85% chance of a January hike (CME FedWatch via Reuters, 24 Dec; reported)",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike"
+  }
+ ],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "Cuba strikes: early polls show majority or plurality opposition as allies withhold backing",
+   "why": "A conflict 90 miles from the US is now drawing questions over its legal basis and justification, and it weighed on Wall Street on Monday.",
+   "points": [
+    "YouGov, 28 Dec, 3,891 US adults: 26% approve, 52% disapprove, 22% unsure; 54% of Republicans approve (margin of error not given in the reports)",
+    "Washington Post text poll, 28 Dec, 1,019 adults: 27% support, 58% oppose, 15% unsure (margin of error not given)",
+    "Reuters reports Britain says it cannot support the strike, citing lack of evidence, and Australia does not support it",
+    "Republican Senator Mike Lee asked why no authorisation for use of force was sought; Democrat Ro Khanna called for impeachment"
+   ],
+   "next": "New Congress sworn in 3 January 2027; war-powers and briefing demands to watch",
+   "confidence": "confirmed",
+   "region": "US",
+   "impact": "high",
+   "thread": {
+    "id": "us-cuba-tensions-dec",
+    "name": "US–Cuba military tensions",
+    "status": "changed",
+    "day": 4
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/uk/britain-says-it-cannot-support-us-strike-cuba-citing-lack-evidence-2026-12-29/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/americas/australia-does-not-support-us-strikes-cuba-pm-albanese-says-2026-12-29/"
+    },
+    {
+     "name": "Newsweek",
+     "url": "https://www.newsweek.com/cuba-strike-republican-voters-poll-legal-12886406"
+    },
+    {
+     "name": "The Daily Beast",
+     "url": "https://www.thedailybeast.com/trumps-very-popular-bombing-brag-blows-up-in-his-face"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "Two tankers struck near Oman in the Strait of Hormuz",
+   "why": "Attacks on shipping keep a supply-risk premium in oil, a possible source of gaps for Nasdaq futures in thin holiday trade.",
+   "points": [
+    "UKMTO says two tankers were struck by projectiles near Oman while transiting Hormuz (Reuters, 28 Dec)",
+    "Oil settled lower on Monday, then edged up early Tuesday on supply concern",
+    "South Korea's parliament approved an expanded naval mission near Hormuz (Reuters, 29 Dec)"
+   ],
+   "next": "Further UKMTO reports and any US or Iranian response this week",
+   "confidence": "reported",
+   "region": "Global",
+   "impact": "medium",
+   "thread": {
+    "id": "iran-us-strikes-dec",
+    "name": "US-Iran strikes",
+    "status": "changed",
+    "day": 8
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
+    }
+   ],
+   "desk": "world"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "story",
+   "note": "Sunderland team news and January window rumours.",
+   "stories": [
+    {
+     "headline": "Martínez back in training; Zirkzee and Mount doubts for Wednesday's Sunderland game",
+     "why": "United are only a point above the drop zone, and attacking numbers are thin for a second game of the home double-header.",
+     "points": [
+      "Lisandro Martínez is back after almost four weeks out and is in contention.",
+      "Joshua Zirkzee missed training ill; Mason Mount is being assessed after discomfort against Forest; Matheus Cunha was also absent.",
+      "Patrick Dorgu trained; 20-year-old Victor Musa joined the first-team session.",
+      "United are 17th with 14 points from 17 games; Sunderland are 15th."
+     ],
+     "next": "Sunderland at Old Trafford, Wednesday 30 December.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "united-injuries",
+      "name": "United injury list",
+      "status": "changed",
+      "day": 31
+     },
+     "sources": [
+      {
+       "name": "Manchester United",
+       "url": "https://www.manutd.com/en/news/martinez-back-in-training-before-sunderland-dec-2026"
+      },
+      {
+       "name": "Manchester Evening News",
+       "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-training-squad-vs-35113868"
+      },
+      {
+       "name": "BBC Sport",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "desk": "united"
+    },
+    {
+     "headline": "Rashford and Amad linked with exits as January budget reportedly rises",
+     "why": "Losing either would deepen the forward shortage just as the window opens, though Pochettino says he wants to keep everyone.",
+     "points": [
+      "Diario AS reports Bayern Munich interest in Rashford and Paris Saint-Germain interest in Amad Diallo.",
+      "The Mirror, citing ESPN, says Pochettino may get an extra £100m, taking possible spend to £150m; unconfirmed by the club.",
+      "Priorities are reported to be a centre-back and a forward.",
+      "Pochettino on Sunday: \"We don't want anyone that leaves the club\", while not ruling out later decisions."
+     ],
+     "next": "January transfer window opens in the coming days.",
+     "confidence": "rumour",
+     "impact": "medium",
+     "thread": {
+      "id": "united-january-striker",
+      "name": "January striker search",
+      "status": "changed",
+      "day": 8
+     },
+     "sources": [
+      {
+       "name": "Diario AS",
+       "url": "https://en.as.com/soccer/manchester-united-could-see-forward-pair-leave-in-january-transfer-window-f202612-n/"
+      },
+      {
+       "name": "The Mirror",
+       "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-warchest-boosted-38020266"
+      }
+     ],
+     "desk": "united"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "note": "Lead stories: Cuba and Hormuz, see top.",
+   "stories": [
+    {
+     "headline": "Putin admits a Russian missile crossed into Finland last week",
+     "why": "Moscow has now acknowledged an incursion into a NATO member, calling it unintentional.",
+     "points": [
+      "AP, 28 Dec: Putin said the missile's crossing into Finland was 'unintentional'",
+      "Finland had shot down what it believed was a Russian missile over its territory",
+      "Finland is buying an $85 million anti-drone radar system after airspace incursions (Reuters, 29 Dec)"
+     ],
+     "next": "Finnish and NATO response this week",
+     "confidence": "confirmed",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "finland-missile-dec",
+      "name": "Finland missile shoot-down",
+      "status": "changed",
+      "day": 5
+     },
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/russia-finland-putin-missile-0a3806f570d0c4b0e739ba77d751c082"
+      }
+     ],
+     "desk": "world"
+    }
+   ]
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "note": "No confirmed watchlist rule change: the only firm item is a Topstep year-end trading-review blog; the brief held no Discord posts, and one search surfaced nothing confirmable. Note: the Discord feed returned no posts this run.",
+   "stories": []
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "note": "No confirmed TradingView, Pine Script or Quantower change in the brief or two searches; headlines were mostly company filings and indicator posts.",
+   "stories": []
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "note": "OpenAI 42% miss cut as a repeat of yesterday.",
+   "stories": [
+    {
+     "headline": "Anthropic pulls hidden Claude Desktop device scanner and says it is deleting the data",
+     "why": "If you run Claude Desktop on Windows or Mac, update it: the removed code could inspect far more of the machine than Anthropic says it needed.",
+     "points": [
+      "The 'Umber Finch' fraud test ran 15–27 December on under 10% of Free, Pro, Max and Ultra accounts; terminal Claude Code, API, Team and Enterprise were excluded.",
+      "Anthropic says it collected hardware IDs, security settings and network details, but did not read chats, documents or typing.",
+      "It says the code is being removed and the data deleted, except where the law requires keeping it; updating the app clears the inactive code.",
+      "An outside researcher's offline test found 153 system queries and 136 data fields, which shows capability, not proof of what was sent."
+     ],
+     "next": "Update Claude Desktop now (29 December); Anthropic has given no date for further disclosure.",
+     "confidence": "confirmed",
+     "impact": "high",
+     "thread": {
+      "id": "claude-desktop-device-check",
+      "name": "Claude Desktop device check",
+      "status": "changed",
+      "day": 2
+     },
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      },
+      {
+       "name": "Los Angeles Times",
+       "url": "https://www.latimes.com/business/technology/story/2026-12-29/hidden-scanner-found-in-claude-app-raises-questions-about-ai-privacy"
+      },
+      {
+       "name": "CyberInsider",
+       "url": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/"
+      },
+      {
+       "name": "Unite.AI",
+       "url": "https://www.unite.ai/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous/"
+      }
+     ],
+     "desk": "ai"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Gemini app can now pause Google Ads campaigns and change daily budgets",
+     "why": "Handy for a small advertiser, but a chat command can now change live spend, so check who has edit access to the account.",
+     "points": [
+      "A Google Ads help page describes pause, resume and daily-budget changes for 'eligible accounts', each needing confirmation.",
+      "It needs a personal Google Account linked to the ad account; work and school accounts cannot connect. English only, 18+.",
+      "Users with Standard or Admin access can make edits; disconnecting Gemini does not reverse confirmed changes.",
+      "Changes appear in Change history, but Google does not say how Gemini edits are labelled. The help page is undated."
+     ],
+     "next": "Check Access and security in your Google Ads Admin menu this week (by 1 January).",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "gemini-google-ads-actions",
+      "name": "Gemini actions in Google Ads",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "The Keyword",
+       "url": "https://www.thekeyword.co/news/gemini-google-ads-campaign-changes"
+      }
+     ],
+     "desk": "business"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "quiet",
+   "note": "Checked: nothing new clears the bar. The 2,700-year-old Jerusalem seal headline is a rerun of the 10 Dec item; the rest is evergreen or minor. No confirmed major Christmas attack in Nigeria found.",
+   "stories": []
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Alzheimer's blood test holds up in a 3,300-patient study, including GP surgeries",
+     "why": "A simple blood draw could spare many people with memory symptoms a scan or spinal tap. It is for people who already have symptoms, not for screening healthy people.",
+     "points": [
+      "JAMA Neurology, 28 Dec: C2N's PrecivityAD2 test, FDA-cleared in August, was studied in more than 3,300 people with cognitive symptoms in the US, Sweden, Taiwan and South Korea",
+      "In the main group about 81% got a clear result; positives were right 94% of the time and negatives 92%",
+      "The other 19% were 'Likely Positive' (about 72% had amyloid plaques) and may need more testing",
+      "Clinical judgement alone was wrong in about 26% of a 1,194-patient subset"
+     ],
+     "next": "No date set; the authors say studies in more diverse populations are under way.",
+     "confidence": "reported",
+     "grade": "B",
+     "study": "Diagnostic accuracy study, >3,300 adults with cognitive symptoms; mostly white, high- or middle-income countries. The test maker was co-founded by Washington University scientists, and WashU led the study.",
+     "impact": "medium",
+     "thread": {
+      "id": "precivityad2-blood-test",
+      "name": "Alzheimer's blood test validation",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "News-Medical (WashU Medicine release)",
+       "url": "https://www.news-medical.net/news/20261229/Study-validates-PrecivityAD2-for-Alzheimere28099s-diagnosis-accuracy.aspx"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "Prostate biopsy through the perineum found more significant cancers in repeat-biopsy trial",
+     "why": "Men on active surveillance or facing a repeat biopsy can ask for the transperineal route: more significant cancers found, less low-grade detection, without routine antibiotics.",
+     "points": [
+      "PREVENT-2 randomised 1,040 men; published online in JAMA Oncology on 3 Dec",
+      "Grade group 2 or higher cancer found in 43% transperineal vs 36% transrectal",
+      "Infections: none vs 2 (0.4%), not a significant difference on its own",
+      "Pain score was slightly lower with transperineal: 3.2 vs 3.8 out of 10"
+     ],
+     "next": "No date set; watch for guideline bodies to respond.",
+     "confidence": "reported",
+     "grade": "B",
+     "study": "Open-label multicentre RCT, 961 biopsied men (mean age 66.9) on surveillance or with a prior negative biopsy; cancer detection was a secondary outcome; some authors declared industry ties.",
+     "impact": "medium",
+     "thread": {
+      "id": "prevent2-prostate-biopsy",
+      "name": "Transperineal prostate biopsy",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Renal and Urology News",
+       "url": "https://www.renalandurologynews.com/news/transperineal-prostate-cancer-biopsy-offer-better-detection-treatment-risk/"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "note": "Vignette-setting find cut as a repeat of yesterday.",
+   "stories": [
+    {
+     "headline": "Actor sues Rockstar, claiming GTA VI's Boobie Ike uses his likeness",
+     "why": "It is the first likeness lawsuit over GTA VI in today's coverage, and it rests on a contract claim; the allegations are unproven.",
+     "points": [
+      "George Anthony Richardson filed on 22 December in New York County Supreme Court (index 657245/2026, per Parade via IBTimes).",
+      "Claims include breach of contract and unjust enrichment over face, physical and performance traits.",
+      "He says he began motion-capture and voice work for Rockstar in June 2022 and was paid for it.",
+      "Rockstar and Take-Two have not commented."
+     ],
+     "next": "Rockstar's response to the suit; no date reported.",
+     "confidence": "confirmed",
+     "impact": "low",
+     "thread": {
+      "id": "gta6-likeness-lawsuit",
+      "name": "GTA VI likeness lawsuit",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "IGN",
+       "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie"
+      },
+      {
+       "name": "International Business Times UK",
+       "url": "https://www.ibtimes.co.uk/actor-sues-rockstar-over-gta-vi-character-likeness-1841519"
+      },
+      {
+       "name": "TMZ",
+       "url": "https://www.tmz.com/2026/12/28/rockstar-games-sued-by-actor-over-gta-vi/"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "quiet",
+   "note": "Skipped: nothing new confirmed from a Keep source (Nature feed failed; MIT Technology Review items are tip-off only; searches found only Quanta's maths year-in-review, already covered by the AI maths thread).",
+   "stories": []
+  }
+ ],
+ "watching": [
+  {
+   "thread": "ukraine-talks",
+   "line": "Russia and Ukraine are set to swap 700 prisoners (AP, 29 Dec) while Kyiv braces for a major missile strike."
+  },
+  {
+   "thread": "nvidia-hearing",
+   "line": "The chip export law is due to take effect on 1 January without Trump's signature; China retaliation is the open risk."
+  },
+  {
+   "thread": "openai-revenue-miss",
+   "line": "More coverage of the reported 42% business-product miss; watch AI-linked shares at the 6:30 AM PT open."
+  },
+  {
+   "thread": "claude-cloud-outage-dec27",
+   "line": "Anthropic widened the at-risk window to 10:40–11:30 UTC on 27 December; check files written in those sessions."
+  },
+  {
+   "thread": "united-january-defender",
+   "line": "Bassey, Branthwaite and Quansah are linked (Mirror); nothing confirmed."
+  }
+ ],
+ "close_threads": [],
+ "expand": null,
+ "generated_at": "2026-12-29T13:29:59Z",
+ "updates": [],
+ "status": {
+  "story": 6,
+  "quiet": 4,
+  "failed": 0
+ }
+}
