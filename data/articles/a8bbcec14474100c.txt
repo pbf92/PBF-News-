@@ -1,0 +1,86 @@
+URL: https://ppc.land/developer-app/
+TITLE: Developer app
+OUTLET: PPC Land
+
+A developer app is an entry that a company creates in a platform's developer console so that its software can be recognised. The platform gives the entry an ID, a secret key and a list of things it may do. From then on, every request the software makes carries that identity. The arrangement exists because a platform needs to know which program is asking for data, who is responsible for it and how to switch it off.
+The name misleads. A developer app is usually not something anyone can open or download. It is closer to a licence plate than to a car. The software behind it may be a reporting dashboard, a bidding tool, a script on an agency's server or an assistant based on artificial intelligence (AI).
+What the record contains
+The software talks to the platform through an application programming interface (API), a set of commands meant for programs. X, formerly Twitter, describes its apps as containers for API credentials. The contents are similar on most platforms:
+- An ID. It is public and names the app. Meta calls it an app ID, X a client ID and TikTok a client key.
+- A secret. It works like a password for the software, and belongs only on the company's own servers.
+- Return addresses. After a user agrees to connect, the platform sends them back only to a web address registered in advance. X allows 10 for each app.
+- Permissions. These set what the app may ask for, such as reading reports or changing campaigns.
+- Public details. A name, an icon and a link to a privacy policy, some of which users see before they agree.
+Google arranges things differently. For the Google Ads API, the unit that is approved and limited is a project in Google Cloud, its cloud computing service.
+From sign-up to live access
+The path has five usual steps, although names and order vary.
+- Register. A developer opens an account, creates the app and says who owns it.
+- Configure. The developer picks products and permissions. At Meta these come in bundles called use cases, such as creating and managing ads.
+- Test. The app works on a small scale. Google Cloud projects in testing are limited to 100 named users, whose consent lapses after seven days.
+- Review. The platform checks the app before outsiders can use it. TikTok asks for at least one demo video showing how each function works.
+- Connect. A customer signs in on the platform's own page and agrees. This runs on OAuth, a standard for lending access without sharing a password.
+Step four does not apply to everyone. Meta has two levels. With standard access, an app serves only people who have a role on it, which is enough for an advertiser building a tool for itself. Advanced access covers everybody else, and Meta approves it one permission at a time. Since February 2023 the company behind the app may also have to prove that it is a real business.
+Registration is part of the OAuth standard itself. The 2012 text says a client, its word for the software, registers before anything else happens. It adds that the ID "is not a secret". Only the second key is.
+How status sets the speed
+An app's standing decides how much work it can do. Google Ads shows this most plainly. A project with Explorer access may carry out 2,880 operations a day on real accounts. Basic access allows 15,000, and Standard has no daily limit.
+Meta uses a formula. For managing ads, an app on the lower tier gets 300 calls an hour per ad account, plus 40 for each active ad. The upper tier starts from 100,000. For an account with 50 active ads, that works out at 2,300 calls an hour against 102,000. The software is the same in both cases. Only the status of its app has changed.
+In May 2026 Meta made the climb easier. To reach the upper tier, an app now needs 500 calls in 15 days, down from 1,500, with an error rate below 15%.
+X charges money instead. Developers buy credits in advance, and each post read costs $0.005. Software that publishes a post containing a link pays 20 cents. Access to X's advertising interface is a separate matter, and each app has to apply for it.
+Who registers one
+On the buy side, software suppliers and agencies hold most of the apps. A bid management company typically has one app per platform, and hundreds of advertisers connect to it. A large advertiser may register its own for internal reports. On the sell side, publishers and their suppliers use apps to schedule social posts and collect audience figures.
+Most marketers never see the console. They meet the app at the other end, as the name on the screen that asks for permission to enter an ad account.
+From open door to gatekeeper
+Facebook made the model popular. On May 24, 2007 it opened its site to outside software, with more than 65 partners and over 85 applications on the first day. Early apps could also collect data about a user's friends.
+Checks came later. On April 30, 2014 Facebook began reviewing apps that wanted more than a public profile, an email address and a friend list. Existing apps had a year to adapt.
+Then came Cambridge Analytica, the political consultancy that had obtained data gathered by a quiz app from a reported 87 million profiles. The scandal broke in March 2018, and Facebook began investigating its developers. Twitter tightened up too. In July 2018 it introduced an application process, set a default limit of 10 apps per account and said it had removed more than 143,000 apps in three months.
+Approval is no longer permanent either. Since late 2024 Meta has asked developers to pass a yearly renewal covering how each app uses and protects data. Those that ignore it risk losing access.
+Why it matters to marketers
+An app is a single point of failure. If a platform suspends a supplier's app, every customer connected through it is cut off at once, even though their own accounts are in good order. Reports stop and bids freeze.
+Ownership matters as well. TikTok strongly recommends that an app belong to an organization rather than an individual. An app registered under one employee's login can become hard to control when that person leaves.
+The rules can also decide which suppliers survive. On August 31, 2026 Google banned services that route many businesses' requests through one shared identity. Each integration now needs a Cloud project of its own.
+Where the system falls short
+Registration is not proof of good behaviour. In September 2019 Facebook said it had suspended tens of thousands of apps linked to about 400 developers. "This is not necessarily an indication that these apps were posing a threat to people," wrote Ime Archibong, then vice president of product partnerships. Many were still being tested, or their owners had not answered questions.
+A jury took a harsher view of what the company told the public. On September 25, 2026 jurors in New Mexico found ten Facebook statements about apps willfully deceptive. Meta's lawyer had told the court that the investigation cost $130 million and led to 125,000 suspended apps.
+Review is slow and hard to predict. Meta says it may take several weeks. Developers complain in its forum of silence after two weeks while customers wait.
+Secrets leak. In August 2022 the security company CloudSEK found 3,207 mobile apps that exposed valid Twitter keys and secrets in their code. Anyone who copies both can pose as the app.
+The platform is judge and competitor. Meta, Google and X sell their own advertising tools, and also decide which rival tools may connect and on what terms.
+Not the same as
+- An access token is the temporary key a user's consent produces. One app can hold thousands of tokens, one or more for each connected customer.
+- A mobile app is a program on a phone. It is identified by an app bundle ID, and may use several developer apps behind the scenes.
+- A developer token was Google's own code for approving Ads API users. Google stopped using it to decide access on September 10, 2026.
+- App review at Apple or Google Play checks software before it enters a store. Meta uses the same words for checking a developer app's permissions.
+Recent developments
+AI agents are changing who fills in the form. On October 26, 2026 Meta announced tools that let an assistant create a developer app by itself, up to 15 a day, with a person confirming each one. The tools were due to reach developers gradually. The secret key is never shown to the assistant, and has to be fetched from the console by hand.
+Agents need apps of their own, too. Since July 16, 2026 anyone with a Meta app has been able to connect outside AI software to its advertising system. Agencies working for clients must still pass review. X, for its part, allows only one live connection for each pairing of app and user, so the recommended setup is a separate app for every AI tool.
+The next deadline is also at X. It plans to retire OAuth 1.0a, the older way for apps to sign requests, on March 31, 2027. New apps can no longer use it. Its older advertising interface is exempt until further notice.
+Timeline
+- May 24, 2007: Facebook opens its platform to outside applications
+- October 2012: The OAuth 2.0 standard requires software to register before it asks for access
+- April 30, 2014: Facebook starts reviewing apps that request extra permissions
+- March 2018: The Cambridge Analytica scandal leads Facebook to investigate its developers
+- July 24, 2018: Twitter introduces an application process and a default limit of 10 apps
+- September 20, 2019: Facebook reports tens of thousands of suspended apps
+- February 1, 2023: Meta begins tying advanced access to business verification
+- October 2024: Meta starts rolling out a single yearly renewal for apps
+- May 4, 2026: Meta lowers the call volume needed for its upper advertising tier
+- August 31, 2026: Google requires a separate Cloud project for each Ads API integration
+- September 10, 2026: Google moves access levels from developer tokens to Cloud projects
+- September 25, 2026: A New Mexico jury finds Facebook's statements about apps deceptive
+- October 26, 2026: Meta announces tools that let AI agents create apps
+- March 31, 2027: X plans to retire OAuth 1.0a
+Related PPC Land coverage
+- Meta's developer MCP gains six tools that let AI agents create apps - How an assistant can register an app, and the limits Meta set.
+- Meta opens ads MCP to any app, cutting integration code to zero - What a Meta app now allows outside AI software to do.
+- Meta unveils consolidated data access renewal process for developers - The yearly check that replaced several older ones.
+- Meta loses New Mexico Facebook trial as jury finds 43.9 million violations - The verdict on what Facebook said about apps and data.
+- Google drops developer tokens from Ads API access decisions - The move to Google Cloud projects.
+- Google bans programmatic proxies from Ads API access - Why shared identities are no longer allowed.
+- A link on X now costs 20 cents - if software posts it - What X charges apps for reading and posting.
+- X Ads MCP gives Grok and Claude Code 23 tools to run ad campaigns - The app settings X requires for AI tools.
+- Explaining OAuth - The consent process that links an app to a customer's account.
+Summary
+Who: Software companies, agencies, advertisers and publishers register developer apps. Platforms such as Meta, X, TikTok and Google issue, review and suspend them.
+What: A record in a platform's console that gives a piece of software an ID, a secret key and a set of permissions.
+When: The model spread after Facebook opened its platform in May 2007. Reviews began in 2014 and became much stricter after March 2018.
+Where: In the developer consoles of advertising and social platforms. Customers see the app only as a name on a permission screen.
+Why: Platforms want to know which software is acting, limit what it can do and cut it off if needed. For marketers, a supplier's app is the link on which reports and automated bids depend.

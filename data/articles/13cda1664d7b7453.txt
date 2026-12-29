@@ -1,0 +1,13 @@
+URL: https://sammyguru.com/claude-android-ios-device-scanning-code/
+TITLE: Claude’s Android and iPhone Apps Were Also Checking Devices
+OUTLET: SammyGuru
+
+Anthropic has found itself in hot water after users discovered that its Claude Desktop app contained undisclosed code for inspecting their computers. The company has now revealed that the same controversy extends to smartphones. Claude’s Android and iOS apps also contained code for a similar device-scanning test.
+Claude’s Android and iOS apps also had device-scannning code
+Anthropic confirmed the discovery in an update to its support page. It says the tests in both mobile apps have been disabled and are no longer collecting data. The company is also deleting the information gathered through them and will remove the associated code through upcoming app updates.
+Our iOS and Android apps also included code related to a similar test. Those are also turned off and no longer collecting data. We’re also deleting the associated data collected. Upcoming iOS and Android app updates will remove the related code from our mobile apps.
+The disclosure follows the discovery of a hidden component called Umber Finch in Claude Desktop. The component was part of an undisclosed fraud-prevention experiment that checked device information to help Anthropic identify fake accounts created in bulk and resold to people who had been banned or lived in unsupported regions.
+Anthropic says the desktop experiment ran between December 15 and 27, 2026. It affected fewer than 10% of Free, Pro, Max, and Ultra accounts. It collected information about device hardware, identifiers, security settings, and network configurations. The company insists it didn’t read users’ chats, documents, or anything they typed.
+The mobile disclosure raises further questions, however. Anthropic hasn’t explained when the iOS and Android tests ran, how many users were affected, or exactly what information the mobile apps could collect. It also hasn’t provided a timeline for removing the code.
+Unlike the desktop app, which has already received an update to remove the inactive component, Claude’s mobile apps will get the fix through upcoming updates on the App Store and Google Play.
+Anthropic says users don’t need to do anything immediately. The collected mobile data is being deleted, and users can install the updates once they become available. Phones with automatic updates enabled should receive them automatically.
