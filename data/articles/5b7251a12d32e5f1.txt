@@ -1,0 +1,22 @@
+URL: https://hwbusters.com/news/anthropic-pulls-hidden-claude-desktop-device-check/
+TITLE: Anthropic Pulls Hidden Claude Desktop Device Check After Backlash
+OUTLET: Hardware Busters
+
+Anthropic quietly ran a hidden device check inside Claude Desktop from 15 to 27 December 2026, then killed it and promised to delete the data after outside developers caught it.
+On 29 December, Anthropic emailed my company address with the subject “Update on the Claude Desktop fraud check” to say the Claude Desktop device check is switched off and its code removed. Per Anthropic’s support article, it ran on fewer than 10% of Free, Pro, Max, and Ultra accounts. Team, Enterprise, API, Claude for Government, third-party installs, and terminal Claude Code were excluded, though personal accounts on work PCs could be included.
+What Anthropic says it collected
+Anthropic says it never read chats, documents, or typed text, could not control your PC, and is deleting the collected data. Its help page lists what it gathered:
+- Device identifiers: Machine IDs, hardware serial numbers, and TPM public keys, hashed locally before sending, except one app-created public key hashed by Anthropic before storage.
+- Hardware: Processor, memory, graphics card, and disk model.
+- System and security: OS version, disk encryption, and antivirus status.
+- Network and region: Connection type, VPN or proxy use, time zone, language, and country.
+- Device setup and tools: Remote access, employer or school management, and tools used to disguise a device.
+How outside developers caught it
+This did not come out through Anthropic. As CyberInsider and BleepingComputer reported, outside developers from the LiteLoaderCC project and a researcher posting as WildVariable01 took the app apart, and their findings spread on 27 December. Both describe an encrypted file called umber-finch.bin. Anthropic’s server supplied the decryption key remotely, and both analyses found no setting to switch the check off.
+An offline Windows run of the decrypted module made 153 queries and produced 136 fields, including usernames, open ports, and five-second keyboard and mouse counts. That offline run shows what the code could ask for, not what was sent. In the one live capture from 25 December, the server requested 26 checks and received 20 readable fields plus an encrypted payload.
+Anthropic’s response and a repeat offense
+Anthropic says it was after account farms and people reselling access to banned users or unsupported regions. It also admits the code was broader than the test required, and could have allowed access to data it did not collect. Anthropic engineer Addy Osmani apologized on 29 December, writing, “That was absolutely not okay, whatever our reasons were,” as quoted by ITdaily. This is the second time. In July 2026, The Next Web notes, Anthropic pulled hidden code from Claude Code checking for users in China, also framed as an anti-reseller experiment.
+What to update
+Update Claude Desktop to drop the inactive code: version 20.3155.2 on the default stable channel, 20.9373.0 or higher on latest, and 19.39161.8 or higher on staggered. Auto-updates cover most PCs, except Linux and organization-managed setups. Claude’s iOS and Android apps included a similar test, now off, with upcoming updates removing the code. On my PC, Claude Desktop is already at version 20.9373.0 and there is no Umber Finch file in the app’s folders.
+My take
+Fighting fraud is fine. Shipping hidden, encrypted code inside an app sitting on people’s computers, and telling them only after others catch it, is not. Ask first, or at least say so up front. As ITdaily points out, reading data off a user’s device in the EU generally requires consent under the ePrivacy Directive unless it is strictly necessary for the service requested. I had my say about another Anthropic decision on 19 December: Anthropic Is Wrecking Claude: Pretraining Blocks, Double Standards, and a Slipping Opus 5.5. This one does nothing for trust either.

@@ -1,0 +1,27 @@
+URL: https://emergent.sh/news/anthropic-pulls-claude-desktop-fraud-test-deletes-data
+TITLE: Anthropic Pulls Claude Desktop Fraud Test, Deletes Data
+OUTLET: Emergent
+
+Anthropic Pulls Claude Desktop Fraud Test, Deletes Data
+Update, December 29, 2026:
+According to The Verge, the Umber Finch module was uncovered by a Chinese developer going by WildVariable. The developer found that it performed 153 native system queries about his PC and generated a report containing 136 data fields.
+The Verge reports that the information gathered included hardware specifications and security software details. It also says users can remove any inactive code by updating to the latest version of the Claude Desktop app.
+Source: The Verge AI
+Anthropic has withdrawn a fraud-prevention test from Claude Desktop and started deleting the data it gathered, after acknowledging that the code behind the check was broader than the test required. Moneycontrol reported the company's update, which followed questions from users and developers about a device-checking feature called 'Umber Finch'.
+What the test collected
+According to Anthropic, the test was meant to identify fake accounts created in bulk and people reselling access to users who had been banned or were in regions where the service is not supported. It checked details about a user's device, software, security settings and network connection to spot suspicious account activity.
+The company said the test collected the following:
+- Device identifiers and hardware details
+- Operating system and security settings
+- Network information and region settings
+- Whether a device was remotely accessed or managed by an employer or school
+Anthropic said the test did not read users' conversations, documents or anything they typed.
+Anthropic's admission
+In an update on its support website, Anthropic said: "While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect." The company said the test had caused confusion about its data collection practices and that it would aim to be more transparent when running similar exercises.
+That wording separates two things: what Anthropic says it collected, and what the code could technically have reached. Anthropic states that it did not collect the latter, but the gap is what drew developer scrutiny.
+Availability and timeline
+The test ran between December 15 and 27 and covered fewer than 10 percent of Free, Pro, Max and Ultra accounts using Claude Desktop. It did not cover Team or Enterprise accounts, API accounts or Claude Code in the terminal.
+Anthropic said the test is now turned off for all users and that it is removing the inactive code through a software update. Related code in its iOS and Android apps has been disabled and is no longer collecting information, with updates to remove it from the mobile apps expected to follow. The collected information is being deleted, except where retention is legally required.
+What this means
+For teams building on Claude, the scope matters: API accounts and Claude Code in the terminal were not part of the test, and Team and Enterprise accounts were excluded. Individual users on Claude Desktop, including anyone on a work or school device, were the ones in the sample. The disclosure that the test checked whether devices were managed by an employer or school is the detail most relevant to organizations with device policies.
+The episode is also a useful reference for anyone adding fraud detection signals to their own product. Collect only what a specific check needs, document it in plain language before shipping, and review client-side code so its capabilities do not exceed what you disclose. If your organization manages devices that run Claude Desktop, watch for the promised software update and for any further statement from Anthropic on data deletion.

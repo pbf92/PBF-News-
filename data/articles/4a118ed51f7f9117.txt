@@ -1,0 +1,85 @@
+URL: https://ppc.land/conversion-date/
+TITLE: Conversion date
+OUTLET: PPC Land
+
+Conversion date is the day on which a conversion took place: the day a shopper paid, filled in a form or installed an app. A conversion is any action that an advertiser wants and counts. The date needs a name of its own because it is often not the day of the ad. Someone can click on Monday and buy on Thursday, and a report has to put that sale on one of the two days.
+The alternative is the click date, also called the traffic date: the day of the click or view that receives the credit. The number of sales is the same either way. What changes is the day on which they appear, and with it every daily figure built on them.
+How it works
+Each credited conversion carries two time stamps. They meet in four steps.
+- The ad. It is shown or clicked. The platform stores the time and the cost.
+- The result. The conversion happens. A website tag, an app or an uploaded file reports it with a time of its own.
+- The match. The platform checks whether the two events are close enough together. The limit is called the lookback window.
+- The report. The conversion is placed on one of the two days.
+Amazon explains the difference with a shopper who sees an ad on July 2 and buys on July 4 and July 5. In its example the campaign costs $20 a day for five days and the two orders bring in $300. Return on ad spend (ROAS), which is sales divided by cost, depends on the calendar:
+- By traffic date. July 2 shows two purchases and a ROAS of 15.00. July 4 and July 5 show nothing.
+- By conversion date. July 4 and July 5 show one purchase each and a ROAS of 7.50. July 2 looks like a failure.
+- Over all five days. Both methods give $300 in sales on $100 of cost, a ROAS of 3.00.
+When a sale is closed by phone or in a shop, the advertiser supplies the date. Google's upload file has a column called Conversion Time, defined as "the date and time that the conversion occurred". Its programming interface also demands a time zone, as in 2022-01-01 19:32:45-05:00.
+Which date each platform uses
+As of December 2026 there is no common rule.
+- Google Ads uses the click in its main columns. Six extra columns carry the suffix "(by conv. time)" and use the conversion date. They hold data from March 2019 and leave out store visits and store sales. For developers, the main one is called conversions_by_conversion_date. The attribution reports in the same account count by conversion time, so two pages of one product can disagree.
+- Google Analytics and Campaign Manager 360 belong to the same company but use the day of conversion.
+- Meta splits its figures. Website purchases are filed by conversion time, while actions on Facebook or Instagram, such as link clicks, are filed by the time the ad was shown, according to the data company Windsor.ai.
+- Amazon uses the traffic date in its new reports. Its data service, Amazon Marketing Cloud, offers one table for each method.
+- TikTok reports by the day of the ad. Optional "real-time" columns use the conversion date.
+- ChatGPT Ads counts by the time of the click or view. OpenAI offers an extra column with the same name as Google's, "Conversions (by conv. time)".
+Origin and evolution
+Google Ads began by reporting only by click date. Microsoft's rival service, then called Bing Ads, did the opposite until October 2018. That month it moved conversions to the time of the click, which also brought it into line with Google.
+On October 17, 2019 Google announced the six columns based on conversion time. Tal Akabas, a product manager at the company, said they would make it easier for advertisers to compare the data with their own numbers.
+Facebook switched as Apple prepared new privacy rules for the iPhone. It said in December 2020 that conversions on outside websites would be reported "based on the time the conversions occur and not the time of ad impressions". A later notice gave January 19, 2021 as the starting date. Developers could still choose between impression, conversion and mixed dating through a setting named action_report_time. Since June 10, 2025 Meta has disregarded that setting and chosen by itself.
+In March 2025 Google added a column for Demand Gen campaigns that counts by conversion time, meant for comparison with social platforms. In October 2025 its Looker Studio reporting tool gained four fields marked "by conv. date".
+Amazon went the other way on June 8, 2026, when its unified reporting left the test phase. The company announced a move "from conversion to traffic based attribution".
+Why it matters for marketers
+Recent days look weak. Under click dating, sales keep arriving for days that have already passed. A click on Monday that leads to a purchase on Friday raises Monday's conversion rate, so the latest days always seem worse than they will turn out to be. Conversion dating largely avoids this, apart from processing delays that Google puts at 24 to 48 hours.
+The accounts do not match. A finance team books revenue on the day of the order. Google itself points to the "by conv. time" columns for comparisons with Google Analytics or Shopify. Even then it calls differences of up to 20% normal, because each tool gives credit by its own rules.
+Platforms cannot be compared day by day. One website order can appear on Thursday in Meta's report and on Monday in Google's. Both may be right.
+Holidays move. Traffic dating credits a sales weekend with purchases made in the following days. Conversion dating counts only what was bought during the weekend, including purchases prompted by earlier ads. In December 2026 PPC Land compared the figures of six companies that publish data on Amazon advertising. None says which method it uses.
+Limitations and disputes
+Cost and sales can drift apart. Money is spent on the day of the ad. Sales grouped by conversion date may therefore show up on days with no spending at all. The software company Madgicx gives an invented example: $600 of clicks in January lead to 12 orders, three of which close in February, while two orders from December clicks close in January. The cost per order is $50 by click date and $54.55 by conversion date. Amazon makes the same argument for its switch. Under the old method, it says, the effect of the July 2 ads "was unclear".
+Google's help pages disagree. One says conversions are reported by the time of the click, another by the ad impression date and a third by the query date. For a search ad the three moments are usually minutes apart at most. A banner that is seen but never clicked has no click date at all.
+Days begin at different times. A sale at 11 pm in Los Angeles already belongs to the next day in London. TikTok fixes the time zone when an account is created, and it cannot be changed later.
+Sometimes there is no date. Apple's SKAdNetwork, which measures app ads without identifying people, sends reports with no time stamp for the install or the conversion. The analytics firm Branch files them under the day the message arrives.
+Not the same as
+- Lookback window. The maximum time allowed between ad and conversion. It decides whether a sale counts, not where it appears.
+- Conversion cycle. The typical time people take to convert. It is a length, not a day.
+- Restatement window. The period in which a platform may still correct past figures.
+- Upload date. The day an offline sale is sent to the platform. A lead can click on the 1st, sign on the 12th and be uploaded on the 15th. The 12th is the conversion date.
+The words also have other uses. In HubSpot's customer database, "first conversion date" is the day a person first submitted a form. In finance contracts, it is the day an exchange takes effect, such as a loan turning into shares.
+Recent developments
+Amazon's switch affects two groups: DVA+ campaigns, which cover display, video and audio ads, and older Sponsored Brands campaigns. Both used the conversion date before, and Amazon warns that they may now show more sales early in a campaign. A December campaign whose sales land in January books them in December. The rule also applies to Amazon's newer reporting system for developers, open to all since September 30, 2026, and so to its Netflix ads. The old report pages close on January 31, 2027.
+Google keeps extending the opposite option. A budget planning screen in Google Analytics, described in November 2026, lists "All conversions (by conv. time)" among its three headline figures. Version 26.3 of the Google Ads programming interface, released on December 9, 2026, lets hotel and travel advertisers combine conversion-date figures with 19 further breakdowns.
+TikTok Shop offers both approaches for livestream sales. A guide covered on November 2, 2026 lets sellers count by the start of the stream or by the time of each purchase.
+Timeline
+- October 17, 2018 - Bing Ads announces that conversions will be reported by the time of the click instead of the time of the conversion.
+- March 2019 - Earliest data held in Google Ads' conversion-time columns.
+- October 17, 2019 - Google Ads introduces six columns based on conversion time.
+- December 16, 2020 - Facebook says website conversions will be reported by the time they occur.
+- January 19, 2021 - Date given by Facebook for that change.
+- March 27, 2025 - Google Ads adds a conversion-time column for Demand Gen campaigns.
+- June 10, 2025 - Meta stops accepting a choice of date method in its reporting interface for developers.
+- October 2, 2025 - Google announces "by conv. date" fields for Looker Studio.
+- June 8, 2026 - Amazon's unified reporting leaves the test phase and files conversions by traffic date.
+- September 30, 2026 - Amazon's new reporting system for developers opens to all with the same rule.
+- December 9, 2026 - Google Ads API version 26.3 combines conversion-date figures with hotel and travel breakdowns.
+- January 31, 2027 - Planned closure of Amazon's old report pages.
+Related PPC Land coverage
+- Explaining lookback window - How long after an ad a conversion can still earn credit.
+- Amazon's reporting guide catches up with its January 31, 2027 shutdown - The July 2 example in full, with both ways of dating the sales.
+- Amazon Marketing Cloud's new-to-brand count stops arguing with itself - The two tables for conversion time and traffic time.
+- Google Ads adds Conversions based on the conversion time in the reporting - The arrival of the six columns in October 2019.
+- Last-touch returns amid new Google features - Google's columns for comparing Demand Gen with social platforms.
+- Looker Studio expands Google Ads reporting with new conversion fields - The four fields based on conversion date.
+- Conversion rate - Why the most recent days look weaker in Google Ads.
+- CommerceIQ's brands cut Amazon ads 21%. Tinuiti's big brands spent 35% more - How the choice of date complicates holiday comparisons.
+- Conversion cycle - The usual delay between click and conversion.
+- Restatement window - How long platforms keep revising past days.
+- Google Ads attribution ignores offline conversions uploaded after 7 days - What happens when a sale is reported late, and why two Google Ads pages differ.
+- Amazon warns Ads Agent users that familiar metrics may show higher numbers - Which campaigns used the conversion date before.
+- January 2027: the month Amazon's ad numbers will stop matching 2026 - The changes that break year-on-year comparisons.
+- Amazon adds five metrics to count sales from Netflix ads - Traffic dating applied to streaming ads.
+- Ad platforms get their own line in Google Analytics budget plans - A planning screen built on conversion time.
+- Eight verdicts on Google's lift tests, and none of them says cut spend - What changed in version 26.3 of the Google Ads API.
+- TikTok Shop counts brand website sales in a new 14-day LIVE metric - Two ways of dating livestream sales.
+Summary
+Who: Advertisers, agencies and finance teams that read campaign reports, and the platforms that choose the date, including Google, Meta, Amazon, Microsoft, TikTok and OpenAI.
+What: The day on which a purchase, sign-up or other counted action took pla

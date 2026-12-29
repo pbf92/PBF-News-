@@ -1,0 +1,30 @@
+URL: https://www.latimes.com/business/technology/story/2026-12-29/hidden-scanner-found-in-claude-app-raises-questions-about-ai-privacy
+TITLE: A hidden scanner found in Claude’s desktop app raises questions about AI privacy
+OUTLET: Los Angeles Times
+
+A hidden scanner found in Claude’s desktop app raises questions about AI privacy
+- Gift this article Loading your gift articles… You've gifted this article. Sharing again is free. Share this article with anyone, even if they don't subscribe. They'll need a free account to read it. Gift articles left this month: Anyone with this link can read this article. Link expires: You've used all of your gifts this month Gifting articles is a subscriber benefit. This article can't be gifted. Couldn't create the gift link. Try again.
+Anthropic has had to scramble to calm concerns that its software could be spying on users.
+The San Francisco-based maker of the Claude chatbot has shut down a hidden feature in its desktop app that could take a detailed inventory of a user’s computer, after an outside developer published an analysis of it over the weekend.
+The company came under scrutiny after a developer warned of an encrypted device-scanning module that could collect large amounts of data on user devices, called “Umber Finch.”
+Addy Osmani, an Anthropic employee, said it was a test “on some Claude Desktop accounts” to help the company catch users violating its policy.
+In a support article updated Monday evening, Anthropic said it was testing ways to identify people creating fake accounts. The company ran the test between Dec. 15 and 27.
+“We’ve ended the test for everyone, are deleting the data we collected as part of it, and are removing the code from the app,” the company said.
+This did little to assuage the concerns of Ash Rust, a San Francisco-based venture capitalist who pays $200 a month for his Claude subscription. After finding the device scanner running on his Mac, he said he would switch to another product, such as OpenAI’s ChatGPT or Google’s Gemini.
+“This is close to diabolical, I think,” Rust said. “And who knows how far it would have gone if they hadn’t been caught.”
+Rust said the secrecy seemed out of character for the company.
+“They preach these high ideals,” he said. “They have a long history of even if they do things that people disagree with, they’re very public about it. So this was a notable change.”
+An analysis of the device scanner was published on Github by LiteLoaderCC, an unofficial project that makes a plug-in tool for Claude Desktop that’s not affiliated with Anthropic.
+The test found that the encrypted module checked for unique hardware identifiers, security settings and usernames — details that can distinguish one computer from another. It also tracked keyboard and mouse activity for five seconds, though it did not record exactly which keys were pressed.
+The Federal Trade Commission has taken action over undisclosed or deceptive data practices in the past, including a 2024 case alleging antivirus software firm Avast collected and sold user browser data without proper disclosure. In 2025, it ordered some tech companies behind AI companion chatbots to divulge how they use or share personal information from chat logs.
+California’s Consumer Privacy Act requires businesses to notify consumers before collecting new categories of personal information.
+The discovery of the device scanner comes as the industry grapples with instances in which AI agents act unexpectedly, such as drifting from goals in broad, long-running tasks and ignoring explicit human restrictions.
+Anthropic has long stated its mission is “to ensure that the world safely makes the transition through transformative AI.” It operates as a public-benefit corporation, a structure meant to weigh public good with shareholder returns.
+Its record-breaking November stock market debut sold shares at $83 each and raised roughly $93.5 billion before expenses. Anthropic shares fell about 2% to close Monday near $154.
+Earlier this year, Anthropic alleged that three Chinese AI labs used thousands of fraudulent accounts to generate millions of messages with Claude. The company claimed the labs were extracting Claude’s capabilities to improve their own models.
+Critics argue that the hidden scanner goes too far and works against Anthropic’s stated mission.
+“It does not make sense to me to push that level of access without first trying to understand or have these systems be more predictable and more controllable,” said Nada Madkour, director of the AI Security Initiative at UC Berkeley’s Center for Long-Term Cybersecurity.
+Some Claude users said they plan to switch to another platform after finding out the scanner was hidden in their apps.
+This is the “company that publishes elaborate treatises on the dangers of autonomous systems pursuing objectives their operators neither understand nor explicitly authorized,” Nadim Kobeissi, a cryptographer and director of Symbolic Software, said in an X post.
+Gary Marcus, a cognitive scientist and AI critic, called the device scanner “spyware.”
+“There is good reason to suspect this is illegal, and may expose them to massive lawsuits and huge penalties,” Marcus wrote on social media.

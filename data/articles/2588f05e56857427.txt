@@ -1,0 +1,84 @@
+URL: https://investinglive.com/education/prop-trading-fees-why-10-micro-nasdaq-futures-contracts-can-cost-3-7-times-as-much-as-one-e-mini/
+TITLE: Prop trading fees: Why 10 micro Nasdaq futures contracts can cost 3.7 times as much as one E-mini
+OUTLET: investingLive
+
+Prop trading fees: Why 10 micro Nasdaq futures contracts can cost 3.7 times as much as one E-mini
+Summary
+- Learn how position sizing affects trading commissions in forex and futures, and when greater trading flexibility can cost hundreds of dollars more.
+Prop trading: Should you open two small positions or one larger trade? The fees may surprise you
+Two 0.01-lot positions can offer more flexibility than a single 0.02-lot position without increasing forex commissions. But with Nasdaq futures, the price of that flexibility can be considerably higher.
+When participating in a prop trading challenge, even small decisions about how you structure your trades can affect your profitability and risk management.
+Suppose two traders buy the same financial instrument at the same price. One opens two positions of 0.01 lots each, while the other opens a single position of 0.02 lots.
+They have identical initial market exposure. But are they paying the same trading fees?
+Do prop traders pay more commissions when splitting positions?
+At prop firms that charge commissions proportionally to trading volume, the answer is generally no.
+Consider the published forex commission structures of two well-known prop trading firms, FTMO and The5ers. Their standard forex commissions are $5 and $4 per lot round trip, respectively. A round trip includes opening and closing a position.
+FTMO
+- One position of 0.02 lots: $0.10 commission.
+- Two positions of 0.01 lots: $0.10 total commission.
+The5ers
+- One position of 0.02 lots: $0.08 commission.
+- Two positions of 0.01 lots: $0.08 total commission.
+The nominal commission is identical in both cases at each respective firm, before any rounding, spreads or other trading costs.
+This calculation does not necessarily apply to gold, oil, cryptocurrencies or index CFDs, where the commission structure may be different.
+Why opening two positions can be useful for prop traders
+Imagine a hypothetical EUR/USD trade with a total position size of 0.02 lots and a stop loss 30 pips away.
+The initial market risk is $6 before trading costs, regardless of whether the exposure is split into two positions.
+However, splitting the trade gives the trader additional management options. Each 0.01-lot position has $3 of initial price risk.
+The market moves 20 pips in the trader's favor.
+- The first 0.01-lot position is closed, securing $2 in gross profit.
+- The second position remains open, allowing the trader to participate in a potentially larger move.
+- The trader could also adjust the stop loss on the remaining position.
+If the remainder is closed at the original entry price, the combined trade earns $2 before costs.
+Of course, some trading platforms also allow traders to partially close a single 0.02-lot position. Opening two separate positions is therefore not always necessary to achieve the same result, but it can make managing independent profit targets and stop losses easier.
+Are you paying the spread twice?
+Not necessarily.
+Suppose the EUR/USD spread is 0.5 pips when both positions are opened.
+- One 0.02-lot position: $0.10 spread cost.
+- Two 0.01-lot positions: $0.05 per position, totaling $0.10.
+The trader is paying the spread on the same total exposure.
+Similarly, margin requirements and overnight financing costs would generally be equivalent if the positions have identical pricing, holding periods and proportional charging rules.
+However, market prices can change between executions. Two separate orders may receive different fills, and minimum commissions or platform rounding can also affect the final cost.
+When splitting positions can double your commissions
+Not every broker charges fees proportionally.
+For example, Interactive Brokers' spot forex pricing includes a minimum commission of $2 per order at its starting pricing tier.
+Consider two ways of trading $20,000 of identical forex exposure:
+- One $20,000 trade: $2 to open and $2 to close, totaling $4.
+- Two $10,000 trades: $4 to open both and $4 to close both, totaling $8.
+The trader using two separate entry and exit orders pays 100% more in commissions, despite trading the same total amount.
+This is an important consideration for day traders trading their own money as well.
+Futures prop trading: Ten micro Nasdaq contracts versus one E-mini
+The cost difference becomes even more interesting for futures traders.
+According to CME Group's contract specifications:
+- One Micro E-mini Nasdaq-100 futures contract (MNQ) moves $2 per index point.
+- One E-mini Nasdaq-100 futures contract (NQ) moves $20 per index point.
+Ten MNQ contracts therefore provide the same dollar exposure per index point as one NQ contract of the same expiry. A 50-point adverse move would produce a $1,000 loss in either position, excluding trading costs.
+But futures trading fees are typically charged per contract, rather than proportionally to total market exposure.
+Here are representative round-trip transaction fees based on published broker schedules checked on December 29, 2026.
+- Interactive Brokers: 1 NQ costs $4.48; 10 MNQ cost $12.20. Difference: $7.72. Based on IBKR's commission schedule, micro futures pricing and exchange and regulatory fees.
+- NinjaTrader: 1 NQ costs $5.14; 10 MNQ cost $18.80. Difference: $13.66. See the NinjaTrader commission schedule.
+- Tradovate: 1 NQ costs $5.14; 10 MNQ cost $18.80. Difference: $13.66. See the Tradovate commission schedule.
+Trading ten micro contracts can cost approximately 2.7 to 3.7 times as much in explicit transaction fees as trading one E-mini contract at these illustrative standard retail rates, including applicable broker, exchange and regulatory transaction fees. Actual futures prop firm charges may differ.
+Why would someone be willing to pay those additional fees?
+Because ten micro contracts allow a trader to gradually reduce exposure, something that cannot be done with a single E-mini contract.
+Closing five of the ten micros reduces exposure by 50%. Closing eight reduces it by 80%.
+That flexibility has potential value, particularly when a strategy relies on taking partial profits with micro futures contracts.
+How quickly can trading fees add up?
+Consider a hypothetical Nasdaq futures day trader completing five full round trips per day over 20 trading days.
+Using the standard NinjaTrader transaction rates above:
+- One NQ contract: $5.14 × 100 round trips = $514.
+- Ten MNQ contracts: $18.80 × 100 round trips = $1,880.
+At five round trips per day, the difference is $1,366 per month. This assumes unchanged rates and full round trips at equal initial exposure and excludes spreads, slippage and subscriptions.
+This does not mean traders should automatically switch to the larger futures contract. One NQ represents substantial exposure, and trading fewer than ten micros may be far more appropriate for a smaller account or a restricted prop trading drawdown budget.
+The biggest lesson for passing a prop trading challenge
+Opening multiple positions does not automatically reduce your initial risk.
+Two positions with the same direction, entry and stop loss should be viewed as one trade idea from a risk-management perspective.
+Also, commissions can contribute to breaching a challenge's maximum daily loss or drawdown limits. FTMO, for example, includes commissions, swaps and unrealized profits and losses in its account equity calculation.
+The real benefit of splitting positions comes from how the trader manages the exposure afterwards, not from the number of positions displayed on the trading platform.
+Before placing a trade, understand three things:
+- Your combined risk across all positions.
+- The total cost of opening and closing them.
+- Whether the flexibility of partial exits justifies any additional expense.
+For prop traders and day traders alike, the cheapest trade is not necessarily the best-managed trade. But paying more for flexibility only makes sense when that flexibility serves a genuine purpose in your trading strategy.
+Educational only. Trade at your own risk.
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
