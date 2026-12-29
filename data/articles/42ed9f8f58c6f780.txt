@@ -1,0 +1,67 @@
+URL: https://ppc.land/tpu/
+TITLE: TPU
+OUTLET: PPC Land
+
+A TPU, short for Tensor Processing Unit, is a chip Google designs to do one thing well: the large-scale matrix arithmetic at the heart of machine learning. It is an application-specific integrated circuit (ASIC), a processor built for a narrow job rather than general use, and it exists because Google concluded in 2013 that running neural networks on ordinary server processors would become ruinously expensive. Today TPUs train and serve Google's Gemini models, sit behind Search, YouTube and advertising systems, and are rented or sold to outside customers, Anthropic and Meta among them. For advertising, they matter as economics: the chip's cost shapes the cost of every AI answer, ranking decision and generated ad.
+How the chip works
+Neural networks reduce largely to multiplying big grids of numbers, called tensors, and adding the results. A central processing unit (CPU) handles this a few operations at a time; a graphics processing unit (GPU) spreads it across thousands of cores. A TPU instead hard-wires a matrix multiply unit built as a systolic array: a grid of arithmetic cells through which data pulses in step, each cell multiplying, adding and passing its result to its neighbour without returning to memory. Moving data costs more energy than computing on it, so avoiding memory trips is the point.
+According to the 2017 paper on the first TPU, led by Norman Jouppi, its matrix unit was a 256-by-256 grid of 65,536 8-bit multiply-accumulate cells running at 700 MHz, for a peak of 92 trillion operations per second. It carried 28 MiB of on-chip memory and 8 GiB of off-chip memory and drew about 40 watts when busy.
+Later generations kept the core idea and added four things:
+- Lower-precision formats. Google Brain invented bfloat16, a 16-bit number format introduced with the second-generation TPU in 2017 that made training as well as inference practical. The eighth generation computes natively in FP4, a 4-bit format.
+- High-bandwidth memory (HBM). Stacked memory sits beside the chip. Ironwood, the seventh generation, carries 192 GB per chip at 7.37 terabytes per second, according to Google.
+- SparseCore. A dedicated unit for embeddings, the lookup tables that turn users, products and ads into vectors. Google's TPU v4 paper reported that SparseCores sped up embedding-heavy models by five to seven times while using about 5% of die area and power. Recommendation and ad-ranking models are exactly this kind of workload.
+- Inter-Chip Interconnect (ICI). TPUs are rarely used alone. They are wired into pods, and from TPU v4 onwards optical circuit switches let Google reconfigure the topology, which the same paper said cost under 5% of system cost and under 3% of power.
+Code reaches the chip through XLA, Google's compiler, usually from JAX or TensorFlow. PyTorch, the framework most developers use, long ran on TPUs only through a bridge called PyTorch/XLA.
+Who operates it, and how it is bought
+Google writes the architecture, Broadcom turns it into manufacturable silicon and TSMC fabricates it. Google is the main user: Gemini 3.1 Flash-Lite, according to its March 2026 model card, "was trained using Google's Tensor Processing Units (TPUs)", and Google's chief executive Sundar Pichai said in May 2025 that "we train and serve our models on our infrastructure including TPUs".
+Outsiders buy in three ways. Most rent capacity on Google Cloud by the chip-hour. As of October 2026, Google's pricing page lists Ironwood at $12.00 per chip-hour on demand in its Iowa region, falling to $5.40 on a three-year commitment, against $1.20 for the older, smaller TPU v5e. Second, a few large customers buy racks outright: SemiAnalysis estimated in November 2025 that the first 400,000 of Anthropic's planned one million TPUs would be sold directly by Broadcom, worth about $10 billion, with the remaining 600,000 rented through Google Cloud. Third, Google said after its first quarter 2026 results that it would deliver TPUs into enterprise customers' own data centres.
+Origin and evolution
+Google's team projected in 2013 that deep neural networks could double the company's data centre computation, according to the Jouppi paper. The first TPU went into service in 2015 and was disclosed at Google I/O in May 2016. It handled inference only; the paper reported that multilayer perceptrons made up about 61% of its workload and that it ran 15 to 30 times faster than a contemporary Intel Haswell CPU or Nvidia K80 GPU, with 30 to 80 times better performance per watt. Pichai has dated the first version differently, telling an interviewer in May 2025 that Google "built our first version in 2017", the year the training-capable second generation arrived.
+The second generation, announced in May 2017, added training and 256-chip pods. Outside customers gained access through Google Cloud in 2018. TPU v3 followed in May 2018, and TPU v4, in service since 2020 and detailed in May 2021, linked 4,096 chips. The cost-focused v5e and the larger v5p came in 2023, and Trillium (v6e) was announced in May 2024.
+Ironwood, unveiled on April 9, 2025, was billed by Google as its first TPU designed specifically for inference. A full pod of 9,216 chips delivers 42.5 exaflops at FP8 precision, according to Google, with twice Trillium's performance per watt. Google announced general availability on November 6, 2025. On April 22, 2026, at Cloud Next, it split the eighth generation in two: the TPU 8t for training, with 12.6 petaflops of FP4 compute and 216 GB of HBM, and the TPU 8i for inference, with 10.1 petaflops and 288 GB of HBM. Google claimed 80% better performance per dollar for the 8i over Ironwood and said both would reach customers later in 2026.
+Why it matters for marketers
+AI features in advertising are inference workloads, run billions of times a day under tight latency limits. The chip that serves them sets their cost. Alphabet said in June 2026 that Gemini serving costs fell 78% during 2025, crediting model optimisation and utilisation as well as hardware. PPC Land's explainers on inference and inference cost trace how those costs reach AI answers and generated creative.
+Capacity is the second link. Pichai said in April 2026 that Google was "supply-constrained", naming memory and wafer starts as bottlenecks. After Gemini 3 launched on November 18, 2025 into Search's AI Mode, its successor Gemini 4 Argon processed almost 25 trillion tokens in 72 hours in October 2026, and Pichai said Google remained capacity constrained.
+The third is competition. The same chips that run Google's large language models are rented to Anthropic, maker of Claude, and to Meta, the largest rival in digital advertising. Meta designs its own accelerator, MTIA, yet still buys from Nvidia, AMD and Google.
+Limitations and disputes
+Software is the most cited weakness. Most AI code is written for Nvidia GPUs and CUDA, Nvidia's programming platform. SemiAnalysis wrote in November 2025 that "the TPU software stack is not as easy to use", that key components such as the XLA:TPU runtime were not open source, and that PyTorch support had historically been second-class.
+SemiAnalysis estimated Ironwood's total cost of ownership at up to about 30% below Nvidia's GB200 for external customers, while finding it roughly 10% behind on peak compute and memory bandwidth. After reports of Meta's talks with Google, Nvidia said publicly on November 25, 2025 that it was a generation ahead of the industry.
+Supply is also uncertain. SemiAnalysis cut its forecast for Ironwood output from 3.2 million to 2.7 million units in August 2026, citing advanced packaging constraints, according to DatacenterDynamics.
+The economics draw criticism too. The writer Ed Zitron argued in July 2026 that Google effectively sells TPUs to Anthropic and rents them back, while UBS estimates he cited put OpenAI and Anthropic at more than 48% of Google Cloud revenue in 2027. Separately, an amicus brief filed in August 2026 described a vertical stack running from TPU chips to Gemini to user-facing products, funded, the authors argued, by search monopoly profits.
+Not the same as
+- GPU. A graphics processing unit is a general parallel processor sold by Nvidia and AMD to anyone. A TPU is a narrower ASIC that only Google designs.
+- NPU. A neural processing unit is a generic term, usually for AI blocks in phones and laptops. Google's own small Edge TPU, launched under the Coral brand in 2019, and the Google Tensor chips in Pixel phones belong here, not in the data centre.
+- Other custom accelerators. Amazon's Trainium and Inferentia, Microsoft's Maia and Meta's MTIA follow the same ASIC logic but are separate designs.
+- Thermoplastic polyurethane. TPU also means a flexible plastic used in phone cases and paint protection film, unrelated to computing.
+Recent developments
+Anthropic agreed on October 23, 2025 to use up to one million TPUs, a deal worth tens of billions of dollars and bringing well over a gigawatt online in 2026; Thomas Kurian, Google Cloud's chief executive, cited "strong price-performance and efficiency". In April 2026 Anthropic, Google and Broadcom agreed on about 3.5 gigawatts of further TPU capacity from 2027. The Information reported in February 2026 that Meta had signed a multibillion-dollar deal to rent TPUs.
+On October 20, 2026, Google open-sourced TorchTPU, co-developed with Meta's PyTorch team, letting PyTorch code run natively on TPUs. Meta said it already runs language model, ads and recommendation workloads on TPUs through it, and Jana van Greunen, its director of PyTorch engineering, said: "We cannot be constrained by a single hardware architecture."
+Alphabet raised its 2026 capital expenditure guidance to $195 billion to $205 billion in July, and Google Cloud's backlog had reached $514 billion. TPUs are also heading into orbit: Project Suncatcher put a prototype satellite into space in October 2026.
+Timeline
+- 2013 - Google projects that neural networks could double its data centre computation and starts the TPU project.
+- 2015 - The first TPU enters service in Google's data centres.
+- May 2016 - Google discloses the TPU at Google I/O.
+- April 2017 - Norman Jouppi and colleagues publish the TPU performance paper.
+- May 2017 - The second-generation TPU adds training, bfloat16 and 256-chip pods.
+- 2018 - Cloud TPUs open to outside customers; TPU v3 is announced in May.
+- January 2019 - The Edge TPU reaches developers under the Coral brand.
+- 2020 - TPU v4 enters service, later linking 4,096 chips with optical circuit switches.
+- 2023 - Google launches TPU v5e and, in December, TPU v5p.
+- May 2024 - Google announces Trillium (TPU v6e).
+- April 9, 2025 - Google unveils Ironwood, its seventh generation and first inference-specific TPU.
+- October 23, 2025 - Anthropic agrees to use up to one million TPUs.
+- November 6, 2025 - Google announces Ironwood general availability.
+- November 25, 2025 - Reports of Meta's TPU talks push Nvidia shares lower.
+- February 2026 - The Information reports Meta's multibillion-dollar TPU rental deal.
+- April 2026 - Broadcom discloses TPU agreements with Google through 2031; Anthropic secures about 3.5 gigawatts from 2027.
+- April 22, 2026 - Google announces TPU 8t and TPU 8i.
+- August 2026 - SemiAnalysis cuts its Ironwood output forecast to 2.7 million units.
+- October 20, 2026 - Google open-sources TorchTPU with Meta.
+Related PPC Land coverage
+- Explaining inference - Reference entry on running trained models, including TPU history and the 8t and 8i split.
+- Explaining inference cost - How the cost of serving AI models is measured and why it matters for ads in chatbots.
+- Explaining MTIA - Meta's in-house AI chip family, a direct comparison for the TPU.
+- Explaining hyperscaler - The cloud operators, Google among them, that design custom chips and rent compute.
+- Explaining LLM - The large language models that TPUs train and serve.
+- Explaining tokens - The units in which AI model usage and capacity are counted.
+- Alphabet raises $85 billion to bet everything on AI

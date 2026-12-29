@@ -1,0 +1,45 @@
+URL: https://www.cryptopolitan.com/anthropic-removes-claude-desktop-scanner-leaving-data-questions-open/
+TITLE: Anthropic removes Claude Desktop scanner, leaving data questions open
+OUTLET: Cryptopolitan
+
+Anthropic removes Claude Desktop scanner, leaving data questions open
+- Anthropic removed a Claude Desktop device scanner designed to detect account abuse and unauthorized resellers.
+- A technical analysis identified 136 potential data fields, while one observed exchange transmitted 20.
+- The incident raises privacy concerns over undisclosed device checks and data collection.
+Anthropic, the maker of Claude, has pulled out Umber Finch, a device-check module in the Claude Desktop version 20.3155.2. The module was designed to scan for fake accounts and unauthorized resellers in a public technical analysis released on Monday, December 28.
+Addy Osmani, a technical staff member at Anthropic who is helping develop Claude Code, mentioned on X on Sunday that the company had tested the scanner on limited accounts. He said it did not read chats and that Anthropic had decided to terminate the experiment.
+ShiftDelete.Net independently found that the module has been deleted from a Windows installer. However, no independent researcher has yet replicated the full technical analysis.
+What could Umber Finch collect?
+Software developer WJZ_P decrypted Umber Finch to examine what the module could do. In an offline test, Umber Finch made 153 system queries. The test generated a report containing 136 data fields and an encrypted output of 8,291 bytes.
+According to the report, Umber Finch could identify computers, retrieve security-chip keys and check their antivirus and disk encryption settings. It could also see which software components were loaded, which network ports were open, who was logged in, and other details about the user’s session.
+Umber Finch could even monitor keyboard and mouse usage without collecting what the user typed.
+However, Umber Finch did not necessarily collect all 136 data fields from each user. Anthropic’s server could specify which device checks the module should perform. In a live exchange captured on December 25, Claude Desktop submitted 20 data fields in response to a device-check request from Anthropic’s server, according to BleepingComputer. How much information Anthropic collected from other users remains unclear.
+Security researcher Nadim Kobeissi, director of Symbolic Software, questioned the practice of inspecting users’ devices without their knowledge. He described the undisclosed monitoring as:
+actual spyware.
+A German company also reported finding Umber Finch on one of its Windows PCs from December 15 to 28. However, it wasn’t possible to determine if the module was remotely activated by Anthropic.
+An open GitHub request asks Anthropic how many accounts had device checks performed, whether or not it kept the reports, and whether the data was used to ban the accounts in question. BleepingComputer also contacted Anthropic but got no response before publication of its own report.
+Do GDPR and ePrivacy rules cover device checks?
+The collection of device information through Umber Finch raises questions about compliance with European privacy laws. The European Union’s General Data Protection Regulation (GDPR) can apply when device checks collect information that identifies individuals. Meanwhile, ePrivacy rules cover access to information stored on users’ devices, even when the information is not personal.
+Anthropic’s privacy policy, effective December 10, states that the company collects device types, operating system information, IP addresses and identifiers. However, the policy does not specifically mention antivirus status, loaded software components, security-chip keys or open network ports.
+Articles 5 and 6 of the GDPR require companies to collect only the data they need and establish a lawful basis for processing. Although Recital 47 recognizes fraud prevention as a legitimate interest, companies must still demonstrate that collecting the information is necessary.
+The European Data Protection Board also clarifies that:
+Fingerprinting falls within the technical scope of Article 5(3) ePD.
+Under ePrivacy rules, companies need user consent unless an exemption applies.
+Users and IT administrators can check their installed version under About Claude. To update Claude Desktop, Anthropic instructs Mac users to select Claude > Check for Updates. Windows users can find the same option under Help.
+Users covered by GDPR can also email [email protected] to submit an Article 15 access request. They can ask whether Anthropic performed device checks on their accounts, what personal data the company collected and how long it will retain the information.
+Resold Claude accounts cost 2 to 4 times official prices
+The market for unauthorized Claude accounts gives Anthropic a financial reason to crack down on resellers. As Cryptopolitan previously reported, one reseller charges Chinese buyers two to four times the official subscription price.
+However, Anthropic’s efforts to prevent account abuse have raised security concerns before. The company removed a separate tracker from Claude Code in July. Chinese technology giant Alibaba subsequently restricted employees’ use of the coding tool over security concerns, according to Ars Technica.
+The controversy also exposes a gap in corporate AI governance. Cisco’s 2026 privacy study found that 81% of organizations consider their generative AI providers transparent about data handling. Yet only 55% require contractual terms covering data ownership, responsibility and liability.
+For companies adopting AI tools, knowing what providers collect beyond user conversations could become an increasingly important part of software procurement and security assessments.
+If you're reading this, you’re already ahead. Stay there with our newsletter.
+FAQs
+What is Umber Finch in Claude Desktop?
+Umber Finch is a device-check module that Anthropic tested on some Claude Desktop accounts to catch account farms and resellers. Run offline by researchers, it made 153 system queries and built a 136-field report.
+Has Anthropic removed Umber Finch from Claude Desktop?
+Yes. LiteLoaderCC's analysis found no trace of Umber Finch in the macOS and Windows packages of Claude Desktop 20.3155.2. The previous stable release, 20.3155.1, still contained the module.
+Did Claude Desktop's scanner read user chats?
+Anthropic's Addy Osmani said the Claude Desktop test did not read chats and has been turned off. A GitHub request is still asking which of the report's 136 fields were transmitted from real accounts.
+Disclaimer. The information provided is not trading advice. Cryptopolitan.com holds no liability for any investments made based on the information provided on this page. We strongly recommend independent research and/or consultation with a qualified professional before making any investment decisions.
+Micah Abiodun
+Micah Abiodun makes good use of his Environmental Engineering and Management (MSc) at Tallinn University of Technology (TalTech) to polish content and price prediction news at Cryptopolitan. Now on his 7th year in the crypto media space, he covers major cryptos, altcoins, DeFi, stablecoins, macro trends, and emerging tech.

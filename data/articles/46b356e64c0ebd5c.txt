@@ -1,0 +1,32 @@
+URL: https://casrai.org/news/claude-cowork-claude-code-cloud-files-missing-27-december-2026
+TITLE: Anthropic warns files in Claude Cowork and Claude Code cloud sessions may be missing after 27 December fault
+OUTLET: CASRAI
+
+Anthropic warns files in Claude Cowork and Claude Code cloud sessions may be missing after 27 December fault
+Anthropic asks users to check files from Claude cloud sessions used from 10:40 to 11:30 UTC on 27 December, and not to delete or archive the old session.
+Anthropic has told people who used Claude Cowork or Claude Code on the web on 27 December 2026 to check their files, because some may be missing or damaged. Its incident report covers cloud sessions used between 10:40 and 11:30 UTC and blames a fault at a cloud provider. Users should not delete or archive the affected sessions.
+The time window grew after the first specific warning
+Anthropic said it was looking into the fault at 11:21 UTC, after some existing sessions stopped responding. Sixteen minutes later it reported that the provider was recovering and that recent files in some cloud sessions could be missing or damaged. It did not name the provider.
+The guidance then changed. A 12:13 update spoke of sessions active from 10:54. The closing note, an hour later, moved the start back to 10:40, so anyone who read only the earlier message may have checked too little.
+Files written after the fault can be affected as well
+The 12:13 update says the missing or damaged files include “files written since” in those sessions. A document made on the afternoon of 27 December, in a session that was also open that morning, is therefore worth checking.
+Anthropic’s instructions are short:
+check files from sessions, chats and project threads used in the window;
+if files look missing or damaged, continue in a new session;
+keep the old session, and do not delete or archive it.
+Deleting is the step that cannot be reversed. Anthropic’s Claude Code documentation says that deleting a session permanently removes it and its data. An archived session can be put back in the list.
+Anthropic describes the affected share as small but gives no number of users or files. The French trade site IT Social pointed out that the bulletin reports neither a break-in nor a general loss of customers’ code repositories. It also does not say how far missing files can be recovered, the site wrote.
+Cowork keeps the work on Anthropic’s servers
+Claude Cowork is the version of Claude for longer office tasks, such as producing documents, spreadsheets and research summaries. It is sold with the paid plans. Anthropic’s help page says the work runs in an isolated environment on its servers, and that sessions and files are saved to the user’s Claude account.
+Tasks continue when the laptop is closed, and scheduled tasks run with no device online. Someone who was not at a computer that morning could therefore still have had a session running in the window.
+Claude Code on the web works in a similar way for software. Each session gets a virtual computer in the cloud, with a copy of the user’s code repository. The incident report names only this cloud version of Claude Code, not the one that runs on a user’s own machine.
+For code, the test is what had been pushed to the repository
+Changes that Claude had already pushed to a repository such as GitHub exist outside the session. Changes that were never pushed may exist only on the virtual computer.
+That is a risk even without a fault. Anthropic’s documentation says an idle session’s computer is paused and can later be reclaimed. When that happens the conversation comes back, but “unpushed commits and file edits” do not. The advice is to ask Claude to commit and push any work worth keeping before leaving a session.
+Cowork documents have no such history unless the user keeps one. IT Social suggests that finance teams compare control totals, row counts and lists of exceptions with the source files, because the date a workbook was last changed settles little. The same comparison works for a research dataset or a table of results. Finished Cowork files can be downloaded, which leaves a copy outside the session.
+Another reason to check data that Claude has handled
+In both cases the practical safeguard is an original that the AI tool cannot reach. The 3-2-1 backup rule asks for three copies on two kinds of storage, with one kept elsewhere. A session in an AI tool’s cloud is at most one of the three.
+Anthropic marked the incident as resolved at 13:14 UTC on 27 December, and the warning to check files stands as its final note. UC Today, which covers workplace software, reported the same window and the same instructions.
+Full access: large monthly usage, up to 10 source passages behind each answer, and MCP and API access for Claude Code, Codex and other CLIs. Cancel any time.
+An AI assistant for research: funder rules, compliance, methods and publishing. It links the sources behind its answers and labels answers that come from a web search.
+Answers draw on CASRAI's dictionary, comparisons and news plus the federal and funder documents we index: Federal Register, Grants.gov, Regulations.gov and UKRI.

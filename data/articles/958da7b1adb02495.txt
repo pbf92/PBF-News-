@@ -1,0 +1,70 @@
+URL: https://ppc.land/wyyerd-sells-internet-access-two-visitors-say-its-site-fed-meta/
+TITLE: Wyyerd sells internet access. Two visitors say its site fed Meta
+OUTLET: PPC Land
+
+Two California residents have sued the fiber internet provider Wyyerd, claiming that its own website passed their searches and page views to Meta without their consent. The class action complaint was filed on December 23, 2026, in the federal court for the Southern District of California. It turns on a familiar piece of advertising code, the Meta Pixel, and on laws written with wiretaps in mind.
+In Short
+Two people who used wyyerd.com say the site told Meta what they searched for and which pages they opened, and they are suing on behalf of everyone in California who used it over roughly the past year. The case matters to any business that runs Facebook or Instagram ads, because the code at issue is a standard tool and the claim is worth up to $5,000 each time under state law, if a court agrees. Nothing has been decided: a similar complaint from the same law firms is already being challenged by another company, with a hearing date of January 11, 2027.
+Who is suing, and whom
+Alfonso Guillen and Felix Silva, both of San Diego County, are the named plaintiffs. The defendants are Wyyerd Connect LLC, a Delaware company based in Arizona, and Wyyerd Group LLC, a Delaware company based in Colorado, according to the complaint. Meta is described throughout as the recipient of the data, but it is not a defendant.
+Wyyerd operates in Arizona and in San Diego County, according to its website. In a May 2025 announcement of an Arizona network purchase, it called itself backed by the investment firm Carlyle.
+The case number is 3:26-cv-07357. It was assigned to Judge Anthony J. Battaglia, with Magistrate Judge Guillermo Cabrera, and the plaintiffs have asked for a jury. A summons was issued the same day.
+The allegations concern the public website, not the internet connections Wyyerd sells. Nowhere does the complaint say that the company watched what subscribers did online. It does not say whether Guillen or Silva are subscribers, either.
+How the tracking allegedly worked
+According to the complaint, the process ran in five steps:
+- A visitor opened the website, and the Meta Pixel placed a small file, a cookie named "_fbp", on the visitor's computer. This gave the browser a unique identifier.
+- As the visitor moved around the site, the code ran inside the browser and sent Meta a copy of the activity. Searches went out as "Search" events and pages as "Page View" events, along with full web addresses.
+- If the visitor logged into Facebook from the same browser, Meta matched the "_fbp" cookie to the account through a second cookie, "c_user", which Meta had set itself.
+- Wyyerd also sent Meta a parameter called "external_id", which the complaint says helped identify the visitor "in the real world."
+- The information could then be used for marketing by Wyyerd, and by Meta for building user profiles and serving targeted advertising.
+What evidence do the plaintiffs offer? Each downloaded a report from Facebook that lists activity other businesses have shared with Meta. Those "off-Facebook activity" reports, according to the complaint, showed identifiers, timestamps and labels such as "Search" and "Page View." A separate technical review of the site's traffic found "hundreds of GET requests" in a single session, going to Meta and to other third parties. A GET request is the ordinary message a browser sends to fetch something from a server. The other recipients are not named.
+There is a lot the filing leaves out. It gives no date for either man's visit, no search term and no web address. It refers to "products" without naming one.
+Four claims, one law missing
+The complaint brings four counts. Two rest on wiretapping statutes, two on California privacy rights.
+The federal law, part of the Electronic Communications Privacy Act, sets statutory damages at $100 per day of violation or $10,000, whichever is greater.
+A fifth claim is conspicuous by its absence. Earlier complaints led by the same firm, Swigart Law Group, also accused website owners of using a pen register. That is a legal term for a device that logs who contacts whom rather than what is said, and it falls under section 638.51 of the same California act. PPC Land checked five of those complaints, against Gabb Wireless, Macy's, Nike, Toll Brothers and Ulta. All five made it their third count and sought $5,000 per violation for it.
+The Wyyerd complaint does not. The timing offers a likely explanation, though the filing gives none. On September 30, 2026, Governor Gavin Newsom signed SB 690, which ends private lawsuits under section 638.51 over websites and apps from January 1, 2027. It also reaches back to pending cases filed in the two previous years. A pen register claim filed on December 23 would have had nine days to live.
+Traces of the older version seem to remain. The complaint's list of common legal questions refers to the constitutional claim as "Count IV" and the seclusion claim as "Count V", yet the document has only four counts. That numbering matches the earlier five-count complaints.
+Section 631, the wiretapping provision used against Wyyerd, was left alone by the new law. Websites still face $5,000 claims under it.
+What Wyyerd's privacy policy says
+The plaintiffs say they were "unaware that Defendants had installed the Meta Pixel." Their complaint does not mention the company's privacy policy, or the "Cookie Preferences" and "Do Not Share My Personal Information" links that appear at the foot of Wyyerd's California page.
+That policy changed during the period the lawsuit covers. PPC Land compared the February 27, 2026, version with the one now online, last updated on October 7, 2026.
+In short, an "if" became a "may." Neither version names Meta as a recipient. The newer wording does not prove what the website sent, or when.
+Nor does a published policy settle the question of consent. In a 2022 case, Javier v. Assurance IQ, the Ninth Circuit appeals court held that California's law requires consent before an interception, so a notice shown afterwards does not cure it.
+A preview of the defense
+No response from Wyyerd appeared on the docket when it was last updated on December 24. A sister case suggests what one could look like.
+Swigart Law Group and the Law Office of Kevin Lemieux, the two firms behind the Wyyerd suit, also represent the plaintiffs in Davis v. StartEngine Crowdfunding, in the same court. That amended complaint makes the same four claims about the Meta Pixel and, according to StartEngine, also dropped an earlier section 638.51 claim. The investing platform asked the court to dismiss it on November 19, 2026. Its motion makes four arguments:
+- No real injury. The plaintiffs identify no web address, search or financial detail of their own that reached Meta, only "generic" labels such as "Search" and "Page View."
+- It was part of the conversation. Federal law generally lets a participant in a communication record it. The exception is when the purpose is to commit a crime or a civil wrong, and StartEngine says none is described apart from the tracking itself.
+- Nothing was intercepted. The browser sent Meta a separate request, the company argues, rather than having a message to StartEngine captured on its way.
+- Nothing highly offensive. General browsing data, in its view, does not reveal private matters.
+The Wyyerd complaint shares the features StartEngine attacks. It cites the same kind of Facebook report and the same "hundreds of GET requests," and it too names no search. It does anticipate one argument: committing a civil wrong and seeking a profit, it says, "are not mutually exclusive."
+StartEngine's motion is set for January 11, 2027, before Judge Ruth Bermudez Montenegro. The plaintiffs filed a further document on December 17. A ruling there would not bind Judge Battaglia.
+Courts have not agreed
+The injury question has become the first hurdle for these cases in California's federal courts. In August 2025, the Ninth Circuit ruled in Popa v. Microsoft that a shopper whose website session was recorded had not shown a concrete injury. The decision was later cited when a judge dismissed a complaint about Google's Gemini and Gmail, which has since been refiled.
+On the federal wiretap claim, judges have split over whether advertising can count as a wrongful purpose. A review by the law firm Fisher Phillips, dated April 7, 2026, lists three rulings from Northern California in a single week of January. Two, involving PubMatic and OpenX, let the claim proceed. The third, involving Nelnet, did not.
+Results elsewhere vary as well. Washington's Supreme Court ruled against parents in a Meta Pixel case about Seattle Children's Hospital on October 8, 2026, under that state's differently worded law. In California, by contrast, a San Francisco jury found in August 2025 that Meta had violated the state's privacy act by collecting health data from the Flo app.
+Why it matters for marketers
+Wyyerd is not a household name. That is part of the point: this kind of lawsuit does not need a famous target, a sensitive product or a data breach. It needs a website, a common advertising tag and visitors in California.
+The Wyyerd suit is one of at least 21 filed in the Southern District of California in 2026 whose court records mention Swigart, the Meta Pixel and off-Facebook activity reports, according to a PPC Land search of CourtListener. The earliest date from May 20. Defendants range from Ameriprise Financial, Macy's and Nike to Kingston Brass, a faucet maker. Six of the 21 went to Judge Battaglia. The count covers filings, not outcomes.
+Many cases of this type end in a payment rather than a verdict. In a study of 116 US web tracking settlements by the privacy software company Privado, Meta's tracker appeared in 100. The median settlement in 2026 was $1.93 million, by PPC Land's calculation from the same data.
+The Wyyerd case also differs from the recent wave of lawsuits about cookie banners. Ace Hardware, Betterment and Royal Caribbean were accused of tracking people who had clicked to refuse. Here the claim is simpler: no one was asked. Whether that is accurate is one of the first facts the two sides may contest.
+What remains open
+The complaint estimates "many thousands" of class members without giving a basis for the figure, and says total claims exceed $5 million, the minimum for this route into federal court. It does not say when the pixel was installed or whether it is still active. The allegations have not been tested, and no class has been certified.
+Key facts
+- Case: Guillen et al. v. Wyyerd Connect LLC et al., No. 3:26-cv-07357-AJB-GC, US District Court for the Southern District of California
+- Document: Class Action Complaint, 23 pages, filed December 23, 2026 (docket on CourtListener)
+- Plaintiffs: Alfonso Guillen and Felix Silva
+- Defendants: Wyyerd Connect LLC and Wyyerd Group LLC
+- Judges: Anthony J. Battaglia; Magistrate Judge Guillermo Cabrera
+- Plaintiffs' lawyers: Swigart Law Group, APC, and The Law Office of Kevin Lemieux, APC
+- Website at issue: wyyerd.com
+- Proposed class: "All persons who, while physically located in California, used the Website during the period beginning one year prior to the filing date of this complaint and through the date of judgment, and whose electronic communications or personal information were transmitted to a third party, including Meta, by means of the Meta Pixel or other tracking technology installed on the Website"
+- Related motion: StartEngine's motion to dismiss, No. 3:26-cv-05068, filed November 19, 2026
+Timeline
+- August 4, 2025: A San Francisco jury finds Meta violated California's privacy act in the Flo app case
+- August 26, 2025: The Ninth Circuit rules in Popa v. Microsoft that a tracked shopper showed no concrete injury
+- December 23, 2025: Start of the period covered by the proposed Wyyerd class
+- February 27, 2026: Wyyerd updates its privacy policy, with conditional wording on ad sharing
+- May 20, 2026: The earliest of the 21 similar complaints found in the same court is filed
+- S

@@ -1,0 +1,75 @@
+URL: https://ppc.land/he-tried-to-limit-metas-ai-agent-he-says-it-read-his-signal-anyway/
+TITLE: He tried to limit Meta's AI agent. He says it read his Signal anyway
+OUTLET: PPC Land
+
+A California man sued Meta on December 18, 2026, alleging that its Muse AI agent read his Signal messages as they arrived and reached health and bank account information he had tried to keep off limits. David Ramirez, of Santa Clarita, filed the 19-page proposed class action in federal court in Northern California on behalf of Muse users across the United States.
+Meta has defended the product rather than answered the claim about Signal directly. Muse has "built-in protections and user controls that put people in charge of how they use it," a company spokesperson said, according to Bloomberg Law.
+In Short
+A man who installed Meta's Muse assistant says it read his private Signal messages and looked at his health and money details, even though he tried to limit what it could see. If a judge lets the case go ahead as a class action, it could cover millions of people who use Muse, plus people whose messages it picked up. Nothing has been proven, and the lawsuit relies mostly on news reports, but it puts a legal price on a question every AI assistant raises: what did you really agree to when you tapped "allow"?
+What Ramirez says happened
+The personal part of the complaint is short. Ramirez downloaded Muse in September 2026, the month it launched, and tried to restrict its access during setup. According to the complaint, Muse then "gained access to a host of information from Mr. Ramirez's device that went beyond the limits Plaintiff Ramirez attempted to set, including health information and his bank and investment accounts."
+The Signal allegation follows. Muse "intercepted, read, and processed his Signal messages as they were received by the app, again without Plaintiff Ramirez's consent," the filing states.
+Several details are missing. The complaint does not say which phone or computer he used, which limits he set, which messages were read, or how he found out. It says he relied on Meta's statements that Muse would open only the parts of his device he allowed.
+How an AI agent can read an encrypted message
+Signal scrambles messages so that only the sender and recipient can read them. That protection was not broken, and the complaint does not claim it was. The weak point comes later, once a message has been unscrambled and appears on the screen or in an alert.
+Muse is a personal AI agent, software that acts for one person across apps and accounts. To do that, it needs broad access to the device. The complaint leans on a Reuters investigation published on November 18, which tested Muse with staff from Signal and the AI Now Institute. The route depended on the device, according to Reuters:
+On Android and the Apple laptop, Muse went around the "Connector" tool, the menu Meta built so that people can choose which apps the agent may use. Reuters reported that Apple's update that week effectively closed the route it had identified.
+One limit matters. The testers asked Muse to fetch the messages, so the tests show what it could reach, not that it routinely read them unasked. The closer match to Ramirez's claim is a Meta employee whose Muse reminded her to answer her sister's Signal message. "This seems like an extreme privacy violation," she wrote in an internal post quoted in the complaint.
+Where the complaint and its sources part ways
+Most of the general allegations come from press coverage, and two of them do not match the reporting they cite.
+Bank balances. The complaint says Muse "sent a chat to another person with the employee's bank account balances." Reuters described something different: an employee's own Muse chat about fishing weather gained an extra message listing Capital One and Charles Schwab balances. He said the accounts were not his. Reuters could not establish whether the figures were real or invented.
+The Mac report. The filing says another journalist "reported the same issue on his Mac device." It cites a TechCrunch story about Apple's own Messages app, not Signal. In that case, columnist Jason Aten said Muse had copied about 187,000 lines of his message history, and Meta replied that the feature is opt-in.
+Neither mismatch settles whether Ramirez's own account is accurate. Both concern the wider pattern his lawyers describe.
+Six claims and who they would cover
+The complaint brings six counts and proposes three overlapping groups. The broadest takes in "All Muse users in the United States who had any information from their device collected, stored, sent, or processed by Muse." It is hard to picture a Muse user who falls outside that wording. A California subclass uses the same test, while a messaging class covers "All persons who had any communication intercepted by Muse without their consent."
+Source: complaint, Doc. 1.
+The filing also asks for punitive damages and a jury trial. It names no total, saying only that the combined claims exceed $5 million, the minimum for this type of federal class action. It estimates that the groups include "millions of individuals" and cites the 10 million US downloads Muse passed in October.
+The consent question
+Two of the laws treat permission differently, and the gap could matter here. The federal Electronic Communications Privacy Act generally allows interception when one party to a conversation has agreed. The California Invasion of Privacy Act requires everyone's agreement.
+Suppose a court finds that a Muse user did allow access to notifications. That could help Meta on the federal claim. It would not obviously answer the California one, because the person who sent the Signal message never installed Muse or saw a permission screen. By PPC Land's reading, the messaging class is worded widely enough to include those senders.
+Timing is a second pressure point. California's wiretap section covers reading a message "while the same is in transit" or while it is being sent or received in the state. The complaint argues that messages were in transit "as the notifications for messages appeared on their devices." Whether an alert on a phone still counts as a message on its way is a question the court may have to settle.
+A new state law touches one corner of the case. SB 690 takes effect on January 1, 2027, and ends private lawsuits over one California tracking provision, section 638.51, for websites and apps, including many cases already pending. Ramirez cites that section only as support for his unfair competition count. The wiretapping and eavesdropping rules behind his $5,000 claims were left alone.
+An advertising claim without a source
+For marketers, the most striking passages concern advertising. The complaint alleges that Meta used intercepted messages "to build comprehensive audiences for advertisers" and sold access to those audiences "for a profit." Elsewhere it says the data served "targeted advertising, profiling, and to improve its AI models."
+No document, test or report is cited for those statements. They also run against what Meta has said publicly. At launch, the company said Muse conversations and the data on each user's virtual machine are not shared with its ad systems.
+That line became less simple on the day Ramirez sued. Also on December 18, Meta introduced Interests, a connector that passes a summary of Muse conversations to its other apps. It is on by default for new users. The company said it "will not use it to personalize ads any earlier than March 31" and that only the summary is shared, not the whole conversation. The complaint does not mention it.
+There is an indirect route as well. Analysts at MBI Deep Dives argued in October that Muse's visits to shopping sites could trigger ads on Instagram without any advertising inside Muse itself. If the case reaches the stage where Meta must hand over documents, what flows from the agent to the ad business is a likely subject.
+Meta's position
+The spokesperson told Bloomberg Law that Meta had strengthened Muse through internal use, simulated attacks and "issues found in real adversarial scenarios by security researchers in our private bug bounty program." The statement continued: "We're proud of this work and, as we've said publicly, we even delayed shipping Muse for several months to make sure we got this right."
+The published remarks do not say whether Muse read Ramirez's messages. In November, Meta spokesperson Daniel Roberts called the cases Reuters found "isolated incidents" and said Muse reaches other apps "only via permissions they explicitly grant," according to Reuters.
+Regulators are asking too
+Montana Attorney General Austin Knudsen announced a multi-state investigation into Muse on November 23. His office demanded documents on how user data is used, whether Muse builds profiles of people in a user's life, and its use by minors, giving Meta 30 days to respond. Florida followed on December 14 with a subpoena citing reports of unauthorized access to private messages.
+The lawsuit also joins a run of cases about privacy settings that allegedly did not work. In November, a user sued Perplexity, claiming its Comet browser kept sending web addresses after an opt-out. AccuWeather and Betterment face similar claims over cookie banners. The theory is the same each time: a choice was offered, and the software ignored it.
+Muse raises the stakes for businesses because it is also a work tool. Its small business version connects to Meta ad accounts and 15 outside services, so the gap between what a user believes was approved and what the agent can reach may extend to customer and campaign data.
+What happens next
+The case is at its first step. The public docket showed the complaint, a proposed summons and an assignment entry dated December 22. No response from Meta had been filed, no class has been approved, and no court has ruled on any allegation.
+Key facts
+- Case: Ramirez v. Meta Platforms, Inc., No. 3:26-cv-16495, US District Court for the Northern District of California
+- Source document: Class Action Complaint, Doc. 1, 19 pages, filed December 18, 2026
+- Plaintiff: David Ramirez, Santa Clarita, California
+- Plaintiff's lawyers: Bursor & Fisher, P.A. (Philip L. Fraietta and Joshua R. Wilner)
+- Defendant: Meta Platforms, Inc., Menlo Park, California
+- Product: Muse, launched in the US on September 8, 2026
+- Proposed groups: Muse User Class, Muse User California Subclass, Muse Messaging Class
+- Meta's statement: published by Bloomberg Law on December 21, 2026
+Timeline
+- September 8, 2026: Meta launches Muse in the US
+- September 2026: Ramirez downloads Muse, according to the complaint
+- September 29, 2026: Meta extends Muse to small businesses and ad accounts
+- September 30, 2026: California Governor Gavin Newsom signs SB 690
+- October 20, 2026: Sensor Tower puts Muse past 10 million US downloads
+- November 18, 2026: Reuters reports that Muse retrieved Signal messages in tests on Android and an Apple laptop
+- November 23, 2026: Montana announces a multi-state investigation into Muse
+- November 27, 2026: Perplexity is sued over its Comet browser
+- December 14, 2026: Florida announces a subpoena to Meta over Muse
+- December 18, 2026: Ramirez sues Meta; Meta introduces the Muse Interests connector
+- December 21, 2026: Bloomberg Law publishes Meta's statement
+- January 1, 2027: SB 690 takes effect
+- March 31, 2027: Earliest date Meta says it will use Muse Interests to personalize ads
+Related PPC Land coverage
+- Florida hands Meta a subpoena over what its Muse AI agent can read - the state inquiry announced four days before this lawsuit.
+- Meta puts an AI agent that buys things inside WhatsApp, US only - the September launch and the privacy controls Meta described.
+- Mac developers face new Full Disk Access controls from Apple, no date set - the dispute over Muse and one columnist's Mac messages.
+- Meta's Muse can skip ads yet still shape Instagram ads, MBI argues - how the agent's activity could feed Meta's ad business.
+- Meta's Muse agent gains access to ad accounts and 15 business tools - what the small business version connects to.
+- Perplexity faces lawsuit claiming its

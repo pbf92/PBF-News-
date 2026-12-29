@@ -1,0 +1,44 @@
+URL: https://www.tradingview.com/news/eqs:dabcf8014094b:0-chainit-asks-federal-regulators-to-require-accountability-for-ai-agent-authority/
+TITLE: ChainIT Asks Federal Regulators to Require Accountability for AI Agent Authority
+OUTLET: TradingView
+
+ChainIT Asks Federal Regulators to Require Accountability for AI Agent Authority
+Search Atlas/ Key word(s): Financial
+ChainIT Asks Federal Regulators to Require Accountability for AI Agent Authority
+29.12.2026 / 03:40 CET/CEST
+The issuer is solely responsible for the content of this announcement.
+MORGAN, UT - December 28, 2026 (NEWMEDIAWIRE) - ChainIT Inc. has asked federal banking regulators to make accountability a condition of banking access for AI agents. Its December 16 comment addresses the proposed interagency guidance on third-party risk management (Docket OP-1881).
+ChainIT recommends that banks obtain verified written acceptance of liability from an agent’s creator and software platform, and deny access without it. Banks would check four things at authorization and again before payment:
+- Identity: Which agent is acting, and who is behind it?
+- Authority: Is it permitted to make this transaction?
+- Compliance: Does the transaction meet the rules that apply?
+- Accountability: Who has accepted responsibility for it?
+The filing also proposes presuming liability against a platform whose agent exceeds its grant, while preserving existing consumer protections.
+“An AI agent can propose a payment, but it should never be the source of its own authority. Before money moves, a bank should be able to verify who delegated that authority, what its limits are, and whether it covers this exact transaction,” said Matt Koepp, Chief Technology Officer of ChainIT.
+Agentic Authority: questions and answers
+What is Agentic Authority, and how is it different from AI agent authentication?
+Agentic Authority is an AI agent’s verifiable permission to take a specific action for a person or organization. Authentication answers a narrower question. ChainIT’s Authority Protocol paper explains that proving control of a credential does not prove organizational power or transaction scope.
+What is the difference between an AI agent being capable of an action and having authority to do it?
+Capability means the agent can technically do something. Authority means someone entitled to allow it has done so, within limits that still apply. An agent can produce a valid signature while acting outside its delegated purpose. OWASP lists identity and privilege abuse among its top risks for agentic applications.
+How do you build machine-verifiable authority before an AI agent can transact?
+Record the grant, then test it before every commitment. In ChainIT’s design, a verified principal gives a registered agent narrower authority, bounded by purpose, counterparty, transaction type, payment rail, value and time. Crossing a limit can require a person to approve the exact transaction.
+What infrastructure lets a company delegate provable authority to an AI agent?
+Agent Authority Infrastructure needs verified identities, a current record of who may delegate, rules that run outside the AI model and a lasting record of each decision. ChainIT describes delegated agent authority in which the agent proposes a transaction and independent rules decide whether it proceeds. Open standards can supply parts: OAuth Rich Authorization Requests (RFC 9396) carries fine-grained permissions, such as a transfer of a set amount to a named merchant.
+How can an enterprise show that authority is governance-derived, not just configured?
+Trace each permission back to an approved organizational record and a person or body entitled to grant it. A software setting alone does not show who had that right. ChainIT’s paper places authority in a versioned organizational record, which it calls an Authority Resolution Pactvera. Commenters to NIST’s AI agent identity project also said agents derive authority from people or organizations.
+How do you design AI Agent Authority so it can be revoked quickly?
+Use short-lived credentials and check current status at the moment of action, especially for high-risk transactions. NIST’s summary reports that commenters favored short-lived credentials and event-sharing standards for revocation. No design guarantees instant revocation everywhere, and ChainIT’s paper says so.
+What platforms provide Agent Authority Infrastructure for enterprises?
+ChainIT is developing technology for provable authority for AI agents, described on chainit.com. Buyers comparing platforms should ask what is in production, how delegation is recorded, when status is checked and what happens after revocation.
+About ChainIT
+ChainIT develops verification infrastructure covering people, organizations and AI agents.
+ChainIT
+Media contact:
+Allen Greenwald
+privacy@chainit.com
+307-313-6134
+News Source: Search Atlas
+29.12.2026 CET/CEST Dissemination of a Corporate News, transmitted by EQS News - a service of EQS Group.
+The issuer is solely responsible for the content of this announcement.
+The EQS Distribution Services include Regulatory Announcements, Financial/Corporate News and Press Releases.
+2459766 29.12.2026 CET/CEST DisclaimerSaving the news in databases or any forwarding of the news to third parties in a commercial context or for commercial purposes is only permitted with the prior written consent of EQS Group AG.

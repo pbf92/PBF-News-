@@ -1,0 +1,72 @@
+URL: https://ppc.land/ai-had-a-hand-in-77-5bn-of-cyber-week-sales-how-big-a-hand/
+TITLE: AI had a hand in $77.5bn of Cyber Week sales. How big a hand?
+OUTLET: PPC Land
+
+Gil Chaimovski, who says he works with Fortune 100 brands, opened a December 20, 2026 post on X with a widely shared holiday statistic: "AI influenced nearly $1 in $4 spent online during Cyber Week." His complaint came straight after it. The brands he hears from still treat the product feed "like ops," he wrote, "while brand meaning sits static in Drive."
+The statistic is Salesforce's. In results published on December 3, 2026, the software company put global online sales for the week of November 24 to 30 at $352.4 billion, and said AI and agents influenced $77.5 billion of it. The release never explains what "influenced" means.
+In Short
+Salesforce says AI played some part in $77.5 billion of the $352.4 billion spent online worldwide during Cyber Week, or 22 cents of every dollar. That matters to retailers and advertisers because shopping assistants such as Meta's Muse work from product data, and if yours is thin or out of date, they have little to go on. The number shows where shoppers did their research, but not how many sales AI actually caused.
+One in four is closer to two in nine
+Divide $77.5 billion by $352.4 billion and the answer is 22.0%. Salesforce's wording is "nearly $1 in every $4," which is generous rounding.
+The more useful comparison is with the year before. For Cyber Week 2025, Salesforce reported $67 billion in AI-influenced sales on a total of $336.6 billion, a share of 19.9%. The AI portion therefore grew about 15.7% in a year, while everything outside it grew about 2%, according to PPC Land calculations. Of the $15.8 billion added to the week's sales, roughly two-thirds sits in the AI column.
+There was a small surprise against expectations, too. In November, Salesforce forecast $357 billion in total sales and $75.8 billion influenced by AI. The total came in lower than predicted. The AI figure came in higher, a reversal of 2025, when a $73 billion prediction ended at $67 billion.
+PPC Land calculation from Salesforce's figures. The 2026 release gives no year-over-year change for the AI number.
+The word doing the work
+What counts as influence? A shopper might ask a chatbot for gift ideas and buy three days later. Another might see a row of suggested products on a retailer's own site. A third might let an agent fill the cart. All three could plausibly be called AI-influenced, and the release does not say which are included.
+The 2025 edition was a little more open. It described the influence as coming through "personalized product recommendations and conversational customer service," a broad category that takes in tools retailers have run for years. If the same approach was used in 2026, which Salesforce does not confirm, the $77.5 billion would cover far more than purchases that began in ChatGPT or Muse.
+The method note adds a second caution. "The calculations we use blend together first-party and third-party data, as well as several market assumptions," according to Salesforce, and "several factors are applied to extrapolate macroeconomic figures for the broader retail industry." In plain terms, the total is an estimate for the whole market, built outward from the shopping activity Salesforce can observe. That activity covers more than 1.5 billion shoppers in over 89 countries.
+Salesforce also sells the AI agents it credits. Brands with their own shopper agents "grew sales 69% faster than competitors without agents," according to the release. A quote from Nitin Mangtani, who runs its commerce business, turns that into "nearly twice as fast," although 69% faster is about 1.7 times. Shoppers who used a brand's agent spent 54% more. Neither figure shows cause and effect: people who stop to question a shop assistant, human or otherwise, may already be closer to buying.
+Plenty of visits, few purchases
+Other companies counted different things over the same days, and together they give the statistic some shape.
+Traffic from AI services is clearly climbing. Salesforce recorded a 93% rise in visits referred by AI, and said "non-human traffic accounted for nearly one-third of all brand website visits." Adobe, which tracks US retail sites, measured a 91% rise on Cyber Monday and found that those visits converted 72% better than others. On Black Friday, DataDome saw agent traffic grow 47% and human traffic 28% against the days before the sales.
+Agents themselves seldom finish the job. Microsoft Clarity followed 979 online shops and found a purchase in about one of every 500 agent sessions. Muse accounted for 3.0 million of the 5.1 million sessions. Reluctance is part of the reason, since 76% of shoppers in a Salesforce survey did not want an agent buying for them.
+So the pattern is one of research by machine, purchase by person. That makes the information an agent finds while researching more important than its ability to pay.
+What a shopping agent actually reads
+This is where Chaimovski's argument begins. "Muse and other shopping agents need clean product data," his post says. A product feed is the file a retailer sends to Google, Meta and others listing each item's title, price, picture and stock level. Many companies leave it to the team that keeps the shop running. In agentic commerce, where software does the searching and comparing, that file can be the first version of the product an agent meets.
+His claim about large brands rests on his own conversations, and he names none of them. The part about data can be checked.
+- Meta's catalog fills most of the shortlist. In tests by the AI marketing firm Profound, it supplied about 95% of the products Muse considered on a typical request.
+- Muse also looks at a few shops directly. The instruction file Profound extracted sets a limit of three merchant sites by default.
+- Weak listings are thrown out. Under those instructions, a link must lead to a product page, the item must be in stock and the picture must be real. Prices far above or below the usual range are discarded.
+- Well-known sellers go first. The same file tells Muse to fill its top five places with recognized merchants or websites.
+The commerce software company commercetools lists similar basics for merchants joining Muse: a real title and description, a price with currency, availability for each version of a product, at least one real image and a stable product code. Items that are out of stock do not qualify, according to the company.
+Freshness is a known weak spot. In January, a test of Google's automatic product import found data about nine days old, despite a stated 24-hour cycle.
+The replies asked for a translation
+Chaimovski's remedy pairs that clean data with something that moves faster than a file in a shared folder. One reader, posting as DuncsDownUnder on December 21, summed it up as "clean product data and dynamic brand context" and asked X's chatbot Grok to define both. Others were simply lost. "What does this mean for non marketing people?" wrote a user named Flagg, and Basit Tanveer asked, "What does it mean?"
+Two replies went to the heart of the matter. A user named sangelia wrote on December 21 that "if agents shop off the product feed, the feed is the ad now." Adam Schifferdecker raised the question of trust the same day, arguing that shoppers should only rely on an agent that is not tied to a retailer and carries no ads, and claiming that Amazon's sponsored listings "poison the recommendations" in Instinct, a personal AI assistant that shows Amazon suggestions. He offered no evidence for that claim.
+Where does the brand go?
+The second half of the complaint is harder to solve. Brand meaning - what a company stands for, who a product suits, why it costs more - usually lives in presentations and guidelines. Product files have few places to put it.
+OpenAI's product feed documentation for developers shows the gap. A product needs only an identifier and its variants, and each variant needs an identifier and a title. The description is optional. So are price and availability. The page lists seller details but no separate field for brand.
+Google has gone further in making room for the softer material. Merchant Center accepts attributes written for conversational search, including up to 30 question-and-answer pairs per product, short selling points of up to 150 characters each, links to PDF documents and a popularity score. Those fields can hold the reasons to choose a product, not only its size and color.
+A richer file is no guarantee of a sale, however. None of the material cited here shows that brand content in a feed changes what an agent recommends, and Muse's reported preference for famous names suggests that reputation built elsewhere still counts.
+Why it matters for marketers
+The $77.5 billion is best read as a measure of reach. It says AI was somewhere along the path for more than a fifth of online spending in the busiest week of the year. It cannot say which brand would have lost the sale without it.
+The organizational question may outlast the statistic. Feeds already supply shopping ads, and since at least June they have also been a source for ads in ChatGPT. One file now serves paid placements and unpaid recommendations alike, which is hard to square with treating it as back-office upkeep.
+Several gaps remain. Salesforce does not split the $77.5 billion by country or by type of AI, or separate outside assistants from retailers' own tools. Chaimovski offers no figures for how many brands leave feeds to operations teams.
+Key facts
+- Post: Gil Chaimovski on X, December 20, 2026, x.com/chaimovski/status/2134716704567492812
+- Source of the statistic: Salesforce, "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week", December 3, 2026
+- Period: Tuesday, November 24, to Monday, November 30, 2026
+- AI-influenced sales: $77.5 billion of $352.4 billion worldwide, or 22.0% (share calculated by PPC Land)
+- Salesforce data base: more than 1.5 billion shoppers, over 89 countries, 18 key markets, extrapolated to the wider industry
+- Definition of "influenced": not given in the 2026 release
+- Retailer agents: live at one in three retailers, according to Salesforce
+Timeline
+- December 5, 2025: Salesforce reports $67 billion in AI-influenced Cyber Week sales on a global total of $336.6 billion.
+- January 13, 2026: A check of Google's automatic product import finds data about nine days old.
+- May 20, 2026: Google presents conversational attributes for Merchant Center at Google Marketing Live.
+- June 2, 2026: PPC Land reports that ChatGPT Ads Manager supports product feeds.
+- October 8, 2026: Muse's shopping instructions, extracted by Profound, are published.
+- November 12, 2026: A Salesforce survey finds 76% of shoppers do not want agents buying for them.
+- November 19, 2026: Salesforce forecasts $75.8 billion in AI-influenced Cyber Week sales.
+- November 24-30, 2026: Cyber Week, as defined by Salesforce.
+- November 30, 2026: DataDome reports agent traffic up 47% on Black Friday.
+- December 1, 2026: Adobe reports a 91% rise in AI traffic to US retail sites on Cyber Monday.
+- December 3, 2026: Salesforce publishes its Cyber Week results, including the $77.5 billion figure.
+- December 3, 2026: Microsoft Clarity finds a purchase in about 1 in 500 agent sessions.
+- December 20, 2026: Gil Chaimovski posts on X about product feeds and brand meaning.
+- December 21, 2026: Replies question what the advice means and whether shopping agents can be trusted.
+Related PPC Land coverage
+- Salesforce's AI Cyber Week forecast: $75.8bn, after last year's ran $6bn high - the prediction against which the December results can be checked.
+- Black Friday AI agents: 1 in 500 sessions included a purchase, Clarity finds - Microsoft's count of what agents did at 979 online shops.
+- AI agents outgrew human visitors 47% to 28% on Black Friday, DataDome finds - early traffic figures from retailers using the security company.
+- 76% of shoppers don't want AI agents buying for them, Salesforce finds - survey results on where shopp

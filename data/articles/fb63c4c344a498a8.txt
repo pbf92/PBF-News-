@@ -1,0 +1,23 @@
+URL: https://blog.gridinsoft.com/umber-finch-claude-desktop/
+TITLE: Umber Finch in Claude Desktop: What Anthropic Collected and Who Was Affected
+OUTLET: Gridinsoft
+
+Anthropic has switched off Umber Finch, a device check in Claude Desktop, and says it is deleting the data the test collected. Finding umber-finch.bin in your Claude installation doesn’t tell you whether the check ran. The app had to ask Anthropic’s servers for permission first. [1]
+From December 15 to 27, the test reached fewer than 10% of the Free, Pro, Max and Ultra accounts using Claude Desktop, according to Anthropic. The distinction matters on a work laptop. You could have signed in with your company’s Enterprise account and been outside the test, then switched to a personal Pro account on the same machine and been eligible.
+What did Umber Finch check?
+Anthropic says it was trying to spot people creating accounts in bulk and reselling access to Claude. A device fingerprint can help connect apparently unrelated accounts. A hundred logins from the same office might share an internet address. A hundred accounts with the same machine identifier give the service a much more specific clue.
+Depending on the device, Anthropic collected information about hardware, antivirus protection, disk encryption, VPN or proxy use, and whether someone managed or accessed the computer remotely. It also collected identifiers such as hardware serial numbers. The app converted those numbers into hashes on the computer before sending them. A matching hash can still help a service recognize the same machine without seeing the original serial number.
+Anthropic says the check could not control the computer and did not read chats, documents or what people typed. The company also acknowledges that the code could access more information than the test needed. That gap helps explain why the investigation drew so much attention.
+Where the 136 fields came from
+On December 25, a researcher working on the LiteLoaderCC report watched Claude Desktop 20.3155.1 contact Anthropic shortly after a Windows sign-in. The server sent back instructions for a device check. The researcher then ran the component separately in a lab. It made 153 system queries and produced a report with 136 fields. [2]
+Some of those fields described the lab itself. The report listed software libraries loaded by the researcher’s test program. Even when the researcher fed the component fake answers to every query, the encrypted output still measured 8,291 bytes. The size of an encrypted report alone couldn’t tell the researcher which values Claude had actually sent.
+The researcher also found a counter that tallied keyboard and mouse activity in Claude’s main window over five seconds. It could count ten key presses without knowing which ten keys you pressed.
+Which Claude Desktop update removes the code?
+Anthropic ended the test remotely. Updating removes the inactive code from your computer. The researcher checked the official Windows and Mac packages for the Stable release and found the component gone. Anthropic lists a different version for each update channel. [1]
+Check your version in About Claude. To check for updates now, choose Help → Check for Updates on Windows or Claude → Check for Updates on a Mac. Stay on your current channel. If your organization manages updates, ask IT to check the build. [3]
+Team, Enterprise and API accounts were outside the test, as was Claude Code in the terminal. If you’re investigating unexplained usage on your account, check for signs of a stolen Claude session separately. Finding the file alone is no evidence of account theft.
+You don’t need to request deletion. Anthropic says it is deleting the test data unless the law requires it to retain specific records.
+References
+- Anthropic. Removing a fraud prevention test from Claude. Claude Help Center, updated and accessed December 29, 2026 (UTC).
+- LiteLoaderCC. What Does Claude Actually See? GitHub, December 28 update. Accessed December 29, 2026.
+- Anthropic. Install Claude Desktop. Claude Help Center, updated December 17, 2026. Accessed December 29, 2026.

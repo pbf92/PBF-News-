@@ -1,0 +1,21 @@
+URL: https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash
+TITLE: Anthropic removes hidden Claude Desktop module after privacy backlash over device checks
+OUTLET: Interesting Engineering
+
+Anthropic has disabled a device-inspection test in its Claude Desktop software after a privacy backlash, acknowledging that the code was broader than necessary to identify fraudulent accounts.
+The test, which ran between December 15 and 27, 2026, affected fewer than 10 percent of Free, Pro, Max and Ultra accounts using the desktop application. Anthropic said it did not run the test on Team or Enterprise accounts and did not access users’ chats, documents or anything they typed.
+The company also confirmed that it is deleting the information collected during the test and removing the inactive code from Claude Desktop.
+Hidden module examined device information
+The controversy emerged after a pseudonymous developer, WJZ_P, uncovered a hidden module named Umber Finch in the Windows version of Claude Desktop. The developer, who works on the unofficial LiteLoaderCC project, published a technical analysis of the module on GitHub over the weekend.
+According to the investigation, an offline examination of the module revealed that it executed 153 native system queries and generated a report containing 136 fields. These included hardware identifiers, trusted platform module (TPM) information, antivirus and Windows Defender status, BitLocker encryption details, and listening TCP ports.
+The module also checked for virtual machines, proxies and software hooks. It counted keyboard and mouse activity over five-second intervals without recording the actual keys pressed.
+Anthropic’s own account of the test lists information collected from devices, including processor, memory, graphics card and disk details, operating system version, antivirus status, network connections, VPN or proxy usage, time zone and language settings.
+The company said machine IDs, hardware serial numbers and public keys from a computer’s security chip were hashed on the device before the report was sent. It added that the details collected varied depending on the device.
+Anthropic admits test went too far
+Anthropic said the test was introduced in December 2026 after it observed an increase in account abuse, including bulk creation of fake accounts and the resale of access to people who had been banned or lived in unsupported regions.
+However, the company acknowledged that the code went beyond what was required for the fraud-prevention test.
+“While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect,” Anthropic said in its support notice.
+Addy Osmani, an Anthropic engineer working on Claude Code, had earlier confirmed that the test was intended to identify account farms and unauthorized resellers. He said it did not read users’ chats and had been switched off. In a follow-up post on X, Osmani said he had not been involved in the changes and had pushed for the test to be disabled.
+The company said the test has now been turned off for all users and that it is deleting the information gathered during the exercise. Users must update Claude Desktop to the latest version to remove the inactive code from their devices.
+The test did not affect API accounts or Claude Code used in the terminal. However, users on personal plans could have been included even if they accessed the application from a work device.
+Anthropic said it would aim to be more transparent with users if it conducts similar tests in the future.
