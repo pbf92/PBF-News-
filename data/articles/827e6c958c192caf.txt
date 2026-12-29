@@ -1,0 +1,17 @@
+URL: https://arxiv.org/abs/2612.41642
+TITLE: Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark
+View PDF HTML (experimental)
+            Abstract:Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a common bottleneck. Current benchmark works focus on instance-wise approaches and small-scale CO problems, while our work focuses on distribution-wise approaches on large-scale CO problems. To achieve this goal, we use GPU-based massively parallel environments to improve the sampling speed and obtain high-quality samples. In this paper, we build GPU-based massively parallel environments for large-scale CO problems (e.g., graph maxcut), i.e., each problem has two environments; and use them to train RL agents. We reproduce benchmark RL algorithms, targeting on distribution-wise approaches especially in large-scale CO problems, on both synthetic datasets and real-world datasets. Take the graph maxcut problem as an example. The sampling speed is improved by at least two orders over conventional implementations, and the scale (i.e., number of nodes) of trained problems is up to thousands of nodes, i.e., improved by one order. The objective value obtained by inference (100 $\sim$ 200 seconds) in the distribution-wise scenario is almost the same as the state-of-the-art (SOTA) solver Gurobi (running for 1 hour), and better than the SOTA RL-based approach. Although the used computing resource of our method (GPU) is more than Gurobi (CPU), we do not have to pay for the license every year; therefore, the total cost using our method may be lower than Gurobi.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

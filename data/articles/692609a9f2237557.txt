@@ -1,0 +1,41 @@
+URL: https://www.scworld.com/feature/ai-agents-will-reshape-security-operations-and-threat-hunting-in-2027
+TITLE: AI agents will reshape security operations and threat hunting in 2027
+OUTLET: SC Media
+
+Security operations centers (SOCs) will undergo a fundamental transformation in 2027 as AI reshapes how organizations detect, investigate and respond to cyberthreats, cybersecurity experts who reached out to SC Media predicted.
+AI agents will increasingly handle routine investigations and threat containment, shifting analysts into supervisory roles that require human judgment and oversight. Security teams will also face pressure to break down operational silos, integrate threat intelligence with detection engineering, and demonstrate measurable returns on AI investments.
+As attackers use AI to accelerate campaigns and obscure traditional malware signatures, defenders will need to rely more heavily on behavioral analysis, contextual intelligence and proactive threat hunting.
+Yet greater automation may introduce new challenges for already understaffed security teams. Contributors emphasize that success will depend not simply on deploying AI, but on establishing clear guardrails, validating its effectiveness and managing the human workload it creates.
+What follows is part of SC Media's annual roundup of forecasts and predictions by security experts selected for 2027.
+In 2027, threat intelligence and detection engineering teams should view the SOC as their primary end customer
+Dan Gittis, director of TIDE, UltraViolet Cyber:
+In 2027, security teams that keep their SOC, detection engineering and threat intelligence functions in separate silos will fall behind, because a detection is only as useful as the context it gives the analyst who has to act on it. The teams that pull ahead will build a continuous feedback loop where threat intel gives detection engineers the context they need, engineers turn it into rules and SOC analysts say what’s working and what’s missing. Teams that build this loop will respond faster and waste less analyst time. Those who treat the SOC as the primary end customer will make the whole organization’s defense stronger, which will carry through to every customer the organization protects.
+NOC/SOC convergence
+Kevin Charest, CISO and VP of cybersecurity services, Netrio
+By 2027, NOCs and SOCs will fuse into one function. What looks like a network fault may be an attack, and what looks like an attack may be a network fault. Separate teams triage through their own lens and get it wrong in both directions. A fusion center brings both perspectives to every alert, so decisions are faster and more accurate.
+In 2027, AI usage data becomes a frontline security signal
+Arti Raman, CEO, Portal26:
+SOC teams will treat how employees and agents use AI as a risk indicator, alongside identity and endpoint telemetry. Mid-market businesses won't build AI governance teams of their own. They'll rely on their MSPs, and managed AI intelligence will become as standard an MSP offering as managed security.
+The analyst will become the supervisor
+Jack Cherkas, Global Chief Information Security Officer, Syntax:
+Security teams will use agents to handle first-line triage and routine response by default. Agents will correlate alerts, investigate known patterns, gather evidence, contain lower-risk threats, and escalate only the cases that require human judgment.
+This will shift the analyst’s role from working through individual alerts to supervising automated decisions, setting response boundaries, and intervening when an agent’s actions could disrupt critical business processes.
+However, this shift brings a new risk: an automated defense may act too broadly or too quickly, interrupting a legitimate transaction, isolating a critical system, or taking part of the business offline. Therefore, success will depend on clear guardrails such as defined response authority, staged actions based on risk, approval requirements for high-impact interventions, and the ability for human analysts to override or reverse an agent’s decision.
+Code attribution methodologies will shift
+Jan Michael Alcantara, staff threat research engineer, Netskope Threat Labs:
+In 2026, we saw multiple malware variants in the wild using LLMs to generate malicious code. As this trend continues into 2027, our code attribution methodologies will have to shift. Because when the majority of this malicious code is written by LLMs rather than humans, traditional static indicators and developer fingerprints will become much more subtle. To keep up, threat intelligence will need to look beyond traditional heuristics and start tracking LLM model usage, access methods, and an array of new indicators we haven't previously relied on.
+Security teams will scrutinize outcomes of AI agents
+Adam Vincent, founder and CEO, Bricklayer AI:
+By the end of 2027, security teams will judge AI agents by the investigations they help complete and the decisions they improve. Security teams will want to see agents gather evidence across systems, involve the right specialists, and make clear what remains unresolved. Buyers will increasingly expect vendors to demonstrate those outcomes in their own environment, including when the system needs to stop and escalate a decision back to an analyst.
+Managing analyst workload will be key to keeping experienced people
+Amrit Depaulo, chief product and technology officer, Cobalt AI:
+In 2027, the scarcest resource in security operations will be human validation time. Attackers running AI agents in parallel and defensive AI producing more findings both send more work to the same understaffed teams. ISACA's 2026 survey found 58% of organizations say their security teams are understaffed and 68% of professionals say their roles have become more stressful. The teams that measure analyst workload — including after-hours pages, unresolved findings and time spent checking AI output — will keep their experienced people. The teams that don't will lose them.
+Threat hunting AI-assisted adversaries
+Scott Poley, principal threat hunt manager, Intel 471:
+In 2027, the challenge for defenders will shift further from identifying malicious tools and techniques toward recognizing malicious intent within otherwise legitimate activity. This will elevate the importance of proactive threat hunting, environmental understanding, identity context, and behavioral analysis. Organizations that understand how their environments normally operate will be better positioned to recognize adversaries who increasingly know how to operate within them.
+Preserving evidence critical as AI allows faster attacks
+Devon Ackerman, Global Services Leader of Digital Forensics and Incident Response, LevelBlue:
+The biggest change Digital Forensics and Incident Response (DFIR) firms will see in 2027 is how much can happen before the first call. AI-assisted attacks will allow threat actors to move faster from a compromised account to valuable data. By the time a company calls about one compromised account, mailbox, or identity, we may already need to investigate activity across several cloud services. This makes the ability to preserve evidence and contain access in the first hour critical.
+AI trust will favor tools teams can shape
+Brendan Griffin, director of threat research, NightScope Threat Research Team, N-able:
+In 2027, leaner security teams will build trust by putting it to work on narrow, repeatable security tasks where its performance can be tested and understood. As open-weight models become more accessible and practical to run on modest hardware, teams will have more options to build and configure tools for specific use cases, such as summarizing alerts, analyzing logs, or helping investigate recurring threats. Trust grows when you build the tool around the model because the process forces you to understand what it can realistically do, and where it falls short. That will also raise the bar for vendors and MSPs: adoption will depend on how clearly they can demonstrate that an AI tool solves specific problems reliably. For a resource-constrained team, a tool that reliably solves one recurring problem may prove more valuable than one promising to do everything.
