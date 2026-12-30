@@ -1,0 +1,11 @@
+URL: https://www.notebookcheck.net/SpaceX-lifted-Claude-to-train-Grok-until-Anthropic-cut-access.1492331.0.html
+TITLE: SpaceX lifted Claude to train Grok until Anthropic cut access
+OUTLET: Notebookcheck
+
+SpaceX engineers quietly used Anthropic's models to sharpen Grok, a practice that has now cost some of them their access for good.
+They compared answers from Claude and Grok and fed Claude's responses into Grok. The technique, known as distillation, is widely used in AI development but prohibited under Anthropic's terms of service, as Chinese models like DeepSeek were caught doing it, too.
+The effort was apparently rather extensive. One project aimed to collect 1M step-by-step examples of Claude completing coding tasks to improve Grok's coding model, but the collection stopped at around 100,000.
+Following complaints from Anthropic's leadership, SpaceX cut off its employees' access, and Tesla's employees lost it too. Tesla engineers were back on Claude within days, as were some SpaceX staff. Those involved in training Grok were not so lucky, as they were cut off and Anthropic also gained the right to audit how SpaceX uses its models.
+This was not the first clash between the two companies. Anthropic had already blocked access in January, after which some engineers then used Claude through personal accounts. Third-party services reportedly served as another workaround. 
+SpaceX agreed to lease computing capacity to Anthropic in April, which saw some employees regain Claude access. In October, Musk also announced that Grok Bot would route tasks to whichever model handled them best, with Claude Opus 5.5 as one of those models. Distillation is not entirely new territory for Musk either, as he testified in April that his AI company had "partly" used distillation to train Grok on OpenAI's models.
+Musk has reportedly pushed engineers to improve SpaceX's AI so that Grok Bot can do without Anthropic's help. With Grok 4.8 already being talked up as a serious frontier contender, users may now wonder how much of its progress would be homegrown.

@@ -1,0 +1,77 @@
+URL: https://ppc.land/token-budget/
+TITLE: Token budget
+OUTLET: PPC Land
+
+A token budget is an allowance: the number of tokens that an AI model, an agent or a person may use on one task or over a set period. Tokens are the small pieces of text that a large language model (LLM) reads and writes, and they are also the unit in which its use is billed. The budget exists because the length of a job is not known in advance. Two similar requests can consume very different amounts, and an agent left alone may keep going.
+The phrase is used at two levels. Developers set a token budget inside a request, to tell a model how much thinking or work a task deserves. Companies set one for staff, usually by the day or the month, and often count it in dollars. Both are choices made by whoever is paying. That separates a budget from a token limit, which is a ceiling imposed by the model or its provider.
+How a budget works inside a request
+A model that reasons before it answers produces hidden thinking tokens. They are billed like the visible reply. The first kind of token budget controls that hidden part.
+Google's version is a setting called thinkingBudget. On Gemini 2.5 Flash it accepts any number from 0 to 24,576, where 0 turns thinking off and -1 lets the model decide, according to Google's documentation. Gemini 2.5 Pro takes 128 to 32,768 and cannot be switched off. The same page warns that a model may overshoot or undershoot the figure.
+Anthropic's equivalent, budget_tokens, sits beside max_tokens, the hard cap on a single reply. In the company's own example, a request has a max_tokens value of 16,000 and a thinking budget of 10,000. That leaves 6,000 tokens for the answer if the model uses its full thinking allowance.
+OpenAI takes another route. Its reasoning models have an effort setting with named levels rather than a number, plus a cap called max_output_tokens that covers thinking and reply together. OpenAI's guide recommends reserving at least 25,000 tokens for the two. When the cap is reached too early, the response is marked incomplete, and the customer can be charged for thinking without receiving any visible text.
+How a budget works across a whole task
+An agent does not make one request. It plans, calls a tool, reads the result and calls another, sometimes dozens of times. A cap on each reply says nothing about the total. The second kind of token budget covers the entire loop.
+Anthropic calls this a task budget. A developer adds a total to the request, with a minimum of 20,000 tokens, and the model then sees a running countdown as it works. According to Anthropic's documentation, the count includes thinking, tool calls, tool results and the final text.
+The documentation gives a worked example with a budget of 100,000 tokens and a security check of some code:
+- Step one: the model thinks and calls a tool, using 5,000 tokens. About 95,000 remain.
+- Step two: it reads a 2,800-token result and spends 4,000 more. About 88,200 remain.
+- Step three: it reads another 1,200 tokens and writes a 6,000-token report. About 81,000 remain.
+The task has used 19,000 tokens, or 19% of its budget. The bill is a separate matter. An agent sends the conversation so far again at every step, and those repeated tokens do not count against the task budget, yet they are still charged as input. Prompt caching lowers the price of the repeats without removing it. A token budget is therefore a measure of work, not an invoice.
+It is not a wall either. Anthropic describes the task budget as a hint that the model may exceed, for instance when stopping halfway through an action would do more harm than finishing it. The hard stop remains max_tokens, which applies to each request separately.
+How a budget works for people and teams
+Company budgets operate outside the model. Requests pass through a gateway, a piece of software that identifies the user, prices each call and keeps a running total. Cloudflare's AI Gateway has offered dollar budgets by model, provider, user or team since June 5, 2026, with daily, weekly or monthly periods. Once the money is gone, requests are blocked by default. They can also be redirected to a fallback model.
+Counting in dollars has a practical reason, since a token has no fixed price. Google set Gemini 4 Argon at $2 per million input tokens and $10 per million output tokens in October 2026, as an introductory rate. A daily allowance of $50 would buy 25 million tokens read or 5 million tokens written at those prices. A budget stated only in tokens would treat the two as equal.
+Origin and evolution
+Researchers were using the term by December 2024, when a team led by Tingxu Han of Nanjing University published Token-Budget-Aware LLM Reasoning. The paper tested what happens when a prompt simply states a budget. A month later, the authors of the s1 paper described budget forcing, which cuts a model's reasoning short or makes it continue.
+Commercial versions followed quickly. Anthropic introduced a thinking budget with extended thinking on February 24, 2025, and Google brought one to Gemini 2.5 Flash on April 17, 2025.
+Fixed thinking budgets are already on the way out. Google recommends named thinking levels for Gemini 3 and marks thinkingBudget as deprecated for Gemini 4. Anthropic's models from version 4.7 onwards reject a request that sets one, and the model decides how much to think under an effort setting. Budgets for whole tasks moved the other way. Anthropic added them on April 16, 2026 and still labels them a beta as of December 2026.
+The workplace meaning spread in the same year. In March, Nvidia chief executive Jensen Huang suggested giving engineers tokens worth about half their base salary, TechCrunch reported. The budget was a perk at that point. By June it had become a restraint: Uber had used up its AI budget and limited staff to $1,500 a month for each AI coding tool, according to Bloomberg.
+Why it matters for marketing
+Agencies face the same problem. PMG sets a $50-a-day token cap per user, and Brainlabs gives staff a tiered allowance. At Dept, one employee used 1.5 million tokens in a single day. Jonathan Whiteside, the agency's global executive vice-president of technology, said consumption "can get out of control very, very quickly".
+Agents add to the pressure. They use nearly five times more tokens per task than people on the OpenRouter platform. In a demonstration at IAB Europe in April 2026, three agents spent about €50 in 25 minutes on one task. Whether the agency or the client pays for that is a contract question, and a budget at least puts a number on it.
+Adoption is far from complete. In a KPMG survey of 2,145 business leaders, 40% said they used usage or token budgets to control AI costs, fewer than the 53% with cost dashboards.
+Limitations and disputes
+A smaller budget is not always cheaper. In one example from Han's team, a model without a budget used 258 tokens on a question. Told to stay within 50, it used 86. Told to stay within 10, it used 157. The authors call this token elasticity: a model given an impossible figure tends to ignore it.
+Too little room can also spoil the work. Anthropic warns that a model with a clearly insufficient task budget may decline the job, shrink it or stop early. More room is no guarantee of quality, however. An Apple study found that reasoning models reduced their effort on the hardest puzzles even with an adequate token budget.
+Staff budgets raise a different objection, because tokens measure activity and not results. Amazon told employees that token usage is a "deeply flawed" metric while continuing to track it. As a perk, the budget has critics too. "Your token budget doesn't vest," Jamaal Glenn said in a remark quoted by TechCrunch. His point was that tokens make a pay package look larger without adding cash or shares.
+Not the same as
+Token limit is the maximum a model or provider allows, such as the size of its context window. A budget is a lower figure chosen by the user.
+Spend cap counts money and usually stops the service. Google Cloud's version pauses a project's Gemini agents when it is reached.
+Effort level tells a model how thoroughly to work, in words such as low or high. It carries no number.
+Campaign budget is money for buying ads. An agent running a campaign has both, and saving on one does nothing for the other.
+Recent developments
+Budgets for staff spread further in the last quarter of 2026. Kochava added token or dollar budgets per user and team to its StationOne product on October 22, without saying whether work stops at the limit.
+Meta plans monthly token budgets for full-time employees from January 2027, set by type of job, according to an American Bazaar article citing The Information. More than 12,000 employees are testing the system. The article also says Salesforce introduced monthly caps of $100 to $1,000 by role in November. McKinsey is also limiting staff spending on AI, Semafor reported on December 23, citing the Financial Times. The same report said the cost per token had fallen 47% since late July. Cheaper tokens have not, so far, made the budgets unnecessary.
+Timeline
+- December 2024 - Researchers publish Token-Budget-Aware LLM Reasoning.
+- January 31, 2025 - The s1 paper describes budget forcing.
+- February 24, 2025 - Anthropic introduces a thinking budget for developers.
+- April 17, 2025 - Google adds a thinking budget to Gemini 2.5 Flash.
+- March 2026 - Jensen Huang proposes token allowances worth about half an engineer's base salary.
+- April 16, 2026 - Anthropic adds task budgets to its API.
+- June 2, 2026 - Bloomberg reports Uber's cap of $1,500 a month per coding tool.
+- June 5, 2026 - Cloudflare opens dollar budgets in AI Gateway as a public beta.
+- October 22, 2026 - Kochava announces user and team budgets in StationOne.
+- November 2026 - Salesforce sets monthly AI caps by role.
+- December 16, 2026 - Meta's plan for monthly token budgets is reported.
+- January 2027 - Meta's budgets are due to start.
+Related PPC Land coverage
+- Token limit - The ceilings that models and providers impose.
+- Explaining tokens - The unit that budgets count.
+- Inference cost - What it costs to run a model, with worked prices.
+- Prompt caching - How repeated input is stored and billed at a lower rate.
+- AI agents now buy media, so agencies are metering them by the token - Caps and allowances at PMG, Brainlabs and Dept.
+- Agencies turn AI tokens into a margin business as agentic spend stalls - How token costs enter agency deals.
+- KPMG finds 49% cut AI agent rollouts when costs outran value - Survey data on AI cost controls.
+- Cloudflare AI Gateway now caps runaway AI bills with dollar budgets - How budgets are enforced at the gateway.
+- Google Cloud adds project spend caps that pause Gemini agents at the limit - A hard stop counted in money.
+- Kochava's StationOne now routes simple AI tasks to cheaper models - Budgets and model routing in one product.
+- AI agents use five times more tokens than humans, OpenRouter data shows - Measured consumption per task.
+- Amazon calls AI usage metrics 'deeply flawed' but keeps using them - The argument over token counts as a yardstick.
+- Apple study exposes fundamental limits in AI reasoning models through puzzle tests - Reasoning effort that falls despite spare budget.
+Summary
+Who. Developers set token budgets for models and agents. Finance and technology managers set them for staff, at agencies such as PMG and companies such as Uber and Meta.
+What. An allowance of tokens, or their value in dollars, for one task, one person or one period.
+When. In research use by December 2024, in commercial AI services from February 2025 and in company policies from 2026.
+Where. In the settings of an AI request, in the gateway between staff and models, and in internal spending rules.
+Why. AI use is billed by volume, and the volume is hard to predict. A budget gives the model or the employee a figure to work towards, although some budgets only guide and do not stop.

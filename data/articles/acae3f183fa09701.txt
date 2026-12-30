@@ -1,0 +1,41 @@
+URL: https://explainx.ai/blog/nejm-ai-ai-checks-standard-peer-review-2027-one-outside-reviewer-december-2026
+TITLE: NEJM AI Peer Review 2027: One Reviewer Plus AI Checks
+OUTLET: explainx.ai
+
+NEJM AI says that from 2027 it will require one outside expert review per manuscript instead of two, and will make AI-assisted checks a standard part of peer review. The change was reported on December 30, 2026 by The Decoder, which summarises a post by the journal's editor-in-chief, Isaac S. Kohane. AI can flag errors. It cannot make recommendations. Human editors make every decision.
+We could not open the editorial itself, so the details below come from The Decoder's summary and from search results that quote its title ("A New Standard for AI-Augmented Peer Review at NEJM AI"). Where the wording matters, read the original on the journal's site.
+What the new policy says
+The Decoder describes the policy as follows. NEJM AI, a three-year-old journal on clinical AI (Harvard Medical School announced Kohane as its founding editor-in-chief) that belongs to the same publishing group as the New England Journal of Medicine, will:
+- Cut the minimum number of outside reviews from two to one. Each manuscript sent out for review goes to at least one outside expert, and in some cases to a statistical reviewer.
+- Run AI checks on every reviewed manuscript. The editor handling the paper uses AI to look for statistical errors, overlooked confounding factors and other potential problems.
+- Keep AI out of decisions. AI tools may flag errors but may not make recommendations. Human editors decide whether to reject a paper or ask for revisions, and the editor-in-chief signs off on every paper the journal accepts.
+- Limit which tools may be used. To protect authors' privacy, editors may use only licensed enterprise AI tools whose providers are contractually barred from storing unpublished manuscripts or using them to train models.
+- Require an independent human first read. Editors must assess each manuscript themselves before turning to AI, and must consult more than one AI system, to guard against unreliable output and the bias of any single language model.
+- Set no fixed deadlines. The aim is to speed up review without imposing a clock.
+The reason the journal gives, per The Decoder, is capacity: it cannot find enough experts to keep up with a surge in submissions. It says the policy follows earlier trials and applies only to NEJM AI.
+What counts as "AI-assisted review" here
+Secondary posts describe the change in different words. One summary, from a deputy editor at The Lancet shared on LinkedIn and republished by OncoDaily, calls the new minimum "one human expert plus one AI-assisted review prepared by the handling editor." The Decoder instead describes one outside expert and AI checks by the editor. The two readings are close, and the difference is small but real: in neither version does an AI system act as an independent reviewer who writes a recommendation. The AI output is an input to the editor, who stays accountable.
+That is also the line the journal draws against the charge of automation. It pushes back on the idea that it is automating expert judgment, according to The Decoder.
+Why the reviewer shortage is the real driver
+Peer review depends on unpaid experts. When submissions rise faster than the pool of qualified reviewers, journals wait longer for reports, ask the same people repeatedly, or accept weaker reviews. NEJM AI covers a field where manuscripts are increasing fast because medical AI is a hot area, and where good reviews need both clinical and statistical skill.
+Two things follow:
+- Cutting the second review is a capacity decision. A second outside report is a check on the first. Removing it saves expert time but removes redundancy, so the AI check has to cover part of what a second reviewer caught, such as statistical slips.
+- The AI step is narrow by design. Statistical errors and confounders are the kind of problem a model can scan for across a whole manuscript. Judgments about clinical relevance, study design fit and novelty stay with people.
+The strain is not unique to this journal. Our coverage of ICML 2027's $20 submission fee, two-stage review and AI disclosure rules shows a machine learning venue reshaping review for the same reason. ETH Zurich's flag of 65 ICLR 2027 submissions with random-number results shows what automated checks can find at scale, and the Nature study of more than 100,000 fake AI citations shows what human review missed in 2025. The cited summary of that study says peer review missed about 46 percent of the confirmed fakes traced from one preprint server, which is the strongest argument for adding a machine check.
+The guardrails, read as a design spec
+For anyone building or buying AI tools for high-stakes review, the NEJM AI rules are a usable checklist:
+None of this guarantees quality. "Flag, don't recommend" is hard to hold in practice when a flag arrives with a confident explanation. The policy relies on editors to treat flags as leads to check, not as findings. Whether that holds will show in how often flagged issues are confirmed and how often missed ones surface after publication.
+What we do not know
+- The full text of the policy. We did not read the editorial, so any detail beyond The Decoder's summary is unconfirmed.
+- Which AI tools. The Decoder's summary names licensed enterprise tools but, as far as we could read, no vendors.
+- Effect on quality and speed. The journal has not published, in anything we found, error rates, turnaround times or comparisons with the two-reviewer system.
+- Authors' options. We did not find whether authors can opt out of AI checks. The privacy rules cover vendor storage and training, not author consent.
+- Whether other journals follow. Search results point to wider debate, including a Peer Review Congress abstract by Kohane arguing AI will be integrated into reviewing, but no other journal's policy is confirmed here.
+What this means for people who publish or build
+If you submit to NEJM AI or a similar journal: expect that an AI check may read your statistics and your handling of confounders. Report methods in full, share code and data where allowed, and check your own numbers before submission. The fastest way to avoid a flag is a clean methods section.
+If you review: one report now carries more weight. A thorough review that covers design, clinical relevance and interpretation matters more when it is the only outside report. Say plainly what you did not check, so the editor knows what the AI check has to cover.
+If you build review tools: the NEJM AI rules show what a buyer in publishing will ask for. Licensed enterprise deployment, contractual no-retention, no training on manuscripts, support for more than one model, and output framed as flags with evidence. Tools that return a verdict will not fit the policy.
+If you read the medical AI literature: the accepted-paper bar has not been lowered by this policy on paper, because humans decide. Watch for the journal's own data, and for retractions or corrections, as the real test. For context on how fast AI claims in research are spreading, see our look at Terence Tao's testimony that AI math answers outrun understanding.
+How this fits the wider shift
+Journals and conferences now face three pressures at once: more submissions, more AI-written or AI-padded text, and fewer willing reviewers. Responses so far split into three kinds. Some add friction, such as submission fees and author caps. Some demand disclosure of AI use. NEJM AI is in a third group, using AI inside the process to cover a shortage. Publishing infrastructure is also under strain from other directions: Springer Nature took Nature, SpringerLink and its submission systems offline after a cyber incident in the same week.
+The sharp question is whether a flag-only AI check is enough to justify halving the number of required outside reports. The journal's answer is yes, with human editors in the loop. A skeptic's answer is that the second reviewer often catches things neither the first reviewer nor a statistics-focused model would, such as a flawed study question. Neither side has published data yet. Until someone does, the policy is a reasonable bet with named safeguards and an unmeasured result.

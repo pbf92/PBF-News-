@@ -1,0 +1,81 @@
+URL: https://ppc.land/behavioral-advertising/
+TITLE: Behavioral advertising
+OUTLET: PPC Land
+
+Behavioral advertising is the practice of choosing which ad to show a person from a record of what that person has done before: pages visited, products viewed, videos watched, ads clicked. Someone who compares three family cars in a week may see car ads on a weather site the following Monday. The weather page has nothing to do with it. The past week does.
+It exists because most web pages say little about what their readers want to buy. A news story about an election attracts people shopping for mattresses, holidays and tax software, and the story cannot tell them apart. Past behavior might. Advertisers pay for that hint, and much of the machinery of online advertising was built to supply it.
+How a visit becomes an ad
+The process has four steps, and they can be separated by seconds or by months.
+- Observation. A pixel or tag on a site, or a software development kit in an app, reports an event such as a page view or an abandoned basket. The report carries an identifier: a cookie, a mobile advertising ID or a scrambled email address.
+- Inference. A company groups the events under that identifier and draws a conclusion. Six visits to car reviews become "in the market for a car".
+- Storage. The conclusion is saved as membership of an audience segment, with an expiry date.
+- Selection. When the same identifier turns up in an ad auction, a buyer recognises it, checks the segments and decides whether to bid and how much.
+European regulators divided the resulting profiles into two kinds in 2010. Predictive profiles are inferred by watching behavior over time. Explicit profiles are built from what people state themselves, such as the age given when opening an account. Most platforms mix the two.
+Expiry dates matter more than they seem to. In Google Ads, a list of past website visitors keeps each person for 30 days by default and 540 days at most, and needs at least 100 active users before it can serve. A list for a pair of shoes might be set to a week. One for a kitchen could run for months.
+Who does what
+On the buy side, advertisers place tags on their own sites and pick audiences in a buying platform. Google Ads offers several kinds. Affinity segments describe lasting habits, in-market segments describe current shopping, and "your data" segments hold people who have already dealt with the advertiser. The first two, Google says, are drawn from activity on its own products and on third-party websites.
+On the sell side, publishers let exchanges attach an identifier to each bid request, the message that announces an ad slot for sale. In OpenRTB, the common protocol for these messages, the buyer's own ID for the user travels in a field called buyeruid. It is usually obtained through cookie syncing, in which two companies work out that their separate cookies belong to the same browser. Segments can travel too, inside the user.data object.
+Large platforms play both roles. Facebook, YouTube and Amazon watch behavior on their own services and sell the ads there as well, so little has to leave the building.
+One term, two definitions
+Two definitions are in use, and the gap between them has had legal consequences.
+The American one is narrower. In July 2009 the US advertising trade bodies defined the practice as collecting data "over time and across non-Affiliate Web sites" to predict interests. What a company learns on its own site was left out. So were ads based on the current page or a search query. Staff at the Federal Trade Commission (FTC) had made similar exclusions five months earlier.
+The European one has no such limit. The regulators' 2010 opinion called it "advertising that is based on the observation of the behaviour of individuals over time". Nothing in that sentence requires a second website. Meta argued that location data and clicks on ads fell outside the term. In December 2026 the EU's General Court disagreed on both.
+An ad chosen from someone's activity inside a single app can therefore count as behavioral advertising in Luxembourg and fall outside the definition the US industry wrote for itself.
+From banner networks to platforms
+The method is almost as old as the banner ad. By June 2000 the FTC was telling Congress that DoubleClick held about 100 million consumer profiles, and that two rivals, Engage and 24/7 Media, held 52 million and 60 million. Many were tied to a cookie number, not a name. DoubleClick had planned to join them to the offline purchase files of Abacus Direct, a company it had bought. It backed down after a public outcry, and the FTC closed its inquiry in January 2001.
+Specialists followed. AOL bought one of them, Tacoda, in September 2007 for an estimated $275 million. Google entered on March 11, 2009 with what it called interest-based advertising, sorting people into groups such as "sports enthusiasts" according to the sites they visited. The softer name spread. The blue AdChoices icon, the industry's answer to FTC pressure, arrived in October 2010.
+Browsers then cut the supply of identifiers. Safari has blocked all third-party cookies since March 2020. Chrome planned to follow, then kept them in April 2025.
+What it is worth
+Every figure here has an author with an interest, or a sample with a limit.
+- A 2010 study found that behaviorally targeted ads sold for 2.68 times the price of untargeted ones across 12 ad networks. The networks' own trade body paid for it.
+- Google reported in 2019 that publishers earned 52% less on traffic without a cookie. Google sells the ads.
+- Academics studying one large media company the same year put the publisher's gain at about 4%, or $0.00008 per ad.
+These numbers do not strictly contradict each other. The first compares prices charged by networks, the third what one publisher kept after allowing for other differences. A buyer can pay a large premium of which little reaches the site that carried the ad.
+Where the law stands
+In the European Union, consent is close to the only way in. Final guidelines adopted by the bloc's privacy regulators on November 10, 2026 say that tracking people across sites or devices is very unlikely to pass on the ground of legitimate interest. IAB Europe's consent framework had already removed that option for its profiling purposes in 2023. The Digital Services Act adds two bans for online platforms: ads based on profiling that uses sensitive data, and profiled ads to known minors.
+The United States has no federal rule. About twenty states let residents opt out instead, and California counts the underlying data transfer as "sharing" even when no money changes hands. FedEx was fined $2,975,000 there in November 2026, after its site ignored opt-out signals from browsers.
+Where it fails
+Inference is often wrong. Researchers who tested more than 90 audiences from 19 data brokers found that gender was identified about as well as by chance. Shared computers, gifts and idle curiosity all leave misleading traces. Timing fails as well: the familiar ad for a product already bought is a profile that has not heard about the purchase.
+Consent is disputed too. Sites that offer a choice between tracking and a fee record consent rates of 99.9%, while research cited by the privacy group noyb suggests that between 0.16% and 7% of people want personalized ads. Publishers answer that free journalism needs the income.
+Meta offers a test of the alternative. Its "less personalized" option uses 90% less data, and the company reported 70% fewer onsite conversions than with full personalization. That is its own measurement, filed while it contested a European Commission decision.
+Not the same as
+- Contextual advertising. Uses the page being read now, not what the reader did before.
+- Ad personalization. The wider category. It also covers age, location and uploaded customer lists.
+- Retargeting. One form of behavioral advertising, aimed at people who already visited the advertiser.
+- Profiling. The legal word for evaluating a person automatically, for ads or for anything else.
+Recent developments
+The largest ruling is weeks old. On December 9, 2026 the General Court upheld the 2023 order that stops Meta from using Facebook and Instagram activity for ads on the strength of its user contract or its own business interests. Personalized ads, the judges wrote, are "at most" an ancillary part of a social network. The order began with a request from Norway's regulator, which has no vote on the European board that issued it. Meta has two months and ten days to appeal on points of law.
+On the same day the UK's Information Commissioner said that behavioral ads might have a significant effect on children even where they have none on adults, which would bring extra legal duties.
+In Washington, Senator Ron Wyden filed a bill to prohibit targeted advertising on December 17. It dies with the current Congress on January 3, 2027 unless passed, and two earlier versions never reached a committee vote. State rules move sooner. From January 1, 2027 browsers in California must offer an opt-out switch, and Delaware's privacy law, which requires consent for targeted ads to known 13- to 17-year-olds, will apply from 10,000 residents' data instead of 35,000.
+Chatbots are the next place to watch. ChatGPT's European ads started without personalization in August 2026, using only the current conversation, rough location and device type. OpenAI said it would ask each user before going further.
+Timeline
+- June 2000: The FTC reports to Congress on online profiling by ad networks
+- January 2001: The FTC closes its inquiry into DoubleClick and Abacus Direct
+- September 2007: AOL completes its purchase of Tacoda
+- November 2007: The FTC holds a town hall on behavioral advertising
+- February 12, 2009: FTC staff publish revised self-regulatory principles
+- March 11, 2009: Google launches interest-based advertising in beta
+- July 2, 2009: US trade bodies publish their own principles and definition
+- June 2010: European regulators say that opting out is not enough and call for consent
+- October 2010: The AdChoices icon launches
+- May 25, 2018: The General Data Protection Regulation applies in the EU
+- March 2020: Safari blocks all third-party cookies
+- July 4, 2023: The EU's Court of Justice rules on Meta's personalized ads in case C-252/21
+- October 27, 2023: European regulators order an area-wide ban on Meta's use of contract and legitimate interest
+- February 17, 2024: The Digital Services Act's advertising bans reach all online platforms
+- April 22, 2025: Google says Chrome will keep third-party cookies
+- November 10, 2026: European regulators adopt final guidelines on legitimate interest
+- December 9, 2026: The General Court dismisses Meta's challenge in case T-8/24
+- December 17, 2026: A US Senate bill to prohibit targeted advertising is introduced
+- January 1, 2027: Browsers in California must offer an opt-out setting, and Delaware's lower threshold applies
+Related PPC Land coverage
+- Meta loses EU court fight over 2023 ban on behavioural advertising data - The December 2026 judgment, including what counts as behavioral data.
+- Norway had no vote, yet EU court upholds the Meta ban it set in motion - How one regulator's request became a ban across the region.
+- Behavioural ads can be significant for children and not adults, ICO says - The UK guidance on automated decisions.
+- Wyden revives a ban on targeted ads with 17 days left in Congress - The Senate bill and its two predecessors.
+- Cross-site ad tracking will rarely pass legitimate interest test, EDPB says - The final European guidelines.
+- Explaining consent management platform - Consent banners and the framework behind them.
+- European Data Protection Board clarifies DSA compliance for marketers - The ban on ads profiled with sensitive data.
+- FedEx said it didn't share personal data. California fines it $2.975m - Advertising trackers treated as sharing.
+- California forces browsers to add a privacy opt-out switch from January 2027 - The browser rule that starts in January.
+- Firms holding data on

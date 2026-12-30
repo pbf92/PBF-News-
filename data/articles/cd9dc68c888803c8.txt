@@ -1,0 +1,79 @@
+URL: https://ppc.land/violative-view-rate/
+TITLE: Violative view rate
+OUTLET: PPC Land
+
+Violative view rate (VVR) is the estimated share of all views on a video or social platform that land on content breaking the platform's own rules. YouTube's latest figure, for the third quarter of 2026, is 0.21% to 0.24%, or between 21 and 24 of every 10,000 views. YouTube made the metric public in April 2021, and Snapchat reports one under the same name.
+It exists because the older numbers answered a different question. Platforms already published how many videos they removed. A removal count shows how busy the moderators were, not how much harmful material people watched before they arrived. VVR measures exposure instead of effort.
+How the number is produced
+YouTube cannot count violative views directly. If it knew which videos broke the rules, it would have removed them. The company estimates the figure from a sample, in a process set out in its help documentation and in a 2021 statistical review by Arnold Barnett of MIT.
+- Views are sampled, not videos. A video's chance of selection rises with its audience, so a clip seen a million times weighs far more than one seen twice.
+- The sample is sorted by risk. A machine-learning classifier scores each video from 0 to 1. Views fall into five groups: four score bands and one for videos with no score.
+- Riskier groups are sampled more heavily. The split is revised daily, using results from the previous 90 days. Weighting then corrects for the uneven selection, a technique called stratified sampling.
+- People decide. Trained reviewers judge whether each video breaks the Community Guidelines, YouTube's rules on content such as hate speech, violence and child safety.
+- The results are scaled up. Decisions are left for 14 days so that errors can be corrected, then turned into a share of all views.
+The output is a range, not a point. YouTube reports VVR with a 95% confidence interval, like the margin of error on an opinion poll.
+Rare events need big samples. Barnett wrote that YouTube reviewed thousands of views a day, and used 4,000 in his own model. Over a 90-day quarter that is 360,000 views. At a true rate of 0.18%, a plain random sample of that size would contain about 650 violations and carry a margin of roughly 0.014 percentage points either way, by PPC Land's calculation. The margins in Barnett's table ran from 0.010 to 0.015 points.
+What is left out
+- Spam is omitted altogether, because most spam is removed by closing whole channels.
+- Livestreams do not count, unless they are later converted into on-demand videos.
+- Collateral removals are ignored. A harmless video that vanished because its channel was closed is not treated as violative.
+- Comments fall outside the metric, which covers views of videos.
+Origin and evolution
+YouTube says it has tracked VVR internally since 2017. It published the metric on April 6, 2021, inside its quarterly Community Guidelines enforcement report. The first figure, for the fourth quarter of 2020, was 0.16% to 0.18%. Jennifer O'Connor, then a director in YouTube's trust and safety team, called VVR "the primary metric used to measure our responsibility work".
+The post argued against another common yardstick, the time taken to remove a video. A clip seen thousands of times in a few hours does more damage, on this view, than one left up for a day with 100 views.
+YouTube said the rate had dropped by more than 70% since the same quarter of 2017, largely because of machine learning. The starting point was 0.63% to 0.72%.
+The rate then fell to around 0.10% and stayed near it for much of 2022, 2023 and 2024. The low came in the fourth quarter of 2024, at 0.08% to 0.09%. It has since climbed, unevenly: to 0.14% to 0.15% in the second quarter of 2025, 0.17% to 0.19% in the first quarter of 2026, and 0.21% to 0.24% in the third.
+The latest range is more than double the low, and the highest of any quarter since the start of 2019, although it overlaps with two quarters of that year. YouTube's page gives no reason for the rise.
+Rule changes move the number too. YouTube recorded a slight increase after it tightened its policy on online gambling content late in the first quarter of 2025. The definition of a violation had grown.
+One name, two methods
+Snap, the owner of Snapchat, reported a VVR of about 0.01% for the second half of 2025, or one in every 10,000 views of Snaps and Stories. That looks like a twentieth of YouTube's latest level.
+The two should not be ranked. Snap's glossary says its rate covers content that was reported or proactively enforced against. It counts the violations that were caught. YouTube's sample is designed to find those its systems missed as well.
+Meta uses the word prevalence. Its method resembles YouTube's, with sampled views and human labels, but it reports each type of violation separately. Violent and graphic content on Facebook accounted for 0.15% to 0.16% of views in the figures Meta released in March 2026.
+Why it matters for marketers
+Advertisers asked for this kind of number. The Global Alliance for Responsible Media (GARM), an industry body, built its measurement report around four questions. The first, how safe a platform is for consumers, was answered by the share of views going to harmful content. The second, how safe it is for advertisers, by the share of ad impressions. GARM suspended its work in August 2024 after a lawsuit from X, leaving buyers to gather the figures platform by platform.
+VVR answers only the first question. It covers all views, whether or not an ad was shown, and YouTube's documentation does not say how many violative views carried advertising. The number that does concern ads is the advertiser safety error rate, which YouTube puts at below 1% of impressions. It is estimated from 1,000 in-stream and 1,000 Shorts videos a day, five days a week. The Media Rating Council (MRC), a US measurement auditor, extended its accreditation to Shorts in June 2026.
+Limitations and disputes
+The platform marks its own work. YouTube writes the rules, trains the reviewers and publishes the result. Barnett found the method "thoroughly sensible and statistically sound", but Google commissioned and paid for his review. He did not have access to the underlying data and did not assess the quality of the reviewers. YouTube's stated interval also leaves out reviewer error. In 2021 O'Connor declined to commit to an external audit, while saying she "wouldn't rule it out". Meta did hire EY, which examined its figures for the fourth quarter of 2021, though not whether individual posts had been labelled correctly.
+A tiny share can touch many people. Snap's filing to New York's attorney general for the first half of 2026 shows how far. User-reported harassment acted on by human reviewers made up 0.000513% of views, about five in every million. Yet 1.45% of active users saw at least one such item in those six months, or one user in 70.
+Looser rules can lower the rate. From December 2024 YouTube told moderators to leave up some rule-breaking videos judged to be in the public interest, the New York Times reported. The share of a video that could break the rules rose from a quarter to a half. That narrows what counts as a violation. YouTube has not said whether it affected VVR, which has risen since.
+An average hides the feed. One global figure does not show whether violations cluster in a language, a country or a recommendation path. Brandi Geurkink of Mozilla, which ran a crowdsourced study of YouTube recommendations, said in 2021 that without more transparency "claims of progress have to be taken with a grain of salt".
+Mistaken removals are invisible. A platform that deletes too much can post an excellent VVR. The metric says nothing about creators who lose channels in error.
+Not the same as
+- Removal count: the number of videos taken down. In the third quarter of 2026 about 82% of videos YouTube removed had 10 views or fewer, yet VVR was at its highest since 2019.
+- Proactive detection rate: the share of removed content that machines flagged first. It describes only what was caught.
+- Brand safety rate: the share of ad impressions judged to have run beside acceptable content.
+- Low-quality content share: poor material often breaks no rule. A study that found 21% of a new user's first 500 Shorts were AI-generated slop was not measuring violations.
+Recent developments
+The latest reading comes as the denominator shifts. VVR divides by views, and YouTube changed what a view is twice in 2026. Since August 24 a view has been counted from the first frame of playback in every format. In November public counts began to include estimated co-viewers on televisions. If either rule fed into VVR, the rate could shift with no change in what people watch. The increase, however, began well before August.
+YouTube's documentation settles only an earlier case. It says the March 2025 change to Shorts views did not affect transparency reporting. As of December 30, 2026, the page did not mention the two later changes.
+Regulators are working on the neighbouring numbers. On December 2 the European Commission met large platforms over moderation data that do not match between its public database and the companies' own reports. Those EU tools count decisions. How often people see what those decisions missed is still a figure that platforms calculate for themselves.
+Timeline
+- 2017: YouTube begins tracking violative view rate internally.
+- Second quarter of 2019: YouTube starts basing the estimate on the whole quarter instead of its final 28 days.
+- April 6, 2021: YouTube publishes VVR for the first time, at 0.16% to 0.18% for the fourth quarter of 2020.
+- November 2021: Arnold Barnett's Google-funded review of the method is released.
+- May 6, 2022: EY signs its assessment of Meta's enforcement metrics, prevalence included.
+- August 8, 2024: GARM suspends its activities.
+- Fourth quarter of 2024: YouTube's VVR reaches its low of 0.08% to 0.09%.
+- June 2025: YouTube discloses that stricter gambling rules slightly raised the rate.
+- June 30, 2026: Snap reports a VVR of about 0.01% for the second half of 2025.
+- Third quarter of 2026: YouTube's VVR reaches 0.21% to 0.24%.
+- August 24, 2026: YouTube starts counting views from the first frame in all formats.
+- November 2026: YouTube adds estimated TV co-viewers to public view counts.
+Related PPC Land coverage
+- YouTube Shorts gets its first MRC brand safety accreditation: how the advertiser safety error rate is sampled and what the audit leaves out.
+- YouTube counts views from the first frame across all formats on August 24: the new counting rule and the metrics that stay as they were.
+- YouTube adds estimated TV co-viewers to public view counts: why one playback on a television can now register as several views.
+- YouTube changes how Shorts views are counted from March 31: the 2025 change that came first.
+- Brussels wants platforms' moderation numbers to tell the same story: gaps between the EU's moderation database and platform reports.
+- YouTube CEO defends AI moderation as creators lose channels overnight: the dispute over wrongful terminations.
+- WFA disbands GARM following antitrust lawsuit from Elon Musk's X: the end of the industry's shared brand safety body.
+- One-third of YouTube Shorts feed now consists of AI-generated slop: research on low-quality video in a new user's feed.
+- Explaining brand safety: how advertisers keep ads away from harmful content.
+- Margin of error: what the range around a sampled estimate does and does not cover.
+Summary
+- Who: YouTube and Snap publish the metric under this name, and Meta publishes a close equivalent called prevalence. Advertisers, regulators and researchers read it.
+- What: The estimated percentage of all views that go to content breaking a platform's rules.
+- When: Tracked by YouTube since 2017 and public since April 6, 2021. YouTube updates it quarterly.
+- Where: In platform transparency reports, including the Views page of YouTube's Community Guidelines enforcement report.
+- Why: Removal totals show ho
