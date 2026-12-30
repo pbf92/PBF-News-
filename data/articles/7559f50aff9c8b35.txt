@@ -1,0 +1,20 @@
+URL: https://www.cnet.com/tech/services-and-software/anthropic-disables-system-scanning-software-on-claude-apps/
+TITLE: Anthropic Disables System-Scanning Software on Claude Apps
+OUTLET: CNET
+
+As many were recovering from Christmas present-opening hangovers and anticipating New Year’s celebrations, Anthropic was apologizing for a significant privacy overreach in its Claude apps.
+The company issued a blog post on Dec. 28 to explain itself a few days after a developer posted on X about code in the Claude desktop app that scanned for a variety of system information. The findings from WildVariable01, the Chinese developer who made the X post, spread across security blogs. This prompted Anthropic to deactivate the software and respond to a quickly growing backlash.
+In the blog post, Anthropic said the data-collection module, dubbed “Umber Finch,” had been “turned off” for all users and that fewer than 10% of users were affected. No enterprise accounts were affected, the company said, but the software went beyond Claude Desktop and was also present in Claude’s iOS and Android apps.
+More from CNET
+Umber Finch could scan for 136 different types of information, including IP addresses, Windows license statuses, disk encryption information, system usernames and remote access configurations. The software allowed Anthropic to change the types of information it scanned for.
+In a post on X, Addy Osmani, one of Anthropic’s team leaders, apologized for the software, which he said had code that “was broader than it needed to be.” He wrote, “People have every right to be upset based on the code they found, and the lack of communication from us. You shouldn’t have to rely on extra tools or scripts to understand how Claude is using your data.”
+A representative for Anthropic did not immediately respond to a request for comment.
+Crossing the line
+In its blog post, Anthropic said that what it has characterized as a test that ran from Dec. 15 to Dec. 27 was meant to detect people who have created fake Claude accounts in order to circumvent region limits or bans.
+“In recent months we observed a spike in account abuse, including concerted efforts to create fake accounts in bulk and resell them to people who’ve been banned or live in regions we don’t support,” the post said. “In December 2026, we ran a test designed to help us better identify the accounts behind this activity and help keep your account secure.”
+Anthropic said fewer than 10% of accounts were exposed to the software test. The company further specified that these were only accounts on Free, Pro, Max and Ultra accounts — not accounts on Team or Enterprise plans, API accounts or for those that use Claude Code in terminal mode.
+“You may have been included if you used a personal plan, even on a work device,” Anthropic wrote in the post.
+The company said the test pulled system information but did not draw information from Claude chats, uploaded files or keystrokes while using Claude. It said the test information that was collected has been purged.
+The revelations should be a warning signal to companies that use AI tools, said Danny Jenkins, CEO and co-founder of the cybersecurity company ThreatLocker.
+“We might trust Claude, but that doesn’t mean it should see every file on a system. Give it access to what it needs and nothing else,” Jenkins said. “Whatever the answer is on data collection, companies shouldn’t have to rely on a vendor’s good intentions to know what’s leaving their environment.”
+This wasn’t the first time Anthropic has had to apologize for privacy issues. In the summer, private Claude chats were found to be indexed by search engines. And like other AI companies, Anthropic has been sued for copyright violations for how it uses data to train its AI models. (Disclosure: Ziff Davis, CNET’s parent company, in 2025 filed a lawsuit against OpenAI, alleging it infringed Ziff Davis copyrights in training and operating its AI systems.)

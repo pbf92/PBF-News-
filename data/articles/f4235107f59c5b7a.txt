@@ -1,0 +1,79 @@
+URL: https://ppc.land/elon-musks-way-to-advertise-tell-an-ai-skip-the-clicking/
+TITLE: Elon Musk's way to advertise: tell an AI, skip the clicking
+OUTLET: PPC Land
+
+X on December 28, 2026 began promoting its system for running ads through an AI assistant, and Elon Musk endorsed it within hours. "Less clicking. More launching. Just tell your agent what you want, X Ads MCP does the rest," the company wrote in a post on its @XBusiness account. Musk shared it at 1:39 AM Central European Time on December 29 with six words of his own: "This is the way to advertise."
+The product is not new. What sits behind it has changed a great deal in four months, and neither post says so.
+In Short
+X is telling advertisers to let an AI assistant such as Grok, Claude or ChatGPT build and manage their ads, and Musk has backed the idea publicly. The connection launched in August with 23 tools and now has more than 100, including tools that delete things, export sales leads and set up conversion tracking. Anything new the assistant creates stays switched off until you say go, but that rule is written for new campaigns, not for changes to ads that are already running.
+From 23 tools to more than 100
+X Ads MCP is a link between an AI assistant and an X advertising account. The letters stand for Model Context Protocol, or MCP, an open standard that lets AI software use outside services. An advertiser types a request in plain English, and the assistant picks from a list of actions X has made available. Each action is called a tool.
+When X launched the server on August 24, it offered 23 tools, ten of which could change a live account. X's setup guide now lists 101. The product page that the December 28 post links to says "104 live tools" in its question-and-answer section and "Over 100 tools" higher up. X does not explain the difference. A third page, the API reference, still says 74.
+Most of the growth is recent. An edit proposed to X's public documentation on December 5 counted 79 live tools. By December 15, the next rewrite had reached 101, adding lead forms, website tracking and appeals against rejected ads.
+Sources: X documentation and PPC Land's August coverage. The counts of delete, analytics and upload tools are PPC Land's, taken from the tool names in X's lists.
+One row did not move. The analytics group holds the same two tools as in August: one for account statistics, one for campaign reach. X has given assistants many more ways to act on an account than to judge how the ads performed.
+What an assistant can do in the account
+Source: X Ads MCP setup guide, read on December 29, 2026. Counts per group by PPC Land.
+The lead tools connect to a format X opened to all advertisers on October 30, in which people leave their contact details without leaving the app. An assistant with the right access can now download those details. The website tools work with the X pixel, the piece of code that tells X when an ad led to a visit or a sale.
+There is no extra charge for the connection. The service runs on advertising endpoints that are "completely free to use with no Developer Console API credits or vouchers required," according to X. "You only pay for your normal ad spend once you choose to activate a campaign." The assistant is a separate matter. Grok Bot, the one X puts first, came with subscriptions such as SuperGrok at $30 a month in November, according to Engadget.
+"Nothing spends until you say so"
+That line, in large type on the product page, is X's answer to the obvious worry. The setup guide puts it more precisely: "new campaigns and line items are always created in DRAFT and never spend until explicitly activated." A line item is the layer below a campaign, where X keeps the budget, schedule and pacing.
+Read closely, the promise covers what is new. The same guide lists tools that update an existing campaign or line item, and "Move the budget" is one of the steps in the demonstration on X's product page. The setup guide and the product page describe no separate approval step, on X's side, for a change to an ad that is already live. Activation is also a tool, which means the assistant can switch a campaign on when asked. X says nothing goes live "until you explicitly ask your agent to activate it, or activate it yourself in X Ads Manager."
+Other platforms have drawn the line elsewhere. Google's own server for Google Ads added four tools that can change an account in November and still can't touch budgets. Meta allowed AI assistants to create and edit campaigns from the first day of its April release.
+For those who only want reports, X added a stricter setting on November 10. An assistant connected through the read-only address sees only tools that read data. Those that change anything are "omitted and refused even if your token includes ads.write," according to the setup guide, ads.write being the permission to make changes. One side effect: the tool that estimates audience size disappears too, because of the way X sorts its tools.
+How the setup works
+According to X, the connection is "globally available to any advertiser, agency, or team member with access to an X Ads account." The documentation describes the following path.
+- Account access. The person signing in needs access to at least one account at ads.x.com. The assistant sees only the accounts that person can already open.
+- Adding X Ads to the assistant. In Grok Bot, X Ads is selected under grok.com/connectors. Grok Build has a built-in plugin. X Ads has also been listed in the Claude and ChatGPT directories since at least December 23, with "No developer app needed," according to the setup guide. The product page's question-and-answer section still tells ChatGPT users to register an app.
+- Other assistants. Tools without a ready-made listing, such as Codex, need an app registered in the X Developer Console and attached to an Ads Project. Apps that are not attached receive a 403 error.
+- Permissions. Sign-in uses OAuth, the standard that lets software act on an account without seeing the password. The four permissions are in the table below.
+- First check. X suggests asking for a list of accounts with spend and impressions for the last seven days.
+- First draft. The suggested test is a draft campaign called "Test campaign" with a $10 daily budget, aimed at website clicks from US users.
+- Activation. Campaign and line item both stay in draft until someone asks for each to be activated.
+X also keeps one active sign-in per app and user. When a second assistant signs in through the same registered app, the first one is cut off.
+The replies were less impressed
+Both posts traveled far. By 8:14 PM Central European Time on December 29, X's post showed 4.7 million views and 2,900 likes. Musk's showed 4.9 million views and 12,000 likes.
+Underneath, the complaints were mostly about the ads, not the assistant. "There was zero criteria, poor demographics, probably only about 10% of all the tweaks you can do on meta ads," wrote Christian Bello, who said they had spent thousands on the platform and asked whether X had improved any of it. Cyril Gupta raised fake clicks: "Your job at this point is to remove the bots, not make it easier to waste money." Another user, MaxClax, had tried the product and reported having "to sign in again and again daily." X's guide names two causes for lost sign-ins, a missing offline.access permission and a second assistant on the same app, but nothing shows which applied there.
+There was praise as well, though from close to home: "running X ads has never been easier," wrote Nate Esparza, whose profile carries X's own affiliate badge.
+Two replies to Musk went to the heart of it. "I'd want the agent to tell me the ad is bad before it spends the money. Launching is the easiest part," wrote a user called Med. Another, Blame Canada, needed one line: "Agents buying ads so other agents can scroll past them."
+Why it matters for marketers
+Large brands walked away from X after Musk's 2022 takeover and the changes to content moderation that came with it, not because campaigns were hard to build. Ad revenue fell from $2.43 billion in 2021 to an estimated $1.25 billion in 2025, according to Emarketer. Since then the company has rebuilt its Ads Manager from scratch and added Google Tag Manager support. A connection that works from inside Claude or ChatGPT lowers the effort of trying X again, particularly for small advertisers who would never open a developer console.
+It also moves responsibility. Britain's data protection regulator said in November that advertisers stay responsible when AI agents run their campaigns. Who made a given change can be hard to prove afterwards, a gap PPC Land found this month in Amazon's campaign history.
+X's setup guide and product page do not say whether changes made by an assistant are marked as such in the account history, how many advertisers use the connection, or how campaigns built this way perform. The click rates shown in the product page's demonstration belong to an invented coffee bar.
+Key facts
+- Product: X Ads MCP, a server hosted by X at ads-api.x.com/mcp
+- Read-only address: ads-api.x.com/mcp?read_only=true, added November 10, 2026
+- First released: August 24, 2026, with 23 tools
+- Tool count on December 29, 2026: 101 (setup guide), 104 (product page), 74 (API reference)
+- Price: No charge for the connection, according to X; ad spend is billed as usual
+- Availability: Global, for anyone with access to an X Ads account
+- Assistants named by X: Grok Bot, Grok Build, Claude, Claude Code, ChatGPT, Codex, Cursor
+- Status of new campaigns: Draft until activated
+- X's post: @XBusiness, December 28, 2026
+- Musk's post: @elonmusk, December 29, 2026, 1:39 AM CET
+- Documentation: X Ads MCP setup guide, API reference, product page, last modified December 23, 2026
+Timeline
+- March 3, 2026 - Emarketer's estimate puts X's 2025 ad revenue at $1.25 billion, against $2.43 billion in 2021
+- April 29, 2026 - Meta opens its ad system to Claude and ChatGPT, with the ability to edit campaigns
+- April 30, 2026 - X announces a complete rebuild of its Ads Manager
+- June 16, 2026 - X adds Google Tag Manager support and live diagnostics
+- August 24, 2026 - X launches X Ads MCP with 23 tools
+- October 30, 2026 - X opens lead gen ads to all advertisers
+- November 2, 2026 - Google's Ads MCP server gains four tools that can change accounts, none for budgets
+- November 10, 2026 - X adds a read-only address for X Ads MCP
+- November 13, 2026 - Britain's data protection regulator says companies stay responsible for ads run by AI agents
+- December 5, 2026 - A proposed edit to X's documentation counts 79 live tools
+- December 15, 2026 - X's setup guide is rewritten and lists 101 tools
+- December 23, 2026 - X's documentation adds official X Ads listings in Claude and ChatGPT
+- December 28, 2026 - X promotes X Ads MCP with the line "Less clicking. More launching."
+- December 29, 2026 - Musk shares the post and calls it "the way to advertise"
+Related PPC Land coverage
+- X Ads MCP gives Grok and Claude Code 23 tools to run ad campaigns - The August launch, with the original tool list and setup rules.
+- Google Ads MCP server gains 4 write tools, still can't change budgets - How Google limits what an assistant can alter in an account.
+- Meta opens its ad system to Claude and ChatGPT with new AI connectors - The April release that let assistants edit campaigns from day one.
+- Kochava's MCP in TikTok's Agentic Hub has 19 tools that let AI change data - A measurement company that leaves approval steps to the customer.
+- Amazon's AI makes more ad decisions. Its change log can't say who made them - The record-keeping gap when software changes campaigns.
+- Advertisers stay responsible when AI agents run campaigns, UK's ICO says - The British regulator's November report on AI and online ads.
+- X opens lead gen ads to all advertisers, 9 years after Twitter dropped them - The lead forms that assistants can now build and export.
+- X rebuilds its entire ad platform from scratch in a 20-year first - The new Ads Manager announced in April.
+- X adds GTM integration and live diagnostics to its rebuilt Ads Manager

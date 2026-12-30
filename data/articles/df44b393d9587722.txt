@@ -1,0 +1,19 @@
+URL: https://www.forbes.com.au/news/innovation/anthropic-shuts-down-claude-tracking-tool/
+TITLE: Anthropic shuts down Claude tracking tool after users cancel subscriptions
+OUTLET: Forbes Australia
+
+Anthropic has pulled a hidden tracking component from Claude’s desktop apps that could inspect users’ computers, after a privacy backlash and a wave of subscription cancellations.
+Key takeaways
+- Independent developers who ran the code, known as Umber Finch, offline over the weekend found it could remotely check security settings such as screen locks, disk encryption and Windows antivirus, with no app update and no way to opt out.
+- The code ran 153 system queries and built a 136-field report on each device, which it sent back to Anthropic, according to developers at LiteLoaderCC.
+- Anthropic said the test reached fewer than 10% of Free, Pro, Max and Ultra desktop accounts between December 15 and Sunday, and that it has been switched off.
+- The company said it is deleting the data collected, including hashed device identifiers, hardware specs, operating system versions, security and encryption status, VPN and proxy use, and region settings.
+Anthropic’s Addy Osmani confirmed the code was being run as a test “on some Claude Desktop accounts” to help the company “catch account farms and people who resell access to Claude, which is against our policy.” He said it “didn’t read your chats”.
+What Is Umber Finch?
+Umber Finch is an encrypted 256KB module that Anthropic shipped inside its Claude desktop apps for part of December. Developers who tested it found its reports covered hardware serial numbers, TPM security keys, VPN and proxy settings, whether the app was running in a virtual machine, and five-second counts of keyboard and mouse activity. Anthropic said it did not capture individual keystrokes, chats or documents. The company has apologised and shut the test down.
+Key Background
+Privacy worries around AI have mostly centred on what people tell chatbots about their lives. Umber Finch raises a different question: what AI apps can see on a device in the background. As AI labs push users towards agentic tools that work with local files and software, desktop apps can read far more about a computer than a web browser can. The scanner had no user-facing disclosure, opt-out setting or dedicated privacy notice, and Anthropic has given individual users no way to check whether their machine was scanned. The episode comes days after Anthropic shares hit an all-time high following a new Claude release.
+Crucial Quote
+“Trust. Earned in drips. Lost in buckets,” CrowdStrike CEO George Kurtz wrote of Anthropic running Umber Finch. “That’s one big bucket.”
+Want to see more Forbes articles on your feed? Tap here to make Forbes Australia a preferred source on Google.
+Look back on the week that was with hand-picked articles from Australia and around the world. Sign up to the Forbes Australia newsletter here or become a member here.

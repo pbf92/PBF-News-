@@ -1,0 +1,24 @@
+URL: https://www.latintimes.com/google-gemini-model-code-theft-christmas-intrusion-603659
+TITLE: Google says a holiday intrusion exposed code from two Gemini AI models, but customer data was not accessed
+OUTLET: Latin Times
+
+An unidentified intruder spent part of the Christmas holiday inside a Google system used to test Gemini, leaving with code from two of the company's prominent AI models. Alphabet revealed the theft Tuesday in a regulatory filing, without saying how much was copied or who was responsible.
+The filing places the break-in on December 24 and 25. Its targets were versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Although Alphabet described both as widely available in its filing, Google said Carbon's initial rollout would be restricted to a subset of cyber defenders and additional trusted partners, with wider product availability still to come. Alphabet reported the episode under Item 1.05, the section securities rules reserve for material cybersecurity incidents, though the document offers no estimate of financial damage.
+A Credential Opened the Door
+According to Google's own blog post, the way in was a flaw connected to an employee's login credential. The affected cloud setup was separate and used for testing, and the company's security teams have now shut the attacker out.
+Google says nothing so far suggests that anyone altered the models or that an insider helped. It also sees no evidence that the intruder reached other systems in its model lineup, including ones still awaiting release. Its services are operating as usual, and law enforcement is helping try to identify the culprit.
+The Question of Model Weights
+The biggest gap in Tuesday's account concerns weights, the learned numerical settings that shape how a model responds. Google refers only to code and has not clarified whether those values were exposed.
+That difference matters. SentinelOne researcher Juan Andres Guerrero-Saade told Reuters that theft limited to the software that runs a model would be far less troubling. Losing the weights would be another matter, since the industry treats them as "the crown jewels" of AI development.
+Rebuilding Hydrogen or Carbon from the copied material would be hard, a person familiar with the matter indicated, according to FT reporting. A former senior British security official separately cautioned that anyone holding the weights could potentially remove built-in safeguards. Neither remark establishes that weights were stolen.
+FBI Notified, Suspect Unknown
+The Financial Times also reported that Google brought the case to the FBI, which would not say whether it is investigating. No government or hacking group has been publicly tied to the intrusion.
+Cynthia Kaiser, who previously held a senior role in the bureau's cyber division, told the Financial Times that China and Russia were the most probable destinations for the code. Her view is an expert assessment, not proof of involvement by either country.
+Pressure Builds Around AI Labs
+Google said it has watched repeated attempts to obtain or imitate AI technology belonging to itself and rivals. Isaac Evans, chief executive of software security company Semgrep, described this as the first code theft from a top AI developer to become public, Reuters reported. He suggested Google may simply be better than others at spotting such leaks.
+The company has faced a different kind of AI theft before. Former engineer Linwei Ding was found guilty of stealing trade secrets in a January jury verdict. Google has reported no link between that case and the holiday intrusion.
+Its announcement came two days after French developer Mistral disclosed a sandbox incident of its own. Reuters found no basis to determine whether the two are connected.
+What to Watch Next
+Investors marked Alphabet lower Tuesday, with its Class A shares closing down 1.59%. The S&P 500 and Nasdaq also lost ground, so the entire move cannot be pinned on the disclosure.
+The next meaningful update would settle whether weights were exposed, how extensive the copying was and who carried it out. For Gemini users, Google says it has found no evidence that the attacker accessed customer, user or training data.
+© {{Year}} Latin Times. All rights reserved. Do not reproduce without permission.

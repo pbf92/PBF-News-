@@ -1,0 +1,16 @@
+URL: https://www.digitaljournal.com/article/anthropic-ends-undisclosed-claude-test-after-privacy-backlash/
+TITLE: Anthropic ends undisclosed Claude test after privacy backlash
+OUTLET: Digital Journal
+
+For nearly two weeks, Anthropic used its Claude Desktop app to collect information about some users’ computers, in a test it now says it should have been more transparent about. That included checking whether their storage drives were encrypted and whether antivirus software was active.
+Anthropic has now ended the fraud prevention test after a software developer uncovered the code and published details of what it could access.
+The test ran from Dec. 15 to 27 and reached fewer than 10% of personal accounts using the desktop app.
+The company says it had seen an increase in account abuse, including efforts to create fake accounts in bulk and resell access to banned users or people in regions where Claude isn’t available.
+Anthropic also checked whether an employer or school managed the computer and whether users were connected through a VPN. It collected hardware specifications and says it hashed device identifiers, including machine IDs and hardware serial numbers, before sending them to its servers.
+In an offline test of the code, known as Umber Finch, a developer found it could generate a report containing 136 fields of information. The findings don’t establish that Anthropic collected all of it.
+Anthropic acknowledged that the code could access more information than the test required. The company says the test didn’t read users’ chats, documents, or anything they typed.
+Addy Osmani, a member of Anthropic’s Claude Code team, publicly addressed the issue.
+“You shouldn’t have to rely on extra tools or scripts to understand how Claude is using your data,” Osmani wrote on X, as reported by Engadget.
+Anthropic says it’s deleting the information it collected except where it’s legally required to retain it. It has also disabled similar checks in its iPhone and Android apps, with updates to remove the code still to come.
+The latest desktop app update removes the inactive code. Where an employer manages software updates, Anthropic says that job falls to the IT department.
+The company excluded Team, Enterprise, and API accounts from the test. A computer belonging to an Enterprise customer could still have been inspected if an employee was using a personal Claude account.
