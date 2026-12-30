@@ -1,0 +1,24 @@
+URL: https://techmymoney.com/2026/12/30/anthropic-removes-claude-fingerprinting-test/
+TITLE: Anthropic Removes Its Claude Fingerprinting Test
+OUTLET: Tech My Money
+
+If you use Claude on a personal plan, update the app: Anthropic has ended a Claude fingerprinting test. The test ran between December 15 and 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts, according to a support page Anthropic published. The company says it is deleting the collected data, except in limited circumstances where the law requires it to keep some.
+The check sat in a file called umber-finch.bin. A developer using the handle Wild Variable found it by testing the Windows build offline. That team published its findings in the LiteLoaderCC disclosure report. Anthropic says it wanted to catch fraud. “In recent months we observed a spike in account abuse, including concerted efforts to create fake accounts in bulk and resell them to people who’ve been banned or live in regions we don’t support,” the company wrote. Addy Osmani of Anthropic acknowledged the findings on December 27 and said the team had turned off the test.
+Account abuse is not new for the company. In September Anthropic signed affected users out after infostealer malware copied login sessions from their computers and attackers used them to burn Claude usage.
+What did the Claude fingerprinting test collect?
+Anthropic lists device identifiers, hardware serial numbers and public keys from the computer’s security chip. It also names the processor, memory, graphics card and disk model. The company lists the operating system version, disk encryption status and antivirus status too. Anthropic says it hashed those identifiers on your computer before sending the report. One exception is a public key the app created, which Anthropic hashed before storing it.
+Network detail featured too. Anthropic says the test recorded the connection type, including whether a VPN or proxy was in use. Time zone, language and country came next. So did any sign of remote access, or of an employer or school managing the machine. The company states that it collected none of your chats, documents or typing.
+That list is narrower than what the code could reach. Wild Variable’s team ran the module offline and counted 153 native system queries. Those queries produced a report with 136 fields. The report says the fields covered listening ports, usernames, group memberships, environment variables, loaded libraries and signs of tampering.
+“While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect.”
+Anthropic, in its support article on the removed test
+That gap is the story, because reach and collection are easy to confuse.
+What the Claude fingerprinting test does not prove
+The 136 fields do not establish exposure. Wild Variable stresses that the team ran the module under Node.js rather than inside Claude, with placeholder values standing in for real ones. The report therefore shows what the component could query. It does not establish what any individual user sent.
+The team also found that the module only triggered after a first-party login with a remote switch on the server. A file named Umber Finch on your machine carries the same limit. Anthropic says the app creates that file when it asks its servers for permission to run the check. It does so before collecting anything.
+Who was affected
+The test never included Team and Enterprise accounts, API accounts or Claude Code in the terminal. It also skipped third-party installs and Claude for Government. A personal plan on a work device could still have qualified, because the test followed the account rather than the machine.
+Mobile apps on iOS and Android carried code for a similar test. Anthropic says it turned those off and that they no longer collect. Upcoming app updates will remove the code.
+What to do now
+Desktop users should update. Anthropic lists version 20.3155.2 on the default stable channel, 20.9373.0 or higher on the latest channel, and 19.39161.8 or higher on staggered. Linux users who installed Claude with apt can run sudo apt update && sudo apt upgrade.
+Desktop normally updates itself, unless you use Linux or your organisation manages updates. Mobile users get the same removal with the next app update. Anthropic says users need to do nothing else.
+The Umber Finch file answers one narrow question. It shows that the app asked its servers for permission to run the check. It tells you nothing about whether any data left your machine.

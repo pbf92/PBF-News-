@@ -1,0 +1,18 @@
+URL: https://www.affiversemedia.com/meta-90-day-cookie-conversion-matching/
+TITLE: Meta Adds 90-Day Cookie for Conversion Matching
+OUTLET: Affiverse
+
+Meta has rolled out a new (but optional) Conversions API option whereby marketers can leverage data on users that’s held in a browser cookie in order to make connections between events that take place during later visits to their site. The cookie in question times out 90 days from the most recent time it was updated. Note that this option isn’t open to advertisers operating within the European Union.
+As reported by Jon Loomer in a post dated December 22nd 2026, this new development may enable marketers to link a greater number of on-site actions back to users. From an affiliate manager’s perspective, the change poses a perennial issue for brands—namely, what’s the best way of measuring results if affiliate and paid social media networks attribute conversions in different ways?
+This option, “Match more events to your customers”, will save hashed versions of customer data parameters (e.g. email, telephone number, name, geographic information, birth date and external ID – where this data already exists within the events sent by the advertiser) in a cookie (called cee) on the user’s browser.
+Prior to being saved, the data is hashed by Meta using SHA-256. Meta is then able to use this data to match further events that take place within that browser.
+Consider a hypothetical example involving an online retailer:
+This is particularly relevant to events such as product views and cart additions, which often occur without customers providing contact information.
+Let’s say the user in this example decides to buy something. In this instance, Meta might have a better chance of attributing the sale to this particular user. However, the sale will only be attributed to an ad if the relevant attribution parameters are in place and the user has performed a valid engagement with the ad.
+This difference is important for advertisers looking to analyse results from different advertising mediums.
+Meta’s new setting addresses the first of these. It does not create additional sales or demonstrate that an ad generated revenue that would not otherwise have occurred.
+Improved targeting may lead to Meta crediting a greater proportion of current sales to advertising on social media. It’s worth noting, though, that this won’t automatically equate to a reduced sales impact from other sources.
+Take the case of a customer who sees a Meta advert, then follows a link to an affiliate’s review of a product and goes on to buy the item. Where the transaction satisfies the rules for awarding credit on each system, the sale has the potential to be recorded on the affiliate and Meta interfaces.
+Before drawing conclusions from changes in reported performance, affiliate managers should compare:
+As we explained in our coverage of Google Analytics purchase deduplication, reconciling individual transactions with affiliate network records remains important. Meta’s event-matching feature serves a different purpose and does not determine which partner should be paid.
+Meta says the feature does not collect new customer information and only reuses it for matching events within the advertiser’s dataset. However, hashing alone does not establish that the information is anonymous. Before enabling it, businesses should review privacy and consent requirements where they advertise, as well as the Meta Business Tools Terms.

@@ -1,0 +1,16 @@
+URL: https://biz.chosun.com/en/en-it/2026/12/30/WQRQZIS6CNGTVMVVKM5KHO22CI/
+TITLE: Anthropic halts Claude device data test, pledges to delete collected data
+OUTLET: Chosunbiz
+
+Artificial intelligence (AI) company Anthropic has halted a test after its collection of information from Claude users' PCs, including device identification numbers and antivirus status, sparked controversy.
+Anthropic said on the 29th, local time, on its customer support site that it conducted a test from the 15th to the 27th of this month to collect device information through the Claude desktop app to prevent abuse. The test covered less than 10% of all accounts across its Free, Pro, Max and Ultra plans.
+Anthropic said it conducted the test to identify fake accounts after a surge in the creation of such accounts in bulk for resale to people who had been banned or were in regions where the service was unavailable.
+The information collected included device identification numbers, hardware serial numbers, antivirus status and whether a virtual private network (VPN) was in use.
+The company said it did not read conversations, documents or content entered by users. It said it would delete the data it collected except where legally required to retain it. Anthropic said, however, that "the code was broader than necessary for the test and could have accessed data we did not collect."
+Addy Osmani, a developer on Anthropic's "Claude Code" team, said on social media platform X that day, "I want to say I'm sorry." Osmani said, "We should have been much more transparent about this check, and the code was broader than it needed to be. Whatever the reason, it was not OK at all."
+Osmani had earlier said the developer was not involved in the change and had called for the test to be stopped after learning about it.
+Anthropic's official notice did not include a company apology or explain who decided to conduct the test. Anthropic said its Claude apps for iPhone and Android also contain similar test-related code and that it plans to remove it in a future update.
+Some observers also see the test as targeting users in China. An outside analysis found that the code included a feature to identify whether the proxy tool Clash, which is widely used in China, was in use.
+In July, Anthropic also removed code from its coding tool "Claude Code" after a security researcher discovered that it was secretly monitoring users in China. An Anthropic engineer said at the time that the test was intended to detect unauthorized account resales and prevent people from using Claude to train competing AI models.
+Some users are considering canceling their Claude subscriptions or switching to other AI services because of the controversy, according to CNBC. CNBC noted that Anthropic's notice did not explain whether users had been informed of the test in advance or whether they could opt out of the information collection.
+James Benton, CEO of AI governance company Exelayer, said, "Telling us afterward what you didn't collect doesn't answer why you had the ability to collect it in the first place."

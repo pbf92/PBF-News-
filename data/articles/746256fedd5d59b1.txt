@@ -1,0 +1,16 @@
+URL: https://www.tradearabia.com/News/492021/Anthropic-removes-Claude-Desktop-monitoring-code-after-privacy-backlash
+TITLE: Anthropic removes Claude Desktop monitoring code after privacy backlash
+OUTLET: TradeArabia
+
+The company said it had updated Claude Desktop to remove the code, which was introduced as part of an experiment aimed at identifying fraudulent accounts and preventing the bulk creation and resale of subscriptions.
+In a statement published on December 29, Anthropic said the test had been conducted across fewer than 10% of its Free, Pro, Max and Ultra accounts. Team and Enterprise accounts were not included.
+The company stressed that the test did not read users' chats, documents or anything they typed. It also said it was deleting the information collected during the experiment and had ended the test for all users.
+The controversy emerged after developers and security researchers identified code in Claude Desktop that could inspect a range of device-level information. The mechanism, internally referred to as 'Umber Finch', was reportedly capable of querying more than 150 system attributes, including hardware identifiers, network configurations and security settings.
+The discovery was first highlighted by developers associated with LiteLoaderCC, an open-source project that examines and modifies Claude's desktop application. The findings triggered criticism and questions about the extent of data collection and the lack of prior disclosure to users.
+Addy Osmani, who works on Claude Code at Anthropic, subsequently acknowledged that the mechanism was part of an internal fraud prevention experiment. He apologised for the lack of communication and said users should not have to rely on additional tools or scripts to understand how Claude handles their data.
+In explaining the rationale behind the exercise, Anthropic said it had observed a rise in account abuse in recent months, including organised attempts to create fake accounts in bulk and resell them to people who had been banned or lived in regions where its services were unavailable.
+The company said the December 2026 experiment was intended to help identify accounts involved in such activity and improve account security.
+However, Anthropic acknowledged that the code introduced into its application was broader than the test required and could have allowed access to information that the company did not actually collect.
+"Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why," the company said, adding that it would seek to be more transparent when conducting similar tests in future.
+Anthropic said the test had been switched off for all users and that the inactive code was being removed from the application. Users have been advised to update Claude Desktop to the latest version to ensure the removal.
+The episode has raised wider questions about transparency and user privacy in AI applications, particularly when companies introduce monitoring mechanisms into software installed on personal devices. It also highlights the tension between efforts to prevent subscription abuse and the need to clearly communicate what information applications collect from users. -TradeArabia News Service
