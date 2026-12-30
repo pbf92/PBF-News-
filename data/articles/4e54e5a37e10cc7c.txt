@@ -1,0 +1,15 @@
+URL: https://www.motorbiscuit.com/gta-6-gets-the-pregnancy-test-treatment-in-this-bizarre-gaming-experiment/
+TITLE: GTA 6 Gets the Pregnancy Test Treatment in This Bizarre Gaming Experiment
+OUTLET: MotorBiscuit
+
+YouTuber MORPH played GTA 6 on a Clearblue Digital pregnancy test, adapting the test so that its window could show a live feed from the game. The gadget normally answers a single question, which left the creator with an unusual complaint: “Unfortunately neither of those options allows me to steal a car.”
+As autoevolution reports, the computing happens elsewhere. An Xbox runs the game, while purpose-built software and an ESP32-S3 microcontroller process and transmit its video output to the miniature panel. The modified stick is therefore an unusual display rather than a games machine.
+Swapping Parts and Speeding Up the Picture
+The factory screen was unsuited to the job, so MORPH bought a color replacement measuring 160 by 80 pixels. That provides 12,800 dots in total, compared with more than eight million on a 4K set. He also admitted to having no formal background for such work, and making the electronics communicate took considerable trial and error.
+A program he named Micro Stream reduces each Xbox frame to fit the new panel. Its first working version managed approximately half a frame per second, far too slowly for driving or aiming. After sleeping on the problem, he swapped the drawing library, refined how data reached the hardware and made every image smaller before sending it. The speed eventually climbed to about 12 frames per second. He then installed the panel inside the test’s plastic shell.
+A Wanted Level Seen Through a Peephole
+For the trial, MORPH set himself the goal of earning five stars and losing the police without checking another monitor. Basic awareness proved difficult. He struggled to make out people, at one point mistaking a bin for a person, while written messages were unreadable. He often struggled to tell which way his character faced or whether there was tarmac underneath.
+Progress still came in short, chaotic bursts. “Despite having approximately the same field of vision as someone looking for a keyhole, I’d successfully acquired a vehicle,” he said. He later tumbled out of a car and attracted gunfire.
+Better as an Experiment Than a Way to Play
+The build shows that moving pictures can be pushed onto very modest hardware when software discards enough information. Its limits are just as revealing. The improved frame rate made the experience more practical, but the 160-by-80 resolution remained a major limitation. Software could speed up image transmission, but it couldn’t add detail to such a small display. Low resolution remains the barrier that code alone did not overcome.
+Portability is another weak point, as the arrangement still relies on a console, a laptop, attached electronics and plenty of patience. Anyone hoping to explore the game properly needs a much larger view. MORPH reached a similar conclusion after his test run: “Overall, I think I’d recommend a television.”

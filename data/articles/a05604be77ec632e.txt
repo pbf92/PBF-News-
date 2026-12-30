@@ -1,0 +1,17 @@
+URL: https://arxiv.org/abs/2612.45685
+TITLE: The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels
+View PDF HTML (experimental)
+            Abstract:A random screening rule decides whether a training label is verified. Once verification closes, further rule evaluations can only explain why an item was selected. How much can such evaluations improve learning? We give matching minimax bounds for agnostic classification and prevalence estimation. Each positive triggers at least a fraction $a$ of a finite bank of rules. A fraction $b$ of the bank consists of publicly identified rules that always trigger. With $r(1-b)$ extra calls per item, sequential inspection gives an effective sample size of order $na$. Committing to all inspections after seeing the entire initial screen gives order $n\min\{a,b+ra^2\}$. These rates hold under a hard budget, allow arbitrary pooling and bias, and persist when only verified positives are disclosed and available for follow-up. At most $2+\lceil\log_2(1/a)\rceil$ rounds suffice for the sequential learning rate. A separate comparison with inverse weighting at the true inclusion probabilities gives a sharp adaptive variance factor and a different role for public rules. The lower bounds use populations whose ordinary verified labels have identical initial laws, then bound the information recovered from every jointly chosen list of inspections.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

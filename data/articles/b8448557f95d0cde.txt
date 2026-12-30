@@ -1,0 +1,35 @@
+URL: https://pressinsider.com/technology/anthropic-claude-desktop-device-data-test/
+TITLE: Anthropic removes Claude device data test after privacy backlash
+OUTLET: PRESS Insider
+
+The hidden check ran from 15 to 27 December on fewer than 10% of eligible accounts using the desktop app.
+Anthropic says it collected device details but not chats, documents or anything users typed.
+The company has apologized and says it is deleting the data, except where the law requires it to be kept.
+Anthropic has disabled a fraud prevention test in its Claude desktop application after researchers raised concerns about the amount of information the software could collect from users’ computers, prompting the company to explain what it had gathered and promise to delete the data.
+The company said in a support notice that the trial ran from 15 to 27 December and reached fewer than 10% of accounts on the Free, Pro, Max and Ultra plans that used the desktop application. A similar test in its mobile apps has also been turned off.
+The test did not extend to Team or Enterprise accounts, the application programming interface (API) or the terminal version of Claude Code, Anthropic said. It has released an update removing the inactive code from the desktop app.
+The episode came to public attention after a researcher examining the software identified a module, called Umber Finch, that could query extensive information about the computer on which it ran. The Verge reported that the researcher had identified 153 queries and 136 potential data fields.
+Those numbers describe what the module was capable of, not necessarily what was collected or stored from every participating user.
+What was collected
+The information included hardware characteristics, hashed identifiers associated with computers, and details of the operating system and its security settings. Some of it concerned whether a device used disk encryption or antivirus protection, or appeared to be managed by an employer.
+The test also recorded whether users were connecting through a virtual private network (VPN) or a proxy, as well as regional settings, remote access and the presence of certain software tools.
+Anthropic said it did not collect users’ conversations with Claude, their documents or anything they typed. Tom’s Hardware reported that the module was able to count keyboard and mouse inputs.
+The company said it was deleting the information, except where the law requires it to be kept. It has not said when the process will be complete or provided independent verification.
+‘That wasn’t okay’
+Critics called the module spyware. Addy Osmani, an Anthropic engineer who first confirmed the test on X, later apologized and said the code was “broader than it needed to be”.
+I want to say that we're sorry.
+This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were.
+Anthropic had not told users about the check before outsiders found it. It says it will be more transparent about similar tests in future.
+AI providers that offer free and paid services have to separate regular users from automated accounts, resellers and people trying to get around usage limits. Device characteristics can help. Customers may expect a login service to process account information, though, without expecting it to inspect the wider configuration of a computer.
+Why desktop apps are different
+Web applications are generally confined to a more limited environment than installed software. Desktop programs can offer deeper integration with files and other applications, but may also have greater access to information about the device.
+For businesses approving AI tools for employees, that access matters even if the service never opened a company document. Security teams increasingly need to assess the permissions and behavior of AI applications alongside the rules on what employees may enter into them.
+The exclusion of Team and Enterprise accounts narrows the immediate concern for companies on those plans. A personal account used on a work computer may still have been included, Anthropic said.
+Researchers can establish what particular code is capable of doing. Determining what was actually transmitted or stored requires additional evidence, and so far the only account of that comes from the company itself.
+The controversy comes as AI companies persuade customers to install applications that can carry out complex tasks on their behalf. Such services depend on users granting software more access to their devices, and sometimes letting it act across several applications.
+The module is gone from the latest desktop version. The deletion of the data, and any change in how Anthropic tests such tools, remain to be shown.
+Featured Videos
+[jwp-video n="1"]
+Preserving the dying memories of Partition
+More Top Stories:
+Meta’s book scanning plans face scrutiny in AI copyright case

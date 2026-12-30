@@ -1,0 +1,18 @@
+URL: https://www.briefs.co/news/anthropic-confirms-claude-s-umber-finch-checks-ran-on-mobile/
+TITLE: Anthropic Claude "Umber Finch" Mobile Checks Revealed
+OUTLET: Briefs Finance
+
+Anthropic Confirms Claude's "Umber Finch" Checks Ran on Mobile Too
+Summary:
+- Independent developers located a hidden file labeled Umber Finch within Claude's Windows application; offline experiments indicated it could count keystrokes and mouse movements and examine a computer's security configuration.
+- Anthropic says that between December 15 and 27, the desktop experiment affected fewer than 10% of personal accounts that were using the app; Team and Enterprise customers were excluded, though personal accounts used on work machines could have been included.
+- The company acknowledged its iPhone and Android apps contained similar experiment code, wrote "Those are also turned off and no longer collecting data," and added "We're also deleting the associated data collected," while saying it will keep data only when legally required.
+What researchers found and what Anthropic says about it
+Developers discovered a file named Umber Finch in the Windows version of Claude, and in offline experiments researchers showed the component could count keystrokes and mouse moves and probe a machine's security setup. Anthropic cautioned that finding the Umber Finch file does not necessarily mean data was gathered from that device, because Claude creates the file when it first contacts Anthropic's servers to request permission to run the checks before any collection takes place.
+Exactly what the experiment checked
+The checks also looked for drive encryption, whether antivirus software was running, and if the device connected via a VPN or proxy, and they could report whether a computer was managed by an employer or school or accessed remotely. Anthropic maintains that the experiment never accessed users' conversations, documents, or typed content, and its inventory does not list keyboard or mouse counts even though researchers demonstrated that capability in offline tests.
+Mobile scope, response, and fixes
+In an updated support post Anthropic admitted its iPhone and Android applications included similar fraud-prevention routines and that it collected data from mobile devices, but it did not disclose how many mobile users were involved, when the mobile checks ran, or what specific phone data was sent. The company wrote "Those are also turned off and no longer collecting data," and "We're also deleting the associated data collected," while saying it will retain information only where legally required and promising more transparency on future tests. Anthropic has released a desktop update that eliminates the dormant code beginning with version 20.3155.2 on the default release channel; equivalent updates for iPhone and Android are still pending.
+When tech developments intersect with markets, staying informed makes decisions easier, so sign up for the free Market Briefs today
+Why this matters for your portfolio Privacy and security stumbles can dent user trust, which can slow adoption or raise compliance costs for AI companies, and that in turn can affect revenues and valuations investors care about. Anthropic's removal of the code and its data-deletion pledge reduce some immediate unknowns, but its limited detail about the mobile rollout and the fact it will retain data where law requires leave potential regulatory and growth questions open. Watch product updates and any regulatory responses; they will give clearer signals on whether this episode becomes a short-term hit to sentiment or a longer-term cost.
+Markets and technology change constantly, and a quick daily update can save time, so subscribe to Market Briefs newsletter
