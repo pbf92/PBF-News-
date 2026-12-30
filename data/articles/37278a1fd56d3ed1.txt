@@ -1,0 +1,66 @@
+URL: https://ppc.land/third-party-integration/
+TITLE: Third-party integration
+OUTLET: PPC Land
+
+A third-party integration is a lasting technical link between the software of two different companies, through which data or instructions pass without anybody copying them by hand. A reporting tool that fetches yesterday's costs from an ad platform every morning uses one. So does a measurement firm that receives a list of ads shown and returns a verdict on whether they were seen. Such links exist because no advertising company makes everything, and a marketer who works with ten suppliers cannot spend the day exporting files.
+The "third party" is the company that is neither the platform nor its customer. It stands between them or beside them, and it depends on both.
+How two systems are joined
+Most integrations are built on an application programming interface (API), a published set of requests that a platform will answer. A program might ask for the cost of a campaign on a certain day, or tell the platform to pause it. The platform's documentation says which requests exist, what they return and how often they may be made.
+Before the first request comes permission. The usual method is OAuth, a standard under which the user signs in on the platform's own page and approves a list of rights. The outside tool receives a token, a long string of characters that works like a key card. The password is never shared, and the token can be cancelled.
+The rest is translation. One system calls a field "spend" and the other "cost". One counts days in New York time and the other in Paris. One records a sale on the day of the click, the other on the day of the purchase. A large part of the work of any integration lies in tables that match these fields, and most complaints about wrong figures lead back to them.
+Finally there is timing. Some links run at fixed hours. Others use a webhook, a message that the platform sends as soon as something has happened.
+An invented case shows how these details add up. A shoe retailer's dashboard reports 1,240 sales for Monday and the ad platform reports 1,310. Nothing is broken. The dashboard's day ends at midnight in Madrid and the platform's at midnight in Los Angeles, and 40 of the sales were made on Tuesday after a click on Monday. Until someone has found this out, two teams will argue about which number is right.
+Four common kinds
+Reporting. Figures flow out of the platform into a dashboard or a spreadsheet. Google's Looker Studio added 15 connectors built by partners in December 2025.
+Buying. One system places orders in another. The Trade Desk, which runs a buying platform, gained access to ad space in online shops run on Koddi's software in October 2025, with the delivery company Gopuff as the first shop.
+Measurement. Records of ads go to an independent firm. OpenAI named 22 companies for the ads in ChatGPT on October 5, 2026, sorted by the kind of measurement they do.
+Billing. The fee of one company is charged by another. Since March 2024 an advertiser on The Trade Desk has been able to pay for Lumen's attention measurement on the same invoice as the ads.
+Who builds it and who looks after it
+On the buy side, agencies and advertisers are mostly users. The link is built by the maker of their tool, who wants to support as many platforms as possible. Pacvue, whose software manages advertising in online shops, connected ChatGPT ads in May 2026, a few months into OpenAI's test.
+On the sell side, platforms decide who may connect and on what terms. Some ask for an application and a review. Others grade their partners. Kochava, a measurement company, introduced a certificate in December 2025 for ad platforms that meet its rules on data transfer and traffic quality, and Meta, Google Ads, Snapchat and TikTok were among the first to receive one.
+A link needs care for as long as it exists. Platforms release new versions of their API and switch off old ones, so that a program written two years ago will stop working if nobody updates it. That work is invisible to the advertiser, who learns about it only when it has not been done.
+Origin and evolution
+Google opened its first interface for AdWords, now Google Ads, on January 27, 2005. Agencies with thousands of keywords could finally change bids by program, and a trade in bid-management software grew up around it. Its replacement showed what dependence means. Google set April 27, 2022 as the end of the old interface, and every tool that had not moved to the new one lost its connection in the months that followed.
+Then came companies that sell nothing but links. Zapier, founded in 2011, had 25 integrations by the end of that year and lets people without programming skills join one application to another.
+The most recent change concerns the reader of the data. The Model Context Protocol (MCP), a common way for artificial intelligence programs to use outside tools, makes it possible to describe a platform once and let any assistant connect to it. Meta opened its ad system to Claude and ChatGPT on April 29, 2026 and to other applications in July.
+Why it matters
+Integrations decide which products are used. A media buyer who works in one platform all day will choose the measurement firm that is already connected to it, even if another is better. For small vendors a place on a large platform's list of partners can be worth more than any advertising.
+They also have an effect on revenue. In October 2026 Netflix cut its forecast for advertising in the year from about $3bn to $2.7bn. "We've seen some delays in the rollout and partner integrations for some of those new ads products," said Greg Peters, its co-chief executive. An ad space that a buyer's system cannot reach will not be bought.
+Limits and disputes
+Security comes first. Every link is another door. Between August 8 and 18, 2025, attackers used tokens stolen from Drift, a chat tool, to read data in the Salesforce systems of hundreds of companies. The victims had not been broken into themselves. They had approved an integration.
+Rights are often broader than necessary. Google Ads offers a single permission for its API, so that a tool which only reads reports receives the same access as one that changes budgets.
+Then there is power. The platform writes the rules, sets the limits and can close the door. A vendor whose product depends on one interface can lose its business through a change in the terms of use, and has little to bargain with.
+Responsibility is hard to place. When figures go missing, the platform points to the tool, the tool points to the platform, and the advertiser has a contract with each but not with the link between them. Reports may be empty for days before anyone notices, since a connection that has failed often looks like a campaign that has not delivered.
+The word itself is vague. "We integrate with" may describe a two-way link that runs every few minutes, or a button that downloads a file. Lists of integrations on company websites seldom say which.
+Not the same as
+- First-party integration: a link between two products of the same company, such as Google Ads and Google Analytics.
+- Connector: the ready-made component that creates a link. An integration is the working result.
+- Partnership: a commercial agreement. It may lead to an integration, but many announcements of partnerships contain no technology.
+- Brand integration: the placement of a product in a film, a series or a creator's video. It shares only the word.
+Recent developments
+Measurement has been a busy field in 2026. illumin built Cint's brand surveys into its campaign set-up in May, so that a study can be ordered on the same screen as the ads. Amazon's interface for ordering studies, dated December 16, carries codes for 22 outside research firms.
+At the same time the business of building links is under pressure. If an assistant can read a platform's description and connect by itself, much of the translation work that vendors sell will lose its value. The questions of permission and responsibility remain. When a program written by nobody in particular changes a budget through somebody else's tool, it is not yet settled who has to answer for the mistake.
+Timeline
+- January 27, 2005: Google opens the AdWords API to outside developers
+- 2011: Zapier is founded and offers 25 integrations by December
+- April 27, 2022: Google's deadline for the end of the AdWords API
+- March 25, 2024: Lumen's attention measurement becomes billable inside The Trade Desk
+- August 8-18, 2025: Attackers use tokens stolen from the Drift chat tool to read Salesforce data of hundreds of companies
+- October 9, 2025: The Trade Desk connects to retail ad space through Koddi
+- December 15, 2025: Kochava introduces certification for partners
+- April 29, 2026: Meta releases connectors for Claude and ChatGPT
+- October 5, 2026: OpenAI names 22 measurement partners for ChatGPT ads
+Related PPC Land coverage
+- OpenAI gains 20 measurement partners for ChatGPT Ads - the companies connected to the new ad business
+- Kochava launches certification for major ad platforms Meta, Google, TikTok - what a partner has to prove
+- Meta opens ads MCP to any app, cutting integration code to zero - links for artificial intelligence programs
+- TTD enables programmatic retail media buying through Koddi partnership - an integration for buying ads
+- illumin embeds Cint brand lift into programmatic campaign setup - an integration for measurement
+- Google to sunset AdWords API on April 27, 2022 - what happens when an interface is withdrawn
+- Explaining OAuth - the standard for granting access
+Summary
+Who: Platforms publish the interfaces, software and measurement companies connect to them, and advertisers approve the access.
+What: A lasting link between the systems of two companies that passes data or commands automatically.
+When: Common in online advertising since Google opened its AdWords interface in January 2005, and extended to artificial intelligence programs in 2026.
+Where: Between ad platforms and tools for reporting, buying, measurement and billing.
+Why: Advertisers use the products of many companies, and moving data between them by hand is slow and leads to errors.

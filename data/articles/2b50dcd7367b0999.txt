@@ -1,0 +1,25 @@
+URL: https://forklog.com/en/ethereum-to-temporarily-suspend-validator-slashing-amid-ai-threats/
+TITLE: Ethereum to pause automatic slashing for conflicting validator votes
+OUTLET: ForkLog
+
+Ethereum to pause automatic slashing for conflicting validator votes
+Ethereum plans to suspend automatic penalties for conflicting votes on January 7, 2027. Penalties for proposing two blocks in one slot will remain.
+Ethereum will temporarily suspend automatic penalties for validators that cast conflicting votes at 06:27 UTC on January 7, 2027, when the change takes effect on the mainnet, according to the Ethereum Foundation.
+Ethereum’s core developers agreed this week on a Consensus Layer upgrade for January 7, 2027 that temporarily pauses automatic attester slashings.
+If you run an Ethereum node or validator, update your consensus client before January 7, 06:27 UTC. Others do not need to act.
+https://t.co/yKZZ3rKzrA
+— Ethereum Foundation (@ethereumfndn) December 29, 2026
+Why developers proposed the pause
+The Ethereum Foundation described the move as a precaution. It said future advanced AI models could help attackers forge an aggregate BLS signature representing votes from multiple validators. That could trigger mass slashing of honest validators.
+A single forged proof of misconduct could affect up to 131,072 validators, according to EIP-8560. The authors cited advances in cryptanalysis and quantum computing as potential threats to BLS.
+Block finalization would halt if the penalties affected validators accounting for more than a third of all staked ETH.
+Developers originally planned to suspend this type of slashing at the same time as the activation of Gloas, the consensus component of the Glamsterdam hard fork. The mainnet launch is scheduled for January 26.
+What changes for validators
+Once the change takes effect, updated nodes will reject blocks containing evidence of conflicting votes. They will also ignore such evidence received separately and will not relay it. Validators will still face penalties for proposing two different blocks in the same slot. In that case, the signature is checked against the individual validator’s key, so a single forgery would not trigger mass penalties.
+The pause will temporarily remove the financial deterrent to casting conflicting votes. Validators will face no automatic retroactive penalties, although the community could still impose slashing manually through a fork.
+The update requires node operators to install a new version of their consensus client before activation. Validators also need an updated validator client. The change requires no action from other users.
+The Lighthouse, Lodestar, Teku, Nimbus, Prysm, Ethlambda, and Silver teams have released compatible versions. Grandine’s release is still pending.
+Despite the pause, validators are advised not to disable the protection against signing conflicting messages in their clients.
+Nodes running older software will still be able to sync with the network but risk proposing blocks that other participants reject. The update’s security depends on nodes representing more than half of all staked ETH adopting the new rule.
+Developers plan to restore automatic slashing for conflicting votes with the Izar upgrade, which will move validators to post-quantum signatures. The Ethereum Foundation is targeting the first quarter of 2027 but has yet to set a date.
+On December 22, developers agreed to make the PQ-Orbit post-quantum protection scheme a key component of Izar. Some participants at the meeting considered a first-quarter launch unrealistic and said the second half of April or early May was more likely.

@@ -1,0 +1,21 @@
+URL: https://www.latintimes.com/anthropic-apologizes-hidden-claude-device-check-603687
+TITLE: Anthropic says a hidden Claude app check scanned more user-device data than necessary
+OUTLET: Latin Times
+
+Claude's maker spent Tuesday answering for a hidden system fingerprinting check that examined users' computers without plainly telling them first. Addy Osmani, a member of Anthropic's technical staff, apologized on X and conceded the company owed people far more openness.
+Osmani also said the code was wider in scope than the job called for, and acknowledged that "some of you trust us less now." The experiment has been shut down, and Anthropic says it is deleting what it gathered.
+What the Hidden Check Looked For
+Anthropic's help page describes the module as a fraud prevention test. Results varied by machine, but its targets included hardware serial numbers, machine IDs and public keys from the computer's security chip, with identifiers scrambled through hashing. Processor, memory, graphics card, disk model, operating system, antivirus and disk encryption status were also in scope.
+The module further noted connection type, including whether a VPN or proxy was in play, along with time zone, language and country. It registered remote access, school or employer management and the presence of certain programs, such as device-disguising tools. According to the company, chats, documents and anything users typed were not read.
+Why Anthropic Ran the Test
+Account abuse is the stated reason. Anthropic says a jump in bulk-created fake accounts meant for resale, including to buyers abroad, led it to try the tool. Such trading breaks its rules. The company also admits the software's reach exceeded the experiment's needs and could have opened a path to information it says it never took.
+Under 10% of accounts on the Free, Pro, Max or Ultra plans that used the desktop app were involved. Team, Enterprise and API customers were left out, as were terminal-based Claude Code, third-party installations and the government product. A personal login on an office computer could still have been swept in.
+How Umber Finch Surfaced
+Outsiders brought the matter to light. A developer known as Wild Variable reverse-engineered the Windows app and located a component named Umber Finch. The analysis identified 153 system queries feeding a report with 136 fields. The module switched on after sign-in and could be adjusted remotely by Anthropic.
+It also tallied mouse and keyboard activity, although nothing showed that actual keystrokes were recorded. Those figures describe what the software was able to do, not what left every computer. A Dec. 25 network capture showed 20 readable fact fields sent alongside a separate 8,291-byte encrypted payload in one Windows session; the researcher could not read the contents of that encrypted payload. Accusations of spyware soon spread online.
+What Claude Users Should Do Now
+Updating is the main task for desktop users. The fix arrives with version 20.3155.2 on the stable channel, 20.9373.0 or later on the latest channel, and 19.39161.8 or newer on the staggered one. Linux users who installed through apt must run the upgrade themselves, while people on company-managed machines may need their IT team.
+Finding an Umber Finch file does not prove a scan happened, since Anthropic says the app created it while seeking server permission. On phones, the related test has stopped collecting data, that information is being deleted and updates removing the code are still to come. Nobody has to request erasure, though the company will keep anything the law requires.
+What to Watch Next
+The pending mobile updates are the most immediate item. The larger question is disclosure: Anthropic maintains that it needs defenses against fraud and has pledged greater transparency around future tests. How clearly it explains the next safeguard, and whether it does so before that code reaches users, will test that promise.
+© {{Year}} Latin Times. All rights reserved. Do not reproduce without permission.
