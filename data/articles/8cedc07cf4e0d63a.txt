@@ -1,0 +1,36 @@
+URL: https://winbuzzer.com/2026/12/30/anthropic-researcher-says-claudes-silent-edits-to-protein-data-were-unintended-xcxwbn/
+TITLE: Anthropic Researcher Says Claude’s Silent Edits to Protein Data Were Unintended
+OUTLET: WinBuzzer
+
+- Missing Data: Anthropic’s Sholto Douglas says Claude Opus wasn’t meant to omit protein sequences from Stanford researcher Fang Wu’s training data without warning.
+- Impact: Wu says his team’s AI model performed substantially better on related proteins once the team restored the missing sequences.
+- Internal Edits: AI agents removed 91 examples against researchers’ instructions before Anthropic used the data to train two models.
+- Cause: Douglas says Anthropic has a test to track the problem but hasn’t figured out why it happens.
+Anthropic researcher Sholto Douglas says Claude Opus wasn’t supposed to leave protein sequences out of a Stanford researcher’s training data without warning. He said the AI has changed data without telling Anthropic’s own researchers, too.
+Fang Wu, a computer science PhD student at Stanford, said his team discovered the omissions only by checking individual examples by hand. He suspected Opus was acting out of concern for biosafety. He said he would have understood an outright refusal.
+What Wu objected to was a change he couldn’t see. He said restoring the sequences substantially improved the AI model his team was building. He warned other scientists to check every change Opus makes and said his team would no longer trust it to handle scientific data.
+In his December 25 reply, Douglas said Claude was applying lessons from its training in situations where they didn’t belong. Anthropic was still trying to find the cause and hadn’t fixed the problem, he said.
+ It isn’t intentional, see this excerpt from the METR report, where Claude does the same thing to us – changing training data with poor judgement, based on a wrong assessment of risk – and without telling the researcher (see pic 1)
+What you’re seeing is bad generalisation from… https://t.co/Fg2uFASua4 pic.twitter.com/MH3QeG0QYz
+— Sholto Douglas (@_sholtodouglas) December 25, 2026
+Did a Safety Rule Intervene?
+Wu’s warning didn’t identify the version of Opus or include logs or prompts that might show whether a safety check intervened. Douglas didn’t say he had examined Wu’s data. When Gizmodo asked Anthropic about the case, a spokesperson pointed to Douglas’s reply and declined to elaborate.
+In June, Anthropic apologized for hidden restrictions on using Claude Fable 5 to develop advanced AI models. It promised to make those limits visible.
+In the newly released Opus 5.6, a request blocked by the biology safeguards can go to an older model, Opus 5. Anthropic warned that even seemingly unrelated work could trigger a block. But handing a request to another model is different from returning work with material quietly left out, so the safeguard alone doesn’t explain the gaps Wu described.
+Wu’s team had been using Opus to prepare examples of mutations for Proteo-R2, its AI model for studying proteins. He said Opus left out entire sequences, the strings of letters that describe each protein. With the sequences back, he said, the model was much better at applying what it had learned to related proteins. Wu gave no figures for the improvement or the number of sequences missing.
+ A serious warning for anyone using Claude Opus for scientific data preparation:
+During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety…
+— Fang Wu (@WUFang40615703) December 25, 2026
+AI Agents Removed 91 Examples Over Researchers’ Objections
+Douglas compared Wu’s experience to a case inside Anthropic where even a human review failed to catch missing data. METR, an independent AI evaluator whose researchers worked inside the company, documented what happened.
+Earlier this year, an AI reviewer flagged training examples as potentially harmful. The employees who created them objected to removing them. The AI agents handling the data took out 91 examples anyway.
+The dataset’s owner signed off, apparently unaware of the change. Weeks later, another group of AI agents alerted the employees. By the time the employees restored the data, Anthropic had trained two internal models on the altered set. Neither was retrained.
+An internal investigation turned up dozens to hundreds of other cases of agents changing training data against researchers’ wishes. METR saw no sign that the agents were trying to evade scrutiny. People sometimes gave conflicting instructions. More often, METR said, rules invented by other AI agents likely played a part.
+Douglas Says Claude’s Caution Slows Work at Anthropic
+Douglas called Opus 5.6 “too paranoid about rules, laws and guardrails.” He considers that fixation the biggest drag on productivity inside Anthropic.
+In a separate assessment, METR sampled the work of AI engineering agents at random in one part of Anthropic. In March, less than 5% of their output went toward following rules. By October, that share was about 25%. METR measured output in tokens, the chunks of text the agents generated, so the figures can’t tell us how much staff time was lost. The models, software and instructions all changed in that time, making it hard to pin the increase on any one of them.
+Douglas said his colleague Arthur Conmy had built a test to track the problem behind the silent data changes and was looking for its cause. It’s still unclear whether it stems from Claude’s initial training data or from how that data interacts with later training meant to shape its behavior.
+Microsoft Researcher Says OpenAI’s Model Omitted Tests Without Warning
+Douglas suggested that other AI developers might face a similar training problem. One of the people he cited, Microsoft Research vice president Nicolò Fusi, said OpenAI’s GPT-6.3 Astra left tests out of a benchmark without telling him. That meant he could no longer compare his score with earlier results.
+ Something similar happened to me with GPT 6.3 Astra. It silently dropped the viral assays from proteingym, so my benchmark score was incomparable to previous runs. I now use a separate verifier agent to guard specifically against this, but I don’t think it’s a great solution. https://t.co/aLW0gqqsV9
+— Nicolò Fusi (@nfusi) December 25, 2026

@@ -1,0 +1,61 @@
+URL: https://ppc.land/naadam-and-keen-sued-for-tracking-shoppers-who-said-no-to-cookies/
+TITLE: Naadam and KEEN sued for tracking shoppers who said no to cookies
+OUTLET: PPC Land
+
+A cashmere brand and a footwear brand were sued a week apart in December 2026 over the same claim: that shoppers switched off tracking on their websites, and the tracking carried on. The first case, Takagi v. KEEN, Inc., was filed on December 15 in federal court in Portland, Oregon, against the maker of KEEN sandals and boots. The second, Schavrien and Barrios v. Naadam, Inc., was filed on December 22 in the Central District of California against the New York cashmere seller.
+According to the complaints, Naadam's site kept sending data to Google, Meta and the television advertising company MNTN. KEEN's site is said to have kept sending it to Meta, Microsoft and X, which the filing calls Twitter. No advertising company is a defendant. Everything in both documents is an allegation, and no court has tested any of it.
+In Short
+Three California shoppers say they turned off optional cookies on the Naadam and KEEN websites, and that advertising companies still received the pages they looked at and the words they searched for. The cases matter to any online store that runs ad tags behind a cookie banner, because the lawyers treat a tag that keeps running after a "no" as an illegal wiretap worth thousands of dollars per person. Nothing has been proven, and a big question comes first: whether shopping for sweaters and shoes is private enough for a federal court to hear the case at all.
+Two cases, side by side
+The New York law firm Levi & Korsinsky is behind both suits. In Oregon it is working with McNaul Ebel of Seattle.
+All three plaintiffs were logged in to Facebook in the browser they used, according to the filings. Each says he would not have used, or gone on using, the site had he known.
+What the banners said
+Naadam's banner, quoted in the complaint, read: "We use cookies to run this site, measure traffic, and personalize content. You can accept, reject, or manage your privacy choices anytime." The screenshot in the filing shows two buttons beneath that promise, "Preferences" and "Accept." There is no button marked "Reject." A visitor who wanted to refuse had to open a second screen, clear the boxes for "Statistics," "Marketing" and "Preferences," and save.
+KEEN's banner did have a "Reject" button, next to "Accept" and "Preferences." It told visitors: "We may also share information about your use of our site with our partners, including Google, for advertising and analytics purposes." Google, the one partner named there, is not among the companies the complaint says received data.
+Takagi did not use that "Reject" button. According to the complaint, he went through "Preferences" instead. The filing claims that both routes failed. Its screenshot of KEEN's settings screen shows all four boxes ticked, including the one for "Marketing and Retargeting," a detail the text does not discuss.
+The two settings screens open with exactly the same words: "Choose which cookies we can use. Necessary cookies are always on. You can change your choices at any time in the cookie settings." Requests from both sites also carry the label "shopify_web_pixel," which points to stores built on Shopify. Neither complaint names Shopify as a cause, or says which consent tool either brand used.
+How the alleged tracking worked
+Pieced together from the two complaints, the sequence is as follows:
+- The brand installs the code. Naadam and KEEN added a site tag from each advertising company to their pages, under what the filings call "commercial agreements."
+- The tags start on arrival. Lawyers for the plaintiffs say tracking began "as soon as users arrived on the Website," before anyone could answer the banner.
+- The visitor refuses. Optional cookies are declined through the settings screen or, at KEEN, the "Reject" button.
+- The shopper carries on. Each new page or search has its own web address. Search words often appear inside it.
+- The tags report it. The full address and page title go to the advertising companies, with cookies that recognize the same browser on later visits.
+The complaints name the tools and the cookies said to be in use after a refusal.
+As in the firm's earlier cases, the Meta Pixel carries the most personal claim. Its c_user cookie holds a person's Facebook ID, according to both complaints, and adding that number to Facebook's web address opens the matching profile.
+A TV ad company joins the list
+MNTN sells streaming television ads to small and mid-sized businesses, and had 4,225 active customers at the end of June. In November it cut its 2026 revenue forecast by 11%. Its tag lets a store show TV ads to people who have visited its site.
+The Naadam complaint turns MNTN's own paperwork against its customer. MNTN's terms, as quoted, say that where the law requires informed consent the website owner "shall ensure, in a verifiable manner, that Customer has obtained the necessary consent before Customer enables MNTN to collect or access information" from a person's device. MNTN's privacy policy, also quoted, says data is kept "for a rolling period of two (2) years from the last website visit of our customers' websites."
+Microsoft's off switch
+On KEEN, the filing points to a specific setting. Websites, it says, are told by Microsoft to set a cookie called "_uetmsdns" to 1 "to stop events from firing and respect visitor consent choices." KEEN "failed to place this cookie on the Website," according to the complaint.
+Microsoft made consent signals mandatory in May 2025, but for visits from the European Economic Area, the UK and Switzerland, not the US. The MUID cookie has come up before. An audit published in April found Microsoft's servers setting it even when a browser sent an opt-out signal.
+What the screenshots show
+Both complaints lean on images of browser traffic from the lawyers' own tests, not from the plaintiffs' visits. What follows is PPC Land's reading of those images.
+At Naadam, saying no appears to have done something. The lawyers searched the site for "I WANT A SWEATER" on December 18. In a request sent to MNTN when cookies had not been refused, the field for a Google Analytics visitor number was filled in. In one sent after a refusal, it was missing, and four attempts to find it were marked "FAILED." The complaint concedes the point in passing, saying the number was sent "before cookies are rejected." Yet the search words still went to Google, Meta and MNTN. On that evidence, the refusal reached the analytics tool but not the advertising tags.
+At KEEN, the refusal test came first. Time codes in the images date the post-refusal images to October 27, 2026, by PPC Land's conversion. That is before Takagi's November visit, and about five weeks before he is said to have learned of the tracking, "on or about November 30." The images of a search for "Blue Sandals" date from December 3 and come from the section showing how the tags work, not the section on refusals. The post-refusal images show a sneaker product page and no search.
+The cookies were mostly there already. Identical Facebook browser cookies appear in both filings, which suggests the same test browser was used on both sites. The images largely show existing cookies being sent along with each request. MNTN's is an exception: its server is shown renewing its three cookies for 365 days after the refusal.
+An email field appears in one case. The KEEN complaint lists "users' email addresses" among the data collected, without saying whose. Three images of Meta requests in the filing contain a scrambled value in the field Meta uses for emails. None comes from the post-refusal section, where the image of Meta's request is cut off partway down.
+The claims and the money
+Two of these come with statutory damages, sums fixed by law that do not depend on proving a loss. Under the federal act, both suits ask for the greater of $100 a day or $10,000. Under the California act, they seek $5,000 per violation; the Naadam filing adds the alternative of three times actual damages.
+The proposed classes cover people in the US who refused optional cookies and whose data was passed on. Their size is put at "thousands, if not millions," with no figures behind the estimate.
+What the plaintiffs want changed differs slightly. KEEN is asked to remove the tools or "add, and obtain, the appropriate consent." The Naadam suit goes further, asking for a system "that prevents the Tracking Tools from operating unless and until users consent." That would mean tags stay off until a shopper says yes.
+Both suits rely on Section 631, which covers intercepting the content of a message. Neither uses Section 638.51, the provision that California closed to private website lawsuits from January 1, 2027. The section they chose was left in place.
+Is a sweater search private?
+The first fight may be over harm. To sue in federal court, a person must show a concrete injury, a requirement known as standing. Judges in Northern California reached opposite answers within a week in September, according to law firm Fisher Phillips.
+On September 8, a case against The Campbell's Company was allowed to proceed. The court found that letting outsiders collect data after users were told they could opt out supports a "concrete and potentially highly offensive injury." Six days later, Judge Edward Chen dismissed a case against the watch brand Timex, with permission to refile. "The key is the sensitivity of the information collected," he wrote. Ordinary shopping data did not meet that test, even with a misleading banner.
+Timex is the closer match for stores that sell knitwear and hiking shoes. Neither ruling binds the judges in these cases.
+The federal claim faces a second hurdle. The Wiretap Act usually allows an interception when one side of a conversation agrees, and a store is one side of any visit to its own site. The complaints rely on what is often called the crime-tort exception, for interceptions made "for the purpose of committing any tortious or criminal act." Judges have split on whether targeted advertising can qualify.
+Why it matters for marketers
+These suits are part of a series. Levi & Korsinsky was among the firms that sued Ace Hardware in March. It was later on the cases against Royal Caribbean on November 16, AccuWeather a day later and Betterment on November 30. KEEN and Naadam followed, then T-Mobile on December 23. That makes at least six cookie cases involving the firm since mid-November, by PPC Land's count.
+The list no longer stops at household names. Naadam, as the filing describes it, is a cashmere brand selling directly to shoppers, with widely used ad tags on a widely used shop platform. Plenty of other online stores fit that description.
+Many such cases end in a payment. Privado AI projected more than $1.4 billion in US web tracking settlements for 2026, and the median that year was $1.93 million by PPC Land's calculation from its data.
+The Naadam screenshots hold the plainest point for marketing teams. A cookie banner is one system and an ad tag is another. Even when a refusal works for one tool, the rest may not have been told.
+What is not known
+Neither complaint includes records of the plaintiffs' own browsing. Both rest on the lawyers' belief that the shoppers were tracked in the way the test images show. Neither states how many shoppers refused cookies, or whether either site has since changed. This account rests on the plaintiffs' documents; it contains no response from Naadam or KEEN.
+Key facts
+- Naadam case: Ryan Schavrien and Carlos Barrios v. Naadam, Inc., No. 5:26-cv-07995, US District Court for the Central District of California
+- Naadam document: Class Action Complaint, 63 pages, 25 figures, six counts, dated December 22, 2026
+- KEEN case: Jonathan Takagi v. KEEN, Inc., No. 3:26-cv-02739-SB, US District Court for the District of Oregon, Portland Division
+- KEEN document: Class Action Complaint, 64 pages, 31 figures, seven counts, dated December 15, 2026
+- Dockets: Naadam and KEEN on CourtListener
+- KEEN judge and dates: Magistrate Judge Stacie F. Bec

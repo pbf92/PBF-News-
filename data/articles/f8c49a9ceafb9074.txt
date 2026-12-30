@@ -1,0 +1,87 @@
+URL: https://ppc.land/conversion-event/
+TITLE: Conversion event
+OUTLET: PPC Land
+
+A conversion event is an action by a customer that an advertiser has chosen to count as a result, such as a purchase, a sign-up or an app install, together with the message that reports it to an advertising platform. An online shop produces thousands of recorded actions a day. Most are routine: a page opened, a search made. A conversion event is one that somebody has singled out.
+The label exists because ad platforms do not know what a business wants. They can see a click on an ad, but what follows happens on someone else's website, in an app or at a shop counter. The event carries that news back. The platform then does two things with it: it counts the result, and it looks for more people likely to do the same.
+How it works
+The path has five steps.
+- Something happens. A shopper pays for a pair of shoes.
+- The site or app notices. A piece of code, often called a pixel or tag, runs in the browser. The shop's own server can also report the sale, through what is known as a conversions API.
+- A message is sent. It has a name, a time and some details.
+- The platform looks for an ad. It tries to link the shopper to an earlier click or view, using a click code, a cookie or a scrambled email address.
+- The result is used. It appears in reports and, if the campaign is set up that way, guides who sees the next ads.
+Meta's rules for messages sent from a server show what one contains. Four fields are always required:
+- event_name - what happened, for example Purchase.
+- event_time - when it happened, to the second.
+- action_source - where, such as a website, an app, a phone call or a physical store.
+- user_data - information that helps to identify the person.
+A fifth, event_id, is optional but recommended. It works like a receipt number. Many shops report the same sale twice, once from the browser and once from the server, so that nothing is lost. If both messages carry the same name and number and arrive within 48 hours of each other, Meta counts only the first.
+Age matters too. Meta and OpenAI accept events up to seven days old. Amazon's newer Events API takes them up to 21 days back. At Meta a single event that is too old causes the whole batch to be rejected.
+Same idea, different names
+Platforms offer ready-made lists, usually called standard events, with names their systems already understand. Custom events cover everything else. As of December 2026, the vocabulary looks like this:
+A paid order is therefore "Purchase" at Meta, "order_created" at OpenAI and "OFF_AMAZON_PURCHASES" at Amazon. Of Meta's 17 events, Purchase is the only one that must state an amount and a currency.
+Counting is not the same as optimizing
+A business can report many events. A campaign usually aims at one. That choice, also called the optimization event, decides what the platform's software tries to buy.
+In Meta's system for developers it is a single setting. If it says ADD_TO_CART, then "an Add to Cart event is the conversion event". If it is left out for a catalog campaign, the default is PURCHASE. OpenAI is stricter. A campaign has one standard event, which "cannot be changed after campaign creation". Custom events can be measured there but not used as the goal.
+The difficulty is volume. Meta says a group of ads needs about 50 results within seven days before its delivery settles. Take an invented shop where 2% of ad clicks end in a purchase and 8% in a full shopping cart. It needs 2,500 clicks a week to reach 50 purchases, but only 625 to reach 50 carts. Small advertisers are often told to pick the earlier step for that reason. The catch is that the software then learns to find people who fill carts, not people who pay.
+Origin and evolution
+Counting sales after an ad click is older than the current vocabulary. Google traces its own conversion tracking to 2001. Facebook opened its version to all advertisers on January 22, 2013, with code that recorded checkouts and registrations. On October 14, 2015 it announced a single pixel to replace its separate codes.
+Google Analytics 4 arrived on October 14, 2020 and treated every recorded action as an event. Those marked as important were called conversions. In March 2024 Google renamed them key events, because Google Ads used the same word for something else and the two totals rarely matched.
+Apple forced the next change. In December 2020, ahead of new iPhone privacy rules, Facebook told advertisers they would be limited to "8 conversion events per domain", ranked by importance. If one person did several of these things, only the highest-ranked was reported. Meta dropped the ranking in 2023, according to the consultant Jon Loomer.
+Names have slowly moved closer together. On May 1, 2025 TikTok changed CompletePayment to Purchase and SubmitForm to Lead, the words Meta already used. On May 3, 2026 the industry body IAB Tech Lab completed ECAPI 1.0, a shared format for such messages with its own list of standard events. Meta, Microsoft and OpenAI still run their own systems.
+Why it matters for marketers
+It is the instruction. The chosen event tells automated bidding what to look for. A wrong one is followed just as faithfully as a right one.
+It is the unit of price. Cost per result, conversion rate and return on ad spend all divide by or add up conversion events. When the definition changes, every one of those figures moves, although the business has not.
+It opens doors. OpenAI required advertisers to have at least one conversion event running by June 1, 2026 to get early access to ChatGPT campaigns that aim for results.
+Limitations and disputes
+Double counting is silent. A shopper who reloads the confirmation page can trigger the same event again. Google Ads uses an order number to spot the repeat. If the numbers do not match exactly, no error appears and the total simply grows.
+False events teach false lessons. A form filled in by a bot looks like a lead. Google says its filters for invalid traffic "don't prevent invalid leads on their own", and it does not say whether such leads are later removed from the data its bidding learns from.
+Some events reveal too much. In a complaint amended on November 10, 2026, the Federal Trade Commission and seven states allege that the telehealth company Hims & Hers shared about 8 million registration and purchase events with Meta. The event names were ordinary. Extra fields allegedly named the type of treatment in code, such as "M-R" for mental health. Hims denies the claims.
+An event is not proof. It shows that a sale followed an ad, not that the ad caused it. Testing that takes an experiment, such as a conversion lift study. The platform that sells the ad usually also decides which ad gets the credit.
+Not the same as
+- Conversion action. Google Ads' term for the whole rule: what counts, what it is worth and for how long. The event is what triggers it.
+- Key event. An event marked as important in Google Analytics. It becomes a Google Ads conversion only if the advertiser sets that up.
+- Conversion value. The money attached to an event. In Apple's SKAdNetwork the same words mean a number from 0 to 63 that summarizes what a new app user did.
+- Conversion date. The day on which the event took place, as opposed to the day of the ad.
+In finance, a conversion event has nothing to do with advertising. It is an occasion, such as a stock market listing, that turns one kind of security into another.
+Recent developments
+Platforms are collecting more events with less effort from advertisers. OpenAI switched on automatic matching of form details for existing ChatGPT pixels on August 17, 2026, unless advertisers declined. Meta planned something similar for November 12, when it was due to begin measuring some purchases on shoppers' own devices. That was also on by default.
+Amazon's Events API left its test phase on October 15, 2026. In mid-December three of the company's help pages were rewritten around it, although no closing date has been given for the older route.
+On December 7, 2026 Google Analytics began placing uploaded events that cannot be tied to an active visit in a group of their own. A sale closed by phone can still guide bidding in Google Ads. In Analytics it is not counted as paid search, even if it carries the code of an ad click.
+Timeline
+- 2001 - Google's advertising service gains conversion tracking.
+- January 22, 2013 - Facebook opens conversion measurement to all advertisers.
+- October 14, 2015 - Facebook announces a single pixel.
+- October 14, 2020 - Google Analytics 4 launches and treats every action as an event.
+- December 16, 2020 - Facebook announces a limit of eight conversion events per domain.
+- May 2023 - Meta says advertisers will no longer have to rank eight events.
+- March 2024 - Google Analytics renames conversions key events.
+- May 1, 2025 - TikTok renames two of its main events Purchase and Lead.
+- May 3, 2026 - IAB Tech Lab completes ECAPI 1.0.
+- June 5, 2026 - ChatGPT campaigns that aim for a conversion event begin.
+- October 15, 2026 - Amazon's Events API opens to all advertisers.
+- December 7, 2026 - Google Analytics gives uploaded events without a visit their own label.
+Related PPC Land coverage
+- Conversion action - The Google Ads setting that defines what counts as a result.
+- Explaining key event - How Google Analytics marks important events, and why the name changed.
+- Conversion date - Which day a sale is filed under, platform by platform.
+- Explaining Meta Pixel - The code behind Meta's standard events and its history.
+- Explaining Conversions API - How events travel from server to server.
+- Explaining deduplication - How platforms recognize the same event sent twice.
+- Explaining learning phase - How many results each platform needs before delivery settles.
+- Explaining ECAPI - The shared format for conversion messages and who uses it.
+- ECAPI 1.0: IAB Tech Lab's new universal standard for conversion APIs is here - The fields and event names in the finished standard.
+- OpenAI's ChatGPT ads are getting conversion optimization - here's what changes - The June 2026 launch and its entry conditions.
+- ChatGPT advertisers face 10 days to opt out of automatic advanced matching - Form details sent along with conversion events by default.
+- Amazon's help pages drop the Conversions API for its Events API - Limits and event types in Amazon's newer system.
+- Google Analytics gives offline conversions a channel of their own - The December 2026 change for uploaded events.
+- Meta Pixel will count more conversions from Nov 12 unless advertisers opt out - Measurement of purchases on shoppers' devices.
+- Hims & Hers faces seven states as five join FTC privacy and billing suit - Allegations about health details inside conversion events.
+- Google Ads filters miss fake leads, so advertisers must add 3 form checks - Why a false lead can mislead automated bidding.
+Summary
+Who: Advertisers choose the events. Platforms such as Meta, Google, TikTok, Amazon and OpenAI receive them, count them and use them to steer ads.
+What: A customer action that has been singled out as a result, and the message that reports it.
+When: Google has tracked conversions since 2001 and Facebook since 2013. Google Analytics switched to the name key event in March 2024.
+Where: On websites, in apps, on servers and in shops, wherever the action happens after an ad.
+Why: Ad platforms cannot see what a business gains from a click. The event tells them, which makes the choice of event a decision that shapes the whole campaign.

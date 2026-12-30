@@ -1,0 +1,29 @@
+URL: https://www.arageek.com/en/spacex-engineers-reportedly-used-claudes-answers-to-train-grok-for-over-a-year
+TITLE: SpaceX Reportedly Used Claude to Train Grok, Prompting an Anthropic Cutoff
+OUTLET: Arageek
+
+Summary
+- SpaceX engineers reportedly used Claude's outputs to train Grok for more than a year.
+- The practice, known as distillation, is prohibited under Anthropic's terms of service.
+- A project aiming for one million coding examples stopped after 100,000.
+- Staff at SpaceX and Tesla reportedly lost access to Anthropic's models in November.
+- The two companies remain partners through compute agreements running to 2029.
+Engineers at SpaceX reportedly spent more than a year quietly using Anthropic's Claude to make Grok better, and Anthropic has now cut off SpaceX and Tesla employees from its AI models as a result. According to a report published on 30 December, staff at both companies were told in November that they would lose access to Claude immediately, after Anthropic executives had raised their concerns with SpaceX management.
+The practice at the heart of this is called distillation. In plain terms, you take the answers of a stronger model and use them as training data for a weaker one. SpaceX engineers reportedly compared responses from Claude and Grok side by side, then fed Claude's answers into Grok.
+At one stage the effort grew more ambitious. A larger project reportedly set out to collect a million coding-task examples from Claude, roughly half a trillion tokens of training data. It stopped at around 100,000 examples.
+To be fair, distillation itself is nothing unusual. AI labs use it all the time to build smaller, cheaper versions of their own models. Using a rival's model this way, though, is explicitly banned under Anthropic's terms of service, as it is under the terms of most frontier labs.
+This is not the first time Anthropic has shut the door on Musk's AI work. In January it cut off xAI engineers who had been using Claude through the coding tool Cursor. Elon Musk acknowledged the block at the time, calling it "a helpful motivator" for xAI to catch up on coding, and adding that it was "not good for their karma." That block reportedly did not end the copying: SpaceX kept looking for other ways in, including personal accounts and third-party coding services such as Blackbox AI. When the two companies later struck a compute deal, some SpaceX employees got their Claude access back.
+Anthropic was also reportedly worried that Grok's own use of Claude could let SpaceX capture Claude's step-by-step reasoning, which is among the most valuable data for training a competing model. SpaceX later suspended access for staff working on Grok training, while restoring it for some other employees.
+The timing is awkward, to say the least. Anthropic is now one of SpaceX's biggest customers. In May it signed a deal to use all of the compute capacity at Colossus 1, the Memphis supercomputer xAI originally built to train Grok, and the partnership has since grown well beyond that. Anthropic's IPO filings say it expects to pay SpaceX's AI unit about $3.1 billion a month once all the contracted capacity is delivered this month, and up to $120.5 billion through 2029. The dispute has reportedly complicated that lease, and either company can cancel the agreements with 90 days' notice.
+Distillation has been a running theme for Anthropic this year. In February it accused DeepSeek, Moonshot and MiniMax of creating around 24,000 fake Claude accounts to extract its capabilities, and with its Fable 5.1 release it stopped new API accounts from editing Claude's earlier turns in a conversation, closing off one known technique. Anthropic has told investors that 5 to 7 per cent of its revenue came from rival labs' distillation. Musk's camp has faced similar questions before: during his lawsuit against OpenAI, he admitted under oath that xAI had "partly" used OpenAI's models to train Grok.
+What sets this case apart is who is involved. Earlier accusations mostly targeted Chinese labs working through fake accounts. This time the alleged distiller is an American company worth close to $2 trillion that is also Anthropic's landlord for some of its most important compute.
+For businesses and developers building on these models, the message is clear enough: terms of service on model outputs are being enforced, even between partners. I reckon the bigger question now is how Anthropic and SpaceX handle that lease, because it will show how much leverage each side really has.
+🚀 Got exciting news to share?
+If you're a startup founder, VC, or PR agency with big updates—funding rounds, product launches 📢, or company milestones 🎉 — AraGeek English wants to hear from you!
+✉️ Send Us Your Story 👇
+Follow Arageek on Google
+Add Arageek to your favorites, so our news shows first in your search results.
+Newsletter
+Get the Arageek newsletter
+Join more than 60,000 subscribers and get the AI and tech news that matters, straight to your inbox.
+Free. Unsubscribe at any time. Read our privacy policy.

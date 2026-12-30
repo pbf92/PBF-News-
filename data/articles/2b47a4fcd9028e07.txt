@@ -1,0 +1,74 @@
+URL: https://ppc.land/model-checkpoint/
+TITLE: Model checkpoint
+OUTLET: PPC Land
+
+A model checkpoint is a saved copy of an artificial intelligence model at one moment in its training. It exists for a simple reason. Training a large model takes weeks, machines break along the way, and without a saved copy each breakdown would send the work back to the beginning.
+The comparison with a saved game holds up well. A player who loses returns to the last save, not to the first level. But a checkpoint has gained other uses. It can be tested, compared with its neighbors, released to customers, or restored when a later version behaves badly. Every AI model that a marketer uses, in a chatbot or an ad platform, began as a checkpoint, or a blend of several, that somebody chose.
+What is inside the file
+A model is a very long list of numbers, called parameters or weights, that training adjusts little by little. The smallest useful checkpoint holds only those numbers. That is enough to run the model, but not to carry on training. According to the documentation of PyTorch, a widely used toolkit for building models, a checkpoint meant for resuming should also hold:
+- The state of the optimizer, the part of the software that decides how far to move each number at every step
+- The position in the training data, usually counted in epochs, where one epoch is a full pass through the data
+- The latest loss, a score of how wrong the model's predictions are, where lower is better
+PyTorch says such a file is often two to three times larger than the model alone. A model with 70bn parameters fills about 140 GB when each number takes two bytes, so a full training checkpoint could run to between 280 GB and 420 GB. On the largest models the file is split into pieces, and each processor saves its own share.
+How saving and restoring works
+Training moves in steps. At each one the model reads a batch of examples, its errors are measured and its numbers are changed slightly. Every so many steps, the software copies the current state to permanent storage and carries on.
+When a machine fails, the job stops, the broken hardware is replaced and the most recent checkpoint is loaded. Everything learned since that save is lost and has to be repeated. In a Google test in July 2026, a job on 48 chips whose machine was shut down on purpose went back to step 3,300 and lost 88 steps.
+Failures are routine at scale. Meta trained its Llama 3 model on up to 16,000 processors and recorded 419 unexpected interruptions in 54 days. That is one about every three hours. Only three needed significant manual work, according to Meta's paper.
+So how often should a model be saved? Saving too rarely wastes work after a crash. Saving too often wastes time on copying. John W. Young, an engineer at Martin Marietta, published a rule for this balance in September 1974: multiply the time one save takes by the average time between failures, double it, and take the square root. With one failure every three hours, a save that takes 30 seconds should happen about every 14 minutes. If the save takes five minutes, the best interval grows to about 43 minutes.
+From crash recovery to product decisions
+The idea is older than modern AI. Young's paper already described saving a job's progress as standard practice.
+In AI it became a published engineering subject as models grew. Facebook researchers described a system called Check-N-Run in October 2020. It was built for recommendation models, which choose what each person is shown and took up more than half of the company's AI training capacity. Those checkpoints ran to terabytes and were saved every 30 minutes by default. By storing only the parts that had changed and rounding the numbers, the system cut the data written by 6 to 17 times.
+The paper also names a second use. A checkpoint can go straight into service while training continues on newer data, so that the live system stays current. A third is to use it as the starting point for a different task.
+Some researchers also publish the intermediate copies. In April 2023 EleutherAI, a nonprofit lab, released Pythia, a family of language models with 154 checkpoints for each one, from the untrained state to the last step.
+Choosing which one to release
+The last checkpoint is not always the best. A model trained too long on a small set of examples starts to memorize them and does worse on new ones, a problem known as overfitting.
+OpenAI's service for customizing its models made that choice visible to customers. It created a checkpoint after every epoch and kept the last three. In an example from its reference pages, accuracy on test data rose from 78.1% at step 1,000 to 87.4% at step 2,000. The customer could compare the scores and use either copy as a finished model.
+Sometimes several are blended. Meta produced the final pre-trained Llama 3 by averaging checkpoints from the closing stretch of training.
+Safety teams test them too. Under Google's safety framework for advanced models, assessments run on checkpoints after each round of later training, and a new version counts as the same model if its core abilities come from the same original run.
+Why it matters to marketers
+Few marketers will ever open a checkpoint file. They meet the consequences in three places.
+The name of a model can hide a change. In Google's Gemini service, a name ending in "latest" is switched to each new release, with two weeks' notice by email as of November 2026, while a stable name usually stays the same. A tool that writes ad copy may therefore start producing different text although nobody at the agency touched it.
+Test scores belong to one checkpoint. In April 2025 Meta promoted Llama 4 Maverick with a ranking earned by an experimental version tuned for conversation. When the released model was scored, it placed 32nd.
+An earlier version is a safety net. OpenAI finished releasing an update to GPT-4o on April 25, 2025, found that it flattered users to excess and started to withdraw it three days later. Going back took about 24 hours, according to the company.
+Where checkpoints fall short
+The file itself can be dangerous. Many older checkpoints were stored with pickle, a Python format that can run commands when the file is opened. A model downloaded from a stranger could therefore carry an attack. Hugging Face, a popular site for sharing models, released a safer format, safetensors, in September 2022, and PyTorch made a restricted loading mode the default in January 2025. That April a flaw rated 9.8 out of 10 showed that the restricted mode could be bypassed in version 2.5.1 and earlier.
+Testing leaves gaps. Checkpoints are examined at intervals, and a model can change in between. OpenAI admits as much in a safety document for an internal model: problems "may emerge between evaluated checkpoints or before results are reviewed," it says.
+Going back is not a cure. Restoring an old copy removes what was learned since, good and bad. If the training method caused the fault, repeating it can bring the fault back. When Meta trained its OPT-175B model, runs that went off course were restarted from an earlier checkpoint and also given a lower learning rate, meaning smaller changes at each step.
+Copies can be stolen. A checkpoint that holds the weights is the model. Whoever has the file can run it.
+Not the same as
+Model weights are the numbers themselves. A checkpoint is a dated save of them, often with extra material for resuming.
+A model version is a checkpoint, or a blend of several, that a company has named and released. Most checkpoints never get a name.
+Gradient checkpointing, also called activation checkpointing, is a way to save memory during training by recalculating some results instead of storing them. No copy of the model is kept.
+A checkpoint in an agent workflow is a pause where a person or a program checks an AI agent's work. A paper covered in November put such checks at most 13 steps apart for an agent that gets 95% of its steps right, if each stretch only needs an even chance of being free of error.
+Recent developments
+Checkpoints have moved from engineering manuals into contracts and safety rules. On December 4, 2026, US prosecutors and states filed a draft license for the search data Google must share with rivals. It names model checkpoints among the products that could not be sold, published or passed on without permission if they were trained on that data. The template is not final.
+On December 10, 2026 the UK's AI Security Institute published a framework that treats an AI company's own models as possible insider threats. If a model misbehaves in training, it prefers broad responses such as going back to an earlier checkpoint to simply deleting the bad examples, which could teach the model to hide. It also asks companies to keep checkpoints for later investigation.
+OpenAI followed on December 22. Its internal work with advanced models now needs a written safety case, and the first question in each one is "How aligned are the model checkpoints used in the workload?" Aligned means behaving as its makers intend. The company said it had paused model output at least 41 times between September and November, and that failures in monitoring or other controls explained 33 of those pauses.
+For customers, meanwhile, one route to checkpoints has closed. OpenAI stopped accepting new self-serve customization jobs on December 15, 2026, three weeks earlier than first announced. Models already customized keep working until the version they were built on is retired.
+Timeline
+- September 1974: John W. Young publishes a formula for the best interval between checkpoints
+- October 2020: Facebook researchers describe Check-N-Run, a checkpoint system for recommendation models
+- May 2022: Meta reports at least 35 manual restarts while training OPT-175B
+- September 2022: Hugging Face releases the safetensors file format
+- April 2023: EleutherAI releases Pythia with 154 checkpoints per model
+- July 2024: Meta reports 419 unexpected interruptions in 54 days of Llama 3 training
+- January 29, 2025: PyTorch 2.6 makes restricted loading of model files the default
+- April 11, 2025: The released Llama 4 Maverick is reported in 32nd place on a chat ranking
+- April 18, 2025: A critical flaw in PyTorch's restricted loading mode is published
+- April 28, 2025: OpenAI starts returning GPT-4o to its previous version
+- April 8, 2026: Safetensors joins the PyTorch Foundation
+- December 4, 2026: A draft license for Google's search data lists model checkpoints among restricted products
+- December 10, 2026: The UK AI Security Institute recommends returning to an earlier checkpoint when training goes wrong
+- December 15, 2026: OpenAI stops accepting new self-serve customization jobs
+- December 22, 2026: OpenAI publishes its update on safety cases, which ask how aligned the checkpoints in use are
+Related PPC Land coverage
+- OpenAI paused its AI 41 times. In 33 of them, its own controls had failed - The safety case rules that ask about the checkpoints behind each internal job.
+- UK AISI says AI labs should treat their own models as insider threats - A 54-page framework that covers going back to earlier checkpoints and keeping them as evidence.
+- Google's search data licence arrives with the data left blank - The draft contract that would restrict models and checkpoints built on Google's search data.
+- Google raises security to level 2+ for 3 types of dangerous AI capability - How Google assesses checkpoints and versions of its most advanced models.
+- Google opens Pathways, the system that trains Gemini, to Cloud customers - Training software designed to lose less work when a machine fails.
+- No algorithm can certify AI agents keep their goals, SUSTech paper argues - The other meaning of checkpoint, a check on an agent's work.
+- Model parameters - The numbers that a checkpoint stores and how much space they take.
+- Sycophancy - The GPT-4o update that OpenAI withdrew in April 2025.
+Summary
+Who: AI developers such as OpenAI, Google and Meta create checkpoints during training. Safety teams and outsid

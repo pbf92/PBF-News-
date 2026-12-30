@@ -1,0 +1,83 @@
+URL: https://ppc.land/facebook-id/
+TITLE: Facebook ID
+OUTLET: PPC Land
+
+A Facebook ID is the number that Facebook gives to an account so that its computers can tell one person from another. Names repeat and change. The number does not.
+In marketing the term matters for a different reason. The same number sits in a cookie, a small file stored in the browser, and it can travel to Meta when a logged-in user visits another company's website. US courts have spent several years arguing over one question: does that number, sent together with the title of a video, identify a person?
+What the number is
+The ID is a plain whole number. It contains no name, birthday or address. Early accounts had short ones. On October 19, 2007 Facebook told developers that its user IDs had so far fitted in 32 bits, a format that stops at about 4.3 billion, and that they should prepare for 64-bit numbers, which have practically no limit. New accounts therefore carry much longer IDs.
+A number like this is called a persistent identifier: it stays the same for as long as the account exists. A cookie can be deleted, and the advertising ID on a phone can be reset, but the owner of a Facebook ID cannot change it.
+It also works as an address. Typing facebook.com/ followed by the number has traditionally opened the matching profile. The legal fight turns on that feature.
+How it reaches Meta from other websites
+When someone logs in to Facebook, the browser stores a cookie called c_user. Its value is the Facebook ID, not scrambled. Meta says c_user and a companion cookie, xs, keep people logged in, and gives both a life of 365 days. Some complaints say 90 days.
+Consider a sports site with video clips and the Meta Pixel, code that reports visits to Meta for advertising.
+- A fan logs in to Facebook in the morning and leaves the browser open.
+- In the evening the fan opens a clip on the sports site.
+- The pixel tells the browser to contact facebook.com, and passes on the page address, which often contains the video's title.
+- Because the request goes to facebook.com, the browser attaches Facebook's own cookies, c_user among them.
+- Meta receives the ID and the page together, and can link the visit to the account.
+The sports site never sees the number. Its code only triggers the message. Step 4 also explains why the link often fails: c_user belongs to facebook.com, so it counts as a third-party cookie on any other site, and Safari has blocked those by default since March 2020. A person not logged in may send no ID at all.
+For advertisers the result is a match between a visit and an account. A sale can be credited to an ad, and past visitors can be shown another one. Where the cookie is missing, Meta relies on other clues, such as the scrambled email addresses used in advanced matching.
+One person, several IDs
+Meta now gives outside companies substitutes for the original number.
+The app-scoped ID is the most common. Suppose one person signs in to a recipe app and a running app with Facebook. The recipe app might receive 1111 and the running app 2222. If the two compared their lists, nothing would match. A company with several apps can still connect its own users, because Meta provides a tool that maps IDs within one business.
+These substitutes also appear in advertising. Companies that report sales through the Conversions API, Meta's server connection, may send the app-scoped ID in a field called fb_login_id. Meta's instructions say it must not be hashed, meaning scrambled, because the number is already Meta's own.
+How access narrowed
+The first scandal came in October 2010. The Wall Street Journal reported that all ten of the most popular Facebook apps, including the game FarmVille, were passing user IDs to outside firms, at least 25 of them in advertising and data. The number led to a name. Facebook told Congress that a user ID is not private and gives access only to what a user has already made public. It nevertheless ordered advertising networks to delete the IDs they held. From January 1, 2011, apps had to use an anonymous identifier when dealing with such partners.
+App-scoped IDs were announced on April 30, 2014, for people logging in to an app for the first time under the new version of Facebook's developer system. In April 2018, after tracking scripts were found using login IDs to reach public profiles, Facebook stopped app-scoped IDs from leading to a profile page.
+Links came next. In September 2022 Meta said it was replacing original identifiers in links with a pfbid, a pseudonymised ID that rotates over time. The aim was to hinder scraping, the automated copying of pages.
+Scraping had already done damage. In April 2021 details of 533 million users had appeared on a hacking forum, with almost every sampled record holding a phone number, a Facebook ID, a name and a gender. Ireland's regulator fined Meta €265 million in November 2022 for failing to build in data protection from the start.
+The question in court
+The Video Privacy Protection Act (VPPA) is a US law of 1988. It stops video providers from knowingly disclosing which videos a customer watched, along with information that identifies the customer. Damages start at $2,500 per violation. A site with 1,000 successful claimants and one violation each would owe at least $2.5 million.
+Does a Facebook ID identify the customer? Two tests compete.
+The ordinary person test. Data counts only if an average person could use it to recognise the viewer. On May 1, 2025 the federal appeals court in New York applied this in Solomon v. Flipps Media. The pixel's message ran to 29 lines of code, and the ID followed the label "c_user=". An ordinary person, the judges held, would not know what that meant. The plaintiff lost, and the Supreme Court declined to hear the case on December 8, 2025.
+The foreseeability test. Data counts if it is reasonably likely to reveal the viewer to the company that receives it. The appeals court in Boston adopted this approach in 2016. Meta can read its own cookie.
+Some judges say the choice makes no difference. In October 2025 Chief Judge Hala Jarbou in Michigan let a case against Hillsdale College proceed, because anyone can enter the ID after facebook.com/ and find a name. On January 13, 2026 Judge Mary Rowland in Illinois reached the same result for the University of Phoenix and called the New York reasoning unpersuasive. She threw out the video claims over data sent to Google, LinkedIn, TikTok, Microsoft and Amazon, whose identifiers did not point to a person. Both were early rulings, before any facts had been proved. The university, which denies wrongdoing, later agreed to a settlement of up to $8.75 million.
+The number also appears in wiretap and health cases. Parents suing a Seattle hospital argued that c_user lets Meta tie a request to a named account. They lost in October 2026, on other grounds.
+Where both sides have a point
+Critics of the New York rule say it rewards obscurity: the data is protected if written plainly and unprotected if written in code, although Meta reads both. Defenders reply that a site should not be liable for what a recipient can work out.
+The profile argument has a weakness too. It assumes that the number still opens a profile showing a real name. App-scoped IDs have not done so since 2018, and accounts can be fake.
+European law asks a simpler question. An online identifier counts as personal data if it can be linked to a person, so whether a stranger could decode it matters less.
+Commonly confused terms
+- VPPA is the law. The Facebook ID is one piece of evidence used in cases brought under it.
+- The _fbp cookie holds a random number for a browser, set under the name of the site being visited. People without a Facebook account can have one.
+- A pixel ID identifies the advertiser's tracking code, not the visitor. The Snap Pixel has its own, unrelated to Facebook.
+- A username is the readable name in a profile address. It can be changed, while the number behind it stays.
+Recent developments
+On December 9, 2026 the Supreme Court ruled 9-0 against Paramount, holding that a newsletter subscriber can count as a protected consumer under the VPPA. It did not decide whether the pixel's data identifies anyone.
+That question is waiting in another case. Sherhonda Golden lost against NBCUniversal in April 2026 under the New York rule and has asked the Supreme Court to settle the test. NBCUniversal filed its response on December 23. As of December 29, 2026 the justices had not said whether they will take it.
+New lawsuits keep citing the number. A complaint of May 2026 says that ChatGPT's website sent conversation titles to Meta together with cookies holding the Facebook ID. Another, filed on December 23 against the internet provider Wyyerd, describes the same c_user match. Neither claim has been proved.
+Timeline
+- October 19, 2007: Facebook tells developers to prepare for 64-bit IDs
+- October 18, 2010: Facebook confirms that popular apps passed user IDs to outside firms
+- January 1, 2011: Apps must use anonymous identifiers with advertising partners
+- April 30, 2014: Facebook announces app-scoped IDs
+- 2016: The appeals court in Boston adopts the foreseeability test in Yershov v. Gannett
+- April 19, 2018: App-scoped IDs stop leading to profile pages
+- April 3, 2021: Data on 533 million users, including Facebook IDs, is reported on a hacking forum
+- September 2022: Meta describes rotating pfbid identifiers
+- November 28, 2022: Ireland's regulator announces a €265 million fine
+- May 1, 2025: Solomon v. Flipps Media is decided
+- October 17, 2025: A Michigan judge accepts the Facebook ID as identifying information
+- December 8, 2025: The Supreme Court declines the Solomon case
+- January 13, 2026: An Illinois judge rules against the University of Phoenix
+- April 23, 2026: Golden loses her appeal against NBCUniversal
+- December 9, 2026: The Supreme Court rules in Salazar v. Paramount
+- December 23, 2026: NBCUniversal files its response in the Golden case
+Related PPC Land coverage
+- Paramount loses 9-0 at Supreme Court over newsletter subscriber's video data - The December 2026 ruling and the questions it left open.
+- Meta Pixel - The code that triggers the message to Meta.
+- _fbp cookie - The browser identifier that often travels beside c_user.
+- Advanced matching - Matching visitors to accounts with scrambled customer details.
+- Conversions API - Meta's server connection for reporting sales.
+- Mobile advertising ID - The resettable identifier on phones.
+- Data protection by design and by default - The European duty behind Meta's 2022 fine.
+- Parents lose Meta Pixel wiretap case against Seattle Children's Hospital - A case that explains the roles of _fbp and c_user.
+- OpenAI's ChatGPT secretly sent your queries to Meta and Google, lawsuit claims - The May 2026 complaint about chat titles and Facebook ID cookies.
+- Wyyerd sells internet access. Two visitors say its site fed Meta - The December 2026 lawsuit that describes the cookie match.
+Summary
+Who: Meta issues the number to every Facebook account. Websites with Meta's code, app developers, courts and regulators all deal with it.
+What: A permanent number for one account, stored in the c_user cookie, with substitutes such as the app-scoped ID given to outside companies.
+When: Facebook prepared for longer numbers in 2007, restricted sharing from 2010 and introduced app-scoped IDs in 2014. The main US appeal ruling dates from May 1, 2025.
+Where: In Meta's systems, in the browsers of logged-in users and in the messages those browsers send to facebook.com from other websites.
+Why: Facebook needs a stable way to recognise accounts. Advertising uses that to link visits to people, and for the same reason the number has become central evidence in US video privacy cases.

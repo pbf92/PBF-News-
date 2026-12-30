@@ -1,0 +1,87 @@
+URL: https://ppc.land/access-token/
+TITLE: Access token
+OUTLET: PPC Land
+
+An access token is a string of characters that proves a program is allowed to do something in somebody's account. The program attaches it to every request, and the platform checks it before answering. It exists so that people do not have to give their passwords to software. Compared with a password it is limited to certain actions, it usually expires, and it can be cancelled without disturbing the owner's login.
+Reporting dashboards, bidding tools and agency systems live on such keys. When one of them collects last night's costs from Google Ads through the platform's application programming interface (API), the entrance built for software, an access token is what gets it through the door. If the token has died, the report is empty.
+How a program gets one
+Most tokens are issued under OAuth, an open standard for lending permission. Amazon Ads shows the usual sequence.
+- The software sends the advertiser to Amazon's own login page.
+- The advertiser signs in there and approves the request.
+- Amazon hands the software a one-time code, valid for five minutes.
+- The software exchanges the code for two strings: an access token, which lasts 60 minutes, and a refresh token, which obtains the next one.
+At no point does the software see the password. Where no person is involved, a service account, an identity that belongs to a program, can request tokens in its own name.
+What a request looks like
+Among the headers of each request, the labels at the top of the message, is a line of this form: Authorization: Bearer ya29.a0Af. The real string is far longer. Google tells developers to allow for up to 2,048 bytes, and Meta advises against setting any maximum.
+The word bearer describes the rule. Whoever carries the token may use it, as with a banknote. The platform then goes through a short list.
+- Was the token issued here, and is it intact?
+- Has it expired or been withdrawn?
+- Does it include the permission needed for this action?
+- May the person behind it reach this particular account?
+Under RFC 6750, the standard for bearer tokens, a failure at the first two points should produce the error code 401, and at the third 403. Platforms add their own habits. Amazon also answers with a 401 when a token is healthy but the advertiser has not shared the account in question.
+Inside the string
+Two kinds are in use. An opaque token is random text that means nothing outside the platform, which looks it up in a database. A structured token, commonly in a format called JSON Web Token (JWT), carries its own content: who issued it, for whom, with which rights and until when, sealed with a signature. The second saves the lookup. It is also harder to cancel, since a server that relies on the signature alone will accept it until the time printed inside has passed.
+The rights are expressed as scopes. X uses three for its connection to AI agents: ads.read, ads.write and offline.access. A token with the first alone can look at campaigns and change nothing. The Google Ads API has a single scope, so a tool that only reads reports asks for the same permission as one that sets budgets. The difference has to come from the role of the user who signs in.
+How long it lives
+The bearer standard recommends one hour or less. As of December 2026 the platforms differ widely.
+- Google Ads: 3,600 seconds, or one hour.
+- Microsoft Advertising: about one hour, with the exact figure returned alongside each token.
+- Amazon Ads: 60 minutes.
+- X: roughly two hours on its agent connection.
+- LinkedIn: 60 days by default.
+- Meta: one to two hours for short-lived tokens and about 60 days for long-lived ones. Those issued to system users, Meta's identities for software, do not expire with time. The company warns that these periods may change without notice.
+Short lives limit the damage of a leak. They also create work. A bidding system that runs around the clock on Amazon needs at least 24 access tokens a day for every connection.
+Where it is used in advertising
+On the buy side, tokens connect agencies' tools with Google, Meta, Amazon, Microsoft and the demand-side platforms, the systems that bid for ad space. They also carry data the other way. An advertiser that reports purchases from its own server to Meta's Conversions API passes a token with each call. Meta recommends creating it in Events Manager, its tool for conversion data. If somebody cancels that token in a tidy-up, conversions stop arriving, and the bidding algorithm sees a campaign that has ceased to sell.
+On the sell side, publishers use them to pull revenue figures from ad exchanges and to manage campaigns in the ad server. A media group with ten sources of demand has at least ten connections to keep alive.
+From signatures to bearer keys
+In November 2006 Blaine Cook, then chief architect of Twitter, was looking for a way to let other programs use the service without collecting passwords. The result, OAuth 1.0, appeared in October 2007. Each request had to be signed with a secret, so that a stolen token was of little use alone.
+Developers found the signing laborious. OAuth 2.0, published as RFC 6749 in October 2012, dropped it and relied on encrypted connections. Eran Hammer, its main editor, had withdrawn his name shortly before, over the direction of the work. The simpler version won.
+Later standards try to restore what was lost. One of February 2020 ties a token to a certificate held by the program. Another of September 2023, known as DPoP, ties it to a private key, so that a thief with the string alone gets nowhere. The security recommendations for OAuth, updated in January 2025, favour both. Google's and Amazon's advertising guides still show plain bearer tokens. Meta offers a partial answer, an extra code calculated from the token and the app's secret, which a developer can make compulsory.
+When tokens are stolen
+In September 2018 Facebook found that attackers had used a fault in a feature named View As to collect access tokens. The company first spoke of almost 50 million accounts, and two weeks later of about 30 million. No password was needed. Facebook reset the tokens, and around 90 million people had to log in again.
+A case closer to marketing departments came in August 2025. Over about ten days attackers used tokens belonging to Drift, a chatbot for sales teams, to read the Salesforce data of hundreds of companies, among them Cloudflare, Palo Alto Networks and Zscaler. A supplier had held their keys. The tokens were revoked on August 20, 12 days after the first known activity.
+Limits and disputes
+An hour is long enough to copy a customer list. Multi-factor authentication, the second check at login, does not help once a token exists, because the token is proof that the login has already happened.
+There is also a disagreement about where the token belongs. The 2025 recommendations say that programs must not place it in a web address, since addresses end up in logs and browser histories. The draft of OAuth 2.1, whose eighteenth version is dated December 11, 2026, keeps that line. Meta's guides, by contrast, describe the token as a parameter of each call and not as a header.
+Finally, there is upkeep. Every platform has its own durations, renewal rules and error messages. An agency with 200 clients on five platforms looks after 1,000 connections, any of which can lapse.
+Not the same as
+- Refresh token. The longer-lived key that is exchanged for new access tokens. It is not sent with ordinary requests.
+- Developer app and developer token. Both identify the software and its maker, not the permission of a user. Google stopped using developer tokens to decide access in September 2026.
+- Access key. A credential for cloud services, usually in two parts and without an end date.
+- Tokens in AI. The fragments of words by which language models read and are billed.
+Recent developments
+Two break-ins of December 2026 showed that a key is dead only when its issuer says so. At itch.io, a games marketplace, access tokens in a stolen database copy from 2015 were still accepted. The database company ScyllaDB removed stolen credentials from its own system on December 18, but had not yet cancelled them where they were issued. The attacker used them again the next day.
+Advertising platforms are meanwhile narrowing what one approval can open. Under a release dated December 21, 2026, an advertiser on Amazon can restrict an application to as many as 100 chosen accounts. Refresh tokens issued there since July 30, 2026 expire after 365 days, which puts an end date on the supply of new access tokens too.
+Timeline
+- October 2007: OAuth 1.0 introduces tokens in place of shared passwords
+- October 2012: OAuth 2.0 and the rules for bearer tokens are published
+- September 28, 2018: Facebook discloses the theft of access tokens
+- February 2020: A first standard ties tokens to a certificate held by the program
+- September 2023: DPoP ties tokens to a private key
+- January 2025: Updated security recommendations bar tokens from web addresses
+- August 2025: Tokens stolen from Drift open Salesforce data of hundreds of companies
+- July 30, 2026: Newly issued Amazon Ads refresh tokens begin to expire after 365 days
+- August 24, 2026: X launches a connection for AI agents with two-hour tokens
+- September 10, 2026: Google moves access decisions from developer tokens to cloud projects
+- December 11, 2026: The eighteenth draft of OAuth 2.1 is published
+- December 21, 2026: Amazon allows access to be limited to selected accounts
+Related PPC Land coverage
+- Explaining OAuth - The standard behind most access tokens, with the Drift case.
+- Selected account access - How Amazon's consent page and token exchange work.
+- Amazon advertisers no longer have to hand ad software every account - Token lifetimes and error codes at Amazon Ads.
+- X Ads MCP gives Grok and Claude Code 23 tools to run ad campaigns - The three scopes of X's agent connection.
+- X Ads MCP gives AI agents write access to live campaigns - Token lifetimes at X.
+- Google drops developer tokens from Ads API access decisions - A different kind of token loses its role.
+- itch.io's stolen data was 11 years old. Some of the keys still worked - Access tokens from 2015 accepted in 2026.
+- ScyllaDB threw out a hacker. The keys it had deleted still worked - The gap between deleting a credential and cancelling it.
+- HMAC - The method behind Meta's extra proof for access tokens.
+- Service account - Tokens without a human user.
+- Access key - The longer-lived credential of cloud services.
+- Explaining tokens - The unit used by language models.
+Summary
+Who. Platforms such as Google, Meta and Amazon issue access tokens, outside applications carry them, and the owner of the account gives the permission behind them.
+What. A string that permits a program to perform certain actions in an account, usually for a limited time.
+When. Introduced with OAuth in 2007 and in its present form since October 2012.
+Where. In the requests that software sends to the interfaces of advertising platforms and other services.
+Why. Programs need to work in accounts without knowing passwords. A key that is narrow, brief and easy to cancel does less harm when lost, though while it lives it obeys anyone who holds it.

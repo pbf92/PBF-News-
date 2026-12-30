@@ -1,0 +1,43 @@
+URL: https://windowsforum.com/news/unofficial-gta-6-pc-ports-signal-interest-not-sales-copycat-downloads-risk-credential-theft.459199/
+TITLE: Unofficial GTA 6 PC Ports Signal Interest, Not Sales; Copycat Downloads Risk Credential Theft
+OUTLET: Windows Forum
+
+Beebom's Sagnik Adhikary argues that the fan ports prove Rockstar is missing out on huge PC demand and should ship future games everywhere at once. He also says he'd rather wait for the real thing than run a half-finished one. It's a reasonable opinion. "Prove" is where I'd tap the brakes.
+These aren't Windows editions from Rockstar. Take-Two's December 22 DMCA notice on GitHub alleges that leaked Xbox and PlayStation 5 builds began circulating around November 20, the day after the console launch. It says third parties used GitHub to turn those binaries into an unauthorized PC build. That is the publisher's claim, not a court ruling.
+The project names have moved quickly:
+- VODKA: Its lead developer, SKUZA, dropped the project on December 24, shortly after Take-Two's notice knocked out a network of 2,441 repositories in total, including its main repository.
+- Vodka Continued: This successor surfaced the same day its predecessor closed.
+- Tequila: An offshoot of VODKA's code, it targets the Xbox Series version of the game on Windows.
+Bottom line: A working executable doesn't make a supported product. None of these comes with Rockstar's approval, patches or help desk.
+Beebom cites a GTA 6 port tracker for these totals:
+I haven't verified these figures or how they were counted. A download isn't necessarily a unique person, a working installation or a future sale. Repeat downloads, updates and curiosity clicks could all inflate the apparent audience, so adding the three rows together would be a mistake.
+Beebom also cites a December 1 Decrypt investigation saying the Whiplash porting community had more than 100,000 members and about 25 developers. That suggests real curiosity, but joining a chat server costs considerably less than buying a game.
+Bottom line: The figures point to interest. They can't tell Rockstar how many people would pay for a PC release, or how many would skip the console copy to wait for it.
+The more intriguing signal is Red Dead Redemption 2. SteamDB records an all-time peak of 105,033 concurrent players on November 29, ten days after GTA VI arrived on consoles. For a game that reached Steam in December 2019, that's quite a second wind.
+Did GTA-less PC players saddle up as a consolation prize? Possibly. But November 29 was also the Sunday of U.S. Thanksgiving weekend, and discounts can move player counts. Beebom argues that an earlier 75% sale barely budged the numbers, a comparison I haven't confirmed. Even a solid correlation wouldn't reveal why each player logged in.
+Rockstar has made PC players practice patience before:
+According to Beebom, Take-Two CEO Strauss Zelnick has explained the approach as serving Rockstar's core console audience first, not honoring a specific Sony exclusivity deal.
+There's an engineering case too. Two console families are far easier to target than a universe of GPUs, drivers, storage drives, ultrawide monitors and that one PC still running three RGB utilities. Simultaneous release is possible across the industry, but it demands staffing and testing from early in development.
+Beebom mentions reports of a possible Q1 2027 PC release. Rockstar has announced no PC version or date, so don't plan an upgrade around that window. It would also be a remarkably short wait compared with the table above. Fan ports may add to the noise, but I see no evidence they are changing Rockstar's schedule.
+Here the story stops being a platform debate. Scammers have been riding these project names:
+- SKUZA cautioned on December 20 that copycat sites in search results were bundling malware with the launcher.
+- Vodka Continued's developers report that a lookalike address registered on December 25 serves a download that steals passwords and logins. MalwareTips, which relayed the warning, had not tested that file.
+- Gridinsoft reports that a bogus Tequila download's checksum matches an entry an independent port tracker flags as a trojan; Gridinsoft says it did not run or scan the archives.
+This doesn't establish that every project is malicious. It does mean a familiar name, a GitHub page or a high download count tells you very little about safety.
+My advice is to skip these builds altogether. Beyond the malware risk, they depend on leaked game software, and Take-Two says running them infringes its copyright.
+- Disconnect the PC from the internet.
+- From a different, trusted device, change your email password first, then Microsoft, Steam, Rockstar, banking and other important accounts.
+- Sign out of all active sessions and turn on multifactor authentication. Stolen session cookies can outlive a password change.
+- On the affected PC, open Windows Security > Virus & threat protection > Scan options, choose Microsoft Defender Antivirus (offline scan), and run it. Save your work first, because the PC will restart.
+- If you kept cryptocurrency wallets on that machine, move the funds to a new wallet created on a clean device.
+- If suspicious behavior continues, or you gave the file administrator rights, consider a clean Windows installation. A scan with no detections isn't a guarantee.
+As a PC player's wish, absolutely. As a business conclusion, the case is still open.
+A simultaneous release could capture launch-week excitement, reduce the appeal of unofficial builds and spare some players from buying a console. On the other side, a rough PC launch can bruise a game's reputation, console marketing partnerships have value, and a later release can bring a second wave of attention and sales. Only Rockstar and Take-Two have the internal numbers to weigh those tradeoffs.
+Piracy also isn't a tidy market survey. Some downloaders may be eager customers, some may never pay, and some may just want to see whether the thing boots.
+The fan ports show that a slice of the PC crowd is impatient enough to experiment, sometimes at real risk. That's worth Rockstar's attention. For Windows users, the smart move is less glamorous: wait for an official release, and keep your passwords out of the VODKA.
+For related reading on WindowsForum.com, look to discussions on infostealer cleanup, Microsoft Defender Offline and GPU readiness for big PC releases. Would a day-one PC version get your money, or would you still wait a few patches?
+Correction (December 30, 2026): An earlier version of this article said Take-Two's notice knocked out VODKA's main repository and 2,441 related repositories; GitHub's notice puts the network at 2,441 repositories in total, including the parent. It also said Gridinsoft flagged a bogus Tequila download as a trojan; the trojan flag came from an independent port tracker, and Gridinsoft says it did not run or scan the archives. Both points have been corrected.
+References
+- (OPINION) Rockstar Is Missing Out on Huge GTA 6 PC Demand, and Fan Ports Prove It - Beebom Beebom · 2026-12-30T18:00:00+00:00
+- 2026-12-22-take-two.md github.com
+- Red Dead Redemption 2 Steam Charts · SteamDB steamdb.info

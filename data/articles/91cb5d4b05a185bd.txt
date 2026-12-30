@@ -1,0 +1,76 @@
+URL: https://ppc.land/virtual-browser/
+TITLE: Virtual browser
+OUTLET: PPC Land
+
+A virtual browser is a web browser that runs somewhere other than on the computer of the person using it. The program opens pages on a remote server, or inside a sealed-off part of the machine, and sends back a picture of the result. Whatever the website does, it does to the remote copy. When the work is over, the copy is destroyed.
+The idea has two origins. Companies wanted a way for employees to visit dangerous sites without letting malicious code into the office. Developers wanted browsers that programs could operate, by the thousand, without a screen. Artificial intelligence has now merged the two, because software agents that shop, book and research on someone's behalf need a browser to do it in.
+For advertisers this is more than a technical detail. A page opened by a virtual browser loads its ads like any other, and nobody may be looking.
+Inside the box
+A typical session on a remote service runs as follows.
+- A person or program asks for a browser. The service starts one in an isolated container in a data centre, usually within a second or two.
+- The browser is a real one, most often Chromium, the open-source base of Chrome.
+- An address is requested. The remote browser fetches the page, runs its scripts and accepts its cookies.
+- The result travels back as a stream of images, as drawing instructions or, for a program, as text and data.
+- Clicks and keystrokes go the other way.
+- The session ends, and the container is deleted with its history, cookies and any malware it caught.
+The website sees the server's environment and not the user's: a data-centre address, a generic screen size, a clean cookie jar. The Akamai security company describes the arrangement as a browser kept apart from the operating system beneath it. Browserless, which sells such sessions, stresses that the rendering takes place elsewhere.
+Varieties
+The name is applied loosely, and three dividing lines help.
+- Local or remote. A local version uses a virtual machine or a container on the same computer. A remote one runs in a company's own servers or in the cloud.
+- For people or for programs. Services for employees stream a live picture. Services for software expose a set of commands and may never draw a picture at all.
+- Anonymous or signed in. Some sessions start blank every time. Others keep a profile, so that an agent can remain logged in to a store or an email account.
+A headless browser is a close relative. It is an ordinary browser started without a window. Virtual browsers for automation are often headless, but the two words answer different questions: one says where the program runs, the other whether it shows itself.
+The price of distance
+Remote rendering has costs. Each scroll and click has to travel to the server and back, and a delay above roughly a tenth of a second becomes noticeable. Video and games suffer most. Streaming a picture of a page takes more bandwidth than the page itself, and every open session occupies memory in someone's data centre, commonly several hundred megabytes. Providers charge by the browser-hour or by the number of sessions run at once.
+Security teams accept this for risky categories of site and let the rest load directly. A policy might isolate every link that arrives by email, for example, while leaving the intranet untouched. A stricter setting blocks typing and file uploads in the remote page, so that an employee who falls for a fake login screen has nowhere to enter the password.
+What advertising sees
+On the buy side, a virtual browser is both a tool and a threat. Agencies use remote sessions to check how an ad or landing page looks in Madrid or Mumbai, and compliance teams use them to photograph pages as evidence. Fraudsters use the same technology to manufacture visits. A few hundred servers running automated browsers can load millions of pages a day, each with real ads, real tracking and no person. The best-known operation, Methbot, used more than 1,900 rented servers and over 650,000 addresses registered to look like homes. US prosecutors, who brought charges in November 2018, put the losses to advertisers above $7 million.
+On the sell side, publishers see traffic that behaves almost normally. A real browser engine passes many simple tests, since it runs scripts and stores cookies. The clues lie elsewhere: addresses belonging to data centres, identical screen sizes, fonts missing from the system, graphics drawn by software, a mouse that moves in straight lines. To hide the first of these, operators send their traffic through residential proxies, which lend the address of an ordinary home.
+Industry rules treat most of it as invalid. Impressions from known data centres are filtered as general invalid traffic, the simpler of the two classes defined by the Media Rating Council in the US. That creates an awkward side effect. An employee who reads the news through a company's isolation service is a person, but may be counted as a machine.
+A variant hides on the user's own device. Integral Ad Science described in 2026 a desktop reading app with a browser the user could not see, in which ads were loaded and refreshed. Its click rate was almost 25 times that of other traffic.
+From thin terminals to agents
+Running software in one place and showing it in another is older than the web. Citrix sold remote access to Windows programs in the 1990s, and a browser was soon among them.
+Specialist products for remote browser isolation appeared in the early 2010s, when infected advertisements and pages had become a common way into corporate networks. Large security companies then bought their way in. Symantec acquired Fireglass in 2017, and Cloudflare bought S2 Systems in January 2020 to build isolation into its network.
+Automation followed a separate path. Selenium, a tool for controlling browsers in software tests, dates from 2004. Chrome gained an official headless mode in 2017, which made it simple to run on a server. Test engineers, price-comparison sites and search-ranking tools adopted it, and so did scrapers.
+The third wave began in October 2024, when Anthropic released a model that could operate a computer by looking at the screen. Makers of a computer use agent generally advise running it in an isolated machine, so that a mistake or a trick hidden in a page cannot reach the owner's files. Demand for browsers by the hour grew with it.
+Disputes
+Permission. Shops and publishers argue that an agent in a remote browser should announce itself. Those who build agents say they act for a customer and deserve the customer's access. Amazon and Perplexity have been fighting over that question in court.
+Identity. Few agents identify themselves in a way that can be checked. Arkose Labs found that 97.7% of agent sessions it considered legitimate carried no verified identity.
+Responsibility. A remote session signed in to a customer's account puts the password, the cookies and the purchase history on somebody else's server. Isolation protects the user from the website. It does not protect the user from the operator, who can in principle see every page that is opened and every form that is filled in.
+Not the same as
+- Virtual private network. Changes the route and the visible address, while the browser stays on the device.
+- Incognito mode. Discards history locally. Pages still run on the user's machine.
+- Agentic browser. A browser with an assistant built in, able to act by itself. It may run on the user's laptop or remotely.
+- Virtual machine. A complete simulated computer. A virtual browser can live inside one, but needs only a fraction of it.
+Recent developments
+The largest companies now run browsers for their users. Google lists a visitor called Google-Agent for assistants that browse from its own servers at a person's request. Meta's Muse accounted for a third of the traffic from AI browsers seen by the security company DataDome only nine days after its appearance.
+Advertising systems are drawing lines in response. Google's terms for Display & Video 360 bar outside AI agents from operating the buying tool. No common standard yet tells a publisher whether an impression in a virtual browser had a person behind it, a program working for a person, or a program working for a thief.
+Timeline
+- 1990s: Remote access products stream Windows programs, browsers included, from central servers
+- 2004: Selenium allows programs to control a browser
+- 2017: Chrome gains an official headless mode, and Symantec buys the isolation company Fireglass
+- November 27, 2018: US prosecutors announce charges over the Methbot scheme
+- January 2020: Cloudflare buys S2 Systems to offer browser isolation
+- October 22, 2024: Anthropic releases a model that can operate a computer
+- November 4, 2025: Amazon sues Perplexity over its shopping agent
+- 2026: Integral Ad Science describes a desktop app with a hidden browser
+- October 30, 2026: Browserless publishes its definition of remote, disposable sessions
+- December 2026: No common standard separates human from automated use of virtual browsers
+Related PPC Land coverage
+- Explaining computer use agent - Software that operates a screen, often inside an isolated machine.
+- Explaining agentic browser - Browsers with an assistant that acts.
+- Explaining residential proxy - How data-centre traffic is disguised.
+- Explaining botnet - Includes the Methbot case and its rented servers.
+- Claude introduces computer use capability in public beta - The October 2024 release.
+- Hidden reading app clicks ran nearly 25x above other traffic, IAS says - A concealed browser on users' own computers.
+- 97.7% of legitimate AI agent sessions carry no verified ID, Arkose finds - The identity gap.
+- Google-Agent joins the crawler list as AI browsing gets an official identity - Google's label for its browsing assistants.
+- Meta's Muse gains a 33% share of AI browser traffic in 9 days, DataDome finds - Early traffic from Meta's assistant.
+- Amazon loses injunction blocking Perplexity's AI shopping agent - The legal dispute over access.
+- Google bars AI agents from DV360 as it tests ads inside its AI answers - Limits on automated operation.
+Summary
+Who. Security departments, software testers, makers of artificial intelligence agents and fraudsters use virtual browsers. Websites and advertisers receive the visits.
+What. A real browser that runs in an isolated environment, usually on a remote server, and returns only an image or data.
+When. Developed for corporate security in the 2010s and in growing demand since software agents began to use computers in October 2024.
+Where. In data centres and cloud services, and sometimes in a sealed compartment of the user's own machine.
+Why. It keeps harm at a distance and lets programs use the web as people do. The same distance leaves advertisers guessing who, if anyone, saw the page.

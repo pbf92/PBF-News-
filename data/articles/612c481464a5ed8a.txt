@@ -1,0 +1,79 @@
+URL: https://ppc.land/a-maxim-reader-says-the-magazine-told-facebook-which-videos-he-watched/
+TITLE: A Maxim reader says the magazine told Facebook which videos he watched
+OUTLET: PPC Land
+
+A Los Angeles reader of Maxim's free email newsletter has sued the men's magazine, claiming that its website passed the titles of the videos he watched to Facebook along with a number that identifies him. The class action complaint was filed on December 17, 2026, in the federal court for the Central District of California. It also accuses Maxim of letting Google, Snap and Twitter, now X, collect data on everyone who visited the site.
+In Short
+A man who signed up for Maxim's newsletter says the magazine's website told Facebook which videos he watched, without asking him first, and he wants to sue on behalf of other visitors. The case matters to any publisher that runs video, a free newsletter and ordinary advertising tags on the same site, because the Supreme Court ruled on December 9 that a newsletter sign-up can be enough to bring this kind of claim. Nothing has been proven, and the main fight is likely to be about whether a Facebook account number, sent as part of a string of code, really tells anyone who the viewer is.
+Who is suing, and over what
+The plaintiff is Dong Woo Cho, a California resident. According to the complaint, he used maxim.com in May and June 2026 while in Los Angeles, signed up for the email newsletter, was logged into Facebook, and watched videos "including Maxim cover girl videos."
+The defendant is Maxim, Inc., a Delaware company based in New York. It is a wholly owned subsidiary of Biglari Holdings, the holding company behind the Steak n Shake restaurants. The complaint does not mention the parent. Google, Snap, X and Meta are described as recipients of the data, but none of them is being sued.
+The case number is 2:26-cv-14680. Cho is represented by the law firm Levi & Korsinsky and has asked for a jury trial.
+How the tracking allegedly worked
+A tracking pixel is a small piece of code that reports what happens on a page to another company. According to the complaint, the process at Maxim ran in five steps:
+- Maxim added code from Google Analytics, Snap, Twitter and Meta to its pages. Each had to be set up by the site's own developers.
+- When a visitor opened a page, the code loaded in the browser and began sending data at once.
+- The data included the page address, clicks, searches, device details and identifiers stored in cookies, the small files a site leaves in a browser.
+- If the visitor was logged into Facebook, a cookie called "c_user" carried the account's number. The Meta Pixel sent that number to Meta with the page view.
+- The companies could then use the information for advertising, measurement and audience building, as could Maxim.
+The complaint backs this with two dozen screenshots of browser traffic. They come from tests run by the lawyers, who opened a video page and also searched the site for "New York Knicks." None is presented as a record of Cho's own visits. His lawyers say their testing confirmed that Meta received "the titles of the videos that Plaintiff watched, the URL of the webpages that Plaintiff viewed," and his Facebook ID.
+Four claims, but only one is about video
+The amounts in the first three rows are largely statutory damages: sums fixed by law, owed without proof of a financial loss.
+The video claim is the narrowest, yet a second one leans on it. Under federal law a website can usually permit the recording of its own conversations with visitors, unless the purpose is to commit a crime or a civil wrong. The complaint's answer is that Maxim did have such a purpose, and its first example is "disclosing Plaintiff's and the Subscriber Subclass' video viewing information in violation of the VPPA," the initials of the video law. If the video claim fell, that part of the wiretap argument would lose its lead example.
+Cho wants Maxim either to remove the trackers or to add "the appropriate consent from Website users."
+A newsletter is now enough
+The video law dates from 1988, when Congress acted after a newspaper published a list of films rented by the family of a Supreme Court nominee. It bars a video provider from knowingly revealing what a customer watched without written consent. Customers are defined as anyone who rents, buys or subscribes to "goods or services."
+Does a free newsletter count? Until this month, federal appeals courts disagreed. On December 9, the Supreme Court ruled 9-0 against Paramount in a case brought by a subscriber to a 247Sports newsletter. Any good or service from the provider is enough, the justices held.
+Cho's facts look much the same: a free newsletter, short web videos, a Facebook login and a Meta Pixel. His complaint, however, never mentions the ruling. It was filed eight days later, but relies on a 2024 decision by the appeals court in New York instead.
+The Supreme Court left other questions open. One is whether a site with short clips is a "video tape service provider" at all. Maxim, according to the complaint, qualifies because it offers standalone video pages and collections such as "Maxim Happy Hour" and "Events."
+The question put to ChatGPT
+The other open question may decide the case. What Meta receives is not a name but a number. Is that enough to identify a person?
+In the western states, including California, the test is whether an ordinary person could work out who the viewer is and what was watched, under a 2017 appeals ruling, Eichenberger v. ESPN. Meta can match the number to an account easily. An ordinary person looking at raw code may not.
+So the complaint sets out to show how easy it is. It explains that typing facebook.com followed by the number opens the matching profile. It includes screenshots of Google's AI answers to "what is the c_user cookie" and "facebook user id." Then it shows a ChatGPT conversation, in which the lawyers uploaded a picture of their cookies and wrote: "Identify the person who watched the video." The chatbot picked out the Facebook number.
+Its answer, as printed in the complaint, also carried a caveat. Can this ID identify the person? "Yes, but only within Facebook's system."
+Judges have faced the identification question before, with mixed results:
+The case details come from a Fordham Law Review note and a year-end review by the law firm Squire Patton Boggs. The last two rulings are from the same court that will hear Cho's case, and they point in different directions. The favorable one did not save its plaintiff: the judge dismissed the claim because the game maker had not been shown to be a video provider, and the suit was dropped in March 2026.
+After the Supreme Court decision, the Squire Patton Boggs lawyers expect the dispute over identification "to become the main battleground."
+What Maxim's privacy policy says
+The complaint says Maxim does not tell visitors about the trackers. It does not quote or mention the site's privacy policy, though one exists.
+That policy, as checked on December 29, does not name Google, Meta, Snap or X as recipients of visitor data, and it does not mention pixels, analytics or advertisers. Its section on sharing data has one sentence: "If you request a password reset, your IP address will be included in the reset email." A separate section does warn that videos and other content embedded from outside sites may use cookies and "embed additional third-party tracking." The page's own data gives November 18, 2022, as its last edit.
+The newsletter form asks for an email address and, optionally, a name, birthday and postal address. It shows no consent text.
+What the ad companies' terms ask for
+One part of the complaint has little to do with Maxim. It points out that the companies supplying the code already make websites responsible for getting permission.
+Cho's lawyers use those terms against the publisher. Maxim, they argue, was "on notice" of the privacy risk and ignored the warnings.
+The complaint also cites Google's decision to allow advertisers to use fingerprinting, which recognizes a device by its settings rather than by a cookie, from February 2025. It does not say that Maxim used it.
+Why it matters for publishers and marketers
+Video privacy suits had been fading. They fell from 26% of US web tracking settlements in 2025 to 10% in 2026, according to a study of 116 cases by the software company Privado. The average payment across 22 video cases was $3.73 million.
+That study was finished before the Supreme Court widened the pool of people who can sue. California has moved the opposite way on a separate claim. From January 1, 2027, a new state law, SB 690, ends private lawsuits that treat website trackers as devices for logging who contacts whom. Cho makes no such claim. He relies on section 631 of the California Invasion of Privacy Act, the wiretapping rule, under which websites still face $5,000 claims.
+For a magazine site, the ingredients are common ones. A free newsletter, a video section and an advertising pixel can each be added to a site for separate reasons, often by separate teams. The Maxim suit is an early test of what happens when all three meet after the Paramount ruling.
+What remains open
+The complaint does not list the videos Cho watched or show the data sent from his browser. It estimates "thousands, if not millions" of class members without a source. No reply from Maxim had appeared by December 29, when the public docket showed four entries, all dated December 17. No class has been certified.
+Key facts
+- Case: Cho v. Maxim, Inc., No. 2:26-cv-14680, US District Court for the Central District of California
+- Document: Class Action Complaint, 65 pages, signed December 15, 2026, and filed December 17, 2026
+- Plaintiff: Dong Woo Cho
+- Defendant: Maxim, Inc., publisher of Maxim magazine and owner of maxim.com
+- Plaintiff's lawyers: Jason M. Ingber and Charles J. Onis, Levi & Korsinsky, LLP
+- Trackers named: Google Analytics, Snap Pixel, Twitter Pixel, Meta Pixel
+- Laws cited: Video Privacy Protection Act (18 U.S.C. 2710), Wiretap Act (18 U.S.C. 2510 and following), California Penal Code section 631, and unjust enrichment
+- Main proposed class: "All persons in the United States who visited the Website that had their Sensitive Information improperly disclosed to third parties through the use of the Tracking Tools during the applicable limitations period"
+- Smaller groups: subscribers who watched videos, and visitors located in California
+Timeline
+- 1988: Congress passes the Video Privacy Protection Act
+- 2017: The Ninth Circuit adopts the "ordinary person" test in Eichenberger v. ESPN
+- December 18, 2024: Google says advertisers will be allowed to use fingerprinting from February 2025
+- June 20, 2025: The Second Circuit rejects the ChatGPT argument in Hughes v. NFL
+- August 7, 2025: A judge in the Central District of California finds identification plausible in Garcia v. Bandai Namco but dismisses the claim
+- May and June 2026: Cho uses maxim.com, according to the complaint
+- July 14, 2026: The same court rejects the claim in D.B. v. Bellesa
+- September 30, 2026: California's governor signs SB 690, ending one type of private tracking lawsuit
+- November 20, 2026: The approximate date on which Cho says he learned of the alleged tracking, through his lawyers
+- December 9, 2026: The Supreme Court rules 9-0 against Paramount
+- December 17, 2026: Cho sues Maxim
+- January 1, 2027: SB 690 takes effect
+Related PPC Land coverage
+- Paramount loses 9-0 at Supreme Court over newsletter subscriber's video data: The ruling that made a newsletter sign-up enough, and the defenses it left open.
+- US companies face $1.4bn in web tracking settlements in 2026, Privado says: A study of 116 settlements, with video privacy cases a shrinking share.
+- Websites still face $5,000 wiretap claims after SB 690, IAB paper says: Why section 631, one of the laws used against Maxim, remains open to private lawsuits.
+- Newsom bans one kind of private web tracking lawsuit as claims near 4,000: What California's new law removes from January 1, 2027.
+- Parents lose Meta Pixel wiretap case against Seattle Children's Hospital: How Washington's highest co

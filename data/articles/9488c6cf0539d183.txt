@@ -1,0 +1,63 @@
+URL: https://ppc.land/eight-minutes-on-a-med-spas-website-then-a-demand-for-60-000/
+TITLE: Eight minutes on a med spa's website, then a demand for $60,000
+OUTLET: PPC Land
+
+A cosmetic treatment clinic in Duluth, Minnesota, has asked a federal court to rule that it owes nothing to a man who spent about eight minutes on its public website and then demanded $60,000. Aging Young Aesthetics LLC, which trades as Duluth Med Spa, filed its complaint against Mario Costanz on December 23, 2026, in the Southern District of New York. The visit took place on December 15. The letter arrived three days later and gave the clinic until 5:00 p.m. Eastern on January 5, 2027, to pay.
+At issue are some of the most ordinary tools on the web: Google Analytics, the Meta Pixel, a WordPress statistics counter, a map and a few embedded Instagram posts. Costanz says they passed a record of his visit to outside companies without his consent, which he considers illegal wiretapping. The clinic says they did nothing of the kind.
+It is not the only business to go to court over such a letter. Two New York health practices have filed similar suits against the same man since late November, both through the same law firm. No court has ruled on any of the claims, and the docket in the Minnesota clinic's case showed no response from Costanz as of December 29.
+In Short
+A Minnesota med spa has sued a website visitor who wanted $60,000 because its site used Google Analytics, the Meta Pixel and other common tools while he was browsing. The case matters to almost any business with a website, because the same tools run on a huge number of them and the visitor was never a customer. A judge is now being asked whether loading a few public pages can support a wiretap claim at all, and two similar cases are already open in New York.
+What the letter demands
+The letter, dated December 18 and attached to the complaint, splits the $60,000 in two. Costanz asks for $10,000 in statutory damages, a sum fixed by law that does not depend on proving a loss, and $50,000 in punitive damages. Both rest on the federal Wiretap Act, which forms part of the Electronic Communications Privacy Act. A second claim relies on the Florida Security of Communications Act, because he says he was in Florida when he opened the site.
+"This is an individual claim, and it is mine," the letter states. It says he has not hired a lawyer. If the clinic does not settle, he reserves the right to sue in a state court in Miami-Dade County and to ask to do so under a pseudonym.
+Why Florida? Federal law generally allows a communication to be intercepted when one side agrees to it, and a website can agree on its own behalf. Florida requires every party to consent. According to the letter, "Florida makes one party's consent no defense."
+The price of a Florida violation is far lower, though. The state law sets a floor of $100 a day or $1,000, whichever is higher, according to the text quoted in the letter itself. The clinic's complaint points out that Costanz alleges a single day.
+What left the browser
+Costanz recorded the network traffic as he browsed. According to his evidence file, the visit ran from 6:48 p.m. to 6:56 p.m. Eastern and covered the homepage and five other pages: hormone replacement therapy, hair restoration, platelet-rich plasma injections, a laser device and the contact page. Out of 2,598 recorded entries, he counts 80 requests that carried data from the visit.
+Source: Costanz's evidence file and the clinic's complaint. Times are rounded.
+The Meta Pixel row holds the most technical argument in the file. The letter accepts that each request to Facebook named the page "by the site's address alone." It adds that every request also carried a short code calculated from the full page address, and that recalculating the code gives a match for each page he opened. On that reading, Meta received an identifier for every page without being sent its name.
+Identity is the other half of his case. According to the letter, his browser was signed in to Google and Facebook at the time, so 23 Google requests carried a Google sign-in cookie and all 14 Meta requests carried the cookie that holds a Facebook account ID. He withheld the actual values. The clinic answers that his main evidence file never mentions those cookies.
+The letter also turns the platforms' own rules against the clinic. It quotes Google's statement that "no data you collect using Google Analytics may reveal any sensitive information about a user," and a clause in Meta's business terms barring advertisers from sending health information. Google's ad personalization setting was left on, it says, and one request went to a DoubleClick address that Google uses for advertising.
+Why the clinic says it owes nothing
+The complaint asks for a declaratory judgment, a ruling that settles who is right before the other side sues. Without one, the clinic says, it must "choose between paying a claim it disputes and waiting, under threat, for Costanz to sue at a time and place of his choosing."
+Its main arguments:
+- It was part of the conversation. The site was one side of the exchange and, the clinic says, any outside tools ran with its consent.
+- There was no criminal purpose. Consent stops counting if the aim was to commit a separate crime or civil wrong. The clinic says advertising and analytics are "ordinary commercial purposes."
+- No private message was captured. The law protects the "contents" of a communication. The address of a page anyone can open is not that, according to the complaint.
+- Florida law does not reach it. The clinic's one location is in Minnesota. It sells online weight-loss services in Florida, but Costanz does not claim he looked for them.
+Even if a law was broken, the clinic adds, federal damages are not automatic. The statute says a court "may" award them.
+The clinic says it searched its records and found that he had never been a patient, filled in a form or asked for anything. It alleges, on information and belief, that he visited in order to record the site's traffic.
+It also lists gaps in his papers. The letter names Automattic, the company behind Jetpack, as a recipient, while two other exhibits drop it and name a company called LeadConnector instead. The letter says 13 requests went out after his browser sent a Global Privacy Control signal, a setting that tells sites not to sell or share a visitor's data. According to the complaint, none of his eight exhibits refers to that signal.
+Costanz's letter anticipates several of these points. Sending the data to outside companies was a separate wrong, it argues, because the clinic owed visitors confidentiality. It cites a September 30, 2026 decision in Massachusetts that let a similar theory go forward, and an October 23, 2026 Fifth Circuit ruling on data from an eyewear retailer's website being sent to Meta. "People who use a health care website expect what they read and ask there to stay between them and the business that runs it," the letter states.
+Three suits in four weeks
+Source: the three complaints and their exhibits.
+Together the demands come to $160,000 for about 24 minutes of browsing, by PPC Land's calculation.
+The Manhattan complaint, brought by Sonali Lal Physician P.C., which does business as Integrative Spine & Sports, and two companies that work with it at the same address, goes furthest. "Defendant does this at scale," it alleges, describing letters built on one template with the same theory, damages split and short deadlines. It claims, on information and belief, that scanning software and AI-assisted drafting were involved. Those are the practices' allegations, not findings.
+That practice has also changed its website. According to the complaint, it removed a Drift chat tool and now loads analytics only after a visitor agrees.
+In the earliest case, a lawyer appeared for Costanz on December 4. His response there is due on January 29, 2027. The Manhattan case has been assigned to Judge Gregory H. Woods, and the Minnesota clinic has asked for its own suit to be treated as related.
+How the Privacy Resolve process works
+The letters direct recipients to a website called Privacy Resolve. It states that it "is not a law firm and does not represent anyone." Pages captured on December 16 and filed in the Manhattan case describe it as the name the letter's sender uses to give notice of a claim and resolve it. According to those pages, the process has five steps:
+- A visit is recorded. Network records and screenshots, with their times, go into a case file.
+- A letter is sent. It goes by email, post or both, with an access code.
+- The business reviews the evidence. An online portal shows the technical findings, the laws cited, the sender's identity and the demand.
+- The business chooses a response. It can accept, propose other terms, read about technical fixes or bring in a lawyer.
+- The matter closes. The settlement and payment are handled directly with the sender, outside the portal, by bank transfer.
+Fixing the website does not end the matter, according to the same pages, because the claim concerns a visit that has already happened. Settlement terms are confidential.
+Why it matters for marketers
+Many website privacy disputes are settled in private, so these filings offer a rare look: they put the letters, the evidence files and the prices on the record. Privado AI counted 116 public settlements over website and app tracking between January 2025 and August 2026, and healthcare organizations made up 64% of the companies that settled. The same report cited a law firm's estimate of 50,000 to 100,000 privacy claims from 2022 to 2025, and Privado AI says most demand letters are settled privately.
+California has already acted against letters sent under its own law. Governor Gavin Newsom signed a law on September 30 that ends one type of private tracking lawsuit from January 1, 2027, criticizing demand letters used "to extract settlement money from small businesses." It does not touch federal or Florida law, the two used here. Nor does it end California's other wiretap claims.
+Courts have not settled the underlying question. Washington's Supreme Court ruled against parents who sued a children's hospital over the Meta Pixel in October, finding that the state's law covers communications between people. In the same New York district where the clinic filed, investing company Betterment faces a proposed class action over ad tags that also relies on the federal act.
+The three practices have turned the usual order around. Here it is the website owners asking a judge to decide whether analytics and advertising tags amount to a wiretap, and whether someone who came to record them can collect.
+The filings leave some things open. They do not say how many letters have been sent, how many businesses have paid, or whether Duluth Med Spa's site showed a cookie banner during the visit.
+Key facts
+- Case: Aging Young Aesthetics LLC d/b/a Duluth Med Spa v. Mario Costanz, US District Court for the Southern District of New York
+- Case number: 7:26-cv-11363 on the docket; the complaint's first page gives 1:26-cv-11363
+- Document: Complaint for Declaratory Judgment, 16 pages with four exhibits, filed December 23, 2026
+- Plaintiff's lawyers: Shabnam Hajian and Ray Ashburg, Avontis
+- Laws in dispute: federal Wiretap Act, 18 U.S.C. Sections 2510-2520; Florida Security of Communications Act, Fla. Stat. Sections 934.01-934.10
+- Federal exception at issue: consent by one party does not apply where a communication is intercepted "for the purpose of committing any criminal or tortious act," 18 U.S.C. Section 2511(2)(d)
+- Florida damages wording: "liquidated damages computed at the rate of $100 a day for each day of violation or $1,000, whichever is higher," Fla. Stat. Section 934.10(1)(b)
+- Rulings requested: no liability under either law or, failing that, no right to any part of the $60,000
+- Payment deadline in the letter: 5:00 p.m. Eastern, January 5, 2027
+- Other cases: Sonali Lal Physician P.C. et al. v. Costanz, 1:26-cv-11204 (S.D.N.Y.); PhysioElements Physical Therapy, PLLC v. Costanz, 2:26-cv-07632 (E.D.N.Y.)
+- Source: complaint
