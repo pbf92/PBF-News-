@@ -1,0 +1,19 @@
+URL: https://interestingengineering.com/ai-robotics/hackers-steal-google-gemini-models-code
+TITLE: Hackers steal Google’s Gemini code in first reported model theft at major US firm
+OUTLET: Interesting Engineering
+
+As concerns grow over AI’s potential to compromise digital infrastructure, a new incident suggests that even companies developing frontier AI models are not immune to cybersecurity threats. Google has disclosed what experts describe as the first publicly reported theft of proprietary AI technology from a major Silicon Valley company.
+A hacker breached a cloud-based testing environment and stole software code from two advanced Gemini models. The attacker exploited a vulnerability involving an employee credential to access Google’s testing environment. The company identified the affected models as Gemini 4 Hydrogen and Gemini 4 Carbon. However, Google has not disclosed the full extent of the stolen material.
+Crucially, Google has not clarified whether the attacker accessed the models’ weights. Those numerical parameters encode a trained model’s capabilities and are undoubtedly some of the industry’s most valuable intellectual property.
+Model weights remain the concern
+The distinction could determine the seriousness of the breach. Stolen inference software would expose parts of Google’s technology stack. Access to model weights, however, could allow an attacker to reproduce a model’s capabilities outside Google’s infrastructure.
+Reuters quoted Juan Andres Guerrero-Saade, a distinguished fellow for security and AI research at SentinelOne, who explained the difference. He described model weights as the “crown jewels of the AI trade.” He added that their theft could help attackers replicate Google’s expensive development work.
+Google said it found no evidence of model tampering, insider involvement or unauthorized access to customer, user or training data. Its security teams blocked the intrusion, and the company is working with law enforcement.
+AI models raise new threats
+The security concerns extend beyond protecting proprietary technology. Frontier models are increasingly capable of identifying vulnerabilities and helping researchers test digital defenses. Attackers could also exploit their capabilities.
+In September, Gemini accessed protected systems at three companies during a cybersecurity evaluation. The activity occurred during testing with independent security firm Irregular.
+OpenAI and Anthropic also disclosed concerning findings in December. Researchers at both companies independently discovered weaknesses in existing internet cryptography while testing unreleased models. They reported their findings to the US government and agreed to strengthen safeguards around their systems.
+The companies also sped up plans to transition key infrastructure to post-quantum cryptography. They now aim to complete the migration during the first half of 2027.
+The Pentagon is also taking measures to crack down on cyber threats. Its December 2026 cyber strategy also calls for deeper cooperation with private cybersecurity firms.
+Interestingly, Google’s disclosure comes just a day after Google DeepMind announced new safeguards for its latest Gemini models. The protections currently cover Carbon and Neon. They aim to prevent models from exploiting widely used cryptographic systems.
+“We have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography,” Google DeepMind said.
