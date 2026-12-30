@@ -1,0 +1,636 @@
+{
+ "date": "2026-12-30",
+ "type": "weekday",
+ "read_minutes": 5,
+ "note": "FOMC minutes time assumes the Fed's usual 2 PM ET release; several world items rest on wire headlines only.",
+ "before_open": [
+  {
+   "time": "7:00 AM",
+   "what": "BLS metro-area employment and unemployment (November)",
+   "detail": "Minor release",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "time": "11:00 AM",
+   "what": "FOMC minutes (8–9 December meeting)",
+   "detail": "The meeting raised rates; look for signals on January",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+  },
+  {
+   "time": "Overnight",
+   "what": "Asian shares and US futures slipped; oil rose",
+   "detail": "AP headline via ABC; levels not checked",
+   "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
+  },
+  {
+   "time": "Overnight",
+   "what": "Vessel ablaze after projectile strike off UAE",
+   "detail": "Oil supply risk",
+   "url": "https://apnews.com/article/mideast-syria-israel-turkey-december-30-2026-3f071bcb9d946e62e5ffb7f6c6fe8bad"
+  }
+ ],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "Tech leads a second down day; 10-year yield holds above 5%",
+   "why": "Rising yields and AI worries are both leaning on Nasdaq going into the Fed minutes.",
+   "points": [
+    "Tuesday 29 Dec close: Nasdaq -0.61%, S&P 500 -0.34%, Dow -0.05%",
+    "10-year yield touched 5.10% and was 5.064% at 2:05 PM PT, against 5.036% on Monday",
+    "$44bn seven-year auction drew 2.30x bids, the weakest for that sale since December 2021",
+    "S&P 500 50-day average fell below its 200-day ('death cross'), first time since April 2025"
+   ],
+   "next": "FOMC minutes, Wed 30 December 11:00 AM PT",
+   "confidence": "confirmed",
+   "impact": "high",
+   "thread": {
+    "id": "nasdaq-yields-dec",
+    "name": "Nasdaq slide and rising yields",
+    "status": "new",
+    "day": 1
+   },
+   "sources": [
+    {
+     "name": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "China chip-export bill due to become law Friday; chip stocks fall",
+   "why": "Chips are a heavy Nasdaq weight, and Chinese retaliation is the open risk over a holiday gap.",
+   "points": [
+    "The bill limiting AI chip sales to China is due to become law on Friday 1 January",
+    "Tuesday: chip fund SMH -1.70%, Micron -4.54%, Nvidia -1.23%",
+    "Memory stocks also fell on concern about China's CXMT, which the Pentagon is removing from its Chinese military companies list to comply with a court decision",
+    "Rare-earth stocks rose on fears of Chinese export curbs; China had announced none"
+   ],
+   "next": "Law takes effect Friday 1 January; watch for China's response",
+   "confidence": "confirmed",
+   "impact": "high",
+   "thread": {
+    "id": "nvidia-hearing",
+    "name": "Nvidia and the China chip bill",
+    "status": "changed",
+    "day": 27
+   },
+   "sources": [
+    {
+     "name": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "Cuba strikes: Germany joins allies withholding backing as Trump vows a 'free Cuba'",
+   "why": "The US is defending the attack while key allies decline to support it, which keeps escalation and legal questions open.",
+   "points": [
+    "Germany said on 30 Dec that the information so far does not show the strike complied with international law (DW)",
+    "Trump vowed a 'free Cuba' at a summit of Latin American allies; Pope Leo called for US-Cuba talks (Reuters, 30 Dec)",
+    "More than 100 law experts called the attack 'manifestly unlawful' in a letter (Reuters, 29 Dec)",
+    "Britain and Australia had already said they cannot support the strike (Reuters, 29 Dec)"
+   ],
+   "next": "New Congress sworn in 3 January 2027; war-powers demands to watch",
+   "confidence": "confirmed",
+   "impact": "high",
+   "thread": {
+    "id": "us-cuba-tensions-dec",
+    "name": "US–Cuba military tensions",
+    "status": "changed",
+    "day": 5
+   },
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/germany-news-most-expect-far-right-afd-support-to-grow/live-80319715"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/"
+    },
+    {
+     "name": "New York Post",
+     "url": "https://nypost.com/2026/12/29/us-news/most-americans-oppose-us-airstrikes-on-cuba-polls/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/legal/government/more-than-100-law-experts-say-letter-us-attack-cuba-was-manifestly-unlawful-2026-12-29/"
+    }
+   ],
+   "region": "US",
+   "desk": "world"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Cunha out as United host Sunderland at 11:30 AM PT today",
+     "why": "This is the first chance to back up Sunday's clean-sheet win, with the attack short again.",
+     "points": [
+      "Kick-off is 19:30 GMT on Wednesday 30 December at Old Trafford.",
+      "Matheus Cunha is out with illness and a minor injury; Šeško, Yoro, Ugarte, Baleba and De Ligt are also absent.",
+      "Mason Mount and Joshua Zirkzee are doubts after not appearing in the training session shown before the match.",
+      "Sunday's 2-0 win over Nottingham Forest lifted United to 17th."
+     ],
+     "next": "Sunderland today, 30 December; then Brighton on 2 January, tentatively pencilled in for Cunha's return.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "united-injuries",
+      "name": "United injury list",
+      "status": "changed",
+      "day": 32
+     },
+     "sources": [
+      {
+       "name": "Diario AS",
+       "url": "https://en.as.com/soccer/why-is-matheus-cunha-not-playing-today-for-manchester-united-vs-sunderland-in-the-premier-league-f202612-n/"
+      },
+      {
+       "name": "BBC Sport via Yahoo",
+       "url": "https://sports.yahoo.com/soccer/articles/manchester-united-v-sunderland-key-123846690.html"
+      }
+     ],
+     "desk": "united"
+    },
+    {
+     "headline": "Freedman quits Saudi job amid links to United director of football role",
+     "why": "A leading name linked with the vacant football director job is now out of his Saudi role, just before the January window.",
+     "points": [
+      "Dougie Freedman, 52, confirmed on 30 December that he has left Saudi side Diriyah.",
+      "BBC Sport says he has been linked with United's director of football job; no appointment or approach is confirmed.",
+      "He also held talks with Nottingham Forest earlier in December about their sporting director role.",
+      "Jason Wilcox left the United director of football post on 1 December."
+     ],
+     "next": "Any appointment by United or Forest; no date set, with the January window about to open.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "united-director-football",
+      "name": "United director of football search",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "BBC Sport",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://aljazeera.com/sports/2026/12/1/manchester-uniteds-jason-wilcox-leaves-role-as-technical-director"
+      }
+     ],
+     "desk": "united"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Gulf shipping: another vessel ablaze off UAE; Houthis claim strikes on Saudi energy",
+     "why": "Both hit the oil supply-risk premium, a possible source of gaps for Nasdaq futures in thin holiday trade.",
+     "points": [
+      "AP reports a vessel ablaze after a projectile strike off the UAE coast (30 Dec)",
+      "Yemen's Houthis say they attacked energy facilities across Saudi Arabia (Reuters, 29 Dec; their claim)",
+      "South Korea's parliament approved an expanded naval mission near Hormuz, drawing Iranian ire (Reuters, 29 Dec)"
+     ],
+     "next": "UKMTO reports and any Saudi confirmation of damage, 30–31 December",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "iran-us-strikes-dec",
+      "name": "US-Iran strikes",
+      "status": "changed",
+      "day": 9
+     },
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/mideast-syria-israel-turkey-december-30-2026-3f071bcb9d946e62e5ffb7f6c6fe8bad"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia-2026-12-29/"
+      }
+     ],
+     "region": "Global",
+     "desk": "world"
+    },
+    {
+     "headline": "Banks in Europe and Asia curb services or tighten controls over cyber threats",
+     "why": "AI-assisted attacks are starting to disrupt banking access; check your broker, bank and payout logins over the holiday.",
+     "points": [
+      "Belgian and Dutch banks continue to limit services because of cyber threats (Reuters, 30 Dec)",
+      "Pakistan's central bank says financial firms may suspend online services (Reuters, 30 Dec)",
+      "Chinese banks are tightening payment controls after AI-powered attacks, and India has asked banks to simulate attacks (Reuters sources, 30 Dec)"
+     ],
+     "next": "Watch for service restrictions spreading to US, UK or Australian banks over New Year",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "bank-cyberattacks-dec",
+      "name": "AI-era bank cyber threats",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/technology/belgian-dutch-banks-continue-limit-services-due-cyber-threats-2026-12-30/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/pakistan-central-bank-says-financial-firms-may-suspend-online-services-due-cyber-2026-12-30/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/"
+      }
+     ],
+     "region": "Global",
+     "desk": "world"
+    },
+    {
+     "headline": "Judge: Trump's paid early access to Truth Social posts is likely unconstitutional",
+     "why": "Early paid access to market-moving presidential posts matters to anyone trading headlines.",
+     "points": [
+      "A federal judge found the arrangement likely violates the Constitution (AP and Reuters, 29 Dec)",
+      "At issue are posts fed first to Wall Street subscribers"
+     ],
+     "next": "Any appeal or compliance order; no date given",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "truth-social-feed-ruling",
+      "name": "Truth Social paid-feed case",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/trump-media-lawsuit-truth-social-access-68b02853967c3d9ce7179a49639e3c48"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/government/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-2026-12-29/"
+      }
+     ],
+     "region": "US",
+     "desk": "world"
+    },
+    {
+     "headline": "Judge blocks Kalshi and Coinbase stock perpetuals",
+     "why": "A court check on a new rival to regulated index and stock futures.",
+     "points": [
+      "A US judge blocked the stock perpetual products of Kalshi and Coinbase (Reuters, 29 Dec)",
+      "Only the headline was available; scope and legal grounds not checked"
+     ],
+     "next": "Any appeal; no date given",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "stock-perpetuals-ruling",
+      "name": "Stock perpetuals court fight",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/"
+      }
+     ],
+     "desk": "world"
+    }
+   ],
+   "note": "Lead stories (markets, chip law, Cuba): see top."
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "stories": [],
+   "note": "No confirmed watchlist rule change: the only firm item in the brief is a Topstep trading-resolutions blog; no Discord posts seen, and two searches surfaced nothing new that could be confirmed."
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "stories": [],
+   "note": "No confirmed new TradingView, Pine Script or Quantower change in the brief or two searches (links only); headlines were mostly company filings and market notes."
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Anthropic says Claude's iPhone and Android apps also carried device-check code",
+     "why": "The privacy issue is wider than Claude Desktop: if you use Claude on a personal plan, update the desktop app now and the phone app when the fix arrives.",
+     "points": [
+      "Anthropic says similar test code in the iOS and Android apps is switched off, the associated data is being deleted and future updates will remove the code.",
+      "Reporting says Anthropic has not explained when the mobile tests ran, how many users were affected or what the apps could collect.",
+      "The desktop test ran 15–27 December on under 10% of Free, Pro, Max and Ultra accounts; Team and Enterprise were not included.",
+      "Anthropic says the code was broader than the test required; Claude Code developer Addy Osmani apologised on X."
+     ],
+     "next": "Mobile app updates removing the code; no date given as of 30 December.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "claude-desktop-device-check",
+      "name": "Claude Desktop device check",
+      "status": "changed",
+      "day": 3
+     },
+     "sources": [
+      {
+       "name": "MacRumors",
+       "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
+      },
+      {
+       "name": "SammyGuru",
+       "url": "https://sammyguru.com/claude-android-ios-device-scanning-code/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+      },
+      {
+       "name": "CNET",
+       "url": "https://www.cnet.com/tech/services-and-software/anthropic-disables-system-scanning-software-on-claude-apps/"
+      }
+     ],
+     "desk": "ai"
+    }
+   ],
+   "note": "Google source failed to fetch. No OpenAI or Google item cleared the bar; the developer 'NO CLAUDE' licence report was left out (not confirmed by a core source)."
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "ChatGPT Ads bars Instagram landing pages and tightens sensitive-topic placement",
+     "why": "If you test ChatGPT Ads, check that no ad URL or redirect leads to Instagram, and expect fewer placements around health, legal and money questions.",
+     "points": [
+      "Version 1.8 of OpenAI's ad policies, edited again on 21 December, says advertiser URLs and landing pages may not link to Instagram, including through redirects.",
+      "Direct links to messaging chats or groups are also barred; it is unclear whether an Instagram icon or feed on your own site counts.",
+      "No ads beside content focused on serious health, legal or financial issues, even if asked in general terms; routine questions such as filing a tax return can still be eligible.",
+      "OpenAI has no plans for prompt-level reporting, so advertisers cannot see which conversations showed their ads."
+     ],
+     "next": "Check live ChatGPT ad URLs and redirects this week (by 3 January); OpenAI has given no separate start date.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "chatgpt-ads-agents",
+      "name": "ChatGPT Ads business agents and measurement",
+      "status": "changed",
+      "day": 33
+     },
+     "sources": [
+      {
+       "name": "The Keyword (Instagram rule)",
+       "url": "https://www.thekeyword.co/news/chatgpt-ads-instagram-links"
+      },
+      {
+       "name": "The Keyword (sensitive topics)",
+       "url": "https://www.thekeyword.co/news/chatgpt-ads-sensitive-questions"
+      },
+      {
+       "name": "OpenAI ad policies",
+       "url": "https://openai.com/policies/ad-policies/"
+      }
+     ],
+     "desk": "business"
+    }
+   ],
+   "note": "PPC Land feed failed; its items are tip-offs only (unconfirmed: X promoting AI-agent management of X ad accounts)."
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Mozambique: church leaders now say 34 abducted Christians were found beheaded",
+     "why": "The missing from the 20 December chapel attack now have a far grimmer account, and the Archbishop of Canterbury has taken it up publicly. The figures still rest on church sources.",
+     "points": [
+      "About 50 people were abducted from a chapel in Nipepe District, Niassa Province, on 20 December; 34 of the men were found beheaded, church leaders told Aid to the Church in Need",
+      "Archbishop-elect António Juliasse of Beira said the fate of the others is unknown; at least three more people were killed at the chapel",
+      "Over 600 people, mostly women and children, have taken refuge in a chapel and school in Lalau, Nampula, according to the Comboni missionaries",
+      "Archbishop of Canterbury Sarah Mullally condemned the killings in a Canterbury Cathedral sermon marking the Becket anniversary: \"we cannot remain silent\""
+     ],
+     "next": "No dated event; watch for an official Mozambican account and word on the others abducted",
+     "confidence": "reported",
+     "impact": "high",
+     "thread": {
+      "id": "mozambique-niassa-attacks",
+      "name": "Niassa attacks on Christians",
+      "status": "changed",
+      "day": 6
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/us/news/article/at-least-34-christians-beheaded-in-mozambique"
+      },
+      {
+       "name": "Premier Christian News (Archbishop's sermon)",
+       "url": "https://premierchristian.news/en/news/article/archbishop-sarah-we-cannot-remain-silent-in-face-of-christian-persecution"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "World church bodies condemn US strikes on Cuba in open letter",
+     "why": "Anglican, Methodist, Presbyterian and World Council of Churches leaders have taken a public side against the strikes and are asking US Christians to lobby their government.",
+     "points": [
+      "The letter was published by the Anglican Communion on 28 December: \"We unequivocally condemn these strikes\"",
+      "Signatories include the Anglican Communion's Secretary General, the World Council of Churches, the World Methodist Council and the Presbyterian Church (USA)",
+      "It asks for no further military action and for talks; the US says it was destroying drones and missiles that threatened its security",
+      "It cites a March visit to Havana where delegates met cancer patients unable to get radiotherapy because of power cuts"
+     ],
+     "next": "No dated event; watch for responses from US denominations and the Vatican",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "church-response-cuba-strikes",
+      "name": "Church response to the Cuba strikes",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/us/news/article/church-leaders-condemn-us-strikes-on-cuba-and-call-for-peaceful-dialogue"
+      }
+     ],
+     "desk": "faith"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Starting Wegovy or Zepbound-type drugs cut weight but did not raise activity, study finds",
+     "why": "Don't expect the weight loss alone to get people moving: on semaglutide or tirzepatide, exercise needs to be planned deliberately.",
+     "points": [
+      "A matched cohort study in JAMA Network Open looked at adults with obesity starting semaglutide or tirzepatide",
+      "Starting either drug led to weight loss but not more physical activity during the first year of use",
+      "This is observational evidence, so it cannot show that the drugs themselves change how much people move"
+     ],
+     "next": "No dated catalyst; watch for trials pairing GLP-1 drugs with structured exercise",
+     "confidence": "reported",
+     "grade": "C",
+     "study": "Matched cohort study (JAMA Network Open); adults with obesity starting semaglutide or tirzepatide, first year; sample size not seen in the sources read; key limitation: observational, full paper not read.",
+     "impact": "medium",
+     "thread": {
+      "id": "glp1-physical-activity",
+      "name": "GLP-1 drugs and physical activity",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "MedPage Today",
+       "url": "https://www.medpagetoday.com/endocrinology/generalendocrinology/124448"
+      },
+      {
+       "name": "CBS19",
+       "url": "https://www.cbs19.tv/video/news/local/study-finds-glp-1-weight-loss-doesnt-lead-to-increased-physical-activity/501-b3a5eedf-4f3e-483a-bee1-8c667f1c00f8"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Rockstar emails in GTA VI likeness suit say only actor's voice was used",
+     "why": "The filing now shows Rockstar's side of the dispute in writing, and the credited Boobie Ike actor rejects the claim. The allegations remain unproven.",
+     "points": [
+      "George Anthony Richardson sued Rockstar and Take-Two on 22 December in New York, alleging his likeness was used for Boobie Ike.",
+      "A 29 June 2026 email from Rockstar's casting director, quoted in the filing, says his likeness was not used and only his voice is in the game.",
+      "Richardson disputes that he was never scanned, citing motion capture sessions.",
+      "Mike Forbs, credited as Boobie Ike, has posted that he is \"the real Boobie Ike\"."
+     ],
+     "next": "Rockstar/Take-Two's response in court; no date seen as of 30 December.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "gta6-likeness-lawsuit",
+      "name": "GTA VI likeness lawsuit",
+      "status": "changed",
+      "day": 2
+     },
+     "sources": [
+      {
+       "name": "IGN",
+       "url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness"
+      },
+      {
+       "name": "PinkNews",
+       "url": "https://www.thepinknews.com/2026/12/29/gta-6-boobie-ike-lawsuit/"
+      },
+      {
+       "name": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/celebrity/articles/gta-6-actor-sues-rockstar-200054133.html"
+      }
+     ],
+     "desk": "gaming"
+    },
+    {
+     "headline": "GTA VI dataminer says a patch quietly made Jason and Lucia's bond decay faster",
+     "why": "If you're playing for a particular relationship outcome, check in often and be wary of skipping time. Rockstar has not confirmed any change.",
+     "points": [
+      "Dataminer Tez2 says the decay timer fell from six in-game hours to three.",
+      "They also claim activities now give fewer relationship points and skipping time, including sleep, costs five.",
+      "The timer reportedly pauses at home and resets when you check in.",
+      "Rockstar's patch notes do not mention it; the last patch, 1.003.001, was on 8 December."
+     ],
+     "next": "Next title update; Rockstar had announced no date as of 29 December.",
+     "confidence": "claim",
+     "impact": "medium",
+     "thread": {
+      "id": "gta6-relationship-tweak",
+      "name": "GTA VI relationship system",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Push Square",
+       "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak"
+      },
+      {
+       "name": "GAMINGbible",
+       "url": "https://www.gamingbible.com/news/gta-6-adjusts-relationship-system-players-brand-update-disappointing-787392-20261230"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "quiet",
+   "stories": [],
+   "note": "Nothing new cleared the bar: today's feed was only MIT Technology Review (an Unsure source: a job profile, a year-end climate recap and an event notice); searches showed no new development on the AI-maths threads."
+  }
+ ],
+ "watching": [
+  {
+   "thread": "pochettino-era",
+   "line": "17th after the 2-0 win over Forest; Sunderland tonight tests whether United can win back-to-back league games."
+  },
+  {
+   "thread": "ukraine-talks",
+   "line": "Russian strikes hit Kyiv overnight and killed at least five in Zaporizhzhia (Reuters, 29 Dec)."
+  },
+  {
+   "thread": "claude-opus-retention",
+   "line": "The Decoder reports eligible firms can seek an exception, stay on Opus 5.5 or try a beta safeguards option keeping zero data retention."
+  },
+  {
+   "thread": "anthropic-ipo",
+   "line": "No new filing or share-supply news; early-January extra supply remains the dated risk."
+  },
+  {
+   "thread": "united-january-striker",
+   "line": "Rumour only: ESPN reports PSG stepping up interest in Amad Diallo; no bid or club confirmation."
+  }
+ ],
+ "close_threads": [],
+ "expand": null,
+ "generated_at": "2026-12-30T13:29:08Z",
+ "updates": [],
+ "status": {
+  "story": 7,
+  "quiet": 3,
+  "failed": 0
+ }
+}
