@@ -1,0 +1,76 @@
+URL: https://ppc.land/agentic-shopper/
+TITLE: Agentic shopper
+OUTLET: PPC Land
+
+An agentic shopper is a person who hands part or all of a purchase to an artificial intelligence (AI) agent: software that can search, compare, fill a basket and, if permitted, pay. The person sets the goal and the limits. The agent does the browsing and sometimes the buying. Retailers, payment companies and advertisers use the phrase because this customer behaves differently from someone who visits a shop's website, and because the visit itself may be made by a machine.
+The wording is not settled. Some companies apply it to the software rather than the person. Morgan Stanley, in a December 8, 2025 forecast, wrote of retailers turning AI assistants into "agentic shoppers". Stripe, the payments company, counts people: a third of agentic shoppers on Black Friday 2026 were making their first purchase through an agent, its chief economist Ernie Tedeschi reported, without defining the term. This article uses the human meaning unless it says otherwise.
+Three levels of delegation
+Surveys tend to treat agentic shoppers as one group. In practice they differ by how much control they give away.
+- Research only. The agent finds and compares products, and the person buys in the usual way.
+- Approval first. The agent builds the basket and reaches checkout, then waits for a yes.
+- Hands-off. The agent buys on its own once conditions are met, such as a target price or a spending cap.
+The second level is where most of the appetite lies. Samsung Ads surveyed 1,000 US adults in November 2026 and found that 50% would let an AI assistant complete a holiday purchase, but only 13% would let it do so without reviewing the order.
+How a purchase works
+Take a shopper who asks for a waterproof child's jacket under $60, delivered by Friday.
+Instruction. The request is typed or spoken to an agent such as Meta's Muse, OpenAI's ChatGPT or xAI's Grok. Limits may be set here. Walmart's gateway for outside agents, announced in October 2026, asks for approval of every order by default and lets customers switch on a spending limit, with $50, $100 and $200 given as examples.
+Discovery. The agent then looks for products in one of two ways, according to Forter, a fraud prevention company. Scraper agents, including Muse and Grok, read product pages and complete checkout forms as a person would, so they can buy almost anywhere. Protocol agents, such as ChatGPT's checkout, exchange structured data with the shop, but only where the shop supports the same standard. Google's Universal Commerce Protocol, launched in January 2026, is one of these standards.
+Selection. A shortlist is drawn up from price, ratings, stock and delivery data. Missing fields can remove a product from view. In an audit of 200 UK and US retailers in September 2026, Blend Commerce could read product data at 171 stores, yet just 18% included a Global Trade Item Number (GTIN) and 22% gave shipping details.
+Approval and payment. With most services the shopper confirms the order. Stripe's Link wallet, for example, was launched with user approval and gives the agent a one-time card or a limited payment token instead of the real card number. Card networks run similar schemes.
+Fulfilment. The shop normally remains the seller, handling delivery, returns and complaints.
+On the sell side, the work falls to e-commerce, product data, fraud and analytics teams.
+How the shopper appears in the data
+A sale by an agentic shopper can leave two very different traces. If the agent only recommends a product and the person clicks through, the visit is AI referral traffic: a human session with an AI source. If the agent browses the shop itself, the visit is an agent session, and the person may never load a page.
+Mixing the two gives misleading results. Adobe reported that visitors from AI sources were 72% more likely to buy than other visitors on Cyber Monday 2026. Microsoft Clarity, which studied agent sessions, found a purchase in about 1 in 500 across 979 shopping sites between November 18 and 30. The first figure mostly describes people who had already done their research; the second describes software that was often still doing it.
+Detection is a further problem. Clarity recognises Muse only when it announces itself through its "muse.ai signature". In Google Analytics 4, sessions from Perplexity's Comet browser often appeared as referrals from perplexity.ai, while those from OpenAI's Atlas could show up as direct traffic, according to a November 2025 MarTech test.
+Origin and evolution
+No documented first use was found. Software that compared prices for consumers existed in the 1990s, but it could not check out. Amazon's Buy for Me, introduced in April 2025, was an early mass-market service that could, completing orders on other brands' websites.
+Morgan Stanley gave the phrase wide circulation in December 2025. Its analysts estimated that agentic shoppers could account for $190 billion to $385 billion of US online spending by 2030, or 10% to 20% of the market. By April 2026 the label had stretched further: a Decrypt headline said agentic shoppers "outspend humans", above Adobe data that appears to describe people referred by AI tools.
+Meta's release of Muse on September 8, 2026 brought buying agents to a mainstream audience. On September 30, the software company Commerce published a profile of the agentic shopper as a customer type, a composite called "Allie" who sets price alerts and insists on confirming each order.
+Who they are
+Younger and wealthier consumers are over-represented. Morning Consult found that 41% of US Gen Z adults regularly use AI assistants to shop, against 28% of all adults, according to EMARKETER. The share was 43% in households earning $100,000 or more and 22% in those earning $50,000 or less.
+Actual buyers are fewer. McKinsey surveyed about 21,000 consumers in 11 markets in June 2026 and found that 17% of US AI users had completed a purchase with AI, up from 10% a year earlier. AI users were those who had shopped with such tools in the previous three months.
+They also appear to spend more per order. Forter put the average agent order during Cyber Week at $224, against $99 for direct purchases. The comparison does not show that agents cause larger baskets. Categories, incomes and promotions differ too: Meta was paying Muse users $25 after a first purchase of $100.
+Why it matters for marketers
+Display ads, sponsored listings and landing pages are built for human eyes. When software does the looking, some of that exposure disappears, although the person can still be influenced before giving the instruction. MBI Deep Dives has argued that Muse's visits to merchant sites could still inform ads on Instagram, an effect nobody has quantified.
+Agents weigh sales messages differently as well. In a November 2026 experiment by No Hacks, awards, crossed-out prices and higher review counts each won no more than 1% of choices once a planted fake offer was removed. The higher-rated listing won 78%.
+Limitations and disputes
+Size. Estimates of willingness range widely because the questions differ. About 7% of Americans would trust AI to complete an online transaction, according to a PwC survey cited by The New York Times. Circana reported that 16% accept a purchase without their approval, and Kantar that 28% are comfortable with AI buying for them. Many of the companies publishing such figures sell AI, payment or advertising services.
+Judgement. The No Hacks test covered nine AI models, which bought the obviously fake bargain in 37% of requests. A Stanford experiment cited by Germany's competition authority found that manipulative design steered agent-assisted users in more than 70% of cases, against about 30% for people acting alone.
+Access. Shops can refuse. Amazon said on September 20, 2026 that Muse could no longer buy on its site. United Airlines lets agents search fares but requires the customer to complete the booking.
+Loyalty of the agent. An agent may favour whoever pays its owner. The European Commission's proposed Digital Fairness Act would require paid suggestions to be disclosed, but Parliament and the Council have yet to agree on it.
+Agentic shopper versus related terms
+Shopper agent. The words are reversed and so is the meaning. A shopper agent is usually software that a retailer runs on its own site to help customers.
+AI-assisted shopper. Someone who asks AI for advice but does the buying. Every agentic shopper at the research level fits this description, which is why the two labels are often confused.
+Agentic commerce. The whole market, including protocols, payments and merchants. The agentic shopper is its customer.
+Delegated shopping. The act of letting an agent buy. It describes the transaction rather than the person.
+Recent developments
+The 2026 holiday season showed fast growth from a small base. Agent orders through Stripe's Link came to about $20 million between Black Friday and Cyber Monday, according to the same New York Times report. Stripe processed $40 billion in total over the same period in 2025. "This is a 3-month-old technology, and it's still a pretty small slice of the business overall," Tedeschi told the newspaper.
+Regulators have started to ask whose interests the agents serve. New York City's consumer protection department announced an inquiry on December 10, 2026 and will hold a workshop on February 19, 2027, with written comments due by March 16.
+Timeline
+- April 3, 2025: Amazon introduces Buy for Me, which completes orders on other brands' websites.
+- September 29, 2025: OpenAI and Stripe release the Agentic Commerce Protocol with checkout inside ChatGPT.
+- December 8, 2025: Morgan Stanley forecasts that agentic shoppers could spend $190 billion to $385 billion online in the US by 2030.
+- January 11, 2026: Google launches the Universal Commerce Protocol.
+- June 2026: McKinsey surveys about 21,000 consumers and finds 17% of US AI users have completed a purchase with AI.
+- September 8, 2026: Meta releases Muse.
+- September 20, 2026: Amazon says Muse can no longer buy on its site.
+- September 30, 2026: Commerce publishes its profile of the agentic shopper.
+- October 21, 2026: Walmart announces its gateway for outside shopping agents.
+- November 11, 2026: The European Commission proposes the Digital Fairness Act.
+- November 27, 2026: Stripe's Link records its busiest day of agent spending.
+- December 10, 2026: New York City announces its inquiry into AI shopping agents.
+Related PPC Land coverage
+- New York City asks whose side AI shopping agents are on: the city's timetable for evidence and its legal position.
+- 76% of shoppers don't want AI agents buying for them, Salesforce finds: a survey of more than 2,500 shoppers in four countries.
+- Walmart lets AI agents buy within customer-set limits such as $50 or $100: default approvals, spending limits and agent profiles.
+- Black Friday AI agents: 1 in 500 sessions included a purchase, Clarity finds: purchase rates by AI company.
+- Muse sessions end in purchases 85% less often than human ones, Clarity finds: how Muse behaves compared with people on the same sites.
+- Black Friday AI agent spending on Stripe's Link beat the old record by 36%: Stripe's growth rates and the figures it left out.
+- AI shoppers bought a fake Christmas deal 37% of the time, No Hacks finds: a test of nine AI models' buying decisions.
+- Amazon opens its search to outside stores as bots block AI shoppers: the Blend Commerce audit of 200 retailers.
+- Amazon blocks Meta's Muse AI agent from shopping on its site: the retailer's reasons for refusing an outside agent.
+- Bundeskartellamt warns AI shopping agents may shop for their owners: competition risks set out by the German authority.
+- Meta's Muse can skip ads yet still shape Instagram ads, MBI argues: how agent visits might feed advertising.
+- United bans AI agents from bookings as Brussels targets paid AI picks: an airline's limits on agents and the EU disclosure proposal.
+Summary
+Who: Consumers who delegate shopping tasks to AI agents, more often you

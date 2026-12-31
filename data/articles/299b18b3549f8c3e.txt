@@ -1,0 +1,40 @@
+URL: https://clashreport.com/world/articles/anthropic-faces-class-action-over-hidden-device-check-in-claude-desktop-ln6spcf1v7n
+TITLE: Anthropic Class Action Lawsuit Over Hidden Claude Desktop Device Check
+OUTLET: ClashReport
+
+Two paying Claude subscribers have filed a proposed class action accusing Anthropic of installing a hidden device-checking program in its Claude Desktop app and using it to inspect selected customers’ computers without their consent.
+Ryan Boswell of Texas and James Downey of Michigan filed the complaint on Dec. 30 in the U.S. District Court for the Northern District of California in San Francisco.
+The case, Boswell et al. v. Anthropic, PBC, No. 3:26-cv-17205, names the maker of the Claude AI assistant as the sole defendant.
+The program at the center of the suit is known as Umber Finch. Outside developers found the encrypted file inside Claude Desktop in late December.
+Anthropic later said it had run a fraud prevention test in the app from Dec. 15 to 27.
+Boswell, a Claude Pro subscriber from Colleyville, Texas, and Downey, an Ultra subscriber from Flat Rock, Michigan, are represented by Cutter Law, P.C. and Hall Attorneys, P.C. The 56-page complaint calls the program spyware.
+“Before running the check, Claude Desktop asked for permission. It asked Anthropic. It never asked the customer,” the complaint says.
+What the Lawsuit Alleges
+According to the complaint, Anthropic delivered Umber Finch through routine updates to Claude Desktop, and the notes accompanying those releases did not mention it.
+After a user signed in, the app asked Anthropic’s own servers whether to run the check, and the servers could specify which items to examine, the filing says.
+Users had no setting to refuse the check, and turning off the use of chats for AI training did not stop it, according to the complaint.
+The complaint says the information could help Anthropic recognize the same computer behind different accounts, which would help it fight people who create accounts in bulk and resell access to Claude.
+It relies heavily on Anthropic’s own account of the test, which listed machine IDs, hardware serial numbers, security chip keys, disk encryption and antivirus status, and VPN or proxy use among the data collected.
+The complaint also cites researchers who tested the program offline. They found it could make 153 system queries and build a report with 136 fields.
+The filing notes that those figures show what the code could reach, not what any one user sent.
+The filing does not claim to show that the check ran on either plaintiff’s computer. It says Anthropic’s records would show which accounts were selected.
+Claims and Relief Sought
+The plaintiffs bring 11 claims under California, Texas and Michigan law, including intrusion upon seclusion, invasion of privacy under the California Constitution, and violations of California’s computer access law.
+Other claims include breach of the implied covenant of good faith and fair dealing, fraudulent concealment, unfair competition, and violations of the Michigan Consumer Protection Act.
+They seek damages, restitution and punitive damages where allowed, as well as attorneys’ fees. The complaint says the amount in controversy exceeds $5 million.
+The suit also asks the court to bar Anthropic from using the information to link accounts or restrict access. It seeks verified deletion of retained data and separate, informed permission before any similar inspection. The plaintiffs demanded a jury trial.
+The complaint proposes two nationwide classes of U.S. users. One covers paying personal-plan customers whose computers received an affected version, and the other covers free or paying users whose computers the program actually examined.
+No class has been certified, and the claims are allegations, not findings.
+Also read: Researcher Says Claude Sent Private Chat Titles to Fraud Firm Sift
+Anthropic’s Account of the Test
+Anthropic said in a help center article that the test reached fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop and never ran on Team, Enterprise or API accounts.
+The company said the test was designed to identify fake accounts created in bulk and resold. It said the test did not read chats, documents or anything users typed.
+Anthropic said it is deleting the data collected, except where the law requires it to keep some.
+“While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect,” Anthropic wrote in the article.
+Addy Osmani, who works on Claude Code at Anthropic, apologized on Dec. 29 for the lack of transparency, saying the change “shouldn’t have gone out the way it did.”
+Anthropic’s help article does not mention the lawsuit, and no public response from the company to the complaint was found as of Thursday afternoon, Istanbul time. The court docket listed only the complaint and a proposed summons.
+The lawsuit is the latest fallout from the device check, which Anthropic turned off after users described it as spyware.
+The company later said its iOS and Android apps also contained code for a similar test.
+Anthropic has said it will find ways to be more transparent with users when conducting similar tests in the future. It has not said how many accounts were included in the Desktop test.
+Fırat Uştu
+Fırat Uştu is an X (formerly Twitter) editor at Clash Report and has been with the outlet for three months. Alongside Clash Report's X coverage, Fırat writes for the World section on U.S. politics, Russia and Ukraine, Israel and the West Bank, Saudi Arabia, Yemen and the Houthis.

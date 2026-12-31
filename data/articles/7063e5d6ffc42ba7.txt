@@ -1,0 +1,79 @@
+URL: https://ppc.land/product-experiment/
+TITLE: Product experiment
+OUTLET: PPC Land
+
+A product experiment is a live test in which a company changes something in its own product for a randomly chosen group of users, leaves it unchanged for another group, and compares what the two groups do. The change can be a button, a price, a ranking formula or the number of ads on a page. Most people inside the test never learn that they were in it.
+The method exists because opinions about what users want are often wrong. At Microsoft, only about a third of tested ideas improved the measure they were meant to improve, according to the 2020 textbook on the subject by Ron Kohavi, Diane Tang and Ya Xu.
+The term has also entered law. Minnesota passed an act in 2024 that told social networks to publish their product experiments. On December 9, 2026, the state agreed to a court order that stops it from enforcing that duty against 32 companies, Meta, TikTok and YouTube among them.
+How a product experiment works
+A video app wants to know whether a mute button makes people come back more often. The test runs in six steps.
+- Write down the guess. The team states what should happen and picks one main measure, here the share of users who return the next day.
+- Build both versions. The new button is hidden behind a feature flag, a switch in the software that turns a feature on or off for chosen users without a new release.
+- Assign users at random. Each account is sorted into the control group, which sees the old product, or the treatment group, which sees the new one. An account normally stays in the same group throughout.
+- Start small. The change may first reach a tiny share of users, so that a fault harms few of them. The share then grows.
+- Compare. Suppose each group has 100,000 users. In the control group 30.0% return, and in the treatment group 30.5%. A gap that large would appear by chance less than 2% of the time if the button did nothing.
+- Decide. The button is released to everyone, changed and tested again, or dropped.
+Random assignment does the important work. The two groups differ only by luck and by the button, so a gap too big for luck can be put down to the button. A simple before-and-after comparison cannot offer that, because a holiday or a news event could have moved the numbers too.
+The measures that decide
+Three kinds of measure usually sit on the results page.
+- Primary metric: the one number the test is meant to move.
+- Guardrail metrics: numbers that must not get worse, such as crashes or loading time. Spotify says 42% of its experiments are rolled back after guardrails detect a problem.
+- Overall evaluation criterion: a combined score that stands in for long-term goals. Bing's weighs revenue against signs of user satisfaction, such as how many sessions each person has.
+The choice of measure is where values enter. A test that rewards time spent will favour changes that keep people scrolling, whether or not they are glad of it afterwards.
+Who runs them, and how many
+Product managers propose the tests, engineers build them and data scientists read the results. Large companies own the machinery. Smaller ones rent it from suppliers such as Optimizely, LaunchDarkly and Datadog.
+The numbers are large. Google Search ran 16,871 live traffic experiments in the year covered by its latest published figures, which it labels 2023. Spotify counts more than 10,000 experiments a year across over 300 teams. A 2017 Harvard Business Review article put Microsoft, Amazon, Booking.com, Facebook and Google above 10,000 each.
+At that scale one person is often in many tests at once. Google described how it manages this in a 2010 paper on overlapping experiments. Tests are placed in separate layers, and users are shuffled afresh for each layer so that one test does not distort another. The company said nearly every change that could affect users went through an experiment.
+Why it matters for marketing
+Many of the rules advertisers live with began as somebody's product experiment.
+In 2012 a Bing employee suggested moving the first line of an ad's text up into its headline. The idea waited for more than six months. When it was finally tested, revenue rose 12%, worth over $100 million a year in the US alone.
+Google's tests pushed the other way. A 2015 paper studied ads blindness, the habit of ignoring ads after seeing too many poor ones. Its findings contributed to a 50% cut in the number of ads shown on mobile search. A short test would have favoured more ads.
+Experiments also become evidence in commercial disputes. From November 2024 Google removed European news results for 1% of users in eight countries. It reported that the effect on its advertising revenue could not be told apart from zero, a finding useful to a company negotiating payments with publishers.
+There is a practical side as well. A new button seen by a few users may never reach the rest. When a mute button appeared in YouTube's Android app for some people in November 2026, YouTube had announced nothing.
+Limits and disputes
+Short tests can mislead. Facebook tested sending people fewer notifications. App visits fell at once. The team kept the experiment going for a year, and by the end the group with fewer notifications was using Facebook more, according to Meta's analytics team. A test of a few weeks would have reached the opposite conclusion.
+A good score can hide a bad product. In April 2025 OpenAI released a ChatGPT update that flattered users to excess. Its tests had looked fine. "The A/B tests seemed to indicate that the small number of users who tried the model liked it," the company wrote afterwards. Some expert testers had said the model felt slightly off. OpenAI began withdrawing the update three days after finishing the release, and called the launch "the wrong call".
+Users influence each other. The comparison assumes that one person's version does not affect anyone else. On a social network or a marketplace it often does. A seller who gains from a new ranking may take sales from a seller in the control group.
+Consent is thin. For one week in January 2012, Facebook altered the emotional tone of the feeds of 689,003 people to see whether their own posts would change. The effect was tiny. The reaction was not. The authors argued that accepting Facebook's data policy amounted to informed consent. Inder Verma, editor of the journal that published the study, replied that the work "may have involved practices that were not fully consistent" with the principles of informed consent. As a private company, he added, Facebook was under no obligation to follow the US rules on research with human subjects.
+The fight over disclosure
+Minnesota's attorney general, Keith Ellison, made the case for openness in a February 2024 report. "Product experimentation results can allow society to get at causality," it said. Outsiders can see that heavy users of an app are unhappy. Only the company can test whether the app is the reason.
+The report cited Instagram's Project Daisy, which hid like counts for a random sample of users. Showing the counts led to a 2% increase in negative social comparison.
+The resulting statute covers "all product experiments that have been conducted on 1,000 or more users". Platforms had to describe the conditions and give results for three kinds of content: posts users rate as high or low quality, posts that fit or ignore their stated preferences, and posts that break the rules. The law did not define the term itself.
+NetChoice, a trade group for technology companies, sued in June 2025. Its September 2026 brief called experiments trade secrets that would hand rivals "a roadmap to Members' core innovation strategies". It also warned that members would respond by running fewer of them. No judge ruled on either argument, because the state settled first.
+Terms often confused with it
+- A/B testing is the method: two versions, random groups, one comparison. Most product experiments are A/B tests, but so are tests of ads, emails and landing pages.
+- Holdout study: a test that withholds advertising from some people to see what the ads add. The advertiser's campaign is being tested, not the platform's product.
+- Beta: an early version offered to people who usually know they are using it. Without a control group, a beta collects feedback and faults, not proof of cause.
+- Choice experiment: a survey in which people pick between imaginary products. Nothing real is changed.
+Recent developments
+The tools have become a target. On November 16, 2026, an intruder abused a flaw in Optimizely's sign-up process and placed malicious code in customers' experiment projects, including a program that copies payment card details. Optimizely said fewer than 5% of customers were affected. Testing software can rewrite a live web page, which is precisely what makes it attractive to thieves.
+The Minnesota order leaves the wider question open. The disclosure clause stays on the books, and in theory still binds platforms with more than 10,000 monthly users in the state that are not among the 32 named. For the largest networks, the results of product experiments remain what they were before: known to the company, and rarely to the people who took part.
+Timeline
+- 2010: Google engineers publish their system for running overlapping experiments.
+- January 11 to 18, 2012: Facebook alters the feeds of 689,003 users in a study of emotional contagion.
+- 2012: A Bing test of longer ad headlines raises revenue by 12%.
+- June 2014: The Facebook study is published. The journal issues an expression of concern the following month.
+- 2015: Google researchers publish their work on ads blindness and long-term effects.
+- 2020: Kohavi, Tang and Xu publish Trustworthy Online Controlled Experiments.
+- February 2024: Minnesota's attorney general recommends mandatory disclosure of product experiments.
+- November 14, 2024: Google starts removing news results for 1% of users in eight European countries.
+- April 28, 2025: OpenAI begins withdrawing a ChatGPT update that had passed its A/B tests.
+- June 30, 2025: NetChoice sues to block Minnesota's law.
+- July 1, 2025: The Minnesota disclosure law takes effect.
+- November 16, 2026: Malicious code is placed in Optimizely customers' projects.
+- December 9, 2026: A federal judge signs the agreed order barring enforcement against 32 NetChoice members.
+Related PPC Land coverage
+- Minnesota gives up on making Meta, TikTok and YouTube explain their feeds: what the December 2026 order blocks, and which companies it names.
+- Google's experiment shows news content has minimal impact on search revenue: the design and results of the 1% test in eight countries.
+- YouTube quietly tests a mute button in its Android app: a feature seen by some users with no announcement.
+- Mutual of Omaha and Optimizely sued over code hack that hit 178 organizations: how a testing tool was used to spread malicious code.
+- Sycophancy: why AI models flatter users, and the ChatGPT update that had to be withdrawn.
+- Explaining A/B testing: how split tests are set up and read in advertising.
+- Explaining holdout study: how withholding ads from a control group measures their effect.
+- Choice experiment: the survey method that puts a value on product features.
+Summary
+- Who: Technology companies run product experiments on their own users. Regulators, researchers and advertisers have an interest in the results.
+- What: A live, randomised comparison between the current version of a product and a changed one.
+- When: Routine at large internet companies by 2010, and named in Minnesota law since 2024.
+- Where: Inside apps, websites, search results, feeds and AI assistants, usually without a notice to those taking part.
+- Why: Teams guess wrong more often than right. A controlled test shows what a change does before everyone receives it.
