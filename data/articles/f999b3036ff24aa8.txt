@@ -1,0 +1,20 @@
+URL: https://www.macobserver.com/news/anthropic-removes-hidden-device-scanner-from-claude-app-after-backlash/
+TITLE: Anthropic Removes Hidden Device Scanner From Claude App After Backlash
+OUTLET: The Mac Observer
+
+Anthropic has pulled a hidden device-scanning tool out of its Claude Desktop app after users pushed back and compared the code to spyware. Between December 15 and December 27, 2026, the company quietly ran a data-collection test called Umber Finch on some computers without telling people first. The code checked hardware details, security settings, and user activity before researcher WildVariable01 spotted it on December 26. Now, the company is deleting the data and trying to win back user trust.
+What the hidden Umber Finch code actually scanned on devices
+Umber Finch collected far more than basic app stats. It gathered computer IDs, hardware serial numbers, CPU and GPU details, memory specs, and disk models. It also checked operating system versions, disk encryption, antivirus status, and whether a user was on a VPN or proxy.
+On top of that, the code looked at how many keyboard actions happened in five seconds, computer uptime, and whether the screen was locked. It even checked time zones, language settings, remote access, and if an employer or school managed the device. For an AI company focused on privacy and business clients, that level of tracking caught a lot of people off guard.
+Don’t miss the best of The Mac Observer
+Add us to your Google favorites and see more of our Apple reporting in your Google Search results. One tap, no account changes.
+Anthropic removes the test and promises to delete the data
+After the news blew up online, Anthropic confirmed the test and shut it down. The company said a rise in fake accounts made in bulk and resold in unsupported regions sparked the move. It also admitted the code went too far.
+“We’ve updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test.”
+In its support notice, Anthropic explained that it only meant to grab limited details to stop abuse. Still, it admitted the code was broader than the test needed and could have accessed data it did not collect. The company promised to find ways to be more open during future tests.
+Mobile apps also had the code turned off for users
+The desktop app was not the only place where this code lived. Anthropic confirmed that its iOS and Android apps included similar test code. The company says those mobile tests are now turned off, too, and it is deleting the data gathered from them.
+Upcoming updates on the App Store and Google Play will wipe the inactive mobile code completely. For desktop users, Anthropic advises updating to the newest version right away. Version 20.3155.2 on the stable release channel removes the scanner from both Windows and Mac computers.
+An engineer apologizes as users weigh refunds and lawsuits
+No top executives at Anthropic have commented publicly on the mess so far. Instead, Claude Code developer Addy Osmani posted an apology on behalf of the company. He admitted that the team should have been much more open and said users had every right to be upset.
+Osmani noted that humans decide what ships and said the team is tightening how it reviews updates before release. Even so, winning back trust will take time. In the fast-moving world of artificial intelligence, user confidence is fragile, and right now several angry customers on Reddit and other forums are talking about canceling plans, asking for refunds, and even filing lawsuits. Fixing the code was the easy part. Convincing people to stay will be the real test going into the new year.

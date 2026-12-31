@@ -1,0 +1,52 @@
+URL: https://superpowerdaily.com/posts/claude-users-sue-anthropic-over-allegedly-unauthorized-computer-inspections
+TITLE: Claude users sue Anthropic over allegedly unauthorized computer inspections
+OUTLET: Superpower Daily
+
+Claude users sue Anthropic over allegedly unauthorized computer inspections
+The proposed case distinguishes receiving the software from actually being inspected. Anthropic says it ended the test and is deleting the collected data.
+Powered by OpenAI
+Listen to this story
+The audio brief
+Story brief
+3 key points
+Anthropic says it has disabled the Umber Finch check and is removing its code from Claude Desktop after a limited test that ran from December 15 to 27. The company says the check targeted suspected bulk-created accounts, collected device and configuration details, and did not read chats or documents, while acknowledging the code could have accessed more data than needed. Two users’ proposed class action challenges the software’s installation and alleged inspections separately; neither a class nor inspection of the named plaintiffs’ computers was established.
+- 01 Anthropic said the test reached fewer than 10% of Free, Pro, Max and Ultra Claude Desktop accounts; Team, Enterprise, API and terminal Claude Code were excluded.
+- 02 The company says device identifiers were hashed on the computer, but its listed data categories also included hardware details, security settings, VPN or proxy use, and remote-access status.
+- 03 An Umber Finch file indicates a server permission request, Anthropic says; its presence alone does not prove a check ran or data was collected.
+Two Claude users sued Anthropic on December 30, 2026, alleging that its desktop app delivered hidden software capable of inspecting customers’ computers without consent. Ryan Boswell of Texas and James Downey of Michigan filed the proposed class action over Umber Finch, a device-check component Anthropic describes as a fraud-prevention test.
+Filed in the Northern District of California, the 56-page complaint brings 11 claims under California, Texas and Michigan law. Hall Attorneys and Cutter Law represent the plaintiffs. No class had been certified as of December 31, according to Notebookcheck.
+Installation and inspection are separate claims
+The complaint proposes separate groups for people whose computers received the affected software and people whose computers were inspected. That distinction matters to the allegations: distributing a component capable of checking a device is different from activating it and receiving information from that computer.
+The proposed classes concern U.S. users, including certain Free, Pro, Max and Ultra accounts. They exclude Team and Enterprise accounts, along with people who used Claude exclusively through a browser, mobile app or API. The case seeks restitution for affected customers; these are proposed class boundaries, not a certified group.
+The complaint also acknowledges that installation alone does not establish that either Boswell’s or Downey’s computer was inspected, Notebookcheck reported. It presents the inspection claims as an alternative basis for the case and says Anthropic’s records should identify which accounts were selected.
+What Anthropic says the check collected
+In its December 29 support notice, Anthropic said the test ran from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. The company said it was trying to identify fake accounts created in bulk and resold to banned users or people in unsupported regions.
+The information varied by device. Anthropic’s description spans both hardware and details about how a computer was configured or connected:
+- Device and hardware information: machine identifiers, hardware serial numbers, security-chip public keys, and processor, memory, graphics-card and disk details.
+- System and connection settings: operating-system version, disk-encryption and antivirus status, connection type, VPN or proxy use, time zone, language and country.
+- Device setup: whether the computer was accessed remotely or managed by an employer or school, and whether certain device-disguising tools were present.
+Anthropic says device identifiers were hashed—converted into scrambled codes—on the computer before the report was sent. It identifies one exception: a public key created by its app was hashed before storage. This description concerns how identifiers were handled, alongside the other categories of information the company says it collected.
+The company says the test did not read chats, documents or anything users typed, and could not control their devices. It nevertheless acknowledged that the code was broader than the test required and could have allowed access to data it says it did not collect.
+The test is off; updates remove its code
+Anthropic says it has turned the test off for everyone and is deleting the collected information, except where retention is legally required. Updating Claude Desktop removes the inactive code. The company also promised greater transparency when conducting similar tests in the future.
+The support notice identifies version 20.3155.2 on the default stable release channel as including the removal. It lists version 20.9373.0 or higher for the latest channel and 19.39161.8 or higher for the staggered channel. Desktop normally updates automatically, though Linux users and people with organization-managed updates may need to act separately.
+For workplace users, the account type matters. Anthropic says the test never ran on Team or Enterprise plans, API accounts or Claude Code in the terminal. A personal Claude account used on a work computer, however, may have been included.
+Editorial analysis
+Our Read
+Anthropic chose to investigate account abuse through checks inside its customers’ desktop software. That puts the burden of an unclear boundary on users: accepting an app update does not tell them which additional inspections they should expect. The lawsuit could test that boundary, but its significance depends partly on evidence that has not yet been established for the named plaintiffs. Records showing which computers were inspected, and what those inspections returned, could materially change the dispute. Ending the test addresses ongoing collection; it does not by itself resolve whether the original checks had adequate permission.
+Updating Claude Desktop removes the inactive Umber Finch device-check code; Anthropic says it had already stopped the test for everyone. The update therefore changes what remains installed on your computer, rather than being the step that stops the checks.
+It also does not establish whether your computer was previously inspected or determine what happens to information already collected. Anthropic says it is deleting that information, except where retention is legally required. Removing local code and deleting previously collected data are separate actions.
+Which versions remove the code
+Anthropic’s support notice identifies version 20.3155.2 on the default stable release channel as including the removal. It lists version 20.9373.0 or higher for the latest channel and 19.39161.8 or higher for the staggered channel. These are channel-specific versions, not one version number for everyone.
+Claude Desktop normally updates automatically. Linux users and people whose updates are managed by an organization may need to act separately. The practical distinction is that Anthropic says the test is already disabled, but installing an update that includes the removal also clears its inactive code.
+What an update cannot tell you
+An Umber Finch file is not proof that information was collected. Anthropic says Desktop created the file when asking its servers for permission to run the check, before collecting anything. The lawsuit likewise distinguishes computers that received the software from computers that were actually inspected.
+For example, finding the file and then updating establishes neither that a check ran before the update nor that it never ran. The complaint acknowledges that installation alone does not establish that either plaintiff’s computer was inspected and says Anthropic’s records should identify selected accounts. Those inspection allegations remain unresolved; the article reports that no class had been certified as of December 31.
+Who may have been included
+Anthropic says the test ran from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. It says the test never ran on Team or Enterprise plans, API accounts or Claude Code in the terminal.
+For workplace users, that makes account type more informative than where the computer is used. A personal Claude account on a work computer may have been included, while Anthropic says Team and Enterprise accounts were excluded. Updating removes the inactive code but does not resolve that historical question.
+Removing a fraud prevention test from Claude | Claude Help CenterAnthropic hit with class action lawsuit after Claude Desktop secretly scanned users' PCs
+Sources
+- support.claude.comRemoving a fraud prevention test from Claude | Claude Help Center
+- tomshardware.comClaude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27
+- notebookcheck.netAnthropic hit with class action lawsuit after Claude Desktop secretly scanned users' PCs

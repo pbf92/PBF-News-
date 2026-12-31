@@ -1,0 +1,75 @@
+URL: https://ppc.land/customer-service-window/
+TITLE: Customer service window
+OUTLET: PPC Land
+
+A customer service window is the 24-hour period in which a business can reply freely to someone who has contacted it on WhatsApp. It opens when the customer writes or calls, and it starts again each time they do. When it closes, the business can no longer send an ordinary reply. It has to use a pre-written message that Meta, WhatsApp's owner, has approved.
+The rule exists to limit unwanted messages. A person who has just asked a question expects an answer. A person who asked three weeks ago may not. WhatsApp uses the clock to separate the two.
+It applies to the WhatsApp Business Platform, the paid service that larger companies connect to their own software. The free WhatsApp Business app for small firms is a separate product.
+How the clock works
+According to Meta's messaging documentation, a 24-hour timer starts when a WhatsApp user messages or calls a business. Each new message or call sets it back to 24 hours. The company's own replies do not extend it.
+Consider a customer who asks a furniture shop about a sofa at 10:00 on Monday. The window would close at 10:00 on Tuesday. At 18:00 on Monday the customer sends a second question, so the deadline moves to 18:00 on Tuesday. If the shop answers at 17:59, the reply goes through. At 18:01 it does not.
+Calls follow slightly different rules. When the customer rings, the window opens whether or not the business picks up. When the business rings, it opens only if the customer accepts. Voice was added to the platform on July 1, 2025.
+What can be sent, and when
+The window decides which of two kinds of message is allowed.
+- Service messages are ordinary, free-form replies. They can contain text, pictures, documents, a location, a product list or buttons. They can be sent only while the window is open.
+- Template messages are written in advance and approved by Meta. They come in three categories: marketing, utility (such as a delivery update) and authentication (such as a login code). They can be sent at any time, inside the window or outside it.
+A template does not open the window by itself. If the customer answers it, that answer does. This is why many templates end with a question or a reply button.
+A free-form reply sent too late is rejected. The sending software receives error 131047, labelled "Re-engagement message". Trying again does not help, because only a template or a new message from the customer changes the situation.
+An open window also affects volume. WhatsApp caps how many different people a business may contact outside an open window in a rolling 24 hours, starting at 250 for new accounts. Answering people who wrote first does not count towards that cap.
+Who runs it
+Meta sets the rule and enforces it on its own servers. No setting makes the window longer.
+On the business side, the clock is usually handled by a customer service tool or a messaging supplier. When a customer writes, WhatsApp sends an automatic notice, called a webhook, to the company's software. The software records the time, shows staff how long is left and offers templates once the period ends.
+What a reply costs
+For most of the past two years, the window was also a period of free service. That changed on October 1, 2026.
+Each business phone number now gets 1,000 free service messages a month. From the 1,001st, Meta charges for every one delivered. The price depends on the customer's country and matches the local rate for a utility message, according to Courier, a messaging software company. It says unused messages do not roll over, and emoji reactions remain free.
+Courier puts the Brazilian rate at $0.0068. A company sending 10,000 service messages in a month from one Brazilian-facing number would therefore pay for 9,000 of them, or about $61. In Turkey, where one supplier lists the rate at $0.0009, the same volume would cost about $8.10.
+Utility templates sent inside the window lost their free status on the same day, and they have no monthly allowance. Three exceptions stand out:
+- Ad-driven chats. Messages are free for a longer period when the chat began with a click-to-WhatsApp ad, a Facebook or Instagram ad that opens a chat.
+- Public bodies and charities. Eligible government agencies and non-profits keep free service messages until December 31, 2027.
+- Meta's own AI agent. Replies written by Meta Business Agent are billed by the amount of text processed. Meta estimates four to five cents a message.
+Where the rule came from
+The 24-hour idea is as old as the paid platform. When WhatsApp opened its business service to large companies on August 1, 2018, businesses could answer for free for up to 24 hours. After that they paid a fixed rate per message, set by country. TechCrunch summed it up as a charge for slow replies.
+Suppliers used several names for it. CM.com, a Dutch messaging company, published a guide to the "customer care window" in April 2019, and also called it the 24-hour rule.
+The clock has barely moved since, but the billing around it has been rebuilt several times. On February 1, 2022, WhatsApp began charging per 24-hour conversation instead of per message, with the first 1,000 each month free. On November 1, 2024, conversations started by customers became free for all businesses. On July 1, 2025, Meta returned to charging per message, and made utility templates free inside the window. The October 2026 change reversed much of that generosity.
+Why it matters to marketers
+The window sets a practical deadline for every sale that starts in a chat. An advertiser may pay for a click that opens a conversation, then lose the right to answer in its own words because nobody was at the desk.
+It also shapes what a campaign can say. Inside the window, a salesperson can respond to what the customer actually asked. Outside it, the message has to fit an approved template, and a promotional one is charged at the marketing rate. In Brazil that is $0.0625, according to Courier, about nine times the price of a service message. In the US the choice is starker, since Meta has not delivered marketing messages to WhatsApp users there since April 1, 2025.
+The new charge changes the arithmetic for chatbots too. Splitting one answer into five short bubbles used to cost nothing. Past the free allowance, it now costs five times as much as sending one.
+Limits and disputes
+The deadline ignores opening hours. A customer who writes at 19:00 on Friday starts a clock that ends at 19:00 on Saturday. A company that reopens on Monday has already missed it.
+The new charge is unpopular. In a thread on Meta's developer forum, the operator of a chatbot service asked the company to keep the window free. About 30 replies followed between July and August 2026, most of them supportive. Several developers said they would move customers to Telegram, text messages or phone calls. Meta went ahead.
+Meta's own pages have been uneven. The page announcing the change did not mention the 1,000 free messages in the version consulted for this article. The main pricing page does.
+An open window does not guarantee access. Meta bars general-purpose AI assistants from the platform in most countries. Where regulators have forced it to admit them, they may only reply during an open window.
+What it is not
+- Free entry point window. This one is about price, and the customer service window is about permission. It opens when a business answers someone who arrived through a click-to-WhatsApp ad on a phone, and it can last up to seven days. The two run side by side. On day three, a template may still be free while a free-form reply is blocked.
+- Messenger's standard messaging window. Facebook Messenger and Instagram have a similar 24-hour rule, but human staff can get up to seven days to reply. WhatsApp's documentation describes no such extension.
+- Conversation. Under the pricing used from 2022 to 2025, this was a 24-hour billing unit. It could begin at a different moment from the window.
+- Lookback window. This is a measurement setting. It fixes how long after an ad a sale can still be credited to it.
+Recent developments
+The free period for ad-driven chats grew just before the charges arrived. It rose from 72 hours to as much as seven days on September 28, 2026, according to the suppliers YCloud and Sanuker. Together, the two moves make conversations that begin with a paid ad cheaper than those that begin on their own.
+Marketing templates are heading elsewhere. From October 13, 2027, they will have to go through a separate Meta product, while service messages stay where they are. A nearer date is January 1, 2027, when Meta's price list raises the service message rate in Colombia.
+Timeline
+- August 1, 2018: WhatsApp opens its paid business service, with free replies for up to 24 hours.
+- February 1, 2022: Charging moves from single messages to 24-hour conversations.
+- November 1, 2024: Conversations started by customers become free for all businesses.
+- July 1, 2025: Charging per message returns. Utility templates become free inside the window. Calling is added to the platform.
+- August 1, 2026: Meta begins billing its own AI agent's replies by the amount of text processed.
+- September 28, 2026: The free period for chats started by ads grows from 72 hours to up to seven days.
+- October 1, 2026: Service messages are charged after the first 1,000 a month. Utility templates inside the window are charged again.
+- January 1, 2027: New rates are due to take effect, including an increase in Colombia.
+- December 31, 2027: The exemption for governments and non-profits is due to end.
+Related PPC Land coverage
+- WhatsApp Business - Meta's free app and paid platform, with templates, sending limits and prices.
+- Rival AI bots get WhatsApp for free in Turkey. Ordinary shops get a meter - The October 2026 charge set against free access for AI companies.
+- WhatsApp Cloud API loses marketing messages on October 13, 2027 - The move of marketing templates to a separate product.
+- Meta gives AI startup Twin 30 days to stop WhatsApp chats in most markets - The limits on AI assistants, including the open-window condition.
+- Meta Business Agent brings AI customer service to WhatsApp globally - The June 2026 release of Meta's own agent.
+- Meta launches WhatsApp Business Calling API for voice integration - The arrival of calls inside business chats.
+- Explaining webhook - The automatic notice that tells a company's software a message has arrived.
+- Explaining lookback window - The measurement setting with a similar name.
+Summary
+Who: Meta sets and enforces the rule. Businesses on the WhatsApp Business Platform, and the suppliers whose software they use, work within it.
+What: A 24-hour period in which a business can send free-form replies to a customer. Once it closes, only approved templates can be sent.
+When: It opens when the customer writes or calls, and restarts with each new contact. The rule dates from August 2018, and replies beyond 1,000 a month have been charged since October 1, 2026.
+Where: On WhatsApp, in every country where the business platform operates. Messenger and Instagram have similar rules of their own.
+Why: It gives customers a prompt answer and limits unwanted messages. It also gives Meta a point at which to charge.

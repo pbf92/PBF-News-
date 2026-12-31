@@ -1,0 +1,21 @@
+URL: https://www.tweaktown.com/news/115505/anthropic-faces-a-proposed-class-action-over-claude-desktops-hidden-umber-finch-device-scans/index.html
+TITLE: Anthropic faces a proposed class action over Claude Desktop's hidden 'Umber Finch' device scans
+OUTLET: TweakTown
+
+Two Claude subscribers have sued Anthropic, alleging that the Claude Desktop app inspected their computers without asking. Ryan Boswell of Texas and James Downey of Michigan filed the proposed class action on December 30 in the US District Court for the Northern District of California.
+Go ad-free with SupporterSee plans and prices
+The 56-page complaint pleads 11 claims under California, Texas and Michigan law, and the plaintiffs are represented by Cutter Law and Hall Attorneys.
+The complaint describes a module called Umber Finch as spyware and says it was distributed through routine updates. It says the module checked hardware identifiers and security settings, and argues that the app asked Anthropic's servers for permission to run the checks but never asked the customer.
+One plaintiff says he bought a Pro subscription on December 19 and learned of the scanning nine days later. The other says he had turned off data sharing for AI training but couldn't find a setting to stop the checks. The plaintiffs want damages, restitution, verified deletion of the data, separate consent for any future inspections, and a ban on using the data to link accounts.
+The complaint also admits that installing the app doesn't by itself prove either plaintiff's computer was checked, so it pleads the inspection claims in the alternative.
+Anthropic acknowledged the module on December 29 after developers found it, reporting that it made 153 system queries and could produce a report with 136 data fields. The company says it was a fraud prevention test that ran from December 15 to 27 on fewer than 10 percent of Free, Pro, Max and Ultra accounts, aimed at fake accounts created in bulk and resold.
+It lists device identifiers, hardware details, security settings, VPN or proxy use, regional settings and whether a computer is managed by an employer among the information collected, and says it didn't read chats, documents or anything typed. Anthropic admits the code was broader than the test required.
+It has removed the code, says it's deleting the data except where it must keep it legally, and promised more transparency next time. Claude Code team member Addy Osmani apologized separately for the lack of transparency.
+Story Q&A
+Powered by TweakBot
+Go beyond this story with answers to follow-up questions, drawing on TweakTown’s wider coverage to bring you additional facts, insights and context.
+Did having Claude Desktop installed during the December test mean Umber Finch scanned your computer?
+Could Claude Desktop users rely on the training data opt-out to block Umber Finch checks?
+When Anthropic removed Umber Finch from Claude Desktop, what was it doing with the data already collected?
+Got another question? Ask TweakBot.
+No class has been certified, and no public response from Anthropic to the lawsuit has turned up yet.

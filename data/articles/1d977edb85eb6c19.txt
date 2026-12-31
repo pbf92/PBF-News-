@@ -1,0 +1,52 @@
+URL: https://criptonizando.com/en/news/ethereum-schedules-pause-automatic-attester-slashings-jan-7-2027/
+TITLE: Ethereum schedules pause of automatic attester slashings for Jan. 7, 2027
+OUTLET: Criptonizando
+
+Markets
+Ethereum schedules pause of automatic attester slashings for Jan. 7, 2027
+The Ethereum Foundation announced that the network will temporarily suspend automatic punishment of attesters in a consensus layer upgrade set for Jan. 7, 2027. The measure is described as a precaution against the risk of forged BLS signatures, not as a response to an observed attack.
+Key points
+- Client teams scheduled the start of the mainnet pause for epoch 501248, on Jan. 7, 2027.
+- Anyone running a validator must update both the beacon node and the validator client; other users need to do nothing.
+- Reactivation of attester slashing is tied to validators moving their signatures to a post-quantum scheme, a step slated for Q1 2027.
+What changes in Ethereum's consensus layer
+The Ethereum Foundation made public on Dec. 29, 2026 that core developers agreed on a consensus layer upgrade. The change temporarily pauses automatic attester slashings on mainnet, with activation on Jan. 7, 2027.
+According to the blog of the Foundation's own Protocol Cluster, the change is described in EIP-8560. Client teams set the start of the pause for epoch 501248, on Jan. 7, 2027.
+The pause, however, still has one open point on its status. On Dec. 29, 2026, EconoTimes wrote that EIP-8560 has reached the Last Call phase, and that Jan. 7 is only a proposed date for mainnet activation, with no confirmed launch.
+The Foundation's blog, by contrast, presents the date as already scheduled by the client teams.
+Who needs to act and what the Foundation confirms
+The announcement has two official sources: the post from the @ethereumfndn account on X and the text of the Ethereum Foundation's Protocol Cluster blog. In the post, the Foundation said that core developers agreed on the upgrade.
+The blog instructs anyone running a validator to update both the beacon node and the validator client. For other participants in the network, no action is required.
+On X, the Foundation told anyone operating a node or validator to have their consensus client updated before Jan. 7. Those who run neither do not need to act, the post says.
+Why the pause exists: the risk in BLS signatures
+The blog describes the motive as a future risk: frontier AI models could be used to forge a single aggregate BLS signature, the one validators use to attest to blocks, and thereby trigger mass slashing events.
+According to Crypto Briefing, in a post on X, the announcement was presented as a precaution against possible BLS signature risks during Ethereum's transition to post-quantum cryptography.
+The pause is therefore presented as a precautionary measure, not as a reaction to an observed attack.
+On Dec. 29, 2026, EconoTimes wrote that, under the proposal, validators that keep using BLS signatures would get temporary relief from penalties for voting violations.
+How long the pause lasts and what comes next
+According to the blog, attester slashing will come back once validators switch their signing to post-quantum schemes, a step slated for Q1 2027.
+Between activation on Jan. 7, 2027 and reactivation, automatic attester slashings stay paused. The length therefore depends on the schedule for migrating to post-quantum signatures.
+Here is the sequence of dates:
+- Dec. 29, 2026: announcement of the upgrade and of the pause in attester slashings.
+- Jan. 7, 2027: activation of the pause on mainnet, at epoch 501248.
+- Q1 2027: the blog's expected window for reactivation, conditional on the migration to post-quantum signatures.
+What we don't know yet
+- When does the pause end? The Ethereum Foundation blog expects Q1 2027, and reactivation depends on the migration to post-quantum signatures.
+- It is unclear whether all consensus clients already have versions ready for the upgrade date.
+- The status of EIP-8560 remains open: on Dec. 29, 2026, EconoTimes described it as in Last Call, with Jan. 7 only a proposed date, while the Foundation's blog speaks of a pause already scheduled.
+- It remains undefined whether the risk of forging BLS signatures is concrete; the blog describes it only as a future possibility.
+- There is still no information on whether exchanges and staking providers have already updated their clients.
+What's next
+- Anyone running a validator should have their consensus client updated before Jan. 7, 2027.
+- The validators' switch to post-quantum signatures, slated for Q1 2027, is the milestone the blog links to the reactivation of attester slashing.
+- The outcome of EIP-8560 also deserves attention: on Dec. 29, 2026, EconoTimes described it as in Last Call, with Jan. 7 only a proposed activation date.
+Sources
+This is not investment advice.
+Found an error? Tell the newsroomEditorial policy
+Share
+More news
+How we work
+- Every fact carries its source, with a link when there is one.
+- Official sources are flagged in the source list.
+- Updates and corrections stay at the top of the text, with the time.
+Editorial policy

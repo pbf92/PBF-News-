@@ -1,0 +1,14 @@
+URL: https://cryptonews.net/news/blockchain/33970850/
+TITLE: Two Claude subscribers sue Anthropic over alleged hidden device check in desktop app
+OUTLET: Cryptonews.net
+
+They allege that Anthropic put a hidden device-inspection module, called “Umber Finch,” into Claude Desktop through routine updates. According to the complaint, users got neither adequate notice nor a chance to consent.
+The module was part of a fraud-prevention test that ran from December 15 to December 27, 2026. The test reached less than 10% of personal accounts.
+The code could reportedly inspect hardware serials, TPM keys, disk encryption status, antivirus status, and VPN or proxy use. It could also take limited counts of keyboard and mouse events.
+Anthropic’s explanation
+Anthropic has said the module was meant to detect bulk creation of fake accounts. The company also acknowledged that the deployed code was “broader than the test required.”
+Similar device-check code was also found in Claude’s iOS and Android apps, so the scrutiny may extend beyond the desktop app.
+No class has been certified yet. For now, the case consists of two named plaintiffs and their allegations.
+Why it matters
+The lawsuit doesn’t dispute Anthropic’s right to fight fraud. It asks whether the company can do so by quietly reading device-level details from paying customers’ machines.
+Anthropic’s admission that the code went beyond what the test needed could complicate its defense. If the case reaches class certification, it could test how much notice companies owe users before their apps inspect their devices.
