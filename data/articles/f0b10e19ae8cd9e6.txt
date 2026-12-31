@@ -1,0 +1,63 @@
+URL: https://ppc.land/streaming-tv-app-targeting/
+TITLE: Streaming TV app targeting
+OUTLET: PPC Land
+
+Streaming TV app targeting is a buying control that decides which apps on a television screen may show an advertiser's ads. A buyer names the apps, then chooses a direction: include them, so that ads run nowhere else, or exclude them, so that ads run everywhere but there. It exists because an app is the television equivalent of a website. The app tells a buyer more about where a commercial appeared than any other signal that is present in most sales.
+The term belongs to Amazon's Display, Video and Audio campaigns, known until September 29, 2026 as Amazon DSP. A DSP, or demand-side platform, is the software through which advertisers buy ad space automatically. "Streaming TV" is Amazon's name for video ads shown inside streamed programmes on television sets, sticks and consoles. Other platforms offer the same control as app targeting, app lists or inventory lists for connected TV, usually shortened to CTV.
+How it works
+Every streaming ad sale starts with a bid request, a message describing the available slot. One field in that message carries the identifier of the app. The DSP compares it with the list attached to the line item, the unit of a campaign that holds the budget, bid and targeting. An excluded app ends the process before any price is offered. With an included list the logic runs the other way, and an app that is absent from the list receives no bid.
+In Amazon's software the setting can be applied by hand or through a spreadsheet. The spreadsheet route was rebuilt on December 23, 2026, and four columns now carry the instruction:
+- Streaming TV app targeting - include or exclude holds one word, Include or Exclude. A blank cell counts as Exclude.
+- Streaming TV apps lists single apps by ID or name, separated by semicolons.
+- Streaming TV app group ID targeting takes the numeric IDs of groups of apps that a buyer has saved for reuse.
+- Streaming TV app group names shows the name of each group. It is there for reading only, and changes typed into it are ignored.
+One line item has one direction. Apps and groups listed on the same row are either all included or all excluded, so a buyer who wants to run on a group of news apps minus one of them has to build a group that leaves that app out.
+Take a campaign for a new car. The agency has a contract with four broadcasters and wants a line item that spends only in their apps. It enters the four apps and sets the direction to Include. A second line item, meant for cheap reach, excludes the same four, plus a saved group of 60 children's apps. The two line items can then run at the same time and never bid for the same slot. Leaving the direction blank on the first row would reverse the plan, because the four contracted apps would become the only ones where the ads could not appear.
+Which identifier counts
+The weak point of any app list is the name of the app. A single service has a different identifier in each store. The free streaming service Tubi is com.tubitv on Android, 41468 on Roku and B075NTHVJW on Fire TV, and has other numbers on Samsung and LG sets. A list containing one of them misses the rest.
+IAB Tech Lab, the body that writes technical standards for online advertising, published guidance in December 2019 that asks sellers to use the identifier assigned by the store. Amazon repeats the rule for the companies that sell space through it: for television apps, sellers should follow the Tech Lab guidelines, according to its supply requirements.
+Google's Display & Video 360 handles the same problem in another way. It groups television apps under one connected TV heading, so that a search returns the versions from several stores, according to Google's help page. A line item there can hold up to 10,000 apps and web addresses. Google also warns that some media groups sell under a shared label, such as NBCU_STREAMING or OneFox, and that excluding the label does not exclude the apps inside it. Each has to be excluded by itself.
+From blocking to targeting
+Amazon's control began as a defensive one. Its spreadsheets had three columns labelled "Streaming TV app blocking", and exclusion was the only thing they could do. The December 2026 release replaced them. Files exported since then no longer contain the old columns, although a file that still has them is accepted, and the apps in it are excluded as before. When a row contains both versions, the new columns win.
+The change of name describes a change of use. Blocking answers the question of where a brand does not want to be seen. Including answers a commercial question, which is where the money should go. Amazon offers the new columns worldwide.
+Where it does not apply
+The type of sale decides whether the list has any effect. In a programmatic guaranteed deal, where price and volume are agreed in advance, the publisher applies the targeting on its side and the DSP offers none.
+Amazon's own documentation is less clear about space bought through outside exchanges. A page on campaigns with deals, last updated on November 2, 2026, contains a table that marks streaming TV app blocking as available for both Amazon Publisher Direct, its direct connection to publishers, and third-party exchanges. The text under the table says the opposite. According to that note, content targeting and app blocking "aren't applicable with third-party exchange streaming TV" and work only on Amazon's own streaming supply and on Publisher Direct deals. The page predates the December columns and has not been changed since.
+Domain lists are no substitute. Amazon states that a list of websites does not extend to apps, and that apps must be handled separately.
+Why buyers care
+Money has moved to streaming faster than information about it. A survey of 360 American advertising decision-makers, carried out between February 20 and March 13, 2026, found that 57% were highly confident in where their ads ran when they bought directly from a publisher or through a guaranteed deal. For the open exchange, where any qualified buyer can bid, the figure was 33%. Among those with little confidence in the open exchange, 48% said they could not verify the publisher or the source of the content.
+An app list closes part of that gap. It cannot say which programme was on, but it limits the possible places to a known set. That matters more in television than on the web, because programme data is so often missing: Peer39, a contextual data company, reported in March 2026 that only 40% of streaming bid requests carried usable information about the show.
+Limits and disputes
+An app identifier is a claim made by the seller. Fraud schemes exploit this by writing the identifier of a well-known app into requests that come from somewhere else. NewsJunkie, a scheme that the security company HUMAN disrupted in July 2026, forged device, app and address details and produced close to two billion false requests a day for a single seller at its peak. An include list does not stop such traffic. It may attract it, since the apps on the list are the ones worth imitating.
+The defence is to check the seller as well as the app. Publishers can post a file called app-ads.txt that names the companies allowed to sell their space. IAB Tech Lab called on buyers in December 2026 to check that file before each bid. In one scheme known as Mayfly, 77% of the impressions with supply chain information came from sellers that the imitated app had not authorised.
+Scale is the second cost. Every app left off an include list is audience that the campaign cannot reach, and a short list pushes the same ad at the same homes. Exclude lists have the reverse problem. They grow old, because new apps appear every week and are eligible until somebody adds them.
+Not the same as
+- Content targeting selects by genre or rating, whatever the app. Amazon offers it as a separate setting.
+- Content title targeting would select a single programme. Most platforms report titles more readily than they sell by them.
+- Mobile app targeting applies the same idea to phones and tablets. In Amazon's spreadsheets it has its own columns.
+- An inclusion list is the general term for any list of approved places, most often websites.
+Recent developments
+The spreadsheet change arrived in a month when Amazon also opened more data about sellers. A new query in its programming interface names the companies that own the apps, sites and streams on sale, and sorts supply into third-party exchanges, Amazon's own properties and Publisher Direct. A buyer can therefore look up the owner of an app before deciding to include it. What remains missing is a public statement from Amazon on whether the include option works on outside exchanges, where the 2026 survey found the least confidence.
+Timeline
+- December 2019: IAB Tech Lab publishes guidance on store-assigned identifiers for television apps
+- September 2020: The guidance is extended to Philips sets
+- April 2024: The Media Rating Council adds false television app identifiers to its invalid traffic guidance
+- March 2026: Peer39 reports that 40% of streaming bid requests carry usable programme information
+- July 2026: HUMAN disrupts the NewsJunkie scheme, which forged app details
+- September 29, 2026: Amazon DSP is renamed Display, Video and Audio
+- December 2, 2026: IAB Tech Lab asks buyers to check app-ads.txt before bidding
+- December 23, 2026: Amazon replaces its app blocking columns with columns that include or exclude
+Related PPC Land coverage
+- Explaining app bundle ID - The identifiers behind every app list, with examples by store.
+- Explaining content title - Why programme information is missing from most streaming sales.
+- Explaining inclusion list - The wider practice of buying only from approved places.
+- IAB: 43% of CTV buyers doubt where their ads actually ran - Confidence in placement by type of sale.
+- HUMAN Security kills NewsJunkie CTV fraud scheme hitting 2 billion bids daily - How false app details entered the market.
+- Check it twice: IAB Tech Lab wants CTV buyers to enforce fraud standards - The checks that sit beside an app list.
+- Amazon's DSP API now names the companies behind the apps, sites and streams - Ownership data for the supply on sale.
+Summary
+Who. Advertisers and agencies set it in a buying platform. Publishers and app stores supply the identifiers it depends on.
+What. A list of television apps attached to a line item, with one instruction to include or to exclude them.
+When. The list is checked against every bid request before an offer is made. Amazon added the include direction to its spreadsheets on December 23, 2026.
+Where. In Amazon's Display, Video and Audio campaigns under this name, and in other platforms as connected TV app targeting. It has no effect in programmatic guaranteed deals.
+Why. The app is the most reliable description of where a streaming ad appeared, and programme data is often absent.

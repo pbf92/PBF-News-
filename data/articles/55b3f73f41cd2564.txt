@@ -1,0 +1,24 @@
+URL: https://cryptobriefing.com/openai-codex-bug-sent-user-code-servers/
+TITLE: OpenAI says Codex bug sent user code to its servers since June
+OUTLET: Crypto Briefing
+
+The desktop app shipped local Git diffs to OpenAI even when users had switched data collection off.
+OpenAI has acknowledged that its Codex app was sending users’ unfinished code to the company’s servers with every message, including for users who had explicitly turned data collection off.
+OpenAI says the bug is fixed and that the captured code was not used. For a tool that runs inside developers’ codebases, that is an awkward thing to have to say.
+What went wrong
+The problem was in the Codex desktop application. It involved Git diffs, the record of what a developer has changed in their files since the last saved version.
+OpenAI disclosed the issue on December 31, 2026. The bug dated back to June 2026, so the transmissions ran for roughly half a year.
+The code path that handled Git diffs bypassed the analytics controls meant to respect a user’s privacy choices. The opt-out switch worked for everything except the part involving the actual code.
+The diffs covered both finished and unfinished work. In-progress changes, the messy drafts developers rarely want anyone seeing, were leaving local machines.
+The news moving money, markets, and the world, before your day starts.
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+The issue came to light through user reports, including a GitHub issue indicating the behavior could be reproduced in recent builds.
+OpenAI’s response
+OpenAI says it disabled the feature that sent the diffs. It also made server-side changes so those events are discarded.
+The company says the data collected during the affected period was not used for model training or any other purpose. That claim has not been independently verified.
+OpenAI also announced an audit of its documentation and transparency around analytics and privacy settings.
+Why it matters
+When an opt-out fails silently, the bigger problem is what it says about the rest of the app. Users have less reason to believe any other setting is doing what it claims.
+For companies with proprietary codebases or compliance obligations, the questions are practical. They will likely want to know what was sent, how long it was retained, and whether the server-side discard covers data already received.
+The documentation audit is the next thing to watch. Developers will be checking whether it produces clear, verifiable statements about what Codex sends and when.
+Disclosure: This article was edited by John Chen. For more information on how we create and review content, see our Editorial Policy.

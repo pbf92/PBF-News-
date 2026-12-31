@@ -1,0 +1,78 @@
+URL: https://ppc.land/google-had-a-christmas-break-in-code-for-two-gemini-models-was-copied/
+TITLE: Google had a Christmas break-in. Code for two Gemini models was copied
+OUTLET: PPC Land
+
+Google today said an attacker broke into one of its cloud testing environments on December 24 and 25 and copied code from two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The company disclosed the theft in a short blog post signed by Heather Adkins, VP of Security Engineering, and Chris Betz, chief information security officer of Google Cloud. Its parent company, Alphabet, reported the same incident to the US markets regulator in a Form 8-K, under the heading "Material Cybersecurity Incidents."
+Neither document says whether the trained models themselves were taken. That is the largest question left open.
+In Short
+Someone got into a Google test system over Christmas, using a weakness tied to an employee's login credential, and left with copies of code from two Gemini models. Google says it found no sign that customer, user or training data was touched, and its products are running as usual, so nothing changes today for people who use Search, Gemini or Google's ad tools. What you can't tell yet is how serious the loss is, because Google hasn't said what "code" covers or who took it.
+What Google says happened
+The account is brief. Google describes "a cyber intrusion into a standalone cloud testing environment hosting Gemini models." The word standalone suggests a system kept apart from the ones that run its products, though the post does not describe the setup further.
+As for the way in, "the attacker exploited a vulnerability involving an employee credential," according to Google. A credential is whatever proves identity to a computer system: a password, a security key, a digital token. The post does not say which kind was involved, whether it was stolen, or what the vulnerability was. It does say there are no signs of insider involvement.
+The attacker used that access "to obtain copies of code from versions of two widely available AI models," according to the post. Google's security teams then blocked the access. Law enforcement is involved, and the attacker has not been identified publicly.
+The wording of the denials is careful. "No signs" and "no indication" describe what investigators have found so far, four days after the second day of the intrusion.
+Code is not the same as the model
+An AI model has two main parts. Its code sets out the structure: how the system is built and how data moves through it. Its weights are the parameters, the numbers a model learns during training, which is the expensive stage. With only the code, a rival would have a blueprint. With the weights as well, plus enough computing power, it could run a working copy.
+Google draws the same line in its own guide to AI development, which describes model code as what "defines the model's architecture" and treats weights separately. Today's post uses only the word code. The regulatory filing does the same, and the word weights appears in neither.
+The distinction matters for safety too. In a February 2025 post on its safety framework, Google DeepMind explained why model weights need protecting: "access to model weights allows removal of most safeguards." On December 27, two days after the intrusion, Google DeepMind said it was adding filters to Carbon to stop it from helping anyone break common encryption. Whether anyone outside Google could now run a version of Carbon beyond the reach of such controls depends on an answer the company has not given.
+Reuters, which asked Google for comment and did not immediately get a reply, noted that the company had not detailed the scope of the theft. The news agency called it one of the first disclosed thefts of AI technology from a major Silicon Valley company.
+Two models already in daily use
+These were not laboratory projects. Google released both to the public in November, and both reached Search.
+Carbon had an unusual start. Before opening it to paying developers, Google gave it to a set of cybersecurity defenders. Hydrogen has since been overtaken in one place: on December 18, a newer model called Helium replaced it in the Gemini app for paying subscribers, according to The Next Web.
+Google's post says the attacker reached "versions of" the two models. It does not say whether those were the versions the public uses.
+What the regulatory filing adds
+The filing closely follows the blog post. Its importance lies in the section Alphabet chose.
+Item 1.05 of Form 8-K is where US-listed companies report cyber incidents they consider material, meaning important to investors. The deadline is "within four business days of the registrant determining that a cybersecurity incident is material," according to the Securities and Exchange Commission. The clock starts with that decision, not with the discovery of the break-in. In May 2024, a senior SEC official encouraged companies with minor or undecided cases to report them under a different section.
+Yet the filing itself never explains the choice. Outside the heading, the word material does not appear. Alphabet gives no cost, no expected effect on its results and no statement on whether that effect is still being assessed. Kent Walker signed the document as corporate secretary.
+A year of attempts to copy Gemini
+Theft is one way to obtain a model. Another is to question it at length and train a second system on the answers, a practice known as distillation. In its post, Google says it has seen "a number of attempts to access, distill, or exfiltrate code of AI models" from itself and other AI companies.
+One such attempt came to light in February, when Google described a campaign of more than 100,000 prompts designed to copy the way Gemini reasons. Its systems caught that one in real time, according to Google. Lawmakers have since taken up the subject: a bill the US House passed 331-0 on December 21 would create a public list of those who extract the abilities of closed AI models on an industrial scale.
+Google is not alone this week. On December 27, the French AI company Mistral said a "security incident" had affected a limited number of the sandboxes where its researchers test models, according to a Reuters report. Stolen credentials were revoked and the affected systems shut down. Two companies, two test environments, and credentials in both accounts. Reuters could not establish whether the incidents are related, and Google's post does not mention Mistral.
+The defenses Google lists
+Against such attempts, Google says it combines three measures:
+- Automated detection.
+- "Anti-distillation sampling," which the post names but does not explain.
+- "Rapid account enforcement," also left without detail.
+These sit alongside "the layered controls of Google's Secure AI Framework (SAIF)," according to the post. None of the three is described as having failed or worked in the December case.
+Google has written in more depth about protecting its frontier models, the most capable class of AI system. In April, version 3.1 of its Frontier Safety Framework raised the recommended security level for models that could give serious help in areas such as cyberattacks. The measures it lists as possible include teams dedicated to insider risk, identity checks for staff with sensitive access, and round-the-clock incident response. Today's post does not say what level of protection the testing environment had.
+Why it matters for marketing
+No advertiser or publisher data is reported as exposed, and the post does not mention Google Ads, Analytics or Merchant Center by name. The connection is indirect. Gemini models write the AI answers in Google Search, and those answers affect which sites are cited and how much room remains for links and ads. The code copied over Christmas belongs to two of them.
+The entry point will also sound familiar to agencies. Google warned its cloud customers in March that long-lived credentials remain a top security risk, and in May it told advertisers that passkeys would be required for sensitive actions in Google Ads from July 15, such as changing who can access an account. Less than ten months after the first of those notices, a credential features in Google's own incident report.
+What is still unknown
+Google does not say how much code was copied, how long the attacker was inside, when the intrusion was detected, or whether a government is suspected. It promises to keep sharing threat intelligence and strengthening its defenses, but gives no date for a further update on this case.
+Key facts
+- Source: "Unauthorized exfiltration from a testing environment", Google blog, December 29, 2026
+- Authors: Heather Adkins, VP, Security Engineering, and Chris Betz, CISO, Google Cloud
+- Regulatory filing: Alphabet Inc. Form 8-K, Item 1.05, "Material Cybersecurity Incidents," date of report December 24, 2026, signed December 29, 2026
+- Dates of the intrusion: December 24 and 25, 2026
+- Models affected: Gemini 4 Hydrogen and Gemini 4 Carbon
+- Entry point: A vulnerability involving an employee credential
+- Model weights: Not mentioned in either document
+- Financial impact: Not stated
+- Security framework cited: Secure AI Framework (SAIF)
+Timeline
+- February 4, 2025 - Google DeepMind writes that access to model weights allows most safeguards to be removed
+- February 2026 - Google describes a campaign of more than 100,000 prompts aimed at copying Gemini's reasoning
+- March 3, 2026 - Google Cloud warns customers about long-lived credentials
+- April 17, 2026 - Version 3.1 of the Frontier Safety Framework raises recommended security levels
+- July 15, 2026 - Start date Google set for requiring passkeys for sensitive actions in Google Ads
+- November 10, 2026 - Gemini 4 Carbon opens to paying developers and AI Ultra subscribers
+- November 12, 2026 - Gemini 4 Hydrogen reaches all Google Search users
+- December 18, 2026 - Helium replaces Hydrogen in the Gemini app for paying subscribers
+- December 21, 2026 - US House passes a bill that includes penalties for large-scale model extraction
+- December 24 and 25, 2026 - Attacker enters a Google testing environment and copies code from the two models
+- December 27, 2026 - Google DeepMind announces encryption-related safeguards for Carbon; Mistral discloses a security incident in its research sandboxes
+- December 29, 2026 - Google publishes its account and Alphabet files the Form 8-K
+Related PPC Land coverage
+- Google Search gains Gemini 4 Hydrogen for all users, not just subscribers - How one of the two affected models became available across Search.
+- Gemini 4 Carbon reaches AI Mode for $99.99 Ultra subscribers only - The release terms, prices and Search role of the other.
+- Google tells Gemini not to pick the internet's locks. The rule comes later - The filters announced for Carbon two days after the intrusion.
+- Google raises security to level 2+ for 3 types of dangerous AI capability - The framework that sets out how Google intends to protect its most capable models.
+- House votes 331-0 to make China seek a US license to rent AI chips - The bill that treats industrial-scale copying of AI models as a sanctions matter.
+- Google Cloud warns users: your API keys and service account credentials are at risk - Google's March advice to customers on credentials.
+Summary
+Who: Google and its parent Alphabet, an attacker who has not been identified, and law enforcement agencies that Google does not name.
+What: An intrusion into a standalone cloud testing environment in which code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon was copied. Google reports no signs of tampering, insider involvement or access to customer, user or training data.
+When: The intrusion took place on December 24 and 25, 2026. Google and Alphabet disclosed it on December 29, 2026.
+Where: In a Google cloud testing environment whose location is not given. The disclosure came through Google's blog and a filing with the US Securities and Exchange Commission.
+Why: The attacker's motive is unknown. Google says AI companies face repeated attempts to access, distill or copy their models, and Alphabet reported the case under the head

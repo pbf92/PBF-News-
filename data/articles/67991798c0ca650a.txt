@@ -1,0 +1,38 @@
+URL: https://nebius.com/blog/posts/token-factory-2026
+TITLE: We took three open models live in one week
+OUTLET: Nebius
+
+A little over a year ago, in November 2025, we launched Nebius Token Factory. We built it so teams could choose an open model, adapt it to their data, and run it in production while we managed the infrastructure.
+Over the next year, the mix of work arriving at inference providers changed. In the week of December 1, 2025, open-weight models handled 31% of tokens on OpenRouter. By the week of November 23, 2026, that share had climbed to 78%. OpenRouter also attributed a growing share of tokens to agents, up from about a fifth in December 2025 to 79% in November 2026.
+Those two shifts shaped our first full year. We worked with labs to serve new open-weight models on release day. And we changed how we served them to cut the time agents spent waiting between steps. Try it for yourself on Nebius Token Factory.
+We took three open models live in one week
+Early in 2026, we added MiniMax M2.1, Kimi K2.5, GLM-5, and NVIDIA Nemotron 3 Super. In July, we brought Moonshot AI’s Kimi K3 to Token Factory on release day.
+In one week in October, we served three open-weight models from US labs on their respective release days. Developers could try all three through the same OpenAI-compatible API.
+Reflection’s Beam let developers adjust how much reasoning to spend on a bug. Meta’s Muse Spark Open could read a screenshot of a broken interface alongside the code that produced it. NVIDIA’s Nemotron 3.5 Super VL could interpret a web page’s layout. Thinking Machines Lab’s Inkling-2-Small followed in November.
+Choosing a model was only part of the decision. With Dedicated Endpoints and Custom Weights Hub, teams could deploy their own weights and choose the GPUs, region, and capacity that suited their product.
+Why AI teams chose Token Factory for managed inference
+As agents took off, a single user request could trigger a chain of model calls. When each step depended on the last, even small delays added up. At Nebius, we worked with AI teams to find where those delays mattered most.
+Hark Pro could work across browser tabs on a computer in the cloud. To book a flight, it had to read the search results, choose a fare, and open the details before it could check the baggage rules. Hark chose Nebius Token Factory to keep the time between steps short.
+The deadline was different for Lightfern’s email assistant. Its suggestion had to arrive before you typed the words yourself. A Nebius engineer worked alongside Lightfern’s team to tune the endpoint for long email threads and replies of just a few words. That left Lightfern’s engineers free to focus on the writing experience.
+We also looked at how often agents sent the same instructions and files back to the model. Could we skip the work of reading them again?
+In a February experiment with a coding agent, a single new line of test output could follow pages of familiar code. We routed each request to the model replica that had cached the most matching text, unless it was too busy. The agent finished sooner on the same hardware.
+In October, we introduced cached token pricing. Our cookbook example showed how much of each request came from the cache when developers reused the same system prompt.
+We used smaller models to speed up replies
+Caching helped us cut the time it took to read a prompt. To generate replies faster, we used speculative decoding on Token Factory. A smaller model drafted several tokens ahead, and the main model checked them together. The more tokens it accepted in a row, the fewer passes it needed.
+The closer the training examples were to the task, the easier it was for the draft model to predict what came next. A draft model trained on general text could struggle to predict the next line of a Go function. Teams building coding assistants had a better source of examples in their own inference logs.
+In May, we launched Data Lab to turn inference logs into training datasets. In June, Custom Speculator Training let teams train a draft model on those examples and deploy it alongside the main one. In July, we published SlimSpec, our research on lowering the cost of those predictions while keeping the full vocabulary.
+How we shared GPU time across agents
+On Token Factory, we had to keep one agent’s long prompt from holding up another agent mid-sentence. That meant finding room in GPU memory for more conversations and deciding which GPUs would handle each step.
+Our team grew along with that work. In May, Nebius announced that engineers and researchers from Clarifai would join us and that we’d agreed to license its inference and compute orchestration technology. In June, we acquired Eigen AI, whose engineers specialized in model optimization.
+In October, our Applied AI team contributed MoNE support to vLLM. By shrinking parts of a mixture-of-experts model, MoNE freed up GPU memory for more sessions. Our GLM-5.2 experiments explored how to preserve accuracy in the process.
+In December, we ran Kimi K3.1 Pro on NVIDIA Vera Rubin NVL72. One group of GPUs read incoming prompts while another generated replies already in progress. As more users joined, we shifted GPUs between the two jobs.
+On SemiAnalysis’s AgentX benchmark, that setup delivered more total throughput per megawatt of provisioned power than the published NVIDIA GB200 NVL72 reference at matched per-user speed (P90).
+What our benchmarks left out
+Our Vera Rubin benchmark measured how quickly we could serve tokens. For a developer waiting on a bug fix, the clock kept running after the last token. The patch still had to pass tests and get through review.
+At AI Engineer Europe in London, we shared lessons from evaluating coding agents. We discussed how to choose models for agents at PyData Amsterdam. At Builders & Brews with Tavily and Nebius Build Week in Berlin, we saw what developers built with those models.
+In December, we reviewed two years of NeurIPS papers. Among the papers we sampled on agents and tool use, evaluation had overtaken multi-agent systems as the most common topic.
+What we’re asking going into 2027
+If two coding agents tackled the same backlog with the same tests and deadline, which would cost less per fix? To find out, we’d add up the cost of every model call, including retries, and divide by the number of fixes that passed the tests on time.
+An agent could use more tokens and still cost less per fix if it solved more problems. And if it wrote a patch in minutes but the review took all afternoon, we’d know where to look next.
+Thanks to everyone who shared a workload, reported a failure, or showed us what they built with Token Factory this year.
+Building an agent? Talk to the Token Factory team about where it slows down and what it costs to finish a task.

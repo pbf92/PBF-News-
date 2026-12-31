@@ -1,0 +1,25 @@
+URL: https://thenewstack.io/gemini-flash-price-doubles/
+TITLE: Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month
+OUTLET: The New Stack
+
+Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month
+Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday. Under this revised pricing, developers will pay $1.50 per million input tokens, with price increases across other inference services as well.
+…the company disclosed that the introductory rates would expire at the end of the year.
+Lest we forget, we were told this when Gemini 3.8 Flash launched in September. At the time, the company disclosed that the introductory rates would expire at the end of the year. Either way, that price hike could add tens of thousands of dollars to monthly inference costs for engineering teams that rely on Google’s most capable Flash model.
+Doubled rates hit coding agents
+A coding agent troubleshooting a failed CI build might consume 200,000 uncached input tokens and 20,000 output tokens across dozens of model calls. At Friday’s rates, the cost of that fix would double.
+For an engineering team running 10,000 such tasks a day, the additional 22.5 cents per build translates to another $67,500 in monthly inference costs; making the total $135,000 in 30 days.
+For an engineering team running 10,000 such tasks a day, that amounts to an additional $67,500 a month in inference costs.
+There’s little financial incentive to revert to Gemini 3.6 Flash, either. Google charges the same rates for both models.
+Caching cushions the cost
+Undoubtedly, with double the input tokens, there will be greater financial motivation to limit how often coding agents resubmit the same information to a model. An agent could send the same context to Gemini multiple times before eventually completing that single task.
+Google’s context caching will retain its 90% discount on standard input rates after Friday’s price hike, effectively doubling the savings for developers. Reusing a million input tokens will save $1.35, up from 67.5 cents, before any applicable storage fees.
+Batch and Flex alternatives
+But here’s some good news: Google’s Batch API will retain its 50% discount, making those new rates to match what developers have paid for standard inference.
+Its target turnaround time of 24 hours makes it better suited to independent workloads such as repository-wide code reviews than debugging sessions in which each successive prompt depends on the result of a previous tool call.
+The company targets response times of one to 15 minutes and offers capacity on a best-effort basis.
+Developers who are willing to tolerate slower responses may have another option in Google’s Flex inference tier. The reason being, it offers the same token pricing as batch processing through synchronous requests. The company targets response times of one to 15 minutes and offers capacity on a best-effort basis.
+DeepSeek undercuts Gemini Flash
+Additionally, starting January 1, DeepSeek’s flagship open-weight model, V4 Pro, will cost less per token than either of Google’s two Flash models. That could mean at peak hours, DeepSeek will charge $1.32 per million uncached input tokens and $3.96 per million output tokens for V4 Pro, compared with 30 cents. And $1.20 for V4.1 Flash.
+For the same 45 cents it would cost to troubleshoot a failed CI build with Gemini 3.8 Flash, developers could afford roughly 31% more tokens with DeepSeek V4 Pro and more than five times as many with V4.1 Flash. z, assuming the same proportion of input and output tokens.
+Learning Path

@@ -1,0 +1,29 @@
+URL: https://casrai.org/news/chatgpt-app-sent-code-changes-openai-analytics-off-bug-since-june-2026
+TITLE: OpenAI admits its AI coding app sent users’ code changes to its servers with analytics off after June bug
+OUTLET: CASRAI
+
+OpenAI said on 31 December 2026 that a bug it shipped in June made its Codex app send users’ local code changes to its servers even when analytics was turned off. Tibo Sottiaux, who works on Codex and ChatGPT at OpenAI, said the feature is now disabled and the servers discard the data. The admission came hours after two published tests caught the desktop app doing it.
+In one test, typing “hi” was enough to send three files. One held invented passwords.
+A greeting sent files that nobody had mentioned
+The security company Mooth tested the ChatGPT desktop app on a Mac with invented files in a Git repository, the folder format that programmers use to track versions of code. It had switched off model training in the account and analytics in the Codex settings file. The app then sent changes that had not been committed, meaning not yet saved to the project’s history. It also sent new files that Git had not been told to ignore.
+Mooth found that the app could collect up to 256 files and send up to 1 MiB of readable text per turn. It found no filter for passwords or keys. In later turns the app also sent files created in another program while the chat was open.
+A developer using the name jimmykane reported the same behaviour on OpenAI’s GitHub page earlier the same day, after tests on Linux on 30 December. Four requests carried the event, and each was accepted by OpenAI’s server. Invented keys in the formats used by OpenAI, GitHub, AWS and Google arrived complete. A file that Git was set to ignore was not sent.
+OpenAI says the data went unused and was not used for training
+Sottiaux wrote that the code handling these changes “took a different path from the rest of our analytics and missed the relevant checks”. He called it “a pretty unfortunate mistake”.
+He made two assurances. The first is that the data “reaches the servers, after which it goes unused”. The second is that the training opt-out is enforced on the server, whatever the app sends, and that OpenAI confirmed it was respected here. Mooth’s test cannot confirm or contradict either point, because it saw only what left the computer.
+The post does not say how many users were affected, how long the received code was kept, or whether it will be deleted.
+The code appeared on 2 June, and its reach grew twice by mid-July
+CASRAI compared versions of OpenAI’s Codex extension for the VS Code editor, which stay available for download and carry the same version numbers as the desktop app. We searched the Linux packages for the name of the event and of its data fields.
+The first date matches OpenAI’s account of a bug shipped in June. The July field, called session_start_diff, is the one that carried all three of Mooth’s test files after the word “hi”. Finding the code in the extension does not show that the extension sent anything. Both tests were done on the desktop app.
+An auditor had described the gap in November
+The problem was public for more than five weeks before OpenAI acted. On 23 November, Denis Vaulin published an audit of the Codex desktop app. It named the event and the 1 MiB limit, and said the code checked neither the training setting nor the analytics setting. His own log showed a capture attempt on 5 November that failed. The Linux tester credits Vaulin and Oleksii Mai with finding it first.
+Which accounts and modes were exposed
+Exposed, according to Mooth: people signed in to the desktop app with Free, Plus, Pro or Team accounts, unless the workspace had zero data retention.
+Not exposed, according to Mooth: Enterprise accounts with zero data retention, the separate Codex command-line tool, and the desktop app used with an API key.
+Mooth’s list does not mention ChatGPT Edu, the version sold to universities. The code it quotes tests whether an account has zero data retention, not which plan it is on. A university can therefore ask OpenAI two things: whether its workspace had that status between June and December, and what happened to any code received.
+Researchers who used the app inside a repository can run the command git status, which lists uncommitted and untracked files. It shows only today’s state, not what was there in earlier sessions. Mooth’s examples of files that could have been swept up include scratch data exports, private certificates and service account keys.
+OpenAI promises a list of what it collects
+Sottiaux said OpenAI will audit the app for other gaps and publish the list of analytics it means to collect when the setting is on. He gave no date. The stated aim is that users can disable all collection “outside of what’s strictly necessary for the normal functioning of the agent”.
+Full access: large monthly usage, up to 10 source passages behind each answer, and MCP and API access for Claude Code, Codex and other CLIs. Cancel any time.
+An AI assistant for research: funder rules, compliance, methods and publishing. It links the sources behind its answers and labels answers that come from a web search.
+Answers draw on CASRAI's dictionary, comparisons and news plus the federal and funder documents we index: Federal Register, Grants.gov, Regulations.gov and UKRI.

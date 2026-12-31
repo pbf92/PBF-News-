@@ -1,0 +1,73 @@
+URL: https://ppc.land/consent-screen/
+TITLE: Consent screen
+OUTLET: PPC Land
+
+A consent screen is the page that appears between clicking "Connect" in one program and being connected. It belongs to the company that holds the account, such as Google, Amazon or Microsoft, and it says which outside application is asking, what it wants to do and as whom. If the person agrees, the application receives a key. If not, nothing happens. The screen exists so that software can be given access to an account without being given the password.
+In advertising it is met whenever a reporting dashboard, a bidding tool or an assistant based on artificial intelligence is linked to an ad account. The click takes two seconds and may open every campaign a person can reach for years. Few decisions in a marketing department are made so quickly and last so long.
+What the page has to say
+The mechanism behind it is OAuth, the open standard for lending access. It prescribes that the owner of the data be asked, but leaves the design of the page to each platform. Four elements are found on nearly all of them.
+- The application's name and logo. They are supplied by the developer, which is why platforms check them.
+- The account. The person sees which login is being used, a detail that matters to anyone with several.
+- The permissions. Technically these are called scopes, short codes sent with the request. The platform translates them into a plain sentence, for example that the application will be able to see, edit, create and delete Google Ads accounts and data.
+- Two buttons. Allow and Cancel, or words to that effect.
+A link to the developer's privacy policy usually completes the page. What is seldom shown is how long the permission will last.
+Behind the click
+- A marketer clicks "Connect Google Ads" in a dashboard.
+- The dashboard sends the browser to a Google address with its own identity, the scopes it wants and the address to return to.
+- Google asks the marketer to sign in, if necessary with a second factor.
+- The consent screen appears.
+- On approval the browser is sent back with a code that works once and for a few minutes.
+- The dashboard's server exchanges the code for an access token, which opens the account for about an hour, and often a refresh token, which obtains new ones.
+The dashboard never sees the password, and the marketer never sees the tokens. The screen is the only moment at which a person takes part. Everything afterwards happens between machines.
+A request can be written so that the screen appears only once, or again on each connection. If a developer later wants an additional permission, the user has to be asked again.
+The developer's side
+For a developer the consent screen is something to be configured. In Google's console it involves the name, the logo, the support address, the list of scopes and the type of audience, which is Internal for a company's own staff or External for everyone.
+An external application starts in Testing. Only named test users, at most 100, can approve it, and their permission lapses after seven days. To leave that state the developer sets it to "In production" and, for most purposes, passes a review. Brand verification checks the name, the logo and the ownership of the website. Permissions that Google calls sensitive or restricted, reading Gmail for example, require a longer examination.
+Until the review is complete, users of an application that asks for such permissions see a warning that Google has not verified it, and have to click through an extra page to go on. No more than 100 new users in total can do so, a count that cannot be reset.
+Advertising has raised the value of that check. In July 2026 Google offered developers whose brand was verified a decision on access to its advertising interface within hours instead of five working days. In September it began to tie the level of access to the project that owns the consent screen.
+Reach and duration
+What the marketer approves is usually wider than it looks, for three reasons.
+Scopes are broad. Google Ads has one for everything. A tool that only prints reports asks for, and receives, the same right as one that doubles budgets. X, by contrast, separates reading from writing in the connection it opened in August 2026.
+The person is the limit. The application can reach whatever the approving user can reach. At an agency that may be the accounts of 40 clients.
+There is no closing date on the page. Permission given on a Tuesday afternoon can still be in force when the person has left the company.
+Amazon has narrowed the second of these. Since December 21, 2026 its page has offered a choice between all current and future accounts and a selection of up to 100. Approvals given earlier remain as they were.
+From a password box to a page
+Before OAuth, a service that wanted to import someone's contacts asked for the password of the email account and logged in as that person. The first version of the standard, published in October 2007, replaced the box with a visit to the account's owner and a question. The second, in October 2012, introduced scopes, so that the question could be specific.
+The screens grew stricter after abuse. In May 2017 an application calling itself Google Docs asked people for access to their mail and contacts, and passed itself on to everyone in the address book. It was a real Google page with a false name on it. Google said that fewer than 0.1 percent of Gmail users were affected. Google then began to review new applications and to show warnings. Facebook tightened its own permissions in the spring of 2018, after data on up to 87 million people had reached the consultancy Cambridge Analytica through a quiz app.
+When the page is the trap
+The attack now has a name, consent phishing. A message invites the victim to open a document or claim an advertising credit. The link leads to a genuine page of Microsoft or Google, with a genuine padlock, on which a hostile application asks for permission. No password is stolen. A changed password does not help afterwards, since the key was issued with the owner's approval and has to be withdrawn separately.
+Companies respond by taking the decision away from individuals. Administrators of Google Workspace and Microsoft 365 can allow only listed applications or require their own approval first. That creates a delay for a marketing team that wants to try a new tool, and it is the point of the exercise.
+There is a quieter objection. Researchers have long found that people click through notices they meet often. A page that lists nine permissions in small type may satisfy the standard and inform nobody. The person who approves is also not always the person who bears the risk: an account manager agrees on behalf of a client who never sees the page.
+Not the same as
+- Cookie banner. Asks a visitor for permission to store and use personal data under privacy law. It concerns the website's own conduct and issues no key. Google's consent mode belongs here as well.
+- Login page. Establishes who somebody is. The consent screen comes after it and establishes what a program may do.
+- App permission on a phone. The system's question about the camera, the location or tracking. It governs a device and not an online account.
+- Account link request. An invitation between two businesses' accounts, for example an agency and an advertiser. It needs a yes from each side.
+Recent developments
+The newest applicants are assistants. When an AI agent is connected to an advertising platform, the same page appears, but the program that receives the key decides for itself what to do with it. Meta lets developers connect such agents through Facebook Login for Business, and X allows a single live permission for each pair of application and user.
+The person in front of the screen is being checked more closely too. Since August 5, 2026 Google has been introducing a rule under which a passkey, a login tied to a device, is needed before a new long-term key for its advertising interface is issued. Existing connections go on without one. A page once designed to spare people the sharing of passwords has thus become the place where the strongest proof of identity is asked for.
+Timeline
+- October 2007: OAuth 1.0 replaces password sharing with a request for approval
+- October 2012: OAuth 2.0 introduces scopes
+- May 3, 2017: A false Google Docs application spreads through a genuine consent page
+- March 2018: The Cambridge Analytica case leads Facebook to restrict application permissions
+- January 2022: Amazon Ads adds a list of the applications with access to an account
+- July 7, 2026: Google links brand verification to faster approval for its advertising interface
+- August 5, 2026: A passkey becomes necessary for new long-term keys to Google Ads
+- August 24, 2026: X opens a connection for AI agents with separate read and write permissions
+- December 21, 2026: Amazon lets advertisers choose the accounts they share
+Related PPC Land coverage
+- Explaining OAuth - The standard behind the page.
+- Amazon advertisers no longer have to hand ad software every account - A consent page with a new choice.
+- Google cuts Ads API review time to hours with brand check - Why developers verify their brand.
+- Google drops developer tokens from Ads API access decisions - Access tied to a cloud project.
+- X Ads MCP gives Grok and Claude Code 23 tools to run ad campaigns - Permissions divided into reading and writing.
+- Facebook Login gains one-tap sign-on on Android and web in open beta - Meta's route for people and agents.
+- Amazon's agency handshake can now start from either side - Permission between two companies.
+- Explaining passkey - The login now required for new Google Ads keys.
+Summary
+Who. The platform shows the page, a developer configures its content and a user, often an employee acting for a client, decides.
+What. A page listing the application, the account and the permissions requested, with a choice to allow or refuse.
+When. Part of OAuth since 2007, with narrower permissions since 2012 and stricter reviews since 2017.
+Where. On the platform's own address, between the login and the return to the outside application.
+Why. Programs need access and passwords should not be shared. The page puts a person's decision between the two, and is only as good as the attention paid to it.
