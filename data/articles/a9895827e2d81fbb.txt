@@ -1,0 +1,67 @@
+URL: https://ppc.land/lovehoneys-packaging-is-discreet-its-website-was-not-lawsuit-says/
+TITLE: Lovehoney's packaging is discreet. Its website was not, lawsuit says
+OUTLET: PPC Land
+
+Three customers of Lovehoney, the sex toy retailer, have sued the company over the advertising and analytics code on its US website. The class action complaint, filed on December 30, 2026 in federal court in Houston, says lovehoney.com told Google, Meta, Microsoft, Reddit and the analytics firm Contentsquare which products people looked at, put in their carts and took to checkout.
+The plaintiffs appear only as C.W., J.K. and N.S. According to the complaint, Lovehoney promises "discreet packaging" but never asked permission to pass on what was inside the box. These are allegations. No court has tested them, and none of the five technology companies is being sued.
+In Short
+Three people who bought sex toys from Lovehoney say its website quietly reported their shopping to big advertising companies, and that sex toy ads followed them around afterwards. The case matters to any shop selling something private, because the code involved is the same code used by stores that sell shoes and sofas, and a judge in a similar case ruled in July that sex toy shopping deserves more protection than ordinary browsing. Nothing has been proven, and the lawsuit's own screenshots are stronger against some of the five companies' tools than others.
+Who is suing, and what they bought
+The plaintiffs live in three different states. All three say they were logged in to accounts with several of the technology companies when they shopped.
+The last two rows for N.S. rest on a reading of the filing. In that section, the complaint gives those details under J.K.'s initials, which looks like a drafting slip.
+The defendant is Lovehoney Group US Retail, LLC, a Texas company with its main office in College Park, Georgia. It is part of an international group that also owns the Womanizer and We-Vibe brands. In November, the private equity firm TDR Capital agreed to buy a majority stake in the business, subject to approval by regulators.
+How the tracking allegedly worked
+A tracking pixel is a small piece of code that reports what happens on a page to another company. According to the complaint, the process ran as follows:
+- The shop installs the code. Lovehoney added tools from all five companies to its website, in return for advertising and measurement services.
+- It asks for more than the basics. By default, the tools record only routine events, such as a page view or a click. The filing says Lovehoney "purposefully configured" them to report products viewed, added to the cart and purchased.
+- The shopper browses. On Lovehoney's site, the web address of a product page spells out the product's name and category.
+- The code reports it. The page address goes to the outside company in real time, together with numbers stored in cookies.
+- The company matches it. If the visitor has an account with that company, the numbers can be linked to a real person, the complaint says.
+Shoppers "were shown no disclaimer or warning," according to the filing.
+What the screenshots show
+The complaint includes eight images of data leaving the website. They come from tests, not from the three plaintiffs' own visits. Time codes in the images date the tests to September 8 and 9, 2026, by PPC Land's conversion. The table is PPC Land's reading of them.
+No image shows a completed purchase, although the complaint says purchases were shared too.
+Meta's image comes from another address
+The Meta image has a detail the complaint does not discuss. The web address inside it is not lovehoney.com but lovehoneyparties.com, and the description attached to that page reads "Celebrate Romance & Wellness in 2024." No sex toy is named. What Meta appears to receive is a checkout signal, an order value and a browser number.
+Why a second address was involved is not explained. The image does not show what Meta could work out from the name alone.
+One of Google's images carries a "no"
+Google lets websites attach a short code to each report, saying whether the visitor agreed to tracking. The system is called Consent Mode. A code of G111 means yes to both advertising and analytics storage. G100 means no to both.
+The first two Google images carry G111. The third, taken in a different browser hours later, carries G100, and another field reads "denied." The complaint mentions neither code.
+That cuts both ways. It suggests that Lovehoney's website had a way of recording a refusal, which sits awkwardly with the claim that shoppers were told nothing. Yet the image also shows a report still going to Google after a "no" was registered. Google's system is designed to allow that in one of its two setups, with less data attached. How the "no" came about, by a click or by a default setting, is not shown.
+Reddit's image has email and phone fields
+The Reddit image may be the most sensitive of the eight. Two of its fields, "auto_em" and "auto_pn," are filled with long scrambled codes. The names point to an email address and phone numbers, although the filing does not spell that out. It says only that Reddit received "match keys" that identify a customer's account.
+Reddit has a feature that, according to its help page, "automatically collects email addresses and phone numbers displayed on the webpage." It is off unless an advertiser turns it on. The same page says that "advertisers in certain sensitive categories may not enable this feature."
+Whose details were they? The image cannot say. The phone field holds three separate codes, so some could be numbers printed on the page rather than the visitor's own. In the Google image captured about a second earlier, on the same page, the visitor is marked "not logged in."
+Scrambling does not settle the matter. A hashed email can still be matched by a company that already holds the address, and the US Federal Trade Commission said in 2024 that hashing does not make data anonymous. Earlier in December, researchers found that Reddit's pixel had received scrambled Social Security numbers from bank application forms.
+Do the numbers name anyone?
+The complaint says the cookies identify a person's Google, Facebook or Microsoft account. The images are less clear.
+For Meta, it points to the _fbp cookie, which holds a random number for a browser, not an account number. For Microsoft, it points to a value called "mid." By PPC Land's reading, that value changes between the two Microsoft images, while another, "vid," stays the same. A number that identified an account would be expected to stay put. Matching a browser to a person is still possible by other means, and the plaintiffs say they were logged in.
+What Lovehoney's own policies say
+The filing states that "Lovehoney does not disclose its use of the Tracking Tools." It does not quote the company's privacy pages, which do say something on the subject.
+- Cookie policy. It names Google Analytics and Contentsquare, and says the latter "may record mouse clicks, mouse movements, page scrolling and text keyed into website forms." It also says advertising partners track browsing habits "so that we can later show you targeted ads on other websites." Meta, Microsoft and Reddit are not named as cookie providers.
+- Privacy policy. It tells US residents that the company "may have 'sold' or 'shared' personal information" with analytics providers, advertisers and social networks. In a passage about corporate deals, the same policy says: "We do not sell or share personal information for marketing or advertising purposes."
+- Washington state policy. Lovehoney has a separate page on consumer health data, covering such things as sexual health posts on its forum and articles read. It does not say whether buying a product counts.
+That last page points to a gap in the lawsuit. Washington's My Health My Data Act lists "reproductive or sexual health information" as protected and can be enforced by individuals. N.S. lives there. Whether buying a sex toy falls under that definition, which refers to seeking or obtaining health services, is an open question. The complaint does not use the law at all. It cites instead a federal statute on the disclosure of health information, without explaining how that would apply to a sex toy shop.
+Is a sex toy more private than a sweater?
+This may decide whether the case goes anywhere. Federal courts require a real injury, and judges have often found that being tracked while shopping is not one. Shoppers who sued the clothing brand Naadam and the shoemaker KEEN this month face that problem.
+Sex toy retailers have been here before, with mixed results.
+The July ruling is the most useful to the Lovehoney plaintiffs. Judge John F. Murphy called a shopper's sexual identity "a uniquely sensitive subject more similar to a credit card number than ordinary product browsing." The ruling came at an early stage, when a judge has to accept the allegations as true.
+Sensitivity was not enough by itself, though. The same judge had dismissed the first version, and what changed the outcome was the retailer's advertising. According to that lawsuit, Adam & Eve's commercials invited people to "shop privately," and its homepage said it took "privacy seriously." The judge was unwilling to let a privacy policy in an inconspicuous spot cancel out that message.
+Lovehoney's complaint has less of this. It quotes the slogan "Your pleasure is your business" and refers to discreet packaging, which is a promise about a parcel, not about data. The Pennsylvania ruling does not bind a judge in Texas.
+The first Lovehoney suit is not mentioned in the new one. That complaint concerned a July 2023 purchase and relied on California law. It ended without a ruling.
+The claims and the money
+The last line carries the weight, because those are statutory damages, fixed by law and owed without proof of a financial loss. The complaint estimates "at least 1,000" people were affected. At $10,000 each, that would be $10 million, by PPC Land's calculation. A court may award less, or nothing.
+The proposed group covers everyone in the US who bought from the website and whose data was shared. People who only browsed are left out. There are also separate groups for Oregon, Colorado and Washington, although the text introducing them says "Georgia and Missouri," a sign that parts were carried over from another document.
+One more hurdle remains. A website is normally allowed to record its own exchanges with visitors. The plaintiffs rely on an exception for recordings made in order to commit a crime or a civil wrong, and courts are divided on whether advertising can qualify.
+Why it matters for marketers
+Nothing in the images is exotic. They show Google Analytics, a Meta event called "InitiateCheckout," Microsoft's Bing tag and a Reddit page visit. Many online shops run similar tags. What makes this case different is the address bar: when a web address contains the name of the product, every tag on the page receives it.
+European cases offer two points of comparison. A German court ruled in November 2025 that sex shop purchases can count as sensitive data under European law. Grindr, the dating app, agreed to pay £26 million to about 12,000 UK users over data sent to advertising partners, without admitting liability.
+The bill in the US is large and growing. Privado AI, which sells privacy software, projected more than $1.4 billion in web and app tracking settlements for 2026. The median was far smaller, at $1.93 million, by PPC Land's calculation from its data.
+What is not known
+The complaint does not say how the plaintiffs' own data looked, whether the website had a cookie banner, or whether the website has changed since September. No judge had been listed and no reply from Lovehoney had been filed as of December 31.
+Key facts
+- Case: C.W., J.K., and N.S. v. Lovehoney Group US Retail, LLC, No. 4:26-cv-11106, US District Court for the Southern District of Texas, Houston Division
+- Document: Class Action Complaint, 50 pages, eight figures, five counts, dated December 30, 2026
+- Docket: CourtListener
+- Website at issue: www.lovehoney.com
+- Named as r

@@ -1,0 +1,72 @@
+URL: https://ppc.land/delivery-confidence/
+TITLE: Delivery confidence
+OUTLET: PPC Land
+
+Delivery confidence is an estimate of how likely an advertising campaign is to deliver what was planned, usually meaning that it will spend its full budget within its scheduled dates. Amazon Ads uses the phrase as a product label: a delivery confidence score appears in the campaign builder for DVA+, its display, video and audio buying product, before a campaign goes live. The measure exists because a budget is only an intention. Whether the money can be spent depends on how many suitable ad opportunities appear, how many the bids win and how tightly the settings restrict both.
+Other platforms make similar predictions under different names.
+Where the score appears
+DVA+ took over from the Amazon DSP brand on September 29, 2026. A DSP, or demand-side platform, is software for buying ads automatically across many sites, apps and streaming services. In DVA+ a campaign holds the overall budget and dates, known as the flight, while ad groups inside it divide the money by tactic, audience or inventory.
+The score sits on a panel called the campaign health card. According to Amazon's setup guide, it "indicates if your campaign is predicted to deliver according to its planned budget." The card shows up on the Review page, "the last step before publishing." A smaller widget offers the same prediction earlier, while ad groups are being edited.
+The process runs in five steps.
+- The buyer enters the campaign's budget, flight dates, goal and any budget caps, then builds or accepts ad groups.
+- On the Review page, the system runs what Amazon calls "a full validation of each ad group against the campaign" and flags issues.
+- The health card displays the delivery confidence score, along with any budget problems.
+- The buyer selects which ad groups will be published. Those left unchecked stay in draft and do not block the launch.
+- If the health score is critical, or recommendations have been left unaddressed, a warning appears when the buyer clicks Launch. It has to be acknowledged before the campaign can go ahead.
+A poor score slows a launch by one click, but it does not prevent it.
+What the score counts
+Only some ad groups are included. In a new draft campaign, every checked ad group is in scope. In an active or inactive campaign, ad groups that are already running are counted by default, and only draft or inactive ones can be switched in or out.
+Amazon gives one concrete example of a flagged problem: ad group budgets that add up to more than the campaign's flight budget. Take a hypothetical campaign with a $50,000 flight budget and three ad groups set at $20,000, $18,000 and $15,000. The allocations total $53,000, or 6% more than the campaign is allowed to spend. The card then advises the buyer to update the budget.
+That check is arithmetic. On the prediction itself, the guide says little. It does not publish the scale, the threshold at which a score becomes critical, the data behind the forecast or its record of accuracy. Nor does it explain how the delivery confidence score relates to the broader "campaign health score" that triggers the warning, although it uses both terms.
+How delivery forecasts are built
+Better documented systems show three recurring ingredients: past traffic, the campaign's own settings and competition for the same inventory.
+Google's buying tool. Display & Video 360, Google's DSP, forecasts spend from the number of historical bid requests that match a line item's targeting, bid, budget and flight. Each request announces an available ad slot. A seven-day flight is compared with seven days of past traffic, up to a limit of 30. According to Google's help page, the result falls into one of three groups: low risk of underspend, high risk of underspend, or a risk that "could not be determined." The forecast disappears once the line item starts serving.
+Google's selling tool. Ad Manager, the software publishers use to run their ad space, makes the prediction from the other side. It labels a booking "Expected to underdeliver" if it starts within 30 days, ends within a year and has an absolute goal, such as a fixed number of impressions. Warnings refresh daily. A booking that falls just short of its goal is more likely to go unflagged, Google says.
+Walmart's advertising interface. Its delivery estimate returns a minimum and a maximum for impressions, clicks and spend, by day, over 30 days and over the campaign's lifetime.
+Meta's reservation buying. Predicted reach can be reserved in advance, which makes it more predictable. According to Meta's developer documentation, the company stops guaranteeing the prediction if an ad set is paused for more than 30 minutes.
+From guarantees to scores
+Television networks and publishers have long sold guaranteed volumes and compensated buyers for shortfalls with free inventory, known as makegoods. Before accepting such an order, an ad server projects how many matching impressions it expects and subtracts what has already been booked.
+Researchers at Yahoo! Labs set out the cost of getting that projection wrong in a paper dated March 2012. In their example, a publisher expects 1m impressions a day but receives 800,000, a 20% error. Over a five-day contract, a fixed serving plan ends 20% short. Recalculating the plan each day cuts the shortfall to about 6%.
+Auction buying changed who carries the risk. No publisher owes the advertiser anything when an auction campaign fails to spend, so buying platforms built warnings instead. On September 28, 2023, Amazon added budget at risk to its DSP, defined as the amount that may remain unspent "if the current spending pattern continues through the end of the flight." In 2024 it introduced an overview page that highlights campaigns most at risk of underdelivering. Both tools assess campaigns that are already running. The delivery confidence score moves the judgement to the moment before launch.
+No earlier use of the phrase as a defined advertising metric could be found, and Amazon has not said when the score was introduced. It was in the version of the setup guide dated November 13, 2026.
+Why it matters
+Unspent budget has consequences beyond the account. Seasonal windows close, and media plans built on a certain reach miss it. The gap between plan and outcome is known as under-delivery. Finding it before a flight begins leaves more time to change the settings.
+A score at the launch button also shapes behaviour. PPC Land's December review of 33 Amazon documents and features found that 13 of 21 pieces of advice pushed spending, bids or delivery up, and that none recommended a smaller budget. The setup guide itself says of budget caps: "Unless you need a strict spend limit, avoid using budget caps." They can, it adds, cause under-delivery. A cap is also what stops a campaign overspending in a day or month.
+Limits and open questions
+The first limitation is meaning. A high score says that the money will probably be spent. It does not show whether the ads will be seen, remembered or followed by a sale. Broad targeting and high bids make a budget easier to spend, not more worthwhile.
+The second is that forecasts rest on history. Google warns that its spend forecasts "are not a guarantee of the actual traffic your line items will get" and that they ignore line items with overlapping targeting.
+Incentives are the third. Amazon sells the media, takes a fee for the buying tool and issues the score. The company earns more when budgets are spent in full, which does not make the prediction wrong. Without a published method or accuracy record, outsiders cannot test it.
+Not the same as
+- Delivery rate. Amazon defines it as the pace of spending relative to the budget and the progress of the flight, capped at 100%. It describes what has happened; delivery confidence describes what is expected.
+- Budget pacing. This is the mechanism that spreads money across a flight. Amazon's Even setting aims 3% above the daily average, and Pace Ahead 15%.
+- Guaranteed delivery. In a guaranteed campaign, the seller commits to a volume and owes a remedy for any shortfall. A confidence score creates no such obligation.
+- Software and parcel delivery. Engineering teams use similar wording for the likelihood of shipping code on time, and retailers for parcels arriving on schedule. Neither has a link to ad delivery.
+Recent developments
+Access to the score depends on the workflow. Amazon describes the health card in its guide to DVA+ with advanced settings, a mode its library guide says is open to a limited number of US advertisers, with general availability expected in early 2027. A workspace page revised on December 2, 2026 names both the US and the UK, and no longer mentions a way back to the older legacy mode.
+Keen, a marketing analytics company, launched a planning tool on December 15, 2026 that it says can calculate the statistical likelihood of hitting revenue, profit or delivery targets. It claims a 4% margin of error but does not explain the figure. The Ad Context Protocol, an open standard for buying through AI agents, asks sellers to label each forecast as an estimate, modelled or guaranteed.
+From February 17, 2027, Google Ad Manager will count web display impressions when an ad begins to render rather than when it is downloaded. It has said it will lower its forecasts for dates from then on to prevent overbooking. Predicted volume can therefore fall without a single reader being lost.
+Timeline
+- March 2012 - Yahoo! Labs researchers publish a paper showing how supply forecast errors turn into under-delivery on guaranteed contracts.
+- September 28, 2023 - Amazon adds delivery rate and budget at risk at order level in its DSP.
+- May 2024 - Amazon's new DSP overview page, highlighting campaigns at risk of underdelivering, is reported.
+- September 29, 2026 - DVA+ replaces the Amazon DSP brand.
+- November 13, 2026 - Amazon's DVA+ setup guide describes the delivery confidence score on the campaign health card.
+- December 2, 2026 - Amazon revises its page on the DVA+ advanced workspace.
+- December 3, 2026 - Google Ad Manager begins updating forecast models ahead of its counting change.
+- December 15, 2026 - Keen launches a planning tool that calculates the likelihood of hitting delivery targets.
+- February 17, 2027 - Google Ad Manager is due to switch web display counting to begin-to-render.
+Related PPC Land coverage
+- Amazon caps its automated DVA+ campaigns at 20 products - The setup guide in detail, including the health card, the score and the launch warning.
+- Spend more, says Amazon. Spend less, it rarely says - A review of 33 Amazon documents and features and the direction of their advice.
+- Amazon's DVA+ advanced guide stops mentioning a way back to legacy mode - What changed in the workspace that carries the score.
+- Amazon DSP streamlines campaign management with new overview page - The 2024 page that flagged running campaigns at risk.
+- Google Ad Manager cuts forecasts after February 17 to avoid overbooking - How a counting change feeds into delivery forecasts.
+- Keen Plan scores one media budget twice: for reach and for revenue - A planning tool that estimates the likelihood of meeting targets.
+- Under-delivery - The shortfall that a delivery forecast tries to anticipate.
+- Guaranteed campaign - Buys in which the seller commits to a volume.
+- Budget pacing - How platforms spread a budget across a flight.
+- Explaining programmatic guaranteed deals - How reserved volume is forecast and delivered through automated buying.
+Summary
+Who. Amazon Ads uses the term for a score shown to advertisers and agencies building DVA+ campaigns. Google, Walmart and Meta offer comparable forecasts under other names, and publishers use them to decide whether a booking can be honoured.
+What. A prediction of whether a campaign will deliver as planned, normally by spending its full budget within its flight. It is not a guarantee, and it does not measure whether the advertising works.
+When. The score is described in Amazon's setup guide dated November

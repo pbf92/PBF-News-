@@ -1,0 +1,64 @@
+URL: https://ppc.land/the-hospital-said-it-always-asks-before-recording-a-patient-says-nobody-did/
+TITLE: The hospital said it always asks before recording. A patient says nobody did
+OUTLET: PPC Land
+
+A patient in Illinois has sued the University of Chicago Medical Center, claiming that an AI tool recorded a private medical visit from start to finish and sent it to an outside company, and that nobody asked first. The 56-page complaint was filed on December 28, 2026, in the federal court for the Northern District of Illinois. It asks to represent everyone whose appointment at the group's Illinois sites was recorded the same way.
+In Short
+A patient says his hospital used an AI tool to record his whole appointment without asking, and that the company behind the tool may have used the conversation to train its own AI. It matters to anyone whose words end up in an AI note-taker, at the doctor's or in a work meeting, because the case asks who has to agree and what exactly you have to be told. These are claims in a new lawsuit, no judge has ruled on them, and the hospital's own website said in January 2025 that patients are always asked first.
+What the patient says happened
+Kevin Scott, of Cook County, saw a nurse practitioner on July 29, 2026, at UChicago Medicine's outpatient center in Harvey, Illinois. According to the complaint, the clinician switched on a tool called Abridge, which "captured the conversation in full" and sent it to the company that makes it, Abridge AI, Inc.
+Scott says no one mentioned the tool before or during the visit. He found out later, by reading the notes from the appointment.
+The complaint then makes a second and bigger claim. It says Abridge kept the conversations and "fed them into the training of its own commercial AI models." That sentence carries the words "upon information and belief," the legal phrase for something the lawyers think is true but have not confirmed. The recording is presented as fact. The training is presented as a belief.
+Abridge is not being sued. The defendants are the medical center and 100 unnamed people, a placeholder that lets the lawyers add names later.
+How the tool works
+Tools like Abridge are known as ambient AI scribes. They listen in the background and write the medical note, so the clinician does not have to type. The complaint and UChicago Medicine's own articles describe the process like this:
+- The clinician turns on the tool on a phone, tablet or similar device with a microphone.
+- It listens through the visit and records what both people say.
+- The audio goes to Abridge's systems while the conversation is still under way, according to the complaint.
+- Speech recognition turns the audio into text, and a language model turns the text into a structured note.
+- The draft goes into the patient's electronic record. Clinicians review the notes and "have the final say," according to the hospital.
+UChicago Medicine announced its rollout on December 12, 2024. About 200 physicians had tried the tool over six weeks, and the hospital said it would expand to more than 800 clinicians. In its survey, 90% of clinicians said they gave patients undivided attention, up from 49% before. The announcement does not mention asking patients for permission.
+What the hospital told patients
+Another page does. On January 2, 2025, UChicago Medicine published an article for patients about the tool, which by then was used by more than 550 clinicians. "Your clinician will always ask for your consent first," it says. Those who decline would see "no change in your care."
+It also makes promises about the recordings. They are "never kept for more than one week," the article says, and are often deleted the same day. Sachin D. Shah, the hospital's chief medical information officer, is quoted: "We see no reason to keep data any longer than is necessary to generate the clinical note - no secondary data use, no long-term archives."
+The complaint never mentions this article, although it cites the December 2024 announcement. That omission could cut both ways. The hospital can point to the page as proof that it told the public about recording and had a rule on consent. Scott can point to it as the standard that, by his account, was not met in Harvey.
+The formal privacy notice is a different matter. The complaint says the version that took effect in August 2025 says nothing about recordings or artificial intelligence, and the notice itself bears that out: neither term appears, nor does Abridge's name. It speaks of "individuals or organizations we hire to help us provide services and programs on our behalf." It also states that the hospital "will not use or share your medical information other than as described in this notice" without written permission.
+Abridge's advice to clinicians is short. Its help page suggests saying: "I will be using a tool that records our conversation to help me write my clinical note." It tells them to follow their organization's rules on patient consent, and says nothing about an outside company or AI training. Telling patients that much, the lawsuit argues, would still fall short.
+What Abridge says about its data
+In a June 11, 2026, announcement, Abridge said it is working with Nvidia on an AI model for clinical conversations, to be trained "with de-identified data." De-identification means removing details such as names and addresses so that a record no longer points to a person. The announcement does not say where the data comes from. The complaint says, again on information and belief, that it comes from patient visits.
+The filing leans on a remark in the same announcement by Kimberly Powell, Nvidia's vice president of healthcare, who said "every deployment makes their clinical intelligence smarter and more capable." That fits the lawsuit's theory. It is still a marketing quote, and it does not say that recordings from any given hospital are used for training.
+Abridge's privacy policy, dated August 27, 2026, says that for patients it acts as a service provider to the hospital and will "process your data solely on their instruction." So the contract between the two matters a great deal. The complaint says it places no limit on training use, but the lawyers have not seen it and say so through the usual phrase.
+Why would a recording be worth so much? The complaint offers these figures.
+At 100 million a year, Abridge would handle about 274,000 conversations a day, according to PPC Land's calculation. That is almost three times the whole Google dataset.
+One number in the filing does not hold together. In one passage it puts the price of recorded speech for AI training at $35 an hour, or $60 to $95 for special orders. Later it says $50 to $400 or more, and refers back to the first passage as its source.
+The legal claims
+The lawsuit makes seven claims, all on behalf of Scott and the proposed group.
+The two recording laws work differently. Illinois requires all-party consent, meaning every person in a private conversation has to agree. It covers recording done "in a surreptitious manner," and the statute defines that as "obtained or made by stealth or deception, or executed through secrecy or concealment," as quoted in the complaint. Whether a clinician who simply forgot to mention the tool acted by stealth is one of the points a court may have to settle.
+The federal law, part of the Electronic Communications Privacy Act, is easier on whoever is recording. One participant's consent is normally enough, and the clinician was a participant. To get around that, the complaint relies on an exception for recordings made in order to commit a crime or another wrong. It argues that handing over health information for AI training broke HIPAA, the US health privacy law, and that this was part of the purpose from the start. Patients cannot sue under HIPAA directly, and the complaint says it does not try to. It uses the law as a stepping stone.
+That makes the training claim, the one stated as belief, central to the federal case. The Illinois claim over the recording does not need it.
+How much money is at stake
+The complaint names no total. Its only large figure, $5 million, is the minimum for one route into federal court.
+For the federal claim it cites damages of $100 for each day of violation or $10,000, whichever is larger, or actual losses plus the hospital's profits if those come to more. The Illinois statute allows actual and punitive damages. The lawsuit also wants an order to stop the practice and repayment of the hospital's gains.
+The proposed group covers people who had an appointment at an Illinois facility run by or affiliated with UChicago Medicine while Abridge was on. The complaint estimates "many thousands" of visits.
+One of several cases over the same tool
+Hospitals in at least four states face similar claims about Abridge.
+A complaint against Allegheny Health Network in Pennsylvania makes similar claims. The Sutter ruling may come first, and it would be an early sign of how a federal court treats these arguments.
+Why it matters for marketers
+The same kind of software sits in sales calls and client meetings. Otter.ai was sued in August 2025 over a meeting assistant that allegedly recorded people without their consent and trained on what they said. Granola faced a similar case in July 2026. Those suits went after the software maker. This one goes after the customer.
+That matters for any business that buys a recording tool. The complaint argues that UChicago Medicine is responsible because it chose the product, told staff to use it and benefited from it. It also faults the hospital for a contract that, it believes, never ruled out AI training. Agencies and advertisers sign comparable contracts for call tracking, meeting notes and chatbots.
+Health marketing has already been through a version of this with advertising trackers. In October 2026, Washington's Supreme Court sided with Seattle Children's Hospital in a case about Meta's Pixel, because that state's law covers only communications between "two or more individuals" and a website search box is not a person. A talk between a patient and a nurse practitioner clearly involves two people, although Illinois has its own law and the Washington ruling does not bind its courts.
+Recorded patient contact is also moving into advertising systems. Invoca's AI agents now answer patient calls, book visits and send de-identified results to Google and Meta for bidding. How well de-identification protects people is one of the things the Illinois complaint disputes.
+France has already set out its position. A guide published in November 2026 says patients do not have to give specific consent to AI in their care, but voice recordings still need their agreement, and vendors in principle need written approval to reuse data for training.
+What is not known
+No answer from UChicago Medicine appears in the court record yet. The contract with Abridge is not public. The complaint does not quote Scott's visit note, or say whether it records that consent was given. It is also unclear how many visits have been recorded.
+Key facts
+- Case: Scott v. University of Chicago Medical Center, No. 1:26-cv-16074, US District Court for the Northern District of Illinois, Eastern Division
+- Document: Class Action Complaint, 56 pages, dated and filed December 28, 2026
+- Plaintiff: Kevin Scott of Cook County, Illinois
+- Defendants: The University of Chicago Medical Center and Does 1 through 100
+- Not a defendant: Abridge AI, Inc., maker of the tool
+- Judge: Jorge L. Alonso
+- Plaintiff's lawyers: Siri & Glimstad LLP and Chestnut Cambronne PA
+- Laws cited: Federal Wiretap Act, 18 U.S.C. 2510 and following; Illinois Eavesdropping Statute, 720 ILCS 5/14-1 and following; Illinois Uniform Deceptive Trade Practices Act, 815 ILCS 510/1 and following
+- Proposed group: "All natural persons who, between the date Defendants deployed Abridge and the date of class certification, attended a medical appointment at an Illinois facility operated by or affiliated with Defendant UChicago Medicine, during which Abridge was activated to record, transcribe, or process the patient encounter."
+- Requests: certification of the group, a declaration

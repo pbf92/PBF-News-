@@ -1,0 +1,81 @@
+URL: https://ppc.land/age-inference/
+TITLE: Age inference
+OUTLET: PPC Land
+
+Age inference is the practice of working out how old someone probably is from facts that are not their age. An account opened in 2009 is unlikely to belong to a 12-year-old. An account that watches homework videos and goes quiet during school hours may well belong to one. The method exists because people lie about birthdays on sign-up forms, and because asking every user for a passport or a selfie is costly and unpopular.
+For advertisers the result has a direct effect. When software at Google or YouTube concludes that a user is under 18, personalised ads are switched off for that account, whatever birthday it carries.
+What counts as a clue
+Official definitions are narrower than everyday use. The international standard on age checks, ISO/IEC 27566-1, describes inference as a method "based on verified information which indirectly implies" an age, in the draft wording quoted by Australia's technology trial. Two families of clues are in use.
+- Records. A credit card, a place on the electoral roll or a school year each implies an age range. An Australian commercial pilot's licence implies an age of at least 21, because nobody younger can hold one. These clues lead to a conclusion by logic.
+- Behaviour. Searches, videos watched, hours of activity and circles of contacts are compared with those of people whose age is known. These clues lead to a probability.
+The second family is what large platforms mean by the term, and what most of the arguments are about. Ofcom, Britain's communications regulator, defines inference purely in that sense, as analysis of behaviour and interactions on a service.
+How a platform guesses
+Discord, the chat service, published an unusually detailed account of its model on September 22, 2026. It shows the usual sequence.
+- Find known cases. Some users have already proved their age with a face scan or an identity document. According to Discord, only the resulting label, teen or adult, is used in training.
+- Collect signals. The model reads the age of the account, subscription history, active days in the past month, type of device and the subjects of the communities joined. Message content and usernames are left out.
+- Map the connections. Users who share servers and games are placed close together. This was the most predictive input, which makes sense: teenagers mostly know other teenagers.
+- Produce a score. Each account receives a number between 0 and 1.
+- Apply two thresholds. Above the upper one, the account is treated as an adult's. Below the lower one, it is treated as a teenager's. In between, it stays unclassified.
+- Offer a way out. An account in the middle gets extra protections until its owner confirms an age by other means.
+The clues differ between companies. YouTube named searches, categories of videos watched and the longevity of the account in July 2025. OpenAI lists account age, active times of day, usage patterns and the age a user has stated. Meta, for its part, said in 2022 that it tested its model against birthday posts, which reviewers read and labelled by hand after identifying details had been removed.
+Where the thresholds sit is a policy decision disguised as a technical one. A strict setting catches more teenagers and annoys more adults. Discord does not disclose its values.
+What changes in ad delivery
+Inference takes place on the sell side, inside the platform that holds the account. The buy side has no setting for it and receives no notice.
+Google announced its US programme for signed-in users on July 30, 2025. For accounts judged to be under 18 it disables ad personalisation and blocks sensitive categories in demand served through Ad Manager, AdSense and AdMob. Contextual ads and city-level targeting continue. Publishers were told that they had nothing to change.
+YouTube's version now covers the US, Britain, the European Economic Area and nine other countries, including Brazil, Canada and Australia. Users estimated to be under 18 see only non-personalised ads, and none for gambling or alcohol. The same help page contains a detail that matters for measurement: audience reports show the age entered when the account was created and leave the estimate out. A viewer listed as 24 in a channel's analytics may be treated as 16 by the ad system. YouTube says it is working on a change.
+ChatGPT follows a stricter rule. OpenAI said its ads would be kept away from accounts whose owners state that they are under 18 or are predicted to be. Meta has not said whether the teenagers its software finds drop out of adult audiences or reach estimates.
+From Likes to legal settlements
+That behaviour betrays age was shown well before platforms made use of it for protection. In March 2013 researchers predicted the age of 52,700 Facebook users from their Likes alone, with a correlation of 0.75 between predicted and real age. A perfect match would be 1.
+Advertising used such guesses first, to fill gaps in demographic targeting. Safety came later. Meta described its "adult classifier" on June 22, 2022, as a way to keep teenagers out of features such as Facebook Dating and to stop adults from messaging teenagers who do not follow them. Google and YouTube followed in 2025. OpenAI began its rollout on January 20, 2026, and reached the EU in August.
+Legal settlements then turned the technique into an obligation with numbers attached. Meta's settlement with US states, effective August 27, 2026, caps the share of real teenagers whom a method built by Meta may mistake for adults. Within a year the ceiling is 14% at ages 16 and 17 and 7% at 13 to 15. A year later it falls to 10% and 5%. TikTok accepted the same ceilings in Alabama in September.
+How often it is wrong
+Few companies say. Google has published no accuracy figures for its US system, and Instagram gave none when it extended its model worldwide. Australia's trial, which examined nine providers of inference, was a desk review and did not validate their accuracy.
+One figure has been reported. An OpenAI model took minors for adults about 12% of the time, according to a Wall Street Journal report of March 2026.
+An illustration shows why such rates matter. Suppose that 1 million accounts claim to be adult and that 50,000 of them belong to teenagers. A model that misses 12% of teenagers finds 44,000 and overlooks 6,000. If it also misjudges 3% of the adults, it flags 28,500 of them. Almost four in ten of the accounts moved to teenage settings would then belong to adults. Apart from the 12%, these numbers are invented, but the pattern is general: when the group sought is small, even a low error rate among everyone else produces many false alarms.
+Disputes
+Timing. Behaviour has to happen before it can be read. Ofcom concluded on October 29, 2026 that "current age inference methods cannot act as an age gate", because a child must already be using a service to be recognised. Australia's online safety regulator found that some models needed months, rather than weeks, to flag an account with confidence.
+Missed children. Ofcom opened an investigation into TikTok on July 16, 2026, saying that inference models, TikTok's included, "may have failed to correctly identify a significant proportion of children". It has not reached a conclusion.
+Surveillance. Inference asks nothing of the user, which its makers present as a gain for privacy. It also requires watching everyone, children included. Brazil's data protection authority allows it only as a complement to other checks, partly because of the volume of data involved, and bars the resulting age band from commercial advertising.
+Knowledge. American children's privacy law depends on whether a company knows that a user is under 13. A firm that has calculated that someone is probably 11 would struggle to claim ignorance.
+Classification. Regulators do not agree on what belongs to the category. Email checks, which look at where an address has been used, were tested as inference in Australia. Ofcom treats them as estimation and accepts them at 18 but not at 16.
+Not the same as
+- Age assurance is the umbrella term for every method of establishing age. Inference is one of them.
+- Age estimation measures the body, most often the face. Companies blur the line: Google and YouTube call their behavioural systems "age estimation", and OpenAI prefers "age prediction".
+- Age verification checks evidence of a birth date, such as an identity document.
+- An age signal is a message that passes an age band from a phone or app store to an app. It can serve as one clue among many.
+Recent developments
+The technique is spreading while regulators narrow its role. Instagram began applying its model worldwide on November 9, 2026, moving suspected teenagers into restricted accounts even if they had entered an adult birthday. Meta promised similar technology for Threads.
+A month later, on December 10, Ofcom's draft guidance for Britain's planned limit of 16 left inference off the list of acceptable entry checks. It kept a second job for it: spotting under-16s who have slipped past the first check, so that they can be tested again. The consultation closes on January 27, 2027.
+New York takes another view. Its rules, in force from January 25, 2027, name inference as one of three accepted methods, provided that it is certified every year. It may take no more than 15% of 17-year-olds for adults, and no more than 1% of children aged 8 to 13.
+Timeline
+- March 11, 2013: A study in PNAS predicts the age of Facebook users from their Likes
+- June 22, 2022: Meta describes its adult classifier
+- February 12, 2025: Google announces plans for age estimation by machine learning in the US
+- July 29, 2025: YouTube announces its US rollout
+- July 30, 2025: Google announces ad restrictions for US users judged to be under 18
+- August 31, 2025: Australia's technology trial publishes its final report, with a volume on inference
+- December 12, 2025: ISO/IEC 27566-1 is published
+- January 16, 2026: TikTok announces technology to detect under-13s across Europe
+- January 20, 2026: OpenAI begins age prediction in ChatGPT
+- March 2026: Australia's regulator criticises slow or missing inference models
+- July 16, 2026: Ofcom opens an investigation into TikTok
+- July 28, 2026: New York publishes final rules that accept inference
+- August 25, 2026: OpenAI confirms the start of its EU rollout
+- August 27, 2026: Meta's settlement with US states takes effect, with error ceilings
+- September 22, 2026: Discord publishes the design of its model
+- October 29, 2026: Ofcom says inference cannot act as an age gate
+- November 9, 2026: Instagram extends its model worldwide
+- December 9, 2026: Brazil limits inference to a complementary role
+- December 10, 2026: Ofcom publishes draft guidance on checks at 16
+- January 25, 2027: New York's rules take effect
+Related PPC Land coverage
+- Google begins machine learning age detection for ad protections in US - What happens to ads when an account is judged to be under 18.
+- Instagram's AI moves teens with adult birthdays into Teen Accounts worldwide - The global rollout and what Meta left unsaid.
+- Meta blocks teens from Facebook and Instagram after two hours a day - The settlement that set error ceilings.
+- TikTok must block Alabama teens after two hours a day in $116.2m deal - The same ceilings applied to a second platform.
+- Ofcom draft rules out email age checks the ICO reviewed for under-16s - Which methods would count in Britain.
+- Brazil's ANPD lets face scans count as age verification, with conditions - A national guide that ranks inference below other methods.
+- OpenAI finally pulls trigger on ChatGPT ads after monthslong delay - The exclusion of users predicted to be under 18.
+- OpenAI names 4 account decisions its software helps make in Australia - A notice that lists inferred age among the data used.
+- Google's new TFAT signal kills TFCD and TFUA - and finally adds a TEEN tier - The tag with which publishers declare age treatment themselves.
+- Meta, TikTok, Snap and YouTube still face Austr

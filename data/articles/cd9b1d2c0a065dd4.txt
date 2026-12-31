@@ -1,0 +1,74 @@
+URL: https://ppc.land/log-level-data/
+TITLE: Log-level data
+OUTLET: PPC Land
+
+Log-level data is the raw, row-by-row record of what happened to each individual ad impression, bid or click as it passed through an advertising system. Where a standard report states that a campaign bought 1 million impressions at an average price, log-level data holds 1 million separate rows, each with its own timestamp, page or app, price and identifiers. It exists because averages hide things. Fees, duplicate sellers, odd placements and unexplained gaps between what an advertiser paid and what a publisher received can be traced only when each impression can be followed on its own.
+The term is often shortened to LLD. Log files, event-level data and impression-level data are used for much the same thing, although each platform draws the boundary differently.
+What a row contains
+Every machine in programmatic advertising, the automated buying and selling of ads, writes a log as it works. A demand-side platform (DSP), which bids for advertisers, records what it bid and paid. A supply-side platform (SSP), which sells for publishers, records what it received and passed on. Verification companies record whether the ad was viewable or served to a bot.
+Microsoft's documentation gives a clear picture of the format. Its Standard Feed, inherited from the ad exchange AppNexus, later Xandr, carries one row per transacted impression, click or conversion. Key fields include:
+- auction_id_64 - the unique identifier of the auction
+- date_time - the moment of the event, in Unix time
+- imp_type - a code from 1 to 11 for the kind of impression, where 6 means resold to a third-party buyer
+- buyer_bid - the bid, expressed as a cost per thousand impressions (CPM) in US dollars
+- media_cost - what the buyer paid, visible to buyers only
+- seller_revenue_cpm - what the seller was paid, visible to sellers only
+- user_id_64 - a user identifier, set to 0 or -1 when no match or no consent exists
+The two payment fields show an important limit. A buyer and a seller looking at the same auction do not see the same row. Fields outside a party's permissions arrive as "NULL", so the full price chain is not contained in any one company's file.
+How the data moves
+Collection starts on the ad server, bidder or exchange. Events are written as they occur, grouped into files and delivered to cloud storage that the client can read. An engineer or a specialist vendor loads the files into a database and queries them.
+Schedules differ by supplier. Microsoft generates its feeds hourly, in the compact Protobuf or Avro formats. Google Ad Manager, the ad server used by publishers, sells a comparable product called Data Transfer at an additional cost. Most files arrive 5 to 15 hours after the hour they describe, although some events take up to 8 days, and files are deleted after 60 days. Display & Video 360, Google's DSP, applies the same 60-day limit.
+Volume is the practical obstacle. The Trade Desk's version, Raw Event Data Stream or REDS, can produce up to 10 gigabytes a day for one advertiser, according to the research firm Adalytics.
+Matching both sides of a trade
+The main use of log-level data is reconciliation: joining the buyer's row to the seller's row for the same impression. An invented example shows the arithmetic. An advertiser pays a $10.00 CPM, or one cent for a single impression. The DSP log shows $8.50 passed to the exchange. The SSP log shows $8.50 received and $7.20 paid to the publisher. The DSP kept $1.50, the SSP kept $1.30, and 72% reached the publisher. Had the SSP recorded only $8.20 on arrival, the missing $0.30 would belong to no one. Auditors call that gap the unknown delta.
+The join depends on a shared key. OpenRTB, the IAB Tech Lab protocol that carries bid requests, provides impression identifiers that can appear in both logs. Fiducia, the company that processes data for the US advertiser association ANA, matches DSP and SSP files on those identifiers and falls back on estimated SSP fee rates when they are missing. It asks suppliers to deliver files within 48 hours of each impression, at no charge.
+From publisher request to audit standard
+The term has no documented inventor, but the fight over access is easier to date. In October 2018, Digiday reported that publishers were requesting the files to look for hidden fees and undisclosed auction changes. Some exchanges supplied them free, some charged monthly and some released only about 1%.
+A year later, buyers went around their DSPs. More than a dozen marketers, among them P&G, L'Oréal and Bayer, asked exchanges directly for records of won and lost bids, according to AdExchanger. Google's exchange was then the exception, offering only aggregated information.
+The turning point came in the UK. The advertiser body ISBA and the accountancy firm PwC published a supply chain study in May 2020. Out of 267 million impressions, only 31 million could be tracked, or about 12%, and 15% of spending could not be attributed. The second study, in January 2023, matched 58% and cut the unknown delta to 3%. That improvement needs context: the 58% represents 61 million of 104 million matchable impressions, from a pool of 1.3 billion analysed, according to the study summary.
+Sources differ on how long the first exercise took. Digiday put the wait for data at nine months, while ISBA says data access took 18 months in 2020 and nine in the follow-up.
+Why it matters to marketers
+Most public knowledge about waste in programmatic advertising rests on these files. The ANA's December 2023 study used log-level data to find that 36% of post-transaction budgets reached valid, viewable and measurable impressions outside made-for-advertising sites. It covered $123 million of spending and 35.5 billion impressions.
+The ANA now repeats the exercise quarterly. Its third-quarter 2026 edition covered $175.5 million, 23.1 billion impressions and 102 marketers, and put the share of spending on impressions that met similar tests at 43.1%, Digiday reported on December 1. The two figures come from different samples and bases, so the rise is not a like-for-like measure of progress.
+Publishers use the same records to check take rates, the share of spending an intermediary keeps.
+Limits and disputes
+Contracts are the first barrier. Of 67 ANA members that volunteered for the 2023 study, 21 took part. The other 46 could not clear legal and other hurdles to obtain logs from their suppliers. Advertisers that buy through an agency's contract may lack data rights of their own.
+Confidentiality is a related argument. When Publicis criticised The Trade Desk's billing in a March 2026 memo, it said the auditor had not received what it needed to validate costs. The Trade Desk denied failing an audit and said the request would have breached confidentiality agreements with other customers.
+Standardisation is the second problem. Suppliers name and format fields differently, and in the 2022 ISBA data about 20% of fields were withheld for legal or technical reasons. "Log-level data is really important, but in isolation, it is not a panacea," Sam Tomlinson, a PwC partner, told Digiday in 2020.
+Privacy has thinned the files. In 2018, Google removed encrypted user identifiers from parts of its Data Transfer files as the EU's General Data Protection Regulation took effect.
+Matching keys are contested too. In August 2025, Prebid, whose open-source software runs many publisher auctions, gave each bidder a different transaction ID for the same auction. IAB Tech Lab said this "materially violate[s] the OpenRTB specification". Prebid later said about 99% of its traffic still used a global ID.
+Raw does not mean perfect, either. Google says spam removal may not be reflected in Data Transfer files, leaving differences of about 1% against its reports.
+What it is not
+- Bidstream data is the flow of bid requests before an auction, including everything nobody bought. Log-level data is the record kept afterwards.
+- Server logs in the search and web sense record requests to a website, such as visits by crawlers. They contain no auction or price.
+- Aggregated reporting sums rows by campaign, day or site. Totals can be built from logs, but logs cannot be rebuilt from totals.
+- Clean rooms let a client query detailed data in a controlled environment and take away aggregated tables or audience segments, while the raw records stay put.
+Recent developments
+In November 2023, an industry register run by TAG TrustNet gave red ratings for log sharing to YouTube, Google's exchange and Amazon's DSP. As of December 2026, Google's help pages describe daily log-level files for agencies buying Ad Manager inventory. They include lost bids, loss reasons and curation fees, and arrive with a two-day delay. The publisher's net revenue appears only if the publisher opts in, and it is not shared for impressions in the European Economic Area, the UK or Switzerland.
+A US court may push further. The September 2026 remedies ruling in the Google ad tech case requires a file for each ad served, showing candidate prices and every adjustment used to pick the winner, plus data on winning and losing bids. It covers open-web display only. A proposed judgment was filed on October 2 and had not been signed as of PPC Land's October 6 report.
+In Europe, a study released on October 29 found that 58% of surveyed advertisers said Google, Meta or Amazon provide raw data such as log-level data. Microsoft, whose DSP was set to close on February 28, has meanwhile added curator IDs to its seller feed, so publishers can see which intermediary packaged the inventory.
+Timeline
+- May 25, 2018 - Google begins removing user identifiers from several Data Transfer products
+- October 2018 - Publishers press exchanges for log-level data to check fees
+- October 2019 - More than a dozen large marketers request bid logs directly from exchanges
+- May 2020 - First ISBA and PwC study matches about 12% of impressions, with a 15% unknown delta
+- January 18, 2023 - Second ISBA and PwC study matches 58% of matchable impressions, with a 3% unknown delta
+- November 2023 - TAG TrustNet register rates ad tech companies on log-file sharing
+- December 2023 - ANA publishes its full programmatic supply chain study
+- August 27, 2025 - Prebid's bidder-specific transaction IDs draw an objection from IAB Tech Lab
+- February 28, 2026 - Closing date of Microsoft Invest, the DSP that came from Xandr
+- May 29, 2026 - Microsoft adds a curator identifier to its Standard Feed
+- September 2, 2026 - US court orders Google to give publishers per-ad auction files and bid data
+- October 29, 2026 - EU study on advertising transparency under the Digital Markets Act is released
+Related PPC Land coverage
+- ANA Programmatic Media Study Reveals Transparency Challenges in Digital Advertising - The December 2023 study built on log-level data from TAG TrustNet.
+- EU study finds DMA has not opened Google, Meta and Amazon ad auction data - Survey evidence on which raw data advertisers receive from the largest platforms.
+- Google faces six-year worldwide ad tech decree instead of AdX sale - The court-ordered data disclosures, including a file for each ad served.
+- Transaction ID standards clash raises programmatic transparency concerns - The dispute over the identifiers used to recognise the same auction.
+- Publicis vs Trade Desk, OpenAI's ads manager, and Google's health AI push - An audit dispute over what a DSP has to show its clients.
+- Google removes PII from the data transfer on AdX, DCM and DBM starting on May 25th - The 2018 change that took user identifiers out of log files.
+- Jounce rates 98% of audited Jamloop CTV spend as premium direct - A connected TV company that gives clients impression-by-impression records.
+- Microsoft will drop the AppNexus Prebid adapter in March 2027 - Includes the addition of curator IDs to the seller log-level feed.
+- Explaining bidstream - The pre-auction data that log-level data is often confused with.
+Summary
+Who: DSPs, SSPs, exchanges, ad servers and verification companies produce

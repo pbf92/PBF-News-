@@ -1,0 +1,75 @@
+URL: https://ppc.land/automated-advanced-matching/
+TITLE: Automated advanced matching
+OUTLET: PPC Land
+
+Automated advanced matching is a setting on an advertising pixel that finds customer details on a web page, scrambles them and sends them to the ad platform along with events such as a purchase. The platform compares the scrambled values with those of its own users to work out who the visitor was. The feature exists because cookies often fail to answer that question, and because the alternative, writing code to pass each detail by hand, takes developer time that many advertisers lack.
+Reddit uses the exact name. Meta, TikTok and OpenAI say automatic advanced matching, usually shortened to AAM, and Pinterest calls its version automatic enhanced match. All are the hands-off form of advanced matching. In the manual form, the website decides what to send. In the automated form, the pixel does the looking.
+How it works, step by step
+A pixel is a small piece of code that reports page activity to an ad platform. With the setting on, it takes on an extra job.
+- Detection. The script scans the page for fields that look like customer data. TikTok's help centre lists registration, sign-in, contact and checkout fields. It also names static text, such as a displayed login email, and site variables such as window.dataLayer, a store of page data used by tag managers.
+- Validation and normalisation. The value is checked for format, then tidied. Spaces go and capitals become lower case, so " Jane@Example.com " turns into jane@example.com.
+- Hashing. The browser runs the value through SHA-256, a one-way function that returns 64 characters. For jane@example.com the string begins 8c87b489. The same address always gives the same string.
+- Sending. The hash travels with an event. On Meta's pixel, researchers found it in parameters labelled udff, for instance udff[em] for email and udff[ph] for phone, attached to an event called SubscribedButtonClick.
+- Matching. The platform looks for the same string among its accounts. A match lets it credit an ad with the sale, train its bidding or add the person to a retargeting audience.
+The setting itself sits with the advertiser or its agency. On Reddit it is a toggle in Events Manager, under pixel configuration, and a change can take up to four hours to apply. TikTok's version acts only when a tracked event, such as a registration, takes place on the page.
+Nobody on the buy side sees the individual matches. The advertiser sees more attributed conversions, or a higher quality score, and has to take the platform's word for the link.
+What each platform collects
+Settings differ more than the shared name suggests. The position below is as of December 2026, according to each company's documentation and the research cited.
+- Meta: the research lists eleven keys, among them email, phone, name, gender, date of birth, city, postcode and an advertiser's own customer ID. Off until an advertiser turns it on in Events Manager.
+- TikTok: email, phone, name, city, state, postcode, country and external IDs such as loyalty numbers. Street address is excluded. The help page does not state a default.
+- Reddit: email and phone only. Off by default, though the company recommends it. Pages inside iframes are not supported.
+- Pinterest: email, phone, name, gender, birthdate, location and external IDs. On by default for advertisers installing the tag for the first time. Hashed values stay in the visitor's browser for a year.
+- OpenAI: the documentation says "supported customer information" without listing the fields. On by default.
+Google offers a close relative inside enhanced conversions, an option that inspects the page for strings matching chosen data types.
+Origin and spread
+Facebook had offered manual advanced matching since 2016. It introduced the automatic version on July 20, 2018, presenting it as a toggle that needed no extra code. Beta advertisers saw about 8% more matched purchases on average, according to the company, a figure never independently tested. In November 2018 a programming interface followed, which let agencies switch the feature on and pick fields across many pixels.
+Reddit added manual advanced matching to its pixel in March 2022. It now documents the automated version alongside it. OpenAI moved fastest. On July 24, 2026 its feature still required deliberate activation. By August 17 it had become the default on every existing pixel, unless the advertiser opted out.
+Why it matters
+Adoption is wide. New York University researchers visited 40,150 websites in late 2024 and found that 62.3% of those with a Meta pixel had it set to collect form data. For Google's tag the share was 11.6%.
+Design explains part of the gap. Meta's basic setup presented a screen for automatic collection with all eleven attributes already ticked, the study said, while Google's setup flow did not mention form data. Among sites with a single Meta pixel, 51.3% had kept every field. A single choice therefore settles eleven separate questions about what leaves the site.
+For marketers the attraction is measurement. A shopper who clicks an ad on a phone and buys on a laptop leaves two unconnected cookies, but may type the same email on both. The legal position is less convenient. Consent has to come first where the law requires it, and Reddit's help page says its pixel must not sit on a page where the enabled data types are shown or entered before consent or notice has been given. Whoever runs the website is usually the party that must have a lawful basis for sending the data, and a platform's default does not supply one.
+Where it goes wrong
+It can send data before anyone presses submit. A 2022 study of the top 100,000 websites, known as Leaky Forms, tested what happens to an email typed into a form and then abandoned. Follow-up work found that Meta's and TikTok's pixels grabbed the hashed address when a visitor clicked almost any button or link. Meta's documentation spoke of submitted forms, but "they were collecting all clicks to any button, any link on the page," Gunes Acar, one of the authors, told Fortune. The team estimated that 8,438 sites visited from the US and 7,379 visited from the EU may have leaked data to Meta this way.
+It can be on without anyone knowing. Sweden's privacy regulator, IMY, has built a small body of cases on this point. Avanza Bank was fined 15 million kronor in June 2024 after AAM and a second Meta function were activated by mistake. AAM sent hashed national ID numbers and loan amounts; the second function sent similar data unhashed. The bank could not establish who had turned AAM on. Two pharmacies, Apoteket and Apohem, were fined a combined 45 million kronor that August over purchase data sent through the feature. At Kry, a digital health company, AAM was off in its own data platform, but a setting in Meta's tool overrode it. IMY issued a reprimand.
+Sensitive sectors slip through. Meta restricts the feature for health and finance sites, yet the New York study found form collection on 30.8% of health sites and 20.3% of finance sites carrying its pixel. The category is declared by the advertiser. A separate study by researchers at LUMS and the University of California, Davis found it on 47.8% of health sites in 2024, counting those whose pixel settings could be read, after a decline that began in 2023. TikTok suggests the manual method for regulated industries.
+Hashing is not anonymity. The US Federal Trade Commission warned in July 2024 that hashed data still identifies people. Matching depends on exactly that. OpenAI's statement that raw customer information is not sent is accurate, but it does not answer the objection.
+Not the same as
+- Manual advanced matching. The site's own code hands chosen values to the pixel. Nothing is scanned.
+- Conversions API. This is a server-to-server route for events. It can carry the same hashed details, but the advertiser supplies them.
+- Customer list upload. A file of hashed emails is sent in bulk to build an audience, with no page visit involved.
+- Automatic events. Meta's pixel can also log button clicks and page metadata unprompted. That is the second function in the Avanza case.
+Recent developments
+OpenAI kept widening what matching can use. A product update in the week of August 31, 2026 added names, regions and postal codes to its identifier fields.
+Litigation has started to name the feature. A complaint filed against Royal Caribbean on November 16, 2026 describes the Reddit, TikTok and Pinterest versions, saying Reddit's "automatically scrapes a website for any email addresses typed or inserted by a user". It does not allege that the cruise line had switched any of them on.
+In December, researchers at Melurna reported that US bank forms sent hashed Social Security numbers to Reddit and X before applicants pressed submit. Whether automated matching was responsible has not been established. Reddit's version covers only emails and phone numbers, and the company said its pixel has no field for Social Security numbers.
+Timeline
+- 2016 - Facebook offers manual advanced matching for its pixel.
+- July 20, 2018 - Facebook introduces automatic advanced matching.
+- November 12, 2018 - Facebook publishes API fields to switch the feature on and choose what it collects.
+- November 15, 2019 - Avanza Bank's unintended transfers to Meta begin; they last until June 2, 2021.
+- March 2022 - Reddit adds manual advanced matching to its pixel.
+- May 2022 - The Leaky Forms researchers report that Meta's and TikTok's pixels collect hashed emails on clicks other than submit.
+- June 24, 2024 - Sweden's IMY fines Avanza Bank 15 million kronor.
+- July 24, 2024 - The US Federal Trade Commission says hashed data is not anonymous.
+- August 2024 - IMY fines Apoteket 37 million kronor and Apohem 8 million kronor.
+- 2025 - New York University researchers publish their study of 40,150 websites.
+- July 24, 2026 - OpenAI's product email describes automatic advanced matching as an option to activate.
+- August 17, 2026 - OpenAI makes the feature the default on existing pixels.
+- November 16, 2026 - A complaint against Royal Caribbean describes the Reddit, TikTok and Pinterest versions.
+- December 3, 2026 - TechCrunch reports that US bank forms sent hashed Social Security numbers to Reddit and X.
+Related PPC Land coverage
+- Explaining advanced matching - The parent feature, manual and automatic, with match quality scores and the legal background.
+- Explaining tracking pixel - How the code that carries the feature works.
+- Explaining enhanced conversions - Google's version of adding hashed customer data to conversion tags.
+- Reddit Ads updates pixels introducing event metadata, custom events, and advanced matching - The March 2022 update that let advertisers pass identifiers to Reddit.
+- ChatGPT ad budgets lose fixed daily caps 9 weeks after OpenAI set them - The July 2026 email in which the feature was still opt-in.
+- ChatGPT advertisers face 10 days to opt out of automatic advanced matching - The switch to on by default from August 17, 2026.
+- Swedish DPA fines Apoteket and Apohem for transferring sensitive data to Meta - The two pharmacy fines and how the feature led to them.
+- FTC warns: hashed data not anonymous, companies risk deceptive practice claims - The US regulator's position on hashing.
+- Explaining Conversions API - The server-side route that can carry the same details.
+- Explaining hashed email - How an address becomes a matching key.
+- OpenAI drops 25,000-user floor for ChatGPT ad exclusion audiences - The update that added new identifier fields.
+- Royal Caribbean sued for tracking website visitors who rejected cookies - The complaint that describes three platforms' matching features.
+- US banks sent hashed SSNs to Reddit and X before applicants hit submit - The December 2026 research on bank application forms.
+Summary
+Who. Meta, TikTok, Reddit, Pinterest and OpenAI offer the feature. Advertisers and their agencies control the setting, website visitors supply the data, and regulators such as Sweden's IMY have penalised companies that los

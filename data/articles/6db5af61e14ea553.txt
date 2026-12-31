@@ -1,0 +1,82 @@
+URL: https://ppc.land/software-development-kit/
+TITLE: Software development kit (SDK)
+OUTLET: PPC Land
+
+A software development kit (SDK) is a package of ready-made code, tools and instructions that lets a developer add another company's technology to a product instead of building it from scratch. It exists because the maker of a service usually knows best how to connect to it.
+A phone maker offers one so that outsiders can write apps. In advertising, an ad network's SDK is the code that puts its ads inside a mobile app. Marketers rarely touch these packages, yet much of what they buy and measure in apps depends on them.
+What is in the box
+Contents vary, but most kits combine some of the following:
+- Libraries: the working code, supplied either as readable source or as a compiled file whose contents the developer cannot easily inspect.
+- Interfaces: the list of commands the developer may call, such as "load a banner" or "record a purchase".
+- Tools: programs for building and testing. Small kits may have none.
+- Documentation and samples: setup guides, reference pages and example apps.
+Two very different things share the name. A platform SDK, such as Apple's for the iPhone, is what a developer builds with. A third-party SDK, such as Google's for mobile ads, is what a developer builds in: it ships inside the finished app and runs on every user's phone. Advertising mostly concerns the second kind.
+How it works, step by step
+Take a game that wants to earn money from ads.
+- Account. The publisher registers with an ad network and receives an identifier for the app.
+- Installation. The developer adds the SDK's name and version to the project. A dependency manager fetches the code: Gradle on Android, and Swift Package Manager or the older CocoaPods on Apple devices.
+- Build and review. The SDK is compiled into the app, which goes to the app store. After that, its code can be replaced only by a new version of the app.
+- Initialization. When a user opens the app, the SDK starts and contacts the network's servers. Google's newer Android ad SDK must be initialized before any ad loads, and waits up to 30 seconds for connected networks to be ready.
+- Request and display. The app asks for an ad. The SDK sends off details of the device and the ad slot, receives an ad and draws it on screen.
+- Reporting. It then records the impression, the click or the reward, and sends that back.
+On both main mobile systems, an SDK normally runs with the same access as the app around it. If the user has let the app read location, code inside the app can generally read it too.
+Buyers can see the kit too. OpenRTB, the IAB Tech Lab's standard for automated ad auctions, has two fields for it. According to the OpenRTB 2.6 specification, displaymanager carries the name of the "SDK technology, or player responsible for rendering ad", and displaymanagerver carries its version. A demand-side platform (DSP), the software that buys ads, can use them to work out which formats an app is able to show.
+Who runs which kit
+On the sell side, app publishers carry the most. A typical ad-funded game holds a mediation SDK, which runs the contest for each ad slot, plus one SDK for each competing network and a small mediation adapter to connect each pair.
+On the buy side, advertisers with their own apps install measurement kits, usually from a mobile measurement partner, so that installs and purchases can be credited to campaigns. Verification companies once needed their own kits too, but now largely read signals from the shared Open Measurement SDK.
+Presence is widespread. Pixalate, a fraud-detection company, looked at about 1,100 apps and 19 billion ad transactions in March 2026. According to its report, apps carrying Meta Audience Network's SDK accounted for 88% of ad impressions on Google Play, and those carrying AppLovin's for 80%. These shares overlap, because one app holds many kits. They show which networks could have served an ad, not which did.
+Origin and evolution
+The phrase was in commercial use by 1986. An advertisement in the September 1986 issue of Byte offered a kit for Windows 1.0 with libraries, sample programs, a dialog editor, an icon editor and a debugger.
+Smartphones made the term common. Apple released a test version of its iPhone kit on March 6, 2008, and counted more than 100,000 downloads in four days. Apps had no equivalent of the web tag, so advertising and analytics companies supplied SDKs instead.
+Control by the app stores came later. Google opened its SDK Index, a public list of more than 100 widely used kits with their permissions and adoption, in May 2022. In December 2023 Apple published a list of SDKs that would need a privacy manifest and a signature: a file declaring what data the code uses, and proof of who made it. Enforcement began on May 1, 2024. Apple's list names 86 kits, among them 12 from Firebase, Google's app toolkit.
+Google also tried to separate ad code from the app itself. Its SDK Runtime for Android ran advertising SDKs in their own compartment with fewer permissions. It was among the Privacy Sandbox technologies Google abandoned on October 17, 2025.
+Why it matters for marketers
+SDKs decide which advertisers can reach an app. Networks with a kit inside can bid directly, while buyers built for the web have usually gone through an intermediary. CloudX opened app inventory to such buyers in January 2026 without extra kits and, according to co-founder Dan Sack, at the "same take rate as SDK demand partners".
+Each addition has a price. In a ranking of 12 ad networks published today, app advertising consultant Felix Braberg puts five in an app from the start and holds back the rest until it earns $1,000 or $5,000 a day. Every extra SDK "also costs something: app size, integration time and upkeep," he wrote. Google said its rewritten Android kit takes up 17% less space than the old one and completes banner requests up to 27% faster. Those are its own figures.
+Age matters too. When Apple retired an old web display component in 2020, AdMob told publishers to update their SDKs to stay within App Store rules.
+Where it fails
+Outages spread. On July 9 and 10, 2020, a change on Facebook's servers crashed iPhone apps that contained its SDK. Spotify, TikTok and Pinterest were among them, according to 9to5Mac. The fault was not in their own code.
+Data leaks out. A San Francisco jury found on August 4, 2025 that Meta broke California privacy law through its SDK in the Flo period tracker. Meta argued that Flo's programming, not its own, was responsible. The US Federal Trade Commission went after the app instead a month later, when it sued toy maker Apitor over location data collected from children by a third-party kit called JPush. Both app stores put the duty on the app. "Developers are responsible for all code included in their apps," Apple's rules say, and Google Play treats data collected by an SDK as if the developer had collected it.
+Behavior can change after review. In August 2026 the security company Mnemonic found a dormant kit from Bright Data in a Pac-Man game on Samsung televisions. A remote setting, plus a user's consent, could make the set relay strangers' internet traffic. "What was reviewed is not necessarily what is running," wrote its researcher Harrison Sand. Samsung restricted such apps the same day.
+Fraudsters use them. The Konfety scheme, exposed in July 2024, abused an advertising kit called CaramelAds and reached 10 billion fake ad requests a day at its peak, according to HUMAN Security.
+Rivals share one app. AppLovin asked a court in September 2026 to stop Unity's Ad Quality SDK from reading data about ads AppLovin had won. Unity said it collects only what publishers allow. The court refused emergency relief at the start of October without ruling on the underlying dispute.
+SDK versus related terms
+- API: an application programming interface is the set of rules for asking a service to do something. An SDK is a package that usually makes those requests on the developer's behalf. A service can have an API and no SDK.
+- Client library: a client library wraps one API for one programming language and normally runs on a company's own servers. Many vendors call theirs an SDK.
+- Tracking SDK: a tracking SDK is one type of kit, built to record behavior and send it elsewhere. SDKs with other jobs may collect data too.
+- Tag or pixel: code placed on a web page. It can be changed at once, while an SDK waits for an app update.
+Recent developments
+Google is retiring its long-standing Android ad SDK. It named a rewritten version as its preferred kit in July 2026. Technical support for the old one ends on June 30, 2027, and from June 30, 2028 its ads may stop serving. New mediation adapters will be built for its replacement from early 2027.
+The old kit already trails. A crash fix that reached the new version on October 22 arrived in the old one on December 14, 53 days later. The fault lay in a Google Play component that the SDK brings with it, so apps could crash in code their developers never chose to add.
+On iPhones the delivery route has changed. CocoaPods was due to stop accepting new versions on December 2, 2026, and Google said its iOS ad SDK would be updated only through Swift Package Manager or manual download from that date.
+Timeline
+- September 1986 - Byte magazine carries an advertisement for the Windows 1.0 Software Development Kit.
+- March 6, 2008 - Apple releases the beta iPhone SDK; more than 100,000 downloads follow in four days.
+- July 9-10, 2020 - A Facebook server change crashes iPhone apps that contain its SDK.
+- May 11, 2022 - Google announces the Google Play SDK Index.
+- December 2023 - Apple lists the third-party SDKs that will need privacy manifests and signatures.
+- May 1, 2024 - Apple begins enforcing those requirements.
+- July 2024 - HUMAN Security exposes the Konfety fraud scheme, built on the CaramelAds SDK.
+- August 4, 2025 - A jury finds Meta liable over data received through its SDK in the Flo app.
+- September 2, 2025 - The Apitor complaint over the JPush SDK is filed.
+- October 17, 2025 - Google announces the end of SDK Runtime on Android.
+- July 6, 2026 - Google names GMA Next-Gen SDK its preferred Android ad kit.
+- August 3, 2026 - Samsung restricts TV apps that contain residential proxy SDKs.
+- September 28, 2026 - AppLovin petitions a San Francisco court over Unity's Ad Quality SDK.
+- December 2, 2026 - Scheduled date for CocoaPods to become read-only.
+- December 14, 2026 - Google's older Android ad SDK receives a crash fix 53 days after the newer one.
+- June 30, 2027 - Google's support for the older Android ad SDK is due to end.
+- June 30, 2028 - Ads served through that SDK may stop.
+Related PPC Land coverage
+- Twelve ad networks want into the app. Five get in on day one - Felix Braberg's ranking of ad networks and when to add each one.
+- Google's old Android ad code waited 53 days for a crash fix the new one had - How the older Google ad SDK is falling behind.
+- Google's mediation adapters drop its old Android ad SDK in early 2027 - The build change facing apps that stay on the old kit.
+- Google's iPhone ad code gets no new CocoaPods versions after December 2 - The new delivery route for Google's iOS ad SDK.
+- Google forces Android developers off legacy Mobile Ads SDK by 2028 - The retirement timetable announced in July 2026.
+- Google's new Android SDK promises to double your mobile ad speed - The rewritten kit's speed and size figures.
+- AppLovin sues Unity to halt Ad Quality data collection within 5 business days - The dispute over one SDK observing a rival's ads.
+- Samsung bans proxy SDKs as a quarter of Tizen apps route strangers' traffic - Hidden proxy code in television apps.
+- CloudX opens mobile app inventory to omnichannel DSPs without SDK integration - A route into apps for buyers with no kit of their own.
+- Jury finds Meta violated privacy law collecting health data - The Flo verdict.
+- FTC sues robot toy maker Apitor over children's privacy violations - The case over location data collected by JPush.
+- Massive Mobile Ad Fraud Operation Kon
