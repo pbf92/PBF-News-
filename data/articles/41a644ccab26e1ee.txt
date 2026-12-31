@@ -1,0 +1,24 @@
+URL: https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/
+TITLE: Google Confirms Hackers Stole Code From Two Gemini 4 AI Models
+OUTLET: Hackread
+
+Press play to start listening
+An attacker accessed a standalone Google Cloud testing environment on December 24 and 25, 2026, and copied code from two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.
+Google disclosed the intrusion on December 29. The company states that the attacker exploited a vulnerability involving an employee credential for the attack and that it has not yet identified the attacker or determined how much code was taken.
+According to Google’s official statement, its security teams blocked the attacker’s access to the testing environment. They didn’t find any signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, and there’s also no indication that the attacker reached its other models, including unreleased next-generation versions.
+Google also said that its products and operations remain unaffected. The company is now working with law enforcement to investigate the attack.
+How the Attacker Accessed Google’s Systems
+There’s currently no clarity over what the attacker actually obtained because Google hasn’t explained what the copied code contained. It is unclear whether it included model weights, the numerical values that determine how a trained AI model behaves. Therefore, it is difficult to assess how useful the stolen material could be to competitors or other attackers.
+Google also identified attempts to copy AI models by studying their outputs. This process is known as distillation and it allows another developer to train a model to produce similar results without having access to the original model’s internal code. But, Google states that it uses automated systems to detect such activity with other security measures under its Secure AI Framework (SAIF), to protect its models.
+Code Theft- An Emerging Threat
+Google’s incident follows a similar case involving Mistral AI covered by Hackread.com in May 2026. In that case, attackers gained access to some of the company’s internal code repositories through a third-party supplier, but Mistral’s hosted services and managed user data weren’t affected.
+These incidents,although involved different methods, these highlight an emerging threat for AI developers that apart from the services customers use, attackers are also targeting the code and systems behind their products. This material, if accessed, can expose proprietary technology even when customer accounts and live services remain safe.
+Expert’s Commentary
+The theft of internal AI code can have consequences beyond the loss of proprietary technology. Depending on what attackers obtain, they may be able to study how a model is built, look for weaknesses, or use the information to support further attacks. Ramy Rahman, Senior Principal Solutions Engineer at ArmorCode, shared the following comments with Hackread.com:
+“It’s surprising that an employee credential was involved in a breach of this nature. If a company with Google’s security maturity and resources can experience this, it reinforces the reality that even the best-run security programs are susceptible to the fundamental asymmetry of cybersecurity: An attacker only needs to be right once.
+“Depending on what was stolen, attackers could reverse engineer security safeguards, identify previously unknown vulnerabilities, or gain insight into proprietary AI architecture. If model weights were also compromised, adversaries could potentially operate modified models without Google’s safeguards or oversight.
+“The concern isn’t just intellectual property theft, but how that intellectual property could be weaponized to accelerate future cyberattacks, espionage and other malicious activities.
+“AI companies most certainly need a collective defense approach, but that alone isn’t enough. It’s incredibly difficult to completely lock down an environment, particularly when a combination of seemingly insignificant vulnerabilities and control gaps can create an exploitable attack path.
+“Organizations need to continuously assess their exposures in the context of one another, validate compensating controls and prioritize remediation based on actual risk. Given the speed at which AI companies innovate, this becomes particularly challenging for smaller teams with limited security resources.
+“Google has an extraordinary number of security resources at its disposal within its own ecosystem, from Mandiant and VirusTotal to threat intelligence, security operations, cloud security and governance.
+“Despite having access to some of the most sophisticated security capabilities in the industry, this still happened. That should put us all on notice.”

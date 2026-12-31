@@ -1,0 +1,28 @@
+URL: https://thenewstack.io/github-stars-ai-agents/
+TITLE: 244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents
+OUTLET: The New Stack
+
+244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents
+2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is written, maintained and secured. Coding agents, in particular, lowered the barriers to building new projects and contributing to existing ones, while maintainers found themselves contending with a deluge of AI-generated pull requests and spurious bug reports.
+The emergence of increasingly powerful AI models capable of uncovering and exploiting long-standing software vulnerabilities also prompted a rethink of the merits of developing software in public, with companies such as Cal.com and Dub moving parts of their codebases into private repositories, citing security concerns.
+The extent to which AI agents have permeated the open source ecosystem, however, is perhaps most evident in the projects that garnered the most attention on GitHub this year.
+Star History, an open source GitHub analytics service maintained by database software company Bytebase, worked with GitHub’s engineering team this year on a new API for tracking historical star counts, after GitHub restricted access to the lists of users who had starred a repository. The new API, introduced in September, removed a 40,000-star limitation that had previously made it difficult to accurately chart the growth of GitHub’s most popular repositories.
+Writing in Star History’s 2026 year-end review on Tuesday, Bytebase co-founder and CEO Tianzhou Chen, who serves as “chief curator” at Star History, revealed that the 10 repositories that gained the most stars this year collectively amassed more than 3.15 million new stars, more than triple the equivalent figure in 2025. Every one of them relates to AI agents in some capacity, and one stands out for its remarkably low commit count.
+The 10 biggest GitHub star gainers of 2026
+Topping the list was REA (Reverse Engineer Anything), a toolkit that enables AI agents to reverse-engineer software, with more than 508,000 new stars, 81% of which it gained in October alone. This was followed by OpenClaw, the personal AI agent that overtook both Linux and React in the space of a week earlier this year, with nearly 396,000 new stars.
+“We’d never seen a GitHub repo gain stars that fast.”
+Recalling OpenClaw’s ascent past Linux in February, Chen says that the project went from 50,000 to 200,000 stars in just 24 days.
+“We’d never seen a GitHub repo gain stars that fast,” he writes. “Among software projects, only React was ahead.”
+Rounding out the top five were Matt Pocock’s skills collection, Superpowers and ECC, all of which are designed to improve how AI coding agents operate. And elsewhere in the top 10 were DeepSeek’s agent harness, Nous Research’s Hermes Agent and Orca, a tool for managing multiple coding agents.
+For context, last year’s leader, Build Your Own X, gained around 133,000 stars in 2025.
+“Last year’s winner wouldn’t have come close to making this year’s top ten,” Chen adds.
+“Last year’s winner wouldn’t have come close to making this year’s top ten.”
+GitHub stars are, of course, something of a vanity metric. Developers can star a repository without ever installing or using the software, and other measures of project popularity include package downloads, the number of dependent repositories, and contributor growth. GitHub itself uses the latter to determine the fastest-growing repos in its annual Octoverse report.
+Notably, none of Star History’s top 10 feature in either of GitHub’s rankings by contributor growth, though OpenClaw, Hermes Agent and Orca feature in its separate rankings of the most engaged repositories. It’s also worth noting that GitHub’s reporting period ended on September 30, before REA’s surge in popularity.
+Still, star counts offer a useful indication of which projects are capturing developers’ attention. And several of this year’s top 10 also exhibit high levels of community engagement and development activity: REA has more than 122,000 forks, 1,900 watchers and 20,000 commits, while OpenClaw has more than 83,000 forks and 150,000 commits.
+However, other projects have considerably shorter commit histories. Andrej Karpathy Skills, which developer Forrest Chang created based on the AI researcher’s observations about coding agents, gained nearly 243,000 stars with just 28 commits. Its star count has since climbed to around 244,000. Meanwhile, Ponytail and Matt Pocock’s skills collection have 396 and 628 commits, respectively. This partly reflects the nature of the projects themselves, with agent skills often consisting primarily of instructions written in Markdown.
+“Last year, you learned by building it. This year, your agent learns by taking it apart.”
+Indeed, five of the year’s top 10 star gainers are collections of agent skills. Four are AI agents or tools for running them, while REA helps agents reverse-engineer software.
+Chen draws a parallel between REA and last year’s winner, Build Your Own X, a collection of tutorials that teach developers how to recreate existing technologies from scratch.
+“Last year, you learned by building it,” Chen notes. “This year, your agent learns by taking it apart.”
+Learning Path
