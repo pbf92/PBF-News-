@@ -1,0 +1,90 @@
+URL: https://ppc.land/in-app-purchase/
+TITLE: In-app purchase
+OUTLET: PPC Land
+
+An in-app purchase is a payment for something digital made inside a mobile app: extra lives in a game, a month of music, the removal of adverts. It lets a developer give an app away and charge later, once people have found a reason to pay. On most phones the money passes through Apple or Google, which take a share before the developer is paid.
+The abbreviation is IAP. The definition is narrower than it sounds. A taxi booked in an app, or a pair of shoes bought in one, is not an in-app purchase in this sense. The stores apply the term to digital goods and services only.
+What can be sold
+Apple sorts in-app purchases into four types, and other stores use similar groups.
+- Consumable. Used once, then bought again. Apple's own example is fish food in a fishing game.
+- Non-consumable. Bought once and kept, such as an extra race track.
+- Auto-renewable subscription. Charged at regular intervals until the customer cancels.
+- Non-renewing subscription. Access for a fixed time, with no automatic charge at the end.
+Games lean heavily on the first type. Many sell virtual currency, such as coins or gems, which players then spend on items. Services for music, video or fitness rely on the third.
+How it works, step by step
+- Set-up. The developer registers each product with the store, giving it a name, a type and a price.
+- The offer. The app shows the product, often on a screen known as a paywall.
+- The payment sheet. The customer taps to buy. The phone's own system, not the app, opens a confirmation panel and charges the card on file.
+- The proof. The store sends the app a record of the transaction. On Android this includes a purchase token, a code unique to that sale.
+- Delivery. The developer checks the record and unlocks the item.
+- Settlement. The store deducts its fee and pays the developer the rest.
+Step five has a deadline on Android. An app must confirm to Google that it has delivered the goods within three days. Otherwise the customer is refunded automatically and loses the item.
+The developer never sees the card number. Refund requests can go to the store as well, although neither company guarantees one. Apple says only that some purchases might be eligible.
+When it must be used
+Apple's rules say that an app unlocking digital features or content must use in-app purchase. Physical goods and services used outside the app are the reverse case: they must be paid for some other way. Google's payments policy draws a similar line.
+That line explains an odd fact about app stores. Apple says more than 90% of the $1.4 trillion in sales its App Store supported in 2025 involved no commission, largely because groceries, travel and shopping fall outside the rule.
+Advertising can fall inside it. Paying to "boost" a post within a social media app counts as a digital purchase under Apple's guidelines. In February 2024, Meta said it would pass on a 30% Apple charge to advertisers who boosted posts through its iPhone apps. Boosts bought on the web avoided it. Apps built only for managing campaigns are exempt.
+What the stores take
+For years the answer was simple: 30%, or 15% for smaller developers and longer-running subscriptions. By December 2026 it depends on the store, the country and even the date a customer installed the app.
+Take a one-off purchase of $9.99 in the United States, ignoring tax:
+- Apple, standard rate of 30%: the developer keeps $6.99.
+- Apple, small business rate of 15%: $8.49. This is open to developers earning up to $1m a year.
+- Google, customer who installed or first updated the app before June 30, 2026: a 25% service fee plus 5% for billing leaves $6.99.
+- Google, newer customer: 20% plus 5% leaves $7.49.
+- Google, first $1m of annual earnings: 10% plus 5% leaves $8.49.
+Google split its charge in two in June 2026. The service fee covers distribution. The billing fee applies only if Google handles the payment. Subscriptions pay 10%, or 15% with billing.
+Apple's rate now varies by region. It is 26% in the European Union and in Japan, Brazil and Taiwan, and 25% in mainland China.
+Where it came from
+Apple previewed the feature in March 2009 as part of iPhone OS 3.0, which was released that June. At first only paid apps could use it.
+That limit went on October 15, 2009. Developers no longer had to publish a free "lite" version beside a paid one, because a single free app could now sell its own upgrade. The change opened the way for the freemium model on phones. Android followed on March 29, 2011.
+Spending has since reached $167bn a year, according to the research company Sensor Tower's figure for 2025, up 10.6%. It was also the first year in which people spent more in other apps than in games. Apps built on generative AI took more than $5bn.
+Why it matters to marketers
+An install costs money. A purchase earns it. App advertisers therefore try to find people likely to spend, not merely to download, and in-app purchases are the signal that ad platforms learn from.
+On December 2, 2026, Meta began letting Android advertisers aim for purchase value over 28 days, alongside the existing seven-day option. It reported a return more than 4.7% higher in its own test, but gave no sample size.
+The store's cut can turn an apparent profit into a loss. Suppose an advert costs $8 and brings in one $9.99 purchase. Measured on the price, the return on ad spend, or ROAS, is 125%. After a 30% fee the developer has $6.99, and the return is 87%.
+Reports can mislead in other ways. Google Analytics records App Store and Google Play purchases automatically, but it does not automatically measure refunds. Its totals may therefore differ from the store's own.
+Where it goes wrong
+Children. Early systems made it easy for a child to spend a parent's money. In 2014 the US Federal Trade Commission (FTC) secured refunds of at least $32.5m from Apple and $19m from Google. A case against Amazon ended with more than $70m in refunds made available in 2017.
+Chance. A loot box sells a random item. Apple and Google both require the odds to be shown before payment.
+Concentration. Most apps earn little. The top 10% take 95% of subscription revenue, according to a 2026 report by Adapty, which sells subscription tools to developers.
+The fee. Developers have long argued that the commission is too high and the choice too narrow. In August 2020, Epic Games put its own payment option into Fortnite, and Apple and Google removed the game. The lawsuits have continued ever since. In October 2025 a UK tribunal found that Apple had charged excessive and unfair prices. Apple argued in that case that the fee reflected the value of the tools and technology it gives developers.
+Not the same as
+In-app advertising earns money from advertisers, not users. Many apps combine the two. Players who will not pay can often watch a rewarded video instead.
+A paid app charges once, before the download. The store takes a commission on that too, but nothing is bought inside.
+Mobile commerce covers physical goods ordered through an app. Payment goes through a card form or a wallet such as Apple Pay.
+An external purchase, or link-out, begins in the app and ends on the developer's website. Whether the store may take a share of that sale is still being fought over in the US courts.
+Recent developments
+A US judge ordered Apple in April 2025 to stop charging commission on external purchases, having found that its 27% fee defied an earlier ruling. An appeals court upheld the contempt finding that December, but set aside the total ban on fees. The Supreme Court will hear Apple's challenge on January 11, 2027. It will decide how contempt should be judged, not what a fair fee would be.
+Google's new rates are due to reach Japan and South Korea on December 31, 2026, and the rest of the world by September 30, 2027. New Zealand's competition regulator is taking comments on a related cap until January 26.
+The product itself is still changing. On December 14, Apple introduced group purchases, which let one customer pay for several people's subscriptions in a single transaction.
+Timeline
+- March 17, 2009: Apple previews in-app purchases with iPhone OS 3.0
+- June 17, 2009: iPhone OS 3.0 is released
+- October 15, 2009: Apple allows in-app purchases in free apps
+- March 29, 2011: Google launches in-app billing on Android
+- January 2014: Apple agrees to refund at least $32.5m over children's purchases
+- September 4, 2014: Google agrees to refund at least $19m
+- August 2020: Fortnite is removed from both stores after Epic adds its own payment option
+- February 2024: Meta says it will pass Apple's 30% charge on to advertisers who boost posts in its iPhone apps
+- April 30, 2025: A US judge finds Apple in contempt over fees on external purchases
+- October 23, 2025: A UK tribunal rules that Apple abused its dominant position
+- June 30, 2026: Google's separate service and billing fees start in the US, UK and European Economic Area
+- October 1, 2026: Apple's 26% rate takes effect in the European Union
+- December 2, 2026: Meta adds a 28-day purchase value setting for Android app campaigns
+- December 14, 2026: Apple introduces group purchases of subscriptions
+- January 11, 2027: The US Supreme Court is due to hear Apple v. Epic Games
+Related PPC Land coverage
+- Google Play developers face 25 percent fee under new structure - How Google separated its service fee from its billing fee.
+- Apple kills EU per-install fee for 5% commission on non-App Store sales - The European rates that took effect in October 2026.
+- Apple cuts Taiwan App Store commission to 26% after antitrust probe - A regional cut, compared with Japan and Brazil.
+- 32 states and DC tell Supreme Court Apple broke its App Store court order - The path of the Epic case to the January hearing.
+- Meta lets Android app ads chase four weeks of in-app spending, not one - A longer window for ads aimed at purchase value.
+- UK tribunal rules Apple abused dominant position in app markets - The ruling on unfair commission charges.
+- One pays, up to 99 join: App Store subscriptions now sell by the seat - How group purchases work.
+- 95% of app subscription revenue goes to top 10% - Benchmarks on what subscription apps earn.
+Summary
+- Who: App developers sell, users pay, and Apple and Google usually process the payment and take a fee. Regulators and courts are increasingly setting limits on that fee.
+- What: An in-app purchase is a payment for digital content or features made inside an app, either once or as a subscription.
+- When: Apple introduced it in 2009 and opened it to free apps that October. Android followed in 2011.
+- Where: Inside mobile apps worldwide, through the App Store, Google Play and other stores. Fees now differ by country.
+- Why: It allows an app to be free to download and still make money, and it gives advertisers a measure of which new users are worth paying for.

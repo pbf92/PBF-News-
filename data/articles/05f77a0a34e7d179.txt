@@ -1,0 +1,76 @@
+URL: https://ppc.land/hash-matching/
+TITLE: Hash matching
+OUTLET: PPC Land
+
+Hash matching is a way of recognising a file that has been seen before. A platform turns each uploaded picture or video into a short code, called a hash, and looks for the same or a very similar code on a list of banned material. If one is there, the upload can be stopped or sent to a person for review.
+The method exists because the worst content online is reposted. Checking a code against a list is cheap and fast, and nobody has to look at the original image again. It is the main tool against known child sexual abuse material and is spreading to intimate images shared without consent and to terrorist propaganda.
+The phrase has a second life in advertising, where it describes comparing scrambled email addresses. That meaning is covered further down.
+Two kinds of fingerprint
+Everything depends on which type of hash is used.
+A cryptographic hash, such as MD5 or SHA-256, identifies one exact file. Change a single pixel and the code is completely different. A match is near-certain proof that two files are identical, but saving the picture in another format is enough to escape.
+A perceptual hash describes how a picture looks. Similar pictures get similar codes, so a resized or recompressed copy is still caught. The price is uncertainty, because a system must decide how similar is similar enough.
+PDQ, an open-source perceptual hash from Facebook, now Meta, shows the mechanics. It shrinks an image to a grid of 16 by 16 values and turns each into a one or a zero, giving a code of 256 bits. To compare two pictures, software counts the positions where the codes disagree. Unrelated images differ in about 128 places, no better than coin tosses. Meta's documentation suggests treating 31 or fewer as a match, about 12% of the total. It also advises discarding hashes of featureless images, which give unreliable codes.
+From upload to decision
+- A list is built. A charity, a hotline or the platform itself stores the hash of a harmful item, usually after checking it. The image does not travel with the code.
+- New files are hashed. The same function runs on each upload, and often on files already stored.
+- Codes are compared. The system looks for an identical code, or for one within the chosen distance.
+- Something happens. The file is blocked, removed or passed to a moderator. In the United States, platforms report apparent child abuse material to the National Center for Missing & Exploited Children (NCMEC).
+- Mistakes go back. A wrong entry has to be taken off the list, or it will keep catching innocent files.
+The threshold in step three is a trade. A loose one finds more altered copies and flags more innocent pictures. Engineers call the two sides recall, the share of bad files found, and precision, the share of flags that are right.
+An invented example shows why precision matters at scale. Suppose a site receives 10 million uploads a day and wrongly flags one in a million. That makes 10 false alarms. If only five banned files arrive that day and all are caught, two flags in three are still wrong.
+Who keeps the lists
+NCMEC had shared more than 12.1 million hashes with 78 online services by December 31, 2025, according to its own figures. One company supplies much of the pool: Google accounted for about 74% of the hashes on NCMEC's industry platform, as reported in April 2026.
+For intimate images, the main list is StopNCII.org, run by the British charity SWGfL. Adults create a hash of their own picture and submit only the code. Google said in September 2025 that it would use those hashes in Search. StopNCII works with PDQ and PhotoDNA for photographs and MD5 for video, according to Ofcom, the UK communications regulator. An edited video can therefore slip past a list that would catch an edited photo.
+From a research project to a legal expectation
+Microsoft and Hany Farid, then at Dartmouth College, developed PhotoDNA in 2009, and Microsoft announced it that December. It became the standard tool for child abuse images and is free to approved organisations. In December 2016 Facebook, Twitter, Google and Microsoft said they would share hashes of terrorist content.
+Facebook published PDQ and a companion for video on August 1, 2019, giving smaller companies code they could run themselves.
+Apple went further and met resistance. In August 2021 it proposed checking photos on the iPhone before they reached iCloud, with an account reviewed only after 30 matches. Within weeks a researcher had produced two different images with the same code. Apple said the version tested was not the final one, but paused the plan that September and dropped it in December 2022.
+Britain has since moved from encouragement to rules. Ofcom's code on intimate images covers high-risk services that are mainly pornographic, that store or share files, or that have more than 700,000 monthly UK users. Large services at medium risk are included too. The code asks for perceptual matching, a written record of how precision and recall were balanced, and a review every six months. Providers may use other measures if they can show these meet the legal duty.
+Why it matters to advertisers
+Hash matching is part of what stands between a brand and the worst page on the internet. In February 2025 two US senators wrote to Amazon, Google and several verification bodies after the research firm Adalytics found that ads had run on an image-hosting site known to have carried child abuse material. NCMEC had alerted the site dozens of times between 2021 and 2023. Brands named in the coverage included Adidas, Honda, Mastercard and Unilever.
+The episode exposed a gap. Hash checks are made by whoever hosts the file. An advertiser buying space on an open exchange sees a web address and a category, not whether the site scans its uploads.
+Any publisher that accepts pictures from users, such as a forum, a marketplace or a dating app, may also fall within the rules. The UK penalty can reach £18 million or 10% of worldwide revenue, whichever is greater.
+Where it fails
+New material. A list contains only what someone has already found. An image generated by artificial intelligence this morning has no entry. That is why companies now add classifiers, which judge unfamiliar images instead of recognising old ones.
+Edits. Researchers from the Australian Federal Police and Monash University tested PDQ in 2019. After a change of file format, 99.96% of images still matched. With a large opaque logo added, just over half were missed. Trimming less than 5% of a picture was enough to push it past the threshold.
+Context. A code cannot tell whether someone consented. The Center for Democracy & Technology, a US advocacy group, warned in April 2026 that StopNCII does not check submissions before listing them, so a false one could remove lawful images. Its paper concluded that "the effectiveness of NCII hash-matching depends more on governance than on the technology itself." NCII stands for non-consensual intimate imagery.
+Privacy. Matching means examining every file, including those of people suspected of nothing. End-to-end encryption prevents a provider from doing so on its servers, and critics see checks on the device as a way around it.
+US courts are split as well. Appeals courts disagree on whether police need a warrant to open a file that a platform has flagged by hash. On July 31, 2026 the federal appeals court in Washington described the divide without settling it, noting that a match on a modified copy raises a harder question than an exact one.
+Not the same as
+- Hashed customer matching. An advertiser and a platform compare hashed emails to find shared customers, as in Customer Match. The codes are cryptographic, so only exact matches count, and the aim is to reach a person, not block a file. The share found is the match rate.
+- AI classification. A model estimates what an image shows. It can judge new content, with more room for error.
+- Content ID. YouTube's system compares uploads with reference files from copyright owners. The idea is related, but the owner may choose to earn money from the match.
+- Watermarking. A mark is placed in the file when it is made. A hash is calculated from the file and adds nothing to it.
+Recent developments
+Ofcom's intimate image measures came into force on September 30, 2026. On October 26 it opened two investigations, one of them into an unnamed adult image host. A further package, published on November 16, extends matching for child abuse images to more services and recommends it for terrorist content. It is due to take effect in February 2027, subject to Parliament.
+In the European Union the legal ground shifted twice in one year. An exemption that let messaging and email services scan voluntarily expired on April 3, 2026. Lawmakers restored it in July, until April 3, 2028, while talks continue on a permanent law.
+The United States has taken a lighter line. Since May 2026 the Federal Trade Commission has enforced the Take It Down Act, which gives platforms 48 hours to remove a reported intimate image and known identical copies. Its guidance suggests hashing to stop removed pictures from returning, but does not require it.
+Timeline
+- December 2009: Microsoft announces PhotoDNA
+- December 2016: Facebook, Twitter, Google and Microsoft agree to share hashes of terrorist content
+- August 1, 2019: Facebook releases PDQ and TMK+PDQF as open source
+- August 2021: Apple proposes matching photos on the iPhone, and researchers show a collision
+- December 2022: Apple abandons the plan
+- February 7, 2025: US senators question ad companies over ads on an image-hosting site
+- September 17, 2025: Google announces a partnership with StopNCII.org
+- April 3, 2026: The EU exemption for voluntary scanning expires
+- May 18, 2026: Ofcom confirms its hash matching measure for intimate images
+- July 2026: The EU restores the exemption until April 3, 2028
+- September 30, 2026: Ofcom's intimate image measure comes into force
+- October 26, 2026: Ofcom opens two investigations
+- November 16, 2026: Ofcom publishes wider measures on child abuse and terrorist content
+Related PPC Land coverage
+- Ofcom tells platforms named in drug-rape cases to review their safeguards - The regulator's December 2026 letter and the state of its hash matching rules.
+- ChatGPT users who seek child abuse material face 24-hour suspensions - How a classifier looks for images that no list contains.
+- Google lost EU legal cover to scan for child abuse images - The April 2026 lapse of the EU exemption and Google's share of the hash pool.
+- Google teams with StopNCII to combat intimate image abuse - The September 2025 partnership covering Search.
+- Explaining Content ID - YouTube's matching system for copyright owners.
+- Explaining hashed email - The advertising use of hashes.
+- Explaining Customer Match - Google's tool for matching customer lists.
+- Explaining match rate - How success is measured when customer lists are compared.
+Summary
+Who. Platforms that host user files run the checks. NCMEC, StopNCII.org and similar bodies keep lists, Microsoft and Meta supply widely used software, and regulators such as Ofcom set expectations.
+What. A comparison between the code of a new file and the codes of known files, either exact or within a set distance.
+When. In use for child abuse images since PhotoDNA in 2009, and expected of many UK services for intimate images since September 30, 2026.
+Where. At upload and across stored files on social networks, cloud storage, search engines, messaging services and adult sites.
+Why. The same harmful files are posted again and again. Recognising a copy spares moderators and victims another viewing, though it cannot catch what nobody has listed.

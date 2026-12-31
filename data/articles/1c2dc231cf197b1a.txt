@@ -1,0 +1,77 @@
+URL: https://ppc.land/noindex/
+TITLE: Noindex
+OUTLET: PPC Land
+
+Noindex is an instruction a website gives to search engines: this page may be visited, but it should not be listed in search results. It is a single word, placed either in the code of a page or in the reply a server sends with a file. It exists because publishing a page and wanting strangers to find it are different things. Checkout steps, thank-you pages, test copies of a site and shared documents all need a working web address. Few of them belong on Google or Bing.
+The rule has one odd property that explains most of the trouble it causes. A search engine has to open the page to learn that it should leave the page out.
+How the rule is read
+Search engines collect pages with programs called crawlers, such as Googlebot and Bingbot. A crawler first reads the site's robots.txt file, which says which addresses it may visit. If the address is allowed, it requests the page. Only then does it meet the noindex rule, and the search engine drops the page from its index, the stored collection that results are drawn from, or never adds it.
+For an ordinary web page, the rule is a tag in the head, the part of the HTML code that visitors do not see:
+<meta name="robots" content="noindex">
+The name "robots" addresses every search engine that supports the tag. Replacing it with "googlebot" speaks to Google alone. In its documentation of the tag, last updated on March 24, 2026, Google says it recognises two names here, googlebot and googlebot-news, and ignores others.
+PDFs, images and videos have no head. For them the server sends the rule as a line in its reply, known as the X-Robots-Tag header:
+X-Robots-Tag: noindex
+Several related values change the effect:
+- none means noindex plus nofollow, which also asks crawlers not to follow the links on the page.
+- indexifembedded, used together with noindex, lets Google index content when another page embeds it, while the original address stays out.
+- unavailable_after sets a date after which the page should stop appearing, a kind of scheduled noindex.
+If two rules conflict, Google applies the stricter one.
+Who sets it depends on the site. A developer can write the tag by hand, but most publishers use a checkbox in their content management system. WordPress has a site-wide option to discourage search engines. Since version 5.3 that option adds a noindex tag to pages instead of blocking crawlers in robots.txt, according to a September 2019 post by WordPress contributor Peter Wilson.
+How long removal takes
+Nothing happens until the crawler returns. According to Google's guide to noindex, "it may take months for Googlebot to revisit a page", depending on how important the page is. The URL Inspection tool in Search Console, Google's free service for site owners, shows whether Google saw the rule and accepts requests for a new visit. Excluded pages are then counted in the Page indexing report under "Excluded by 'noindex' tag".
+The rule is common but far from universal. The HTTP Archive, which scans millions of websites, found noindex on 3.5% of desktop pages and 2.4% of mobile pages in its 2025 Web Almanac, published in January 2026. A year earlier the shares were 4.7% and 3.9%. Robots tags of any kind appeared on about 47% of pages, so most of those tags carry some other instruction.
+Where it came from
+The tag is older than Google. It was agreed in May 1996 at a workshop of the World Wide Web Consortium (W3C), the web's main standards body. Notes from the session name three search companies of the day, Excite, InfoSeek and Lycos, and list six values: ALL, NONE, INDEX, NOINDEX, FOLLOW and NOFOLLOW. Robots.txt already existed, but many people published on shared servers and could not edit that file. A tag inside the page was something they could control.
+Google extended the idea to other file types on July 27, 2007, when it introduced the X-Robots-Tag header.
+For years some sites also wrote noindex inside robots.txt. Google obeyed it without ever documenting it, then ended support on September 1, 2019. Bing had never followed it. "The undocumented noindex directive never worked for Bing," Frédéric Dubut, then at Bing, said in July 2019, according to Search Engine Roundtable.
+Why it matters for marketers
+Noindex decides which pages represent a business in search. Campaign microsites, landing page variants, tag archives and internal search pages are frequent candidates. An advert can still send visitors to a noindexed page, because the rule concerns organic listings.
+There is one exception to watch on the paid side. Google's ad-checking crawler, AdsBot, can be named in a tag of its own. A noindex addressed to AdsBot-Google stops it from crawling the page, and Google's troubleshooting guidance lists this as a cause when a dynamic ad target is rejected.
+The rule also reaches AI answers. A controls page Google published on November 24, 2026 says noindex keeps a page out of its results, "including Search generative AI features". Those features are AI Overviews and AI Mode. Sites that want to leave the AI answers but stay in normal results need a different switch, a Search Console setting that Google says does not affect ranking elsewhere.
+Mistakes work in the other direction. Microsoft listed "incorrect noindex directives" on December 9, 2026 among three technical faults that keep wanted pages out of Bing and its AI answers. A tag left over from a test site is enough.
+Where it fails
+Blocked pages. If robots.txt blocks an address, the crawler never opens the page and never sees the noindex. The address can still be listed, usually without a description, because other sites link to it. John Mueller of Google explained this in September 2024. Using both methods on one page weakens the protection instead of doubling it.
+Scripts. Google warned in December 2025 that it may skip running a page's JavaScript once it finds noindex. A script meant to remove the tag may therefore never run, and the page stays out.
+Crawling costs. Noindex does not stop visits from crawlers. That matters on large sites, where the number of pages a search engine will fetch, the crawl budget, is limited. "With a noindex though, I was like, we would still crawl the page. So it's pros and cons," Mueller said on a Google podcast in July 2026. He preferred robots.txt for internal search pages, which can multiply without limit. Google's own overview of removal methods, revised on October 21, 2026, lists robots.txt only for images and videos. The two positions answer different questions: one is about saving server load, the other about staying out of results.
+Links. Some sites combine noindex with "follow", hoping a hidden page will still pass credit to the pages it links to. Mueller cast doubt on that in a video reported on December 28, 2017. Over time, he said, the combination is "essentially kind of the same as a noindex, nofollow". Google's tag documentation still lists the two rules separately.
+Penalties. Adding noindex does not by itself lift a manual action, a penalty applied by a Google reviewer. Under the site reputation abuse policy, the owner must also file a reconsideration request.
+Privacy. The rule hides nothing from a person who has the address, and search engines follow it by choice. In a case made public in November 2026, a Swiss court dealt with at least 19,000 customer support links from one online shop, some of which had reached Bing. If a crawler could open a link, the judges wrote, it was because it "was technically public" (PPC Land translation from German). A login would have closed that door. Noindex would only have kept the pages off the list.
+Terms often confused with noindex
+- Robots.txt disallow stops a crawler from visiting. Noindex needs the visit. The robots.txt explainer covers that file.
+- Nofollow concerns links. It says nothing about whether the page itself should be listed.
+- Nosnippet keeps the page in results but removes the text preview, and stops Google using the text directly in AI answers.
+- Canonical tags name the preferred version among similar pages. Google treats them as a hint, while noindex is an exclusion.
+Recent developments
+Google spent the last months of 2026 pointing site owners to noindex. On October 26 it told platforms to apply the rule by default, or to block crawling, on pages made for sharing by link. That covers tools where users publish generated content or small web apps. Google gave no thresholds and did not say whether penalties would follow.
+Some services were already there. DuckDuckGo launched shared AI chats on October 7 with noindex both in the page and in the server's reply, after shared ChatGPT and Claude conversations had turned up in search results.
+On November 27, Google added a line to its sitemap documentation. A sitemap is a file listing the pages a site wants found. Deleting an address from it does not keep the page out, Google now says. "To keep a page out of Google Search, block indexing with noindex."
+Timeline
+- May 1996 - Excite, InfoSeek and Lycos agree the robots meta tag, including NOINDEX, at a W3C workshop.
+- July 27, 2007 - Google introduces the X-Robots-Tag header, extending the rule to PDFs and other files.
+- December 28, 2017 - John Mueller's view that long-term "noindex, follow" ends up like "noindex, nofollow" is reported.
+- September 1, 2019 - Google stops obeying noindex lines in robots.txt.
+- September 2, 2019 - WordPress says version 5.3 will use a noindex tag to discourage search engines.
+- September 2024 - Mueller explains why pages blocked in robots.txt can still be indexed.
+- December 15, 2025 - Google warns that noindex may stop it from running a page's JavaScript.
+- October 21, 2026 - Google's revised overview lists noindex among seven ways to keep content out of Search.
+- October 26, 2026 - Google tells platforms to noindex link-shared pages by default or block crawling.
+- November 24, 2026 - Google states that noindex also covers its generative AI search features.
+- November 27, 2026 - Google's sitemap documentation names noindex as the way to keep a page out of results.
+- December 9, 2026 - Microsoft lists incorrect noindex directives among faults that hide pages from Bing.
+Related PPC Land coverage
+- Removing a page from a sitemap won't keep it out of Google Search - The November 2026 documentation change that points site owners to noindex.
+- Google tells platforms to noindex link-shared pages by default - The October 2026 guidance for tools that let users publish shared pages.
+- Google lists 7 ways to keep content out of Search, AI opt-out included - How noindex compares with the other removal methods.
+- Google drops its 18-month-old AI search help page as "mostly outdated" - Where Google's AI controls, noindex included, are now described.
+- Bing's AI answer opt-outs take effect February 1, at a visibility cost - Microsoft's separate controls for AI answers and its warning on noindex errors.
+- SkySale loses appeal over 19,000 customer support pages found on Bing - A Swiss ruling on pages that were open to anyone with the link.
+- Google drops 2007 rule requiring blocked internal search pages - Mueller weighs noindex against robots.txt.
+- Google may index pages blocked by Robots.txt - Why a blocked page can still be listed.
+- Google clarifies JavaScript rendering for error pages in December documentation update - The warning on scripts that change the tag.
+- Google's expiry tag forces a re-crawl, and it won't fix 50% of 404 hits - How the unavailable_after rule behaves.
+- Duck.ai share links expire after 48 hours by default - Shared AI chats that carry noindex in two places.
+- X-Robots-Tag - The server header that carries noindex for files other than web pages.
+- Explaining indexing - How a search engine decides what to store and show.
+Summary
+- Who: Website owners and developers set the rule, and crawlers such as Googlebot and Bingbot read it. Excite, InfoSeek and Lycos agreed the original tag.
+- What: Noindex tells search engines not to list a page or file. It does not block visitors, stop 
