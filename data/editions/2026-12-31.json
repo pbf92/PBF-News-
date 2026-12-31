@@ -1,0 +1,707 @@
+{
+ "date": "2026-12-31",
+ "type": "weekday",
+ "read_minutes": 6,
+ "note": "New Year's Eve: last session of 2026, bond market closes early, all US markets shut Friday 1 January. Prop and trading-tech desks quiet.",
+ "before_open": [
+  {
+   "time": "5:30 AM",
+   "what": "Weekly jobless claims (week to 26 Dec)",
+   "detail": "Prior 181,000; four-week average at its lowest since 1969. Listed on third-party calendars for today; no official DOL page seen.",
+   "url": "https://www.financecalendar.com/event/us-initial-jobless-claims-december-31-2026/"
+  },
+  {
+   "time": "All day",
+   "what": "No BLS release on today's calendar",
+   "detail": "BLS schedule shows nothing for 31 December.",
+   "url": "https://www.bls.gov/schedule/"
+  },
+  {
+   "time": "Early close",
+   "what": "US bond market closes early; stocks shut Friday 1 January",
+   "detail": "SIFMA recommendation as reported; expect thin liquidity.",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/chicago-pmi-december-2026"
+  },
+  {
+   "time": "Overnight",
+   "what": "Iran says it is ready for war; reports seven tankers hit mines in Hormuz",
+   "detail": "Oil supply risk; Iran's claim not independently checked.",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5"
+  },
+  {
+   "time": "Overnight",
+   "what": "China factory slump persists in December",
+   "detail": "Demand weak; Xi puts 2026 growth at about 4.6%.",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5"
+  },
+  {
+   "time": "Overnight",
+   "what": "New US copper tariffs",
+   "detail": "Reuters explainer headline only; scope and timing not checked.",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlhLQUVoWV9fa0RkREZMUjg4OXNVNnVUNjdVMWdfZzJtUVJJX2thRXJ2enZ1dGtUbmUwZEtfX1lNZXFjX0lVWlNNN0tBUDhNaEVQOG5Rd1c3b3EwSGNSUzF1LTViUjBZcWpvNngxekp1Tk1zcGdBREZiazhRZkdlaEM1NW9uWnBqY2psc0RTcDVNbTNhRVprQl96MlpudEZ6akE?oc=5"
+  }
+ ],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "Iran says it is ready for war as Trump is said to weigh new strikes",
+   "why": "A return to fighting around Hormuz would hit oil and could gap Nasdaq futures over the holiday close.",
+   "points": [
+    "Reuters (31 Dec): Iran warns it is ready to return to war as Trump is said to mull resuming strikes.",
+    "Iran says seven tankers caught fire after hitting naval mines in Hormuz (31 Dec; Iran's claim, not independently checked).",
+    "Reuters sources (30 Dec): Trump aides met on next steps for Iran, and possibly Cuba.",
+    "Houthis say they attacked four Saudi sites after a tanker was struck at an Aramco refinery (30 Dec; their claim)."
+   ],
+   "next": "Any White House decision on strikes; no date set. Markets reopen Monday 4 January.",
+   "confidence": "reported",
+   "region": "Global",
+   "impact": "high",
+   "thread": {
+    "id": "iran-us-strikes-dec",
+    "name": "US-Iran strikes",
+    "status": "changed",
+    "day": 10
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/us/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say-2026-12-30/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-jazan-after-houthi-threats-2026-12-30/"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "Fed minutes lean towards more rate rises; January hike odds put at 85%",
+   "why": "A further hike in January is the market's base case, which keeps pressure on long-duration tech.",
+   "points": [
+    "Minutes of the 8–9 December meeting, released 30 December, say further increases 'would likely be appropriate' under officials' baseline outlooks.",
+    "A handful of officials signalled willingness to move by more than usual if price pressures stay entrenched.",
+    "The Fed raised the target range to 4.00–4.25% on 9 December.",
+    "AP, citing CME Group data: 85% odds of a quarter-point rise in January."
+   ],
+   "next": "January FOMC meeting; ISM manufacturing Tuesday 5 January, 7:00 AM PT.",
+   "confidence": "official data",
+   "impact": "high",
+   "thread": {
+    "id": "us-jobs-fed-dec",
+    "name": "US jobs and December Fed meeting",
+    "status": "changed",
+    "day": 28
+   },
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-third-235120943.html"
+    },
+    {
+     "name": "Admirals",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/chicago-pmi-december-2026"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "United beat Sunderland 2-0 for first back-to-back wins of the season",
+   "why": "The first sign the Pochettino reset is taking hold: United have climbed to 15th, though Brighton away is a much stiffer test.",
+   "points": [
+    "Wednesday's 2-0 at Old Trafford followed the 2-0 win over Nottingham Forest; Rashford scored and assisted.",
+    "First time in over two years United have won consecutive home games without conceding.",
+    "United are 15th, four points clear of the relegation zone.",
+    "Mainoo says the methods have 'clicked', crediting more training time during two blank midweeks."
+   ],
+   "next": "Brighton away, Saturday 2 January",
+   "confidence": "confirmed",
+   "impact": "high",
+   "thread": {
+    "id": "pochettino-era",
+    "name": "Pochettino era begins",
+    "status": "changed",
+    "day": 49
+   },
+   "sources": [
+    {
+     "name": "Manchester United",
+     "url": "https://www.manutd.com/en/matches/mens-team/manchester-united-v-sunderland-premier-league-20261230"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/mauricio-pochettino-makes-man-united-125000350.html"
+    },
+    {
+     "name": "BBC Sport (Rashford)",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cxg55q1gmjg8o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "desk": "united"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Pochettino: two wins don't change January plans, and Rashford is staying in his thinking",
+     "why": "Expect the club to keep pushing for reinforcements despite the upturn; the manager has also pushed back on talk of losing Rashford.",
+     "points": [
+      "Pochettino said United 'need to improve' and hopes to strengthen as soon as possible in the window.",
+      "On Rashford: 'He's our player and we are not thinking in a different way.' Reports have linked Bayern Munich.",
+      "Centre-back and striker are reported priorities; Juventus's Lloyd Kelly has been mentioned at about £25m (rumour).",
+      "ESPN writers believe the January budget is around £50m plus sales; this is not a club figure."
+     ],
+     "next": "January transfer window opens in early January",
+     "confidence": "reported",
+     "impact": "high",
+     "thread": {
+      "id": "united-january-defender",
+      "name": "January defender search",
+      "status": "changed",
+      "day": 39
+     },
+     "sources": [
+      {
+       "name": "Sports Illustrated",
+       "url": "https://www.si.com/soccer/mauricio-pochettino-pleads-common-sense-man-utd-january-transfers-rashford-future"
+      },
+      {
+       "name": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/soccer/articles/pochettino-confident-improving-man-utd-115800600.html"
+      },
+      {
+       "name": "ESPN",
+       "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits"
+      }
+     ],
+     "desk": "united"
+    }
+   ],
+   "note": "Lead story: see top. Brighton away Saturday."
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Stocks fall a third day; 30-year Treasury yield rises to 5.47%",
+     "why": "Nasdaq goes into the last session of the year with tech weak, long yields high and thin volume.",
+     "points": [
+      "Wednesday 30 December: S&P 500 -0.84% to 7,331.17, Nasdaq 100 -0.7%, Dow -1.0%; chip ETF SMH down about 1.5%.",
+      "30-year yield 5.47%, a fifth straight rise; 10-year 5.06%, 2-year 4.83% (Treasury par data, via Admirals).",
+      "Chicago PMI fell to 53.9 in December from 57.4, below the 56.0 consensus.",
+      "Oil fell 3% as US inventories rose (Reuters, 30 December)."
+     ],
+     "next": "Today's close (bond market closes early); markets shut Friday 1 January.",
+     "confidence": "reported",
+     "impact": "high",
+     "thread": {
+      "id": "nasdaq-yields-dec",
+      "name": "Nasdaq slide and rising yields",
+      "status": "changed",
+      "day": 2
+     },
+     "sources": [
+      {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-third-235120943.html"
+      },
+      {
+       "name": "Admirals",
+       "url": "https://admiralmarkets.com/analytics/traders-blog/30-year-treasury-yield-5-47-december-2026"
+      },
+      {
+       "name": "Admirals",
+       "url": "https://admiralmarkets.com/analytics/traders-blog/chicago-pmi-december-2026"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Cuba strikes: Reuters says US intelligence has not found the missiles Trump cited",
+     "why": "It questions the stated case for the attack just as the White House formally defends it to Congress.",
+     "points": [
+      "Reuters sources (31 Dec): US intelligence has not found that Cuba is developing the missiles Trump cited.",
+      "Trump formally notified Congress, calling the attack 'limited, measured, planned' (AP, 30 Dec).",
+      "YouGov, 28 Dec, 2,339 US adults, ±2.9: 58% oppose more attacks, 15% support, 27% unsure; Republicans 35% for, 27% against.",
+      "Cargo and charter flights are returning to Havana; rights groups report detentions of dissenters (Reuters, AP, 30 Dec)."
+     ],
+     "next": "Congressional response; the 120th Congress is sworn in Sunday 3 January.",
+     "confidence": "reported",
+     "region": "US",
+     "impact": "medium",
+     "thread": {
+      "id": "us-cuba-tensions-dec",
+      "name": "US–Cuba military tensions",
+      "status": "changed",
+      "day": 6
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5"
+      },
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
+      },
+      {
+       "name": "Breitbart (YouGov poll)",
+       "url": "https://www.breitbart.com/politics/2026/12/30/poll-most-americans-say-u-s-should-not-launch-more-attacks-against-cuba/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/business/aerospace-defense/american-commercial-jets-fly-over-cuba-en-route-jamaica-first-since-military-2026-12-30/"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Russia and Ukraine swap 700 prisoners as New Year truce is already disputed",
+     "why": "The exchange shows a channel still works, but the truce accusations suggest no wider pause is taking hold.",
+     "points": [
+      "Reuters (31 Dec): 700 prisoners of war were exchanged.",
+      "Russia accuses Ukraine of violating the New Year truce (Russian claim).",
+      "A Ukrainian drone attack killed 18 in Russia's Kursk region, the regional governor said (30 Dec)."
+     ],
+     "next": "Whether the brief New Year ceasefire holds into 1 January.",
+     "confidence": "reported",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "ukraine-talks",
+      "name": "Russia–Ukraine talks",
+      "status": "changed",
+      "day": 51
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/ten-people-killed-ukrainian-attack-russias-kursk-region-governor-says-2026-12-30/"
+      },
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/russia-ukraine-war-attack-prisoner-swap-ceasefire-d0b8232d8d353420dae9849ba5166116"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "China says growth about 4.6% for 2026 while December factory slump persists",
+     "why": "Weak Chinese demand matters for chips and global cyclicals, and the US chip-export bill is due to become law tomorrow.",
+     "points": [
+      "Xi says the year's major economic goals were met, with growth expected at about 4.6% (Reuters, 31 Dec).",
+      "China's factory slump persisted in December as demand sagged (Reuters, 31 Dec).",
+      "BMW, Toyota and Mercedes-Benz are set to recall more than 900,000 vehicles in China over safety risks (Reuters)."
+     ],
+     "next": "US chip-export limits due to become law Friday 1 January; watch for any Chinese retaliation.",
+     "confidence": "reported",
+     "region": "Global",
+     "impact": "medium",
+     "thread": {
+      "id": "china-economy-dec",
+      "name": "China economy",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/china/xi-says-china-attains-years-major-economic-goals-expects-growth-about-46-2026-12-31/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/litigation/bmw-toyota-mercedes-benz-set-recall-over-900000-vehicles-china-over-safety-risks-2026-12-31/"
+      }
+     ],
+     "desk": "world"
+    }
+   ],
+   "note": "Fed minutes and Iran in top; most world items rest on wire headlines and are marked reported."
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "stories": [],
+   "note": "No confirmed watchlist rule change: the only firm item is a Topstep beginners' blog; no Discord posts in the brief. Unconfirmed (aggregator only, from earlier runs): MyFundedFutures restarts inactivity tracking 4 Jan and FuturesElite's pause ends around 3 Jan, so check both help centres."
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "stories": [],
+   "note": "No confirmed new TradingView, Pine Script or Quantower change in the brief or a release-notes search (links only); headlines were mostly company filings, market notes and a trading-journal tutorial."
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Anthropic sued over Claude device check; more fingerprinting tools reported in the app",
+     "why": "Updating Claude Desktop removes the Umber Finch scanner but, according to users who inspected it, not all device fingerprinting. Bear that in mind on machines holding client or trading data.",
+     "points": [
+      "Two paying subscribers filed a proposed class action on 30 December in federal court in San Francisco (Boswell v. Anthropic, 3:26-cv-17205), with 11 claims; allegations only, no class certified.",
+      "Notebookcheck reports that users found a Sift fraud-detection script still active after the 28 December update; Anthropic lists Sift as a subprocessor on its Trust Center.",
+      "A second, Anthropic-built module, Glistening Summit, was reportedly dropped from the desktop apps in version 20.10192.1 on 30 December; there is no proof it uploaded a report.",
+      "No public Anthropic response to the lawsuit had been found on 31 December."
+     ],
+     "next": "Anthropic's response to the complaint and any explanation of Sift or Glistening Summit; no date set.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "claude-desktop-device-check",
+      "name": "Claude Desktop device check",
+      "status": "changed",
+      "day": 4
+     },
+     "sources": [
+      {
+       "name": "Clash Report",
+       "url": "https://clashreport.com/world/articles/anthropic-faces-class-action-over-hidden-device-check-in-claude-desktop-ln6spcf1v7n"
+      },
+      {
+       "name": "Notebookcheck (lawsuit)",
+       "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html"
+      },
+      {
+       "name": "Notebookcheck (fingerprinters)",
+       "url": "https://www.notebookcheck.net/Glistening-Summit-and-Sift-fingerprinters-found-in-Claude-after-Umber-Finch-removal.1491946.0.html"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "NYT: SpaceX used Claude to train Grok until Anthropic complained; Musk disputes account",
+     "why": "It puts a strain on a large compute relationship between two big listed AI names (SPCX and ANT), and is a reminder that Anthropic's terms bar using Claude output to train competing models.",
+     "points": [
+      "The New York Times, as relayed by other outlets, says SpaceX engineers used Claude to improve Grok for over a year; one project stopped at 100,000 coding examples of a planned 1 million.",
+      "Musk says he cut Anthropic off himself over 'tainted data', restored access within days, and that the Claude examples are a 'microscopic' share of about 130 trillion training tokens.",
+      "Anthropic declined to comment to the NYT. Musk also says Tesla signed a long-term agreement with Anthropic last week; neither company has announced it.",
+      "SPCX fell on 30 December (as much as 4% intraday). Anthropic rents SpaceX compute, reported at about $3bn a month."
+     ],
+     "next": "From early 2027 Anthropic can leave the SpaceX compute deal on 90 days' notice (The Next Web).",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "spacex-claude-distillation",
+      "name": "SpaceX use of Claude to train Grok",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+      },
+      {
+       "name": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/"
+      },
+      {
+       "name": "Semafor",
+       "url": "https://www.semafor.com/article/12/30/2026/spacex-accused-training-ai-model-on-anthropics-claude"
+      },
+      {
+       "name": "CEO Economy (share move)",
+       "url": "https://ceoeconomy.com/article/spacex-accused-of-secretly-training-grok-on-anthropics-ai-shares-fall"
+      }
+     ],
+     "desk": "ai"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "quiet",
+   "stories": [],
+   "note": "Nothing new that changes what a small DTC advertiser should do; California's under-16 addictive-feed law takes effect 1 January (platform duty; Google says it will appeal). PPC Land feed failed to fetch."
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Jar stamps naming Jerusalem point to a possible Hasmonean hand in pottery-making",
+     "why": "A small but well-placed piece of evidence on how the early Hasmonean state, founded after the Maccabean revolt, may have run its economy. The excavators stress that state supervision is not proven.",
+     "points": [
+      "Israel Antiquities Authority announced on 31 December: four stamped jar handles found in kiln waste at a large workshop at Jerusalem's western entrance (dug 2009–2010).",
+      "Two read 'Jerusalem' (yršlm), one 'yhd-t' and one shows a fishing net; the context is dated to about 2,160 years ago.",
+      "First time such stamps have turned up in a clear context inside a workshop where the jars were likely made, pressed before firing.",
+      "Caveat from the authors: only a few handles were stamped, so on-site official stamping and government oversight remain uncertain."
+     ],
+     "next": "Published in IAA Reports 79, out now and free on the IAA site; a second volume on the dig has no date given.",
+     "confidence": "confirmed",
+     "impact": "low",
+     "thread": {
+      "id": "hasmonean-jar-stamps",
+      "name": "Hasmonean jar stamps in Jerusalem",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "JNS",
+       "url": "https://www.jns.org/news/israel-news/jerusalem-seals-hint-at-hasmonean-role-in-pottery-trade"
+      },
+      {
+       "name": "Israel National News",
+       "url": "https://www.israelnationalnews.com/news/440058"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "Pope urges urgent US–Cuba talks as church leaders press for no further strikes",
+     "why": "The Pope has now added his voice to the church response to Monday's US strikes, alongside Cuba's Catholic bishops and global Protestant leaders.",
+     "points": [
+      "On Wednesday 30 December Pope Leo called for urgent talks, saying the welfare of the Cuban people 'must be at the heart of every consideration'.",
+      "Cuba's Catholic bishops' conference issued an open letter urging both governments to put the people first.",
+      "A group of global church leaders, including the World Communion of Reformed Churches general secretary, asked the US to halt further attacks."
+     ],
+     "next": "Watch for any US or Cuban response to the call for talks from 31 December; none is scheduled in the source.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "church-response-cuba-strikes",
+      "name": "Church response to the Cuba strikes",
+      "status": "changed",
+      "day": 2
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/pope-church-leaders-urge-cuba-and-us-to-prioritise-wellbeing-of-cuban-people"
+      }
+     ],
+     "desk": "faith"
+    },
+    {
+     "headline": "Pope accepts resignation of Rabat cardinal accused of sexual misconduct",
+     "why": "A cardinal once mentioned as a papal candidate leaves office while the Church's findings on the accusations remain unpublished.",
+     "points": [
+      "The Vatican announced on 30 December that Cardinal Cristóbal López Romero, 74, has resigned as Archbishop of Rabat; no reason was given.",
+      "He stepped aside in July over accusations of misconduct involving adult women; media then reported at least five accusers.",
+      "He denies wrongdoing. The Vatican has not announced the outcome of its investigation.",
+      "He leaves five months before the normal retirement age of 75."
+     ],
+     "next": "Any Vatican finding or successor appointment; neither has a date as of 31 December.",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "lopez-romero-resignation",
+      "name": "Cardinal López Romero resignation",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/us/news/article/pope-accepts-resignation-of-cardinal-accused-of-sexual-misconduct"
+      }
+     ],
+     "desk": "faith"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "Trial: switching to a structurally different CT contrast dye halved repeat reactions",
+     "why": "If you have ever reacted to CT contrast dye, it is worth asking which agent was used and whether the next one differs in its side-chain structure.",
+     "points": [
+      "CT-SIDECARE randomised trial (South Korea, reported in JAMA): premedicated outpatients with a previous contrast reaction.",
+      "Repeat acute reactions: 7.4% with a different side-chain agent versus 15.2% with the same type.",
+      "After a previous moderate reaction: 2.7% versus 26.9%.",
+      "Delayed reactions within seven days did not differ significantly (6.2% versus 8.4%)."
+     ],
+     "next": "Watch for radiology guideline updates in 2027; none announced as of 31 December.",
+     "confidence": "reported",
+     "grade": "B",
+     "study": "Single randomised clinical trial; premedicated outpatients with prior contrast reactions in South Korea; sample size not given in the report read; secondary report, not the JAMA paper.",
+     "impact": "low",
+     "thread": {
+      "id": "ct-contrast-side-chain",
+      "name": "CT contrast reaction switching",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Medical Dialogues",
+       "url": "https://medicaldialogues.in/radiology/news/side-chain-based-iodinated-contrast-agent-selection-reduces-recurrent-hypersensitivity-reactions-jama-186279"
+      }
+     ],
+     "desk": "health"
+    },
+    {
+     "headline": "GLP-1 drugs tied to fewer alcohol-related hospital visits than standard treatments",
+     "why": "Adds to the case that GLP-1 drugs may affect drinking, but this is not proof: it was not randomised and applies to people who also had type 2 diabetes.",
+     "points": [
+      "JAMA Network Open comparative study, as summarised by MedPage Today on 30 December.",
+      "People with alcohol use disorder and type 2 diabetes starting a GLP-1 had significantly lower 2-year risk of alcohol-related ED visits or admissions than those on standard AUD medicines.",
+      "The authors cautioned about confounding by indication.",
+      "Separately, developer Altimmune says its GLP-1/glucagon drug pemvidutide has FDA breakthrough therapy designation for alcohol use disorder."
+     ],
+     "next": "Randomised evidence is what would settle it; no readout date given as of 31 December.",
+     "confidence": "reported",
+     "grade": "C",
+     "study": "Observational comparative-effectiveness study; adults with alcohol use disorder and type 2 diabetes; size not given; confounding by indication.",
+     "impact": "medium",
+     "thread": {
+      "id": "glp1-alcohol-use",
+      "name": "GLP-1 drugs and alcohol use",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "MedPage Today",
+       "url": "https://www.medpagetoday.com/psychiatry/generalpsychiatry/124466"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "stories": [
+    {
+     "headline": "PS Plus January: Ghost of Yōtei Legends leads four monthly games from 5 January",
+     "why": "A standalone co-op Yōtei Legends at no extra cost to members is the pick; claim December's games before they go.",
+     "points": [
+      "Also included: Kena: Bridge of Spirits, Party Animals and Tails of Iron 2: Whiskers of Winter.",
+      "Available to all PS Plus members from 5 January to 1 February; line-up may differ by region.",
+      "The Yōtei Legends version does not include the base Ghost of Yōtei game.",
+      "December's games (Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker) must be added by 4 January."
+     ],
+     "next": "Claim December games by Monday 4 January; January games land Tuesday 5 January",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "ps-plus-january-2027",
+      "name": "PS Plus January games",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "PlayStation Blog",
+       "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+      }
+     ],
+     "desk": "gaming"
+    },
+    {
+     "headline": "Analyst estimate: GTA VI averaged 17.4m active PS5 players over Christmas week",
+     "why": "It gives a sense of the game's scale after launch: on these estimates it was well ahead of Fortnite on both consoles.",
+     "points": [
+      "Alinea Analytics figures for 22–28 December, shared by analyst Rhys Elliott.",
+      "PS5: GTA VI 17.4m, Fortnite 9.2m, Roblox 7m, EA Sports FC 27 4.4m.",
+      "Xbox Series: GTA VI 5.4m, Roblox 3.8m, Fortnite 3.5m.",
+      "These are third-party estimates, not Sony, Microsoft or Rockstar data."
+     ],
+     "next": "Take-Two's next results for official sales figures (date not checked)",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "gta6-launch",
+      "name": "GTA VI launch",
+      "status": "changed",
+      "day": 67
+     },
+     "sources": [
+      {
+       "name": "Instant Gaming News",
+       "url": "https://news.instant-gaming.com/en/articles/23804-unsurprisingly-gta-vi-was-the-most-played-title-on-playstation-and-xbox-during-the-holidays"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "quiet",
+   "stories": [],
+   "note": "Nothing cleared the bar. The one fetched item (MIT Technology Review on clean shipping) is a tip-off-only feature; searches found no confirmable new discovery."
+  }
+ ],
+ "watching": [
+  {
+   "thread": "anthropic-ipo",
+   "line": "First lock-up tranche, up to 303 million shares, still dated Tuesday 5 January."
+  },
+  {
+   "thread": "nvidia-hearing",
+   "line": "China chip-export bill due to become law Friday 1 January; no Chinese response seen yet."
+  },
+  {
+   "thread": "united-injuries",
+   "line": "Mount missed Sunderland and Šeško is still out; club update on Mount not yet read."
+  },
+  {
+   "thread": "google-ads-agent-ban",
+   "line": "Google Ads agent restrictions due in January, no exact day; stick to API-based tools."
+  },
+  {
+   "thread": "precivityad2-blood-test",
+   "line": "Maker funded the study; the 'likely positive' band was right only 72.2% of the time."
+  }
+ ],
+ "close_threads": [],
+ "expand": null,
+ "generated_at": "2026-12-31T13:29:41Z",
+ "updates": [],
+ "status": {
+  "story": 6,
+  "quiet": 4,
+  "failed": 0
+ }
+}
