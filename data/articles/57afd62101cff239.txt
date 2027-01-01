@@ -1,0 +1,76 @@
+URL: https://ppc.land/amazon-wont-count-a-display-ad-on-its-store-until-half-is-on-screen/
+TITLE: Amazon won't count a display ad on its store until half is on screen
+OUTLET: PPC Land
+
+Amazon has put a number on what "on screen" means for display ads on its own store: at least half of the ad's pixels, for a fraction of a second. The threshold appears in the DVA+ Description of Methodology, the rulebook for how Amazon counts impressions and clicks in the display, video and audio product it used to call Amazon DSP. The page was last modified on December 31, 2026, hours before the new way of counting was due to start today.
+Advertisers have known since November that the change was coming, and that Amazon expected it to cut store display impressions by about 63% on average. The notice they received said an impression would be counted "once the ad appears on the shopper's screen." It did not say how much of the ad had to appear, or for how long.
+In Short
+A display ad on Amazon's store now counts as shown only when at least half of it has come onto the shopper's screen, or 30% for very large ads on a computer. That affects anyone who buys these ads, because Amazon's wording applies the rule to the independently audited impression count as well. If you compare January with December, you're comparing two different ways of counting.
+Half the ad, for a fraction of a second
+The version of the rulebook dated October 26, 2026 treated Amazon's store like everywhere else. Display ads there were counted once they had begun to draw on the page, a method known as begin-to-render. An ad far down a product page could pass that test without the shopper ever scrolling to it.
+The store now has its own rule, which Amazon calls "count-in-viewport." The viewport is the part of a page visible at a given moment. According to Amazon, "The impression pixel fires once the creative has begun to render and at least 50% of the ad's pixels have entered the shopper's viewport for a fraction of a second."
+Big desktop ads get an easier test. For those of 242,500 pixels or more on PCs, the size of a 970 by 250 banner, Amazon requires 30%.
+That is still a lower bar than viewability, the industry's test of whether an ad had a real chance of being seen. The share of the ad is the same. The clock is not.
+Outside the store, the old method stays. Display ads on IMDb, on publishers' sites reached through Amazon Publisher Services (APS) and on third-party exchanges are still counted when they begin to render. One campaign running in both places will therefore add up two kinds of impression.
+The audited number moves too
+Amazon's reports carry more than one impression figure. The ordinary one is not audited. Another, called begin-to-render impressions, is covered by accreditation from the Media Rating Council (MRC), the US body that audits how ad companies count.
+In December, it was unclear whether the audited figure would change. An MRC executive said then that the metric Amazon was changing was not accredited, and that the council was still assessing whether accredited metrics were affected.
+The rewritten page points to an answer. Its measurement rules "apply only to metrics in scope for MRC accreditation," Amazon writes, and "references to impression counting below describe the Begin-to-render impressions metric." The half-on-screen rule is one of those references. Taken at its word, the page applies the rule to the accredited count for store display ads.
+A second Amazon page has not caught up. Understand Industry Standard dimensions and metrics, also modified on December 31, defines the same metric as "the number of times the ad was displayed and began to render on the client device." It mentions no threshold.
+Clicks that arrive too early
+Requiring half an ad to be visible creates an odd gap: a shopper can tap an ad that is only a third of the way onto the screen. Amazon says such clicks "will be removed from reported values as every click must be preceded by a valid impression."
+The Industry Standard page also has a simpler definition of gross clicks, the total before suspicious activity is taken out. It now reads: "The total number of times the ad was clicked. This can include valid as well as invalid clicks." The earlier wording spelled out potentially fraudulent and non-human clicks. Those words survive two rows up, in the definition of gross impressions, which still covers "potentially fraudulent, non-human, and other illegitimate impressions."
+The sum underneath is plain: "Clicks = gross clicks – invalid clicks." What the page leaves out is whether a click made too early counts as an invalid one, and so still shows up in the gross figure.
+What else changed in the rulebook
+Several other passages differ from the October 26 version.
+The longer log retention matters in a dispute. Thirty days is a short window in which to question an invoice; 11 months covers most of a year's campaigns.
+The Prime Video line is a disclosure rather than a reassurance. Amazon normally screens for invalid traffic, meaning bots and other activity that isn't a real viewer, both before it bids and after an ad has run. The first screen blocks about 5% to 10% of the ad requests it covers, according to the page. On Prime Video, only the second applies to video ads. PPC Land reported in December on a separate exception, for guaranteed deals with outside publishers, and that one remains.
+Prime Video's place in the audit has not changed either. Its streaming ads, display ads, live events and pause ads are still listed as submitted for accreditation "but not accredited." Twitch, which has dropped out of the examples, is on neither list.
+How the accredited figures are reached
+The list of audited metrics has moved from the rulebook to the Industry Standard page, and the route to them has changed. In October, the only accredited source was a template in the old Report Center, which closes on January 31, 2027. PPC Land asked on December 2 where the report would live after that. Amazon's migration page, updated on December 22, now says it is available as a template in the replacement system, unified reporting.
+Amazon's pages describe four steps:
+- In unified reporting, "select Create report, and then select the Industry standard template."
+- Run the report. Files are exported in .csv format.
+- Filter six columns - ad product, measurement source, ad delivery format, device type, environment and deal type - to the combinations in Amazon's table.
+- Take the figures from the Amazon Ads Agent interface or from the download link in the report email. Metrics "are only considered accredited if accessed directly" in one of those two ways.
+These are the combinations that count:
+A new name, almost everywhere
+Amazon retired the Amazon DSP name in September in favor of Display, Video, and Audio campaigns. All three reference pages now say DVA+. The tables of accredited and submitted metrics do not: ten of their 11 rows still list the product as "Amazon DSP."
+On the brand safety methodology, the name is the only thing of substance that changed since November 16. The nine blocked content categories are the same, as is the claim that fewer than 0.1% of ads on outside websites land on unsafe pages. That process, too, is still awaiting accreditation.
+A fourth page, Deal report, had one instruction reworded. It now reads "Click Create report, and then select Inventory."
+Why it matters
+Impressions are the base of most display arithmetic. When the count falls, the cost per thousand impressions and the click rate go up, even if shoppers behave exactly as before. The published threshold lets a buyer see what the new number stands for, and why it may differ from one supplied by an outside measurement firm with its own trigger.
+Amazon does not say how far the audited store count will fall. The 63% estimate was measured against its older method, which counted an ad when it started to download, and not against begin-to-render. Nor do the pages say whether the MRC has reviewed the new rule, or exactly how long "a fraction of a second" is.
+Key facts
+- Main document: DVA+ Description of Methodology, formerly "Display, Video, and Audio campaigns Description of Methodology"; last modified December 31, 2026; compared here with the version dated October 26, 2026
+- Store display rule: "count-in-viewport"; 50% of pixels, or 30% for ads of 242,500 pixels or more on PCs, for "a fraction of a second"
+- Effective date of on-screen counting: January 1, 2027, according to Amazon's notice to advertisers
+- Metrics page: Understand Industry Standard dimensions and metrics, last modified December 31, 2026
+- Gross clicks: "The total number of times the ad was clicked. This can include valid as well as invalid clicks."
+- Clicks: "The number of times the ad was clicked. This excludes clicks that were deemed invalid by traffic quality filters."
+- Brand safety page: DVA+ content-level brand safety description of methodology, last modified December 31, 2026; not accredited
+- Deal page: Deal report, last modified December 31, 2026
+- Raw log retention: at least 11 months, previously 30 days
+- Editions: the US and UK versions of all four pages carry the same text
+Timeline
+- October 26, 2026: Amazon updates its methodology, with store display ads counted when they begin to render
+- November 3, 2026: Amazon's notice says store display ads will count only once on screen, with about 63% fewer impressions
+- November 16, 2026: Amazon updates its brand safety methodology
+- December 2, 2026: Amazon's Industry Standard page explains which metrics are accredited
+- December 22, 2026: Amazon's migration page lists the Industry Standard report as a template in unified reporting
+- December 31, 2026: The methodology, metrics, brand safety and deal report pages are modified
+- January 1, 2027: On-screen counting takes effect for display ads on the Amazon Store
+- January 31, 2027: Old report pages are scheduled to close
+Related PPC Land coverage
+- Amazon drops off-screen ads from impression counts, expects 63% fewer - The November notice that announced on-screen counting.
+- January 2027: the month Amazon's ad numbers will stop matching 2026 - The reporting changes that land together this month.
+- One report, one stamp: Amazon spells out where its audited ad metrics live - How the Industry Standard report became the only accredited route.
+- Amazon's ad-counting rulebook now opens with what it sells - An earlier edit to the same methodology page.
+- Amazon says under 0.1% of DVA ads on outside websites hit unsafe pages - The brand safety process in full.
+- Amazon skips its bot filter on guaranteed TV deals from outside publishers - The gap in invalid traffic checks for guaranteed deals.
+Summary
+Who: Amazon Ads, and the advertisers and agencies that buy display, video and audio ads through DVA+, formerly Amazon DSP.
+What: Amazon's counting rulebook now requires at least half of a store display ad to be on screen before it counts as an impression, drops clicks that come earlier, and keeps raw logs for at least 11 months instead of 30 days. A related page has a shorter definition of gross clicks.
+When: The pages were modified on December 31, 2026. On-screen counting takes effect today, January 1, 2027.
+Where: The US and UK editions of the Amazon Ads Support Center. The on-screen rule covers display ads on Amazon's own store.
+Why: Amazon did not give a reason for the edits. They set out in detail a change announced in November, and they decide what an impression means when buyers compare this year's figures with last year's.

@@ -1,0 +1,72 @@
+URL: https://ppc.land/party-exception/
+TITLE: Party exception
+OUTLET: PPC Land
+
+The party exception is the rule in wiretap law that somebody who takes part in a conversation cannot be guilty of eavesdropping on it. Only an outsider can intercept. A participant is simply being spoken to.
+The idea protects ordinary life. People repeat what they have been told, take notes and keep messages. In the past ten years the rule has become the first line of defence for websites and technology companies accused of illegal tracking. The argument is easy to state. The visitor communicated with the site, or with the vendor whose code runs on it, and nobody can wiretap a conversation to which they belong. Whether it works depends on a question that telephone law never had to ask: who is a party when a browser talks to a dozen companies at once?
+How the rule is written
+US federal law puts it in one sentence. Under Section 2511(2)(d) of the Wiretap Act, it is lawful for a private person to intercept a communication "where such person is a party to the communication" or where one of the parties has given prior consent.
+Those are two separate defences, often confused:
+- Being a party. The company was one of those communicating.
+- Consent of a party. The company was an outsider, but the website invited it in.
+Both fail if the purpose was a crime or a civil wrong. That limit is known as the crime-tort exception.
+State laws vary. In the majority, the federal pattern applies. In about a dozen states that require all-party consent, the second defence disappears, since one side's permission is insufficient. The first often survives, because judges have read it into the law. California's statute does not mention an exception for participants in so many words. A state appeals court supplied the reasoning in 1975, in Rogers v. Ulrich: "only a third party can listen secretly to a private conversation".
+Three ways to be a party on the web
+When a page loads, the browser sends requests to the site's own server and to every company whose code is embedded in the page. Courts have used three theories to decide which of them belong to the conversation.
+Direct recipient. The browser sent a message to the vendor, so the vendor is the intended recipient. The federal appeals court in Philadelphia accepted this in November 2015 in a case about Google's cookies in Safari. It did not matter that Google had obtained the message by a trick.
+Hidden duplicate. The visitor meant to communicate with the site alone, and the code caused a copy to be sent elsewhere without their knowledge. On this view the recipient is an outsider. The appeals court for the western states adopted it in April 2020, in a case about Facebook's plug-ins, and sided with courts in Boston and Chicago.
+Extension of a party. The vendor is an outsider in form but a tool in substance, like a tape recorder that the website has bought. Its status is borrowed. Some judges ask whether the supplier did use the data for itself. Others ask only whether it could.
+The third theory is the usual one for chat windows, analytics and session replay, where the vendor works for the site under contract. The first two concern advertising platforms, which plainly have interests of their own.
+A rule from the telephone age
+American courts settled the basic point before the present wiretap law existed. In a series of cases about informers who carried hidden microphones, the Supreme Court held that a person who confides in somebody takes the risk that the other will repeat it. It confirmed as much in United States v. White in 1971.
+Congress wrote the rule into the Wiretap Act of 1968 and kept it when the law was extended to electronic messages in 1986.
+States moved in both directions. Pennsylvania's courts had recognised an exception for anyone who received a message directly. In August 2022 the federal appeals court in Philadelphia ruled, in Popa v. Harriet Carter Gifts, that an amendment of 2012 had restricted it to the police. A retailer and its marketing vendor lost their best defence in a single decision. The same court had accepted that defence for Google under federal law seven years earlier.
+Why it matters to marketers
+The exception determines the legal position of almost every tag on a page. If the vendor counts as a party, or as an extension of one, there has been no interception and the remaining questions fall away. If it does not, the site may be accused of having helped a stranger to listen.
+Contracts carry the weight. A clause that confines a supplier to processing data on the site's behalf supports the extension theory. A clause that allows it to improve its own products weakens it. In February 2025 a judge in San Francisco went further in a case about Google's call centre software. Google had promised not to use the calls without permission, and the judge read that promise as a sign that it was able to.
+The way in which data travels also matters. A pixel sends it straight from the visitor's browser. In server-side tracking, the site receives the data first and passes it on. Defendants argue that this is disclosure by a participant and not interception, whatever privacy law may say about it.
+AI brings back the question
+Software that listens to conversations has revived the original version of the dispute. A person who switches on an AI notetaker in a video meeting is a party and may, under federal law, record it. The company that supplies the tool is not. If it keeps the recording to train its models, it starts to look like a listener with its own agenda.
+Lawsuits against Otter.ai and Granola make that argument. The other people in the meeting, they say, agreed to speak to a colleague and not to a software company. On August 13, 2026 a federal judge in California, Eumi Lee, allowed the main claims against Otter to go ahead. A supplier that merely extends its user's reach is not an eavesdropper, the ruling accepted, but the plaintiffs had plausibly described one that kept and used the conversations for its own business. Whether the mere ability to do so would be enough was left open.
+Chatbots present the reverse. The AI service is the party, and the claim is aimed at the marketing tags that receive the title of the conversation.
+Terms often confused with it
+- One-party consent. The rule that a single participant's agreement is enough. It covers outsiders who have been invited. The party exception covers the participants themselves.
+- Crime-tort exception. The limit on both.
+- First party and third party. In advertising, these describe who set a cookie or collected data. The legal test is different. A third-party vendor may be treated as part of the first party, and a cookie's label proves nothing.
+- Data processor. A European category for a supplier that acts on instructions. It resembles the extension theory but belongs to another system of law.
+Limits and criticism
+Consumer lawyers say that the exception rewards concealment. A company that gets a message by a trick is treated as its intended recipient, while an honest intermediary may be classed as an eavesdropper.
+Technology companies regard the opposite approach as unworkable. A modern page cannot function without outside suppliers, and a test based on what a vendor could do with data makes nearly every supplier an outsider.
+The deeper trouble is that the web has no equivalent of a telephone call with two ends. Judges are forced to choose which of many simultaneous transmissions was the conversation.
+Recent developments
+Trial courts keep dividing. On January 29, 2026 a federal judge in California dismissed a wiretap claim against Nelnet, a student loan company, because users had knowingly dealt with its site and it was a party. Two days earlier, in the same district, the consent of website owners did not save PubMatic or OpenX.
+Washington State's highest court took another route on October 8, 2026, in a case about a children's hospital. Its statute protects communications between individuals, and a visitor typing into an automated server is only one.
+The next test is close. StartEngine, a crowdfunding platform, has told a court in San Diego that it was part of the conversation with its own visitors, so nothing was intercepted. A hearing is set for January 11, 2027. The court's answer will not bind anybody else, but the same argument is waiting in dozens of files.
+Timeline
+- June 19, 1968: The federal Wiretap Act includes the exception
+- 1971: United States v. White confirms that a participant may record or transmit a conversation
+- November 10, 1975: Rogers v. Ulrich applies the principle in California
+- October 21, 1986: The exception is extended to electronic communications
+- November 10, 2015: An appeals court treats Google as a party to browser requests
+- April 9, 2020: Another holds that hidden duplication does not make Facebook one
+- August 2022: Popa v. Harriet Carter Gifts narrows the exception in Pennsylvania
+- February 10, 2025: Ambriz v. Google applies the capability test to AI call software
+- January 29, 2026: Nelnet succeeds with the exception
+- August 13, 2026: Claims against Otter.ai survive because it allegedly used recordings for itself
+- October 8, 2026: Washington's supreme court rules that a visitor and a server are not two individuals
+- January 11, 2027: Hearing on StartEngine's motion
+Related PPC Land coverage
+- Wyyerd sells internet access. Two visitors say its site fed Meta - Includes StartEngine's argument that it was part of the conversation
+- Parents lose Meta Pixel wiretap case against Seattle Children's Hospital - A state court avoids the question of who is a party
+- Otter.ai faces class action lawsuit for unauthorized meeting recording - An AI notetaker accused of being an outsider
+- Granola sued for recording meetings without consent to train AI models - The same dispute over a second product
+- ChatGPT sued over secret data transfers to Meta and Google - Marketing tags on a chatbot
+- Explaining all-party consent - The rule in stricter states
+- Explaining Electronic Communications Privacy Act - The federal law that contains the exception
+- Explaining data processor - The European counterpart for suppliers
+Summary
+Who: Websites, advertising platforms and software suppliers rely on it. Visitors and meeting participants dispute it.
+What: A rule that a participant in a communication cannot unlawfully intercept it, sometimes extended to the participant's tools.
+When: Part of federal law since 1968, and central to tracking cases since the appeals court rulings of 2015 and 2020.
+Where: Federal courts and most states. States with all-party consent apply a narrower version.
+Why: Eavesdropping requires an outsider. On a web page that calls many companies at once, the outcome of a lawsuit depends on who is counted as one.

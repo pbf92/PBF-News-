@@ -1,0 +1,83 @@
+URL: https://ppc.land/disparate-impact/
+TITLE: Disparate impact
+OUTLET: PPC Land
+
+Disparate impact is a legal theory that treats a neutral-looking rule as discrimination when it harms one protected group far more than others and cannot be justified. Nobody has to prove that the harm was intended. A landlord who refuses tenants on housing vouchers, or an employer who demands a diploma for a job that does not need one, can face a claim even if race never crossed anyone's mind.
+The idea exists because intent is hard to prove and easy to hide. It also catches harm that nobody noticed.
+For advertisers, it matters because ad systems work the same way. An algorithm told only to find the cheapest clicks can still show a job ad mostly to men. Whether that breaks the law depends on the product, the state and, since 2025, on a federal government that is trying to retire the theory.
+How a claim works
+US courts generally use three steps. The burden of proof moves from one side to the other.
+- The gap. The person suing names a specific practice and shows that it causes a disproportionate harm to a protected group, such as one defined by race, sex or age.
+- The reason. The defendant shows that the practice serves a real need. In job cases the statute asks whether it is job related and consistent with business necessity.
+- The alternative. The person suing can still win by showing that another practice would meet the same need with less harm.
+A gap in the numbers is therefore only the start. A claim fails if it cannot point to the policy that caused the gap, the Supreme Court said in 2015.
+Measuring the gap
+The best-known yardstick is the four-fifths rule, written into federal hiring guidelines in 1978. If one group's selection rate is less than 80% of the rate for the most successful group, that generally counts as evidence of a problem.
+Take an invented example. A hiring test is taken by 200 men and 200 women. It passes 100 men, or 50%, and 60 women, or 30%. Divide 30 by 50 and the result is 60%, well under the 80% line.
+The rule is a screen, not a verdict. Small samples can mislead, and smaller gaps can still matter if they are statistically significant.
+Where the idea came from
+The theory dates from March 8, 1971, when the Supreme Court decided Griggs v. Duke Power. The North Carolina power company required a high school diploma or a pass on two general tests for its better jobs. Neither had been shown to predict who would do the work well. In the state's 1960 census, 34% of white men had finished high school, against 12% of Black men.
+The court ruled against the company without finding that it meant to discriminate. The law, Chief Justice Warren Burger wrote, bans "practices that are fair in form, but discriminatory in operation".
+Congress wrote the test into employment law in 1991. Housing took longer. The Department of Housing and Urban Development (HUD) adopted a formal rule in 2013, and the Supreme Court accepted the theory under the Fair Housing Act on June 25, 2015, by five votes to four. Justice Anthony Kennedy wrote that it lets plaintiffs "counteract unconscious prejudices and disguised animus".
+He also set limits. Policies break the law only if they are "artificial, arbitrary, and unnecessary barriers".
+Why advertising is exposed
+Three kinds of ads carry most of the risk in the US: housing, jobs and credit. Each has its own anti-discrimination law.
+The problem can arise at two points. The first is targeting, where the advertiser picks an audience. Leaving out certain postcodes may look neutral, yet postcodes often track race. The second is delivery, where the platform decides which people in that audience actually see the ad.
+Delivery is the harder one. In 2019 researchers led by Muhammad Ali and Piotr Sapiezynski ran job ads on Facebook with the same targeting and the same bid. Ads for lumber jobs reached an audience that was about 90% male and 72% white. Ads for supermarket cashiers reached one that was about 85% female. The researchers had asked for neither result.
+The system had predicted who would respond, and budget and images shaped the outcome too.
+The Meta cases
+The theory met ad tech in court on June 21, 2022, when the Justice Department sued Meta over housing ads and settled the same day. Its complaint alleged both intentional discrimination and disparate impact. Meta paid $115,054, the legal maximum, and agreed to change how it delivers housing ads.
+The change was the Variance Reduction System, announced in January 2023. It compares the people who have seen a housing ad with the people who were eligible to see it, then adjusts the pace of delivery to close the gap. In effect, it is a disparate impact check that runs while the campaign does. Court oversight was due to end on June 27, 2026.
+Before that, Meta had already removed age, gender and postcode targeting for what it calls special ad categories. Google has similar limits in the US and Canada.
+A second case goes further. In February 2025 the Equal Rights Center, a civil rights group, sued Meta in Washington, DC. It says the delivery system steers ads for for-profit colleges to Black users and ads for public universities to white ones. On July 24, 2025 Judge Yvonne Williams refused to dismiss the case. She found that the group had plausibly linked Meta's own tool to the gap. She also rejected Meta's claim to immunity under Section 230, the US law that shields platforms from liability for other people's content. That was an early ruling, not a finding that Meta broke the law.
+Washington retreats
+On April 23, 2025 President Donald Trump signed an order to end the use of disparate impact "in all contexts to the maximum degree possible". Agencies have followed.
+- Civil rights funding rules. The Justice Department removed the theory from its own rules for recipients of federal money on December 10, 2025.
+- Housing ads. HUD withdrew its 2024 guidance on advertising through digital platforms from September 17, 2025. In January 2026 it proposed deleting its disparate impact rule and leaving the question to judges.
+- Credit. The Consumer Financial Protection Bureau (CFPB) says lending law does not cover disparate impact at all, under a rule in force since July 21, 2026.
+- Jobs. On December 8, 2026 the Equal Employment Opportunity Commission (EEOC) voted 2-1 to scrap the 1978 hiring guidelines, home of the four-fifths rule. The change starts 30 days after official publication.
+An agency can drop its own rules, but it cannot repeal a statute or overturn the Supreme Court. The EEOC itself says its vote "does not eliminate disparate-impact liability" under employment law. Private lawsuits continue, and so do state rules. New Jersey adopted detailed regulations covering automated tools on December 15, 2025.
+What critics say
+The main objection is that the theory pushes companies towards quotas. If a statistical gap is enough to attract a lawsuit, the safe course is to manage the numbers by race or sex, which is itself discrimination. The Justice Department made that argument in 2026 when it joined xAI's suit against a Colorado law on AI bias.
+Supporters answer that the second and third steps prevent this, because a justified practice survives. They add that automated systems rarely leave evidence of intent, so a test based on intent alone would miss most of the harm.
+There is a practical problem as well. Measuring a gap requires knowing who belongs to which group, and platforms often do not ask. Meta estimates race from surnames and census data, which is a guess about groups rather than a fact about a person. Advertisers usually see even less.
+Not the same as
+- Disparate treatment is intentional discrimination, such as an ad that says "no children". Using a postcode on purpose as a stand-in for race also falls here.
+- Algorithmic bias is a technical description of skewed output. It becomes disparate impact only when a law applies and the legal test is met.
+- Indirect discrimination is the European counterpart. In February 2025 the Netherlands Institute for Human Rights found that Meta's job ad delivery discriminated indirectly by gender. An ad for receptionists had gone to an audience that was 97% female. The decision is not binding.
+- Price discrimination means charging buyers different prices for the same thing. It is usually legal and has nothing to do with protected groups.
+Recent developments
+The biggest test of the theory against software concerns hiring. In Mobley v. Workday, applicants aged 40 and over say the company's screening tools rejected them unfairly. PPC Land reported in August 2025 that a judge had widened the case to include a second Workday product. Workday has since asked the court to break up the group, and a hearing is set for March 9, 2027.
+On lending, fair housing groups sued the CFPB on May 27, 2026 to restore the old rule. The last written arguments are due on January 12, 2027.
+Colorado shows how far the ground has moved. Its 2024 law told companies to guard against algorithmic discrimination. The replacement, due to take effect today, January 1, 2027, relies on notices and human review instead, and leaves advertising out of the decisions it covers.
+Federal standards are shifting too. A December 2026 draft from the National Institute of Standards and Technology (NIST) drops harmful bias from its AI risk framework and defines fairness as neutral, consistent output. Under that definition, a system that treats every input alike would look fair. Griggs asked what happens to the people on the other side.
+Timeline
+- March 8, 1971: The Supreme Court decides Griggs v. Duke Power
+- 1978: Federal agencies adopt hiring guidelines containing the four-fifths rule
+- 1991: Congress writes the disparate impact test into employment law
+- 2013: HUD adopts a formal disparate impact rule for housing
+- June 25, 2015: The Supreme Court accepts the theory under the Fair Housing Act, 5-4
+- April 3, 2019: Researchers publish evidence of skewed job ad delivery on Facebook
+- June 21, 2022: The Justice Department sues and settles with Meta over housing ads
+- January 2023: Meta announces its Variance Reduction System
+- April 29, 2024: HUD issues guidance on housing ads on digital platforms
+- February 11, 2025: The Equal Rights Center sues Meta over college ads
+- February 18, 2025: A Dutch human rights body finds indirect discrimination in Meta's job ads
+- April 23, 2025: President Trump orders agencies to drop the theory where possible
+- July 24, 2025: A judge in Washington, DC lets the college ads case proceed
+- September 17, 2025: HUD's withdrawal of its digital advertising guidance takes effect
+- December 10, 2025: The Justice Department removes the theory from its funding rules
+- December 15, 2025: New Jersey's disparate impact regulations take effect
+- January 14, 2026: HUD proposes to delete its disparate impact rule
+- July 21, 2026: The CFPB's rule ending disparate impact in lending takes effect
+- December 8, 2026: The EEOC votes to rescind the 1978 hiring guidelines
+Related PPC Land coverage
+- Explaining special ad category - Meta's label for housing, job and finance ads, the targeting it switches off and the court case behind it.
+- Meta's new Variance Reduction System (VRS) technology - How Meta measures who has seen a housing ad and adjusts delivery.
+- Google tightens Demand Gen and Discovery ad serving for sensitive categories - Google's limits on housing, job and consumer finance ads in the US and Canada.
+- Workday faces bigger discrimination lawsuit - The July 2025 order that widened the age bias case over AI hiring tools.
+- U.S. joins xAI's fight against Colorado's AI bias law - The Justice Department's argument that correcting statistical gaps is itself discrimination.
+- Colorado passes SB 26-189: the AI decision law that rewrites the rules - The replacement law, its notice duties and its exclusion of advertising.
+- NIST drops diversity and harmful-bias clauses from renamed AI framework - The draft that redefines fairness as neutral, consistent output.
+Summary
+Who. People in protected gro

@@ -1,0 +1,67 @@
+URL: https://ppc.land/cipa-section-631/
+TITLE: CIPA Section 631
+OUTLET: PPC Land
+
+CIPA Section 631 is the part of California's privacy law that prohibits wiretapping. It makes it an offence to read, or try to read, the contents of somebody else's message while it is on its way, unless everyone taking part has agreed.
+The section was written in 1967 to protect telephone calls. It now sits at the centre of lawsuits against retailers, hospitals, publishers and AI companies, whose websites send information to outside vendors as visitors type and click. CIPA stands for the California Invasion of Privacy Act, a chapter of the Penal Code with several offences in it. Section 631 has become the most important for marketers, because a separate route used in thousands of lawsuits closes on January 1, 2027.
+Four ways to break it
+The text is a single long sentence. The California Supreme Court split it into three parts in 1978, in Tavernetti v. Superior Court, and courts have since treated its final words as a fourth.
+The fourth clause explains the shape of most cases. The site owner cannot easily be accused of listening to its own visitors. It can be accused of letting a vendor in. A retailer that installs a tag therefore appears as the helper, and the technology company as the listener, whether or not it is sued.
+Criminal penalties exist, with a fine of up to $2,500 and up to a year in jail for a first offence. For companies the real pressure comes from another section, 637.2, which lets an injured person claim the greater of $5,000 per violation or three times the actual loss.
+What a claim has to show
+Four questions decide whether a lawsuit under the second clause survives.
+Was the vendor an outsider? A participant in a conversation cannot eavesdrop on it. Courts disagree about when a software supplier counts as part of the website. Under the extension test, set out in Graham v. Noom in 2021, a vendor is like a tape recorder in the site's hands unless it actually uses the data for its own ends. Under the stricter capability test, adopted by a different judge in 2023, it is an outsider if it could do so. In February 2025 a San Francisco court applied the second test to Google's software for call centres, in Ambriz v. Google. Google's contract said that it would not train its models on customer calls without permission. For the judge, that showed that it had the capability.
+Were contents involved? The clause protects the substance of a message. A search for a medical condition, a chat message or the text typed into a form qualifies. An IP address or the fact of a visit generally does not.
+Was the message in transit? The reading must happen while the data is moving. If a vendor receives and stores a chat, then analyses it later, there may be no violation. In July 2025 the federal appeals court for the western states upheld a victory for Converse because nothing showed that its chat supplier had read messages on their way.
+Did everyone agree beforehand? Consent must come first. The same court held in Javier v. Assurance IQ in 2022 that a privacy notice accepted at the end of a form does not cure recording that started at the beginning.
+The last point has changed how websites are built. Consent tools that hold back every tag until a visitor chooses are, in California, a defence against this section as much as a response to European rules.
+From telephone lines to web pages
+California passed the act in 1967, the year in which the US Supreme Court extended constitutional protection to telephone conversations. The legislature was worried about cheap listening devices. It required the consent of all parties, while Congress chose one-party consent for the federal law a year later.
+For half a century the section produced disputes about recorded calls, extension telephones and private detectives. In 1985 the state's highest court applied it, in Ribas v. Clark, to a lawyer who listened on another handset to a conversation between a divorcing couple.
+Website cases began in earnest around 2021, after two developments. Session replay tools, which reconstruct a visitor's movements on a page, had become common. And a federal appeals court had ruled in 2020 that Facebook could be a third party when it received copies of browsing data through its plug-ins. The theory was then extended from replay to chat windows, from chat to advertising pixels, and lately to AI assistants.
+Why it matters to marketers
+The section applies wherever a Californian is browsing, so nearly every national website is within its range. Its price is fixed in advance, needs no proof of loss and multiplies by the number of visitors.
+Its weight in settlements can be measured, at least roughly. Of 116 web tracking settlements examined by Privado, a privacy software vendor, 28% involved CIPA, and 88% of those cited Section 631. The average for a CIPA settlement was $9.44m. The company sells compliance tools and its sample covers only agreements that became public.
+Advertisers are affected in three ways. Measurement tags load later or not at all. Vendors are asked for contracts that promise not to use data for their own purposes, which bears directly on the extension test. And a cookie banner that fails to work becomes evidence. The complaint against Ace Hardware says that tracking continued after visitors had refused it.
+Calls, chatbots and assistants
+AI has revived the forgotten first clause. It speaks of telephone lines and instruments and says nothing about contents or transit, so it is easier to satisfy, and the Ambriz ruling accepted that a smartphone falls within it. Any company that lets software listen to customer calls has an interest in how far that reading goes.
+Chatbots raise the opposite difficulty. When a person types a question into an AI service, the service is plainly the other party. The dispute moves to whoever else receives the text. A class action filed in May 2026 says that ChatGPT passed query titles to Meta and Google through ordinary marketing tags.
+Terms often confused with it
+- Section 632. Covers recording a confidential communication. It does not require interception in transit, but it does need a reasonable expectation of privacy.
+- Section 638.51. Bans pen registers, which capture addressing information and not contents. Private lawsuits over websites under this section end on January 1, 2027.
+- Federal Wiretap Act. The national equivalent, part of the Electronic Communications Privacy Act. It is satisfied by the consent of one party.
+- California Consumer Privacy Act. Regulates how companies handle personal data. It is enforced mainly by the state and allows few private lawsuits.
+Limits and criticism
+Judges themselves have complained. "The language of CIPA is a total mess," wrote Vince Chhabria, a federal judge in San Francisco, in 2025, according to a review of the case law by the law firm Skadden. A sentence about telegraph wires is being asked whether a line of JavaScript reads a message before or after it arrives.
+Businesses argue that $5,000 for a page view has no relation to any harm, and that small companies settle because defending a case costs more. Privacy groups answer that vendors do assemble profiles from this data, and that no other law gives the individual a remedy.
+Federal courts have added a filter. A visitor must have suffered a real injury, and a shopper whose clicks were replayed was found in August 2025 not to have done so. California's own courts do not apply that rule, which sends many claims there.
+Recent developments
+When Governor Gavin Newsom signed Senate Bill 690 on September 30, 2026, the headline was that a flood of website lawsuits would end. The bill closes only the pen register route. An earlier version would have exempted commercial tracking from Section 631 as well, and that part was removed in July. A paper distributed by the Interactive Advertising Bureau the next day warned that the reform does "not equate to a substantive safe harbor".
+New filings bear that out. Two visitors sued Wyyerd, a regional internet provider, on December 23 with a Section 631 claim over a Meta tag. Yet the section is no guarantee of success. In October Judge Chhabria dismissed a claim against FindLaw's operator because the complaint did not explain how anything had been intercepted on its way. With the easier route gone, that question will be asked more often.
+Timeline
+- 1967: California passes the Invasion of Privacy Act, including Section 631
+- 1978: Tavernetti v. Superior Court identifies three separate offences in the section
+- 1985: Ribas v. Clark applies it to a listener on an extension telephone
+- April 2020: A federal appeals court finds that Facebook may be a third party to browsing data
+- May 2022: Javier v. Assurance IQ requires consent before interception
+- February 10, 2025: Ambriz v. Google applies the capability test to AI call software
+- July 9, 2025: Converse wins on appeal over its website chat
+- September 30, 2026: Senate Bill 690 is signed and leaves Section 631 unchanged
+- October 20, 2026: A judge dismisses a Section 631 claim against FindLaw's operator
+- January 1, 2027: Private pen register claims over websites end
+Related PPC Land coverage
+- Websites still face $5,000 wiretap claims after SB 690, IAB paper says - What the reform left in place
+- Wyyerd sells internet access. Two visitors say its site fed Meta - A December 2026 complaint under Section 631
+- US companies face $1.4bn in web tracking settlements in 2026, Privado says - How often the section appears in settlements
+- OpenAI's ChatGPT secretly sent your queries to Meta and Google, lawsuit claims - The section applied to an AI service
+- Ace Hardware sued for tracking users who opted out of cookies - A banner that allegedly did not work
+- Explaining California Invasion of Privacy Act - The whole statute
+- Explaining all-party consent - The consent rule behind the section
+- Explaining pen register - The neighbouring offence
+- Explaining Electronic Communications Privacy Act - The federal law
+Summary
+Who: Website operators, technology vendors and call centres on one side, and anyone in California whose message was read on the other.
+What: A ban on wiretapping and on reading a message's contents in transit without the consent of all parties, with $5,000 per violation in civil claims.
+When: In force since 1967, applied to websites mainly since 2021 and left untouched by the reform of September 2026.
+Where: California's state and federal courts, for communications that involve people in the state.
+Why: It was meant to protect private calls. For marketers it determines when a tag may load, what a vendor may do with the data and how much a mistake can cost.

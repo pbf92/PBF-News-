@@ -1,0 +1,60 @@
+URL: https://ppc.land/end-to-end-encryption/
+TITLE: End-to-end encryption
+OUTLET: PPC Land
+
+End-to-end encryption (E2EE) is a way of protecting communications so that only the devices at each end of a conversation can turn the data back into readable form. The message is encrypted on the sender's phone or computer and decrypted only on the recipient's. Every server in between, including the messaging company's own, handles ciphertext it has no key to open. It exists to remove the operator, whether curious, compromised or subpoenaed, from the list of parties able to read private messages.
+For marketers, the term matters because it sets a hard boundary around the largest messaging audiences in the world. WhatsApp, Signal, iMessage, Facebook Messenger and, since May 2026, cross-platform RCS texting between iPhone and Android all apply it by default. Content inside those chats cannot be used server-side to target ads or train models. When Meta began showing ads in WhatsApp's Updates tab on June 16, 2025, it said personal messages, calls and statuses would remain end-to-end encrypted and excluded from targeting.
+How the keys work
+E2EE rests on public-key cryptography. Each device generates a key pair. The private key never leaves the device; the public key is uploaded to the service's directory so others can find it. When Alice writes to Bob, her app fetches Bob's public key, uses it to agree a shared secret, and encrypts the message with a symmetric cipher such as AES. Only Bob's private key can complete the agreement on the other side.
+The Signal Protocol, published in 2013 by Trevor Perrin and Moxie Marlinspike, is the template most large services follow. It has two main parts. The first, an initial handshake now called PQXDH, lets two people set up a session even when the recipient is offline, using a bundle of "prekeys" stored on the server. The second, the Double Ratchet, derives a fresh key for every message. A hash ratchet moves keys forward so that stealing today's key does not unlock yesterday's messages, a property called forward secrecy. A Diffie-Hellman ratchet mixes in new key material as messages flow back and forth, so a thief who steals a key is locked out again after a few exchanges, known as post-compromise security.
+Group chats are harder. Signal and WhatsApp use "sender keys", which become expensive as groups grow. Messaging Layer Security (MLS), published by the Internet Engineering Task Force as RFC 9420 in July 2023, organises group members in a tree structure so that adding or removing someone costs work roughly proportional to the logarithm of group size rather than the size itself. MLS is the basis of encrypted RCS.
+Because the server distributes public keys, a malicious server could substitute its own and sit in the middle. Apps counter this with safety numbers that users can compare in person, and with key transparency logs that make tampering visible.
+What E2EE does not hide is just as important. The service still sees metadata: who contacted whom, when, how often, from which IP address and with which phone number. Cloud backups sit outside the protected channel unless separately encrypted.
+Origin and evolution
+The mathematical foundation dates to November 1976, when Whitfield Diffie and Martin Hellman published "New Directions in Cryptography", describing how two parties could agree a secret over an open channel. Phil Zimmermann released Pretty Good Privacy (PGP) for email in 1991. It worked, but key management by hand kept it out of the mainstream.
+Off-the-Record Messaging brought forward secrecy to instant messaging in 2004. Apple launched iMessage with end-to-end encryption in 2011. Open Whisper Systems, Marlinspike's organisation, built TextSecure and then Signal.
+The milestone that turned E2EE into a mass-market default came on April 5, 2016, when Open Whisper Systems announced that WhatsApp's Signal Protocol integration was complete for its then 1 billion users. Meta switched Facebook Messenger's personal chats to default E2EE on December 6, 2023, a change first promised in 2019.
+Recent changes target future quantum computers, which could break the elliptic-curve maths used today. Signal adopted PQXDH in September 2023 and, on October 2, 2025, introduced the Sparse Post Quantum Ratchet (SPQR), combining it with the Double Ratchet into a "Triple Ratchet" based on the NIST-standardised ML-KEM algorithm. Apple shipped PQ3, its post-quantum protocol for iMessage, in 2024.
+The GSMA's RCS Universal Profile 3.0, announced in March 2025, added E2EE based on MLS. On May 11, 2026, Apple began rolling out end-to-end encrypted RCS in beta with iOS 26.5, with a lock icon marking encrypted chats with users of the latest Google Messages.
+Why it matters for marketing
+E2EE draws a line through Meta's business. Ads can sit around encrypted chats but not inside them. Targeting for WhatsApp ads relies on location, language, followed channels and data from linked Instagram and Facebook accounts. Business messaging differs: according to WhatsApp, when a company uses Meta's hosted Cloud API, Meta processes messages on the business's behalf, so the conversation is no longer sealed between two personal devices.
+Instagram's optional encrypted direct messages, never switched on by default, stopped being supported after May 8, 2026. Conversations with Meta's AI assistant are treated differently: the company began using AI chat interactions for ad personalisation from December 16, 2025.
+Interoperability rules push in the other direction. Under the EU's Digital Markets Act, WhatsApp opened third-party chats in Europe on November 14, 2025, requiring partner apps such as BirdyChat and Haiket to provide equivalent encryption.
+Limitations and disputes
+The central dispute is between child-protection and law-enforcement agencies, who say E2EE creates spaces where abuse material circulates undetected, and cryptographers, who say any mechanism to read encrypted messages weakens security for everyone. A proposed middle path, client-side scanning, checks content on the device before encryption. A 2021 paper by 14 cryptographers, Diffie among them, concluded that such systems create serious security and privacy risks. Apple announced on-device scanning for iCloud photos in August 2021, paused it the following month and abandoned it in December 2022.
+The EU's proposed Child Sexual Abuse Regulation, known to critics as Chat Control, was first proposed on May 11, 2022. Ahead of a planned Council vote in October 2025, Signal said it would leave Germany rather than comply, with president Meredith Whittaker telling the German Press Agency that encryption "either works for everyone or doesn't work for anyone". Meanwhile, the temporary ePrivacy exemption allowing voluntary scanning lapsed on April 3, 2026, removing Google's EU legal cover to scan for abuse images. It was reinstated in July by Regulation (EU) 2026/1881 and now runs until April 3, 2028, with end-to-end encrypted communications expressly left out of its scope.
+In the UK, the Online Safety Act, passed by Parliament in September 2023, gives Ofcom power to require "accredited technology" to find abuse content, including on private messaging. Ministers said such notices would be issued only where "technically feasible". Separately, Apple withdrew its Advanced Data Protection feature, which end-to-end encrypts most iCloud data, for new UK users on February 21, 2025, after a Home Office order under the Investigatory Powers Act 2016.
+Other criticisms are practical. Spyware such as NSO Group's Pegasus reads messages after decryption on the device. Marketing claims can overreach: the US Federal Trade Commission settled with Zoom in November 2020 over claims of end-to-end encryption that the company did not provide. Safety tools must be rebuilt, as with Messenger's Advanced Browsing Protection, which checks links against a watchlist without revealing them to Meta.
+Not to be confused with
+Transport encryption (TLS, the "s" in https) protects data between a device and a server. The server decrypts it on arrival and can read it. Gmail, standard Instagram messages and most websites rely on TLS, not E2EE.
+Encryption at rest protects stored data from someone who steals the hardware. The provider holds the keys.
+Confidential computing and Private Cloud Compute process data on servers inside hardware-isolated enclaves designed so the operator cannot inspect it. Unlike E2EE, the server does handle plaintext, inside the enclave.
+Zero-knowledge encryption, a storage-industry term, usually means the provider never holds keys for stored files. It overlaps with E2EE but describes storage rather than communication.
+Recent developments
+AI assistants are now the main pressure point. Meta announced Incognito Chat with Meta AI on May 13, 2026, running requests through Private Processing, a trusted execution environment built on AMD and NVIDIA confidential computing hardware. Meta said no one, "not even Meta", could read those conversations, while acknowledging gaps such as unencrypted GPU memory. Meta also barred third-party AI chatbots from the WhatsApp Business API, and WhatsApp replaced its six-digit PIN with an alphanumeric password on August 25, 2026.
+On the regulatory side, a sixth round of Chat Control negotiations on September 29, 2026, ended without agreement on scanning private messages, and so did a seventh on December 8, according to former MEP Patrick Breyer, a long-standing opponent of the proposal. Talks could resume in 2027. In the UK, Apple filed a challenge at the Investigatory Powers Tribunal in early August 2026 against a revised Home Office order on encrypted iCloud data, according to reports in British media. As of October 2026, Advanced Data Protection remained unavailable to new UK users.
+AI is also being pointed at the mathematics. At a US House hearing on December 10, 2026, a witness from security company Armadin said AI-assisted research was weakening the safety margins of some encryption standards, while attackers still usually got in through stolen passwords, exposed keys and misconfigured systems. Product labels are stretching too. Proton Translate, launched on December 21, 2026, encrypts text between the user and Proton's Lumo AI, which must read the words to translate them, so it is not end-to-end encryption as messaging apps use the term.
+Timeline
+- November 1976 - Diffie and Hellman publish "New Directions in Cryptography".
+- 1991 - Phil Zimmermann releases PGP for email.
+- 2004 - Off-the-Record Messaging introduces forward secrecy to chat.
+- 2011 - Apple launches iMessage with end-to-end encryption.
+- 2013 - Signal Protocol, including the Double Ratchet, is published.
+- April 5, 2016 - WhatsApp completes Signal Protocol rollout to 1 billion users.
+- November 2020 - FTC settles with Zoom over encryption claims.
+- August 2021 - Apple announces, then pauses, on-device CSAM scanning; abandoned December 2022.
+- May 11, 2022 - European Commission proposes the Child Sexual Abuse Regulation.
+- July 2023 - IETF publishes MLS as RFC 9420.
+- September 2023 - UK Parliament passes the Online Safety Act; Signal adopts PQXDH.
+- December 6, 2023 - Messenger personal chats become end-to-end encrypted by default.
+- February 21, 2025 - Apple withdraws Advanced Data Protection for new UK users.
+- March 2025 - GSMA RCS Universal Profile 3.0 adds MLS-based E2EE.
+- October 2, 2025 - Signal introduces SPQR and the Triple Ratchet.
+- November 14, 2025 - WhatsApp opens encrypted third-party chats in Europe.
+- April 3, 2026 - EU interim scanning exemption lapses.
+- May 8, 2026 - Instagram ends optional encrypted direct messages.
+- May 11, 2026 - Apple begins beta rollout of encrypted RCS with iOS 26.5.
+- May 13, 2026 - Meta announces Incognito Chat on Private Processing.
+- July 24, 2026 - Regulation (EU) 2026/1881 reinstates the interim scanning exemption until April 3, 2028, outside encrypted services.
+- August 2026 - Apple challenges UK order at the Investigatory Powers Tribunal.
+- September 29, 2026 - Sixth Chat Control trilogue en

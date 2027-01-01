@@ -1,0 +1,47 @@
+URL: https://www.cryptopolitan.com/anthropic-admits-sharing-claude-chat-titles-with-sift-for-over-two-years/
+TITLE: Anthropic admits sharing Claude chat titles with Sift for over two years
+OUTLET: Cryptopolitan
+
+Anthropic admits sharing Claude chat titles with Sift for over two years
+- Anthropic said it mistakenly sent Claude chat titles to fraud prevention vendor Sift from June 2024 to December 2026.
+- All plans on the web and Claude Desktop were affected, though full conversations were not shared.
+- Sift is working to delete the data while Anthropic audits what it shares with other vendors.
+On January 1, 2027 (UTC), Anthropic stated it had accidentally disclosed chat title data belonging to Claude to Sift for over two years. Sift is used by Anthropic to detect fraudulent activity, such as the creation of fake accounts.
+The data were shared starting in June 2024, until December 2026. It affected all web and desktop Claude plans, including Enterprise. However, Claude API, third-party cloud platforms and Claude for Government were not impacted by title sharing.
+Anthropic said that Sift received chat titles, not entire conversations.
+“Sift doesn’t need all this data, and we shouldn’t have sent it,” the company wrote.
+In a separate post on X, Anthropic’s chief technology officer, Rahul Patil, said the company would review its dealings with other vendors.
+What Claude data did Anthropic share with Sift?
+Claude typically generates chat titles as short summaries. However, in a handful of cases, the exact words users entered in their prompts were provided. Titles of the project and artifact were also provided. Sift told Anthropic it does not utilize the title data to train its models.
+The period of exposure varied from product to product. For the web version of Claude Code, the period of exposure was between January and May 2026. The exposure period for Claude Code on the desktop app was all year in 2026. Users of Claude Duet on both the web and desktop platforms were exposed from September to December 2026.
+Some page addresses may include prompts that were input in advance. In Claude Console, these addresses could have revealed a search term, usage filter, or portion of a prompt. Anthropic clarified that it shared no API requests or responses.
+Location information may also have been passed to Sift by mobile users who enabled location access for versions of the Claude app distributed from September 2025 to July 2026.
+One title was tied to an account ID and 75 device parameters
+Looking further into the data sent to Sift, it became apparent how the titles of private chats could be connected to individual Claude users’ accounts.
+David Bellamy, AI infrastructure engineer at the Institute of Foundation Models, uploaded two cache files to GitHub from his Mac. One file contained chats related to health titles together with account identifiers, a chat address, and approximately 75 parameters related to the hardware and browser. After reviewing both files, the SHA-256 checksums that Bellamy shared matched, and the Sift certificate was also present.
+According to a report published by Tom’s Hardware on December 31, 2026, a software developer who goes by the name of Priyesh independently verified Bellamy’s findings. Priyesh’s forensic analysis showed that the Claude Desktop app sent data to Sift by means of an Anthropic-branded web address on Windows and macOS.
+Anthropic faces broader questions over its data collection practices
+The Sift disclosure is by no means the first instance in which Anthropic has found itself in a privacy controversy in recent weeks. The company ran a separate fraud prevention test, called Umber Finch, from December 15 to 27, 2026. The test was limited in scope, involving accounts below 10% of all Free, Pro, Max and Ultra accounts. Team and Enterprise clients are not included.
+An analysis by independent cryptography firm Symbolic Software identified 185 types of data the Umber Finch code could collect, as Cryptopolitan previously reported.
+While Umber Finch raised questions about what Anthropic collects from users’ devices, the Sift disclosure concerns what the company shares with outside vendors.
+Technology lawyer Stephen F. Pinson has explained that data-processing agreements under the EU General Data Protection Regulation (GDPR) must spell out vendors’ responsibilities and allow for audits.
+It remains unclear whether Anthropic’s agreement with Sift permitted the sharing of chat titles. No GDPR violation has been established.
+Anthropic holds 55% of enterprise API spending
+Data privacy concerns could affect how businesses choose their AI providers.
+Menlo Ventures, an Anthropic investor, estimated that enterprise AI deployment spending reached $176.8 billion by September 2026, up from $33 billion in 2025. Anthropic accounted for 55% of enterprise large language model API spending, followed by OpenAI at 31% and Google at 9%.
+A Cisco study found that 93% of surveyed organizations planned to devote more resources to privacy and data governance. While 81% considered their AI providers transparent, only 55% required contractual terms covering data ownership, responsibility and liability.
+An EY survey found that 69% of AI-investing executives put security and compliance ahead of speed. Meanwhile, 64% prioritized data control over deployment speed.
+These studies predate the Sift disclosure and do not establish any financial fallout for Anthropic.
+Anthropic is working with Sift to delete the data and is auditing its other vendors. The company advises users to install mobile app version 1.260709 or later, refresh open tabs, and restart Claude Desktop.
+Users can also review their mobile location permissions, while enterprise administrators should check vendor agreements and request confirmation of data deletion.
+The smartest crypto minds already read our newsletter. Want in? Join them.
+FAQs
+Did Anthropic share full Claude conversations with Sift?
+No. Anthropic said full conversations were not shared with Sift. Chat, project and artifact titles were sent, and some chat titles can quote a user's prompts word for word.
+Which Claude users were affected by the Sift data sharing?
+Users on all plans of Claude on the web and Claude Desktop were affected between June 2024 and December 2026. Anthropic said titles were not shared from the Claude API, Amazon Bedrock or Claude for Government.
+Is the Sift data sharing the same as Umber Finch?
+No. Umber Finch was a separate device check that ran in Claude Desktop from December 15 to 27, 2026. Anthropic said it reached fewer than 10% of personal accounts and excluded Team and Enterprise plans.
+Disclaimer. The information provided is not trading advice. Cryptopolitan.com holds no liability for any investments made based on the information provided on this page. We strongly recommend independent research and/or consultation with a qualified professional before making any investment decisions.
+Ibiam Wayas
+Ibiam Wayas has covered the crypto news beat since 2019. He studied Computer Science at National Open University of Nigeria. His work has appeared on various crypto news platforms, including Coinfomania, Crypto News Australia, and AltcoinBuzz. Drawing on his background in Computer Science, he now focuses on crypto, robotics, and longevity news.

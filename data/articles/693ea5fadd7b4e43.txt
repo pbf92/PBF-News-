@@ -1,0 +1,79 @@
+URL: https://ppc.land/incognito-mode/
+TITLE: Incognito mode
+OUTLET: PPC Land
+
+Incognito mode is a setting that opens a separate browser window which keeps no record of the session on the device. When the last private window closes, the history, the cookies and anything typed into forms are deleted. It was built to hide activity from other people who use the same computer. It was not built to hide activity from websites, and that gap between name and function has produced one of the longest privacy cases against Google.
+The name belongs to Chrome. Safari and Firefox speak of Private Browsing, Microsoft Edge of InPrivate, and the industry uses "incognito" for all of them.
+What happens in a private window
+The browser starts a second, empty profile that lives in memory.
+- The private window opens with no cookies. Every site treats the visitor as new, and nobody is logged in.
+- Pages load in the usual way. Sites set cookies and store files, which the window keeps for itself.
+- The visitor may sign in, search or buy. Everything works, because the cookies are valid for the session.
+- When the last private window closes, the profile is thrown away. The next one starts from nothing.
+Downloads and bookmarks are kept. Extensions are switched off by default in Chrome's private windows, and each has to be allowed separately. Tabs opened in the same private session share cookies with one another, so signing in to a site in one private tab signs in the rest.
+Who can still see the visit
+Forgetting is local. Several parties outside the device lose nothing.
+- The website records the visit in its own logs, with the IP address and the browser type.
+- Accounts identify the visitor by name after a login, whatever the window.
+- The network, whether an employer, a school or an access provider, can see which sites are contacted.
+- Trackers on the page run as usual unless the browser blocks them.
+A site can also try to recognise the device from its settings, screen and fonts, a method called fingerprinting, which works without cookies. Most of those characteristics are the same in a normal window and a private one.
+How browsers differ
+Protection varies more than the shared name suggests.
+Chrome blocks third-party cookies by default in Incognito, though not in ordinary windows. It changes little else. A plan to hide the visitor's IP address from listed trackers, in Incognito only, was dropped in October 2025 together with most of Google's Privacy Sandbox projects.
+Safari goes furthest. Since 2023 its private windows have removed click identifiers from links, and a set of additions described by Apple in 2024 as Private Browsing 2.0 blocks known trackers and adds noise to the signals used for fingerprinting. Private tabs also lock when the device is idle.
+Firefox isolates cookies by site everywhere and adds stricter blocking of tracking scripts in private windows.
+Failures occur in all of them. In 2026 a flaw in Firefox, listed as CVE-2026-6770, allowed sites to link private sessions to one another, and it reached users of the Tor browser, which is based on the same code. The identifier survived until the whole program was restarted. Mozilla repaired it on April 21, 2026.
+What it does to marketing data
+Each private session creates a person who does not exist. A shopper who visits a site three times in private windows is counted as three new users. None of them can be added to a remarketing list for long, and a purchase in the third session has no link to the advertisement clicked in the first.
+On the buy side, the effect is strongest in Safari, where the Google click identifier is stripped in private windows and conversions lose their source. Roughly a fifth of Safari sessions are private, by the estimate cited in that report. Frequency limits fail as well: a cap of three impressions per person starts again with every new window.
+On the sell side, publishers with metered paywalls have the most direct quarrel with the feature. A reader allowed five free articles a month can open a private window for the sixth. Several newspapers used technical tricks to detect private windows and shut them out. Google closed one of these loopholes in Chrome 76, in July 2019, and others were found soon after.
+Analysts also use the mode as a tool. A private window shows a page without personalisation from earlier visits, which helps in checking search results, consent banners or a landing page as a new customer sees it. The view is cleaner, not neutral, since location and language still shape it. Clicking on a company's own advertisement from a private window costs as much as any other click.
+How it began
+Apple introduced the idea in Safari on April 29, 2005, and the feature was little noticed. Chrome followed on December 11, 2008 with the name, the dark window and the small figure in a hat. Internet Explorer 8 added InPrivate in March 2009 and Firefox 3.5 its own version in June of that year, according to a published chronology.
+Early research by Mozilla found that most private sessions lasted about ten minutes, with peaks at lunchtime and late at night. Gift shopping, medical questions, borrowed computers and pornography were the usual explanations.
+What users believed was another matter. Surveys over the following decade found that large numbers expected the mode to hide them from websites, advertisers or the authorities. The warning on the opening page said otherwise, though few read it. The hat and glasses of Chrome's icon, a disguise, sent a different message from the text beside them.
+The case against Google
+On June 2, 2020 three users sued Google in California, claiming that its advertising and analytics tags collected data in private windows in spite of the impression the company gave. The case, known as Brown v. Google, alleged breaches of wiretap and privacy law.
+The court refused in December 2022 to certify a class for damages but allowed one for changes in conduct. A settlement was reached shortly before a trial planned for early 2024. Google agreed to rewrite its disclosures and to remedy some of the data it had kept. It paid nothing to the class, whose members kept the right to sue on their own.
+The wording on the opening page changed in early 2024. It now says that the way websites and services collect data, Google's included, stays the same in Incognito.
+Others pursued the same question. Texas included Incognito among its claims against the company and settled for $1.375 billion in 2025, a sum that covered location and biometric data as well.
+Where the criticism lies
+Two complaints pull in opposite directions. Privacy advocates say the mode promises too much, and that a browser owned by an advertising company has reason to leave the confusion in place. Publishers, fraud analysts and advertisers say it conceals too much, since a private visitor and an automated program look alike: neither has a history.
+That resemblance has a cost for ordinary people. Sites that distrust visitors with no past show them more puzzles and more blocked pages.
+Not the same as
+- A virtual private network. Hides the visitor's IP address from websites, yet leaves history and cookies on the device.
+- Tor Browser. Routes traffic through several relays to conceal location, and discards the session as well.
+- Deleting cookies. Clears the past once. A private window avoids creating one.
+- Incognito chats. Some messaging and artificial intelligence services use the word for conversations that are not stored, such as WhatsApp's version for its assistant. The browser is not involved.
+Recent developments
+The Brown case produced its last major ruling on April 20, 2026. The Ninth Circuit Court of Appeals turned away 185 Chrome users who had tried to join in 2024 to revive the claim for damages. They had waited at least 16 months after the refusal to certify, and the judges called that too late.
+Google is meanwhile testing a way to vouch for private visitors. Under an experiment that runs from Chrome 154 to Chrome 165, a normal window can collect tokens that a private one later presents, telling a site with a single bit of information that the visitor was trusted before. At most two sites per private session may receive one. Neither Mozilla nor Apple has backed the design, and its approval for general release had not been given as of September 2026.
+Timeline
+- April 29, 2005: Safari introduces Private Browsing
+- December 11, 2008: Chrome launches with Incognito mode
+- March 19, 2009: Internet Explorer 8 adds InPrivate
+- June 30, 2009: Firefox 3.5 adds its version
+- July 2019: Chrome 76 closes a loophole used to detect private windows
+- June 2, 2020: Brown v. Google is filed in California
+- December 2022: The court declines to certify a class for damages
+- 2023: Safari 17 starts removing click identifiers in private windows
+- April 1, 2024: The settlement in Brown is submitted for approval
+- October 17, 2025: Google retires its plan for IP protection in Incognito
+- April 20, 2026: The Ninth Circuit rejects a late attempt to seek damages
+- September 2026: Chrome 154 starts a trial of tokens for private visitors
+Related PPC Land coverage
+- Ninth Circuit shuts door on late Google Incognito class damages bid - The April 2026 ruling and the history of the case.
+- Chrome tests a one-bit signal telling sites an Incognito visitor is human - The trial of private verification tokens.
+- Texas secures $1.375 billion from Google in privacy settlement - A state case that included Incognito.
+- Google Chrome introduces IP address protection for private browsing - The plan later withdrawn.
+- Safari unveils Private Browsing 2.0 - Apple's additions to private windows.
+- Safari is quietly killing the GCLID - The effect on conversion measurement.
+- Firefox private browsing flaw let ad trackers fingerprint Tor users - A failure of isolation between sessions.
+- Meta's WhatsApp incognito chat puts AI conversations in a black box - The word applied to a chatbot.
+Summary
+Who. Browser makers supply the mode, and people who share devices, shop for gifts or test websites use it. Publishers and advertisers meet it as visitors without a past.
+What. A separate browser window whose history, cookies and form entries are deleted when it closes.
+When. In Safari since 2005 and in Chrome, under the name Incognito, since December 2008, with disclosures rewritten in 2024.
+Where. On the device only. Websites, networks and employers keep whatever they record.
+Why. It answers a domestic need for discretion. Many users expected anonymity as well, and courts have spent six years on the difference.

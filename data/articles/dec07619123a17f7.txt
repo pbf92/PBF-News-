@@ -1,0 +1,80 @@
+URL: https://ppc.land/viewport/
+TITLE: Viewport
+OUTLET: PPC Land
+
+A viewport is the part of a web page that a browser displays at a given moment. Tabs, the address bar and other browser controls sit outside it. Scrolling moves the page through the viewport, and whatever has not yet entered it is loaded or waiting, but unseen. The concept exists because pages are usually longer than screens, so browsers need a fixed frame against which to arrange content. Advertising borrowed that frame to answer a different question: whether an ad had any chance of being looked at.
+How the size is set
+On a desktop computer, the viewport is the browser window minus its controls. Making the window smaller makes the viewport smaller, and the page may rearrange itself to fit.
+Dimensions are given in CSS pixels, a layout unit that differs from the physical dots on a display. A modern phone may pack two or three physical dots into the width of each CSS pixel. That is why a phone with a very sharp display can still report a viewport roughly 400 pixels wide.
+Phones added a complication. They have two viewports at once:
+- The layout viewport is the frame the browser uses to arrange the page.
+- The visual viewport is the portion actually visible. It is the same size or smaller.
+Pinching to zoom, or opening the on-screen keyboard, shrinks the visual viewport and leaves the layout viewport unchanged, according to Mozilla's developer documentation.
+Height moves as well. Mobile browsers hide their toolbars as the reader scrolls down and bring them back on the way up. Web standards therefore distinguish a small viewport, with toolbars showing, from a large one, with toolbars hidden. A third type, the dynamic viewport, switches between the two.
+The line of code that controls it
+Most mobile pages carry an instruction called the viewport meta tag. Its usual content is "width=device-width, initial-scale=1". This tells the browser to lay the page out at the width of the device and to start without zooming.
+Without the tag, a phone assumes that the page was built for a desktop. Safari on the iPhone lays it out 980 pixels wide and shrinks the result. Apple's reference page lists an accepted width range of 200 to 10,000 pixels.
+The effect on advertising is easy to calculate. On a screen 320 pixels wide, a page laid out at 980 pixels is displayed at about a third of its intended size. A 300x250 ad then occupies an area of roughly 98 by 82 pixels.
+Where it sits in the ad transaction
+The viewport belongs to the browser. Publishers control it only indirectly, through page code, and buyers do not set it at all. It shapes the transaction at four points.
+Before the auction. Publishers can delay the request for an ad until its slot comes near the viewport, a practice known as lazy loading. Google's sample code for publishers requests an ad when the slot is five screen heights away and renders it at two. Both distances double on phones.
+In the bid request. This is the message that offers the slot to buyers. OpenRTB 2.6, the common standard for such messages, has no viewport field. It carries the physical width and height of the screen, plus an ad position code whose values include "above the fold" and "below the fold". Buyers therefore receive a label supplied by the seller, and not a measurement.
+After the ad renders. Measurement scripts compare the position of the ad with the viewport. Many rely on a browser feature called Intersection Observer, which reports when an element enters or leaves the viewport and how much of it is inside. Verification companies use the readings to report viewability, and Amazon uses the same position check to decide when some ads count at all, a method it calls count-in-viewport.
+When the slot is reused. Publishers that replace an ad after a set time are generally expected to do so only while the slot is on screen. Amazon's inventory policy excludes placements that refresh when out of view, or more often than every 30 seconds.
+A worked example
+Consider a 728x90 banner, a desktop format, served by mistake to a phone whose viewport is 360 pixels wide. The page cuts the banner off at the right edge. At most 360 of its 728 pixels in width can be visible, or 49.5%.
+The usual display standard requires at least 50% of an ad's pixels to be in view for one continuous second. This banner cannot pass, however long the reader looks at it. On a phone with a viewport 390 pixels wide, the visible share rises to 53.6%, and the same mistake can count as viewable.
+Origin and evolution
+The term was part of web standards before the smartphone. Version 2 of CSS, the language that controls page layout, became a formal recommendation on May 12, 1998 and had a section on the viewport.
+Apple's iPhone, on sale from June 29, 2007, forced a rethink. Nearly all pages were designed for wide monitors. Apple introduced the meta tag as its own extension to HTML, and rival mobile browsers copied it, according to the developer Peter-Paul Koch. Formal standards followed slowly. A plan to move the setting into CSS was abandoned in February 2020, when the responsible working group resolved to remove the rule and describe the meta tag instead. The resulting document, CSS Viewport Module Level 1, was first published on January 25, 2024, and is still a draft.
+Advertising adopted the frame in 2014. Guidelines from the Media Rating Council (MRC), the US body that audits audience measurement, defined a viewable ad as one inside the viewable space of the browser window, on a tab in focus. Checking this was awkward at first. Most ads load inside an iframe, a page within the page. When its content comes from another company's domain, browsers stop it from reading its surroundings. Intersection Observer, available from Chrome 51 in 2016, gave those ads an approved way to ask.
+Why it matters for marketers
+Position on the page is a weak substitute for presence in the viewport. In November 2014, Google reported median viewability of 68% for ads above the fold and 40% for those below it. Even the favoured position therefore fell well short of certainty. The most viewable position was just above the fold, not at the top of the page, where readers quickly scroll past.
+Screens also vary widely. The most common mobile screen size worldwide, 414x896, accounted for only 13.35% of usage in September 2026, according to StatCounter. No single layout can be checked once and assumed to hold.
+Page quality scores depend on the frame too. Two of Google's three Core Web Vitals use it: one times the largest element to appear in the viewport, and the other records how much of the viewport shifts unexpectedly.
+Limitations and disputes
+Inside the viewport is not the same as visible. The first version of Intersection Observer cannot tell whether other content covers the ad. A banner hidden behind a cookie notice may still register as in view.
+Size is ignored. The MRC's 2015 guideline acknowledges that the dimensions of the browser window affect how ads appear, but does not include them as a measurement factor. A 300x250 ad fills about a third of a 360x640 viewport and a small corner of a desktop one. Both count equally.
+Code can read the wrong frame. Inside an iframe, the viewport is the iframe itself. A script that asks for the viewport size from within a 300x250 ad receives 300 by 250.
+It can help identify people. Unusual window sizes make a browser easier to recognise. The Tor Browser rounds its content window to multiples of 200 by 100 pixels for that reason.
+Crawlers do not scroll like readers. Google says its search crawler does not interact with pages, so content that waits for a scroll or a click may never be indexed.
+Not the same as
+Screen resolution describes the whole display. The viewport is smaller, because browser controls and other windows take up space.
+The fold is the bottom edge of the viewport before any scrolling. It is a line, and it falls in a different place on every device.
+Viewability is a verdict on an ad, based on pixels and time. The viewport is the frame used to reach it. The thresholds themselves are set by viewability standards.
+Field of view is the angle a person or a virtual camera can see, a measure used in games and outdoor advertising.
+Recent developments
+Chrome has made the viewport a unit of public reporting. Since September 15, 2026, it has published the average number of ads in the viewport and the share of it they occupy, sampled once a second, for sites with enough Chrome traffic. Older ad density rules use the length of the page instead.
+Sellers are adjusting. Ezoic, which manages ads for publishers, began rendering display ads only as they approach the viewport on August 4, 2026. The company says impressions fell about 25% and viewability reached 87%. Amazon announced a similar principle for display ads in its store, which would be counted once they appear on screen from January 1, 2027, and expected about 63% fewer impressions on average. Its published method now asks for at least half of the ad's pixels to enter the viewport "for a fraction of a second".
+Foldable phones, meanwhile, make the frame itself less stable. On Apple's iPhone Duo, the Safari viewport ranges from 382 to 951 pixels wide depending on how the device is held. A 300-pixel ad fits every position, a 728-pixel banner only one.
+Timeline
+- May 12, 1998: CSS2 becomes a W3C recommendation, with a section on the viewport
+- June 29, 2007: The iPhone goes on sale; its browser lays out pages 980 pixels wide by default
+- June 30, 2014: The MRC publishes version 1.0 of its viewable impression guidelines
+- November 2014: Google reports median viewability of 68% above the fold and 40% below it
+- August 18, 2015: Version 2.0 of the MRC guidelines leaves browser window size out of the measurement
+- 2016: Chrome 51 introduces Intersection Observer
+- February 12, 2020: The CSS Working Group resolves to drop the CSS viewport rule in favour of the meta tag
+- Late 2022: Chrome 108 adds small, large and dynamic viewport units
+- January 25, 2024: The W3C publishes the first draft of CSS Viewport Module Level 1
+- June 2025: Chrome 138 lets pages detect separate viewport segments on foldable devices
+- August 4, 2026: Ezoic starts rendering display ads only near the viewport
+- September 15, 2026: Chrome begins publishing viewport-based ad metrics
+- October 23, 2026: Apple's WebKit team documents viewport widths of 382 to 951 pixels on the iPhone Duo
+- January 1, 2027: Date set by Amazon for counting display ads in its store once they appear on screen
+Related PPC Land coverage
+- Explaining lazy loading - Describes how images and ads wait until they near the viewport.
+- Explaining viewability - Covers the metric built on the viewport.
+- Ad refresh rate - Sets out the rules on replacing ads that are on screen.
+- Explaining Media Rating Council - Profiles the body behind the US viewability guidelines.
+- Explaining Core Web Vitals - Explains the page experience scores, two of which refer to the viewport.
+- Viewability standards - Compares the pixel and time thresholds used across media.
+- Explaining field of view - Separates the viewing angle from the browser frame.
+- Chrome puts publishers' ad loads on public record with 4 new metrics - Reports the launch of Chrome's viewport-based ad figures.
+- Ad density - Contrasts page-length and viewport methods of measuring ad load.
+- Ezoic cuts 25% of display impressions to push viewability to 87% - Details the results of rendering ads only near the viewport.
+- Amazon drops off-screen ads from impression counts, expects 63% fewer - Covers the counting change for display ads in Amazon's store.
+- Safari 27.1 on iPhone Duo runs web pages from 382 to 951 pixels wide - Lists the viewport sizes of Apple's foldable phone and the ad formats that fit.
+Summary
+Who: Browsers define the viewport, publishers influence it through page code, and measurement companies read it on behalf of advertisers.
+What: The area of a web page visible at one moment, measured in CSS pixels. Phones keep separate layout and visual 

@@ -1,0 +1,76 @@
+URL: https://ppc.land/401-unauthorized/
+TITLE: 401 Unauthorized
+OUTLET: PPC Land
+
+401 Unauthorized is the status code a web server returns when a request arrives without valid proof of who is making it. It exists so that software can tell a missing or dead credential apart from a missing page or a broken server, and can act on the difference. In advertising it is the reply that ends a reporting sync when an access token expires, stops a conversion upload, and keeps ad crawlers off pages that sit behind a password.
+The name misleads. Nothing in a 401 concerns permission. The code reports a failure of authentication, which is proof of identity, while a refusal based on authorisation, which is what a known identity may do, has its own number: 403 Forbidden.
+What the server must send back
+The current definition is in RFC 9110, the Internet Engineering Task Force (IETF) specification of HTTP semantics published in June 2022. It says the code "indicates that the request has not been applied because it lacks valid authentication credentials for the target resource".
+A 401 is unusual among error codes because it carries an obligation. The server "MUST send a WWW-Authenticate header field" with at least one challenge, a statement of which kind of credential it accepts. A refusal therefore doubles as an instruction. The exchange runs in four steps:
+- The client requests a protected address with no credentials, or with bad ones.
+- The server answers 401 and names a scheme, for example WWW-Authenticate: Bearer.
+- The client repeats the request with an Authorization header holding the credential.
+- The server returns the content, or a second 401 if the credential fails.
+A client that receives the same challenge twice should show the server's message to the user instead of trying again.
+Three schemes account for most encounters. Basic sends a user name and password encoded in base64, which is readable by anyone who intercepts it; RFC 7617, the 2015 text that defines it, says it is not secure unless paired with an encrypted connection. Digest sends a hash instead of the password. Bearer, defined in RFC 6750 in October 2012, sends a token issued through OAuth, and is the scheme behind nearly every advertising API.
+Browsers meet Basic and Digest challenges with their own plain login box, often seen on staging sites. Most consumer login pages never produce a 401. They answer 200 with a form, or redirect to one.
+Where 401 appears in advertising
+API tokens. RFC 6750 assigns codes to token failures. A token that is "expired, revoked, malformed, or invalid for other reasons" yields 401 with the error invalid_token. A live token without enough privileges yields 403 with insufficient_scope. Access tokens are short-lived by design: Amazon's sign-in service, Login with Amazon, issues them for 60 minutes, and Google service account tokens last 3,600 seconds by default. Software is expected to swap a longer-lived refresh token for a new access token before the hour is up. When that swap fails, every later call returns 401.
+Google Ads maps the code to a status named UNAUTHENTICATED, number 16 in its gRPC system. The API documentation, updated on December 2, 2026, says: "Don't retry without fixing authentication." Common causes include a token from a Google account attached to no Google Ads account (NOT_ADS_USER) and the wrong string being sent, such as a refresh token in place of an access token (OAUTH_TOKEN_INVALID).
+Refresh tokens fail for quieter reasons. According to Google's OAuth documentation, one stops working after six months without use, when the user withdraws access, or when an account passes 100 live tokens for a single application, at which point the oldest is cancelled. Projects still marked "Testing" get tokens that die after seven days.
+Ad review. Google Ads' "Destination not working" policy has a separate entry for a landing page that "is protected by a login screen, password, or other authentication method", and lists 4xx responses as grounds for disapproval. A campaign pointed at a password-protected staging address meets both.
+Publisher pages. Google Ad Manager's help pages say its crawlers cannot read content that returns 401 or 407, and that a redirect to a login page can lead to a "No Content" policy violation. Google's documented remedy is a crawler login.
+Search. Search Console reports affected pages as "Blocked due to unauthorized request (401)". Google drops URLs that return 4xx codes from its index and says 401 and 403 should not be used to slow its crawlers, because 4xx codes other than 429 have no effect on crawl rate.
+Files that are meant to be public
+Two advertising files give the code a special meaning. The IAB Tech Lab's ads.txt 1.1 specification, which lets publishers name their authorised sellers, says that if a server answers 401 the buyer's system "should seek direct contact with the site for authorization keys or clarification". A 404, by contrast, means no declarations exist and nobody is ruled out. Two similar-looking failures lead to opposite conclusions.
+Robots.txt goes the other way. RFC 9309, the 2022 standard for crawler rules, says a crawler that gets any code from 400 to 499 for the file "MAY access any resources on the server". Google follows that reading and treats a 401 as if no robots.txt existed.
+Origin and evolution
+Tim Berners-Lee's early HTTP notes, archived by the World Wide Web Consortium as "HTTP 1992", list "Unauthorized 401" and tell the client to "retry the request with a suitable Authorization header". A December 1993 page by Ari Luotonen at CERN describes the Basic scheme in nearly its present form, WWW-Authenticate header included. RFC 1945 wrote both into HTTP/1.0 in May 1996.
+RFC 2069 introduced Digest in January 1997 because Basic passwords were crossing networks in clear text, and RFC 2617 combined both schemes in June 1999. RFC 7235 separated the authentication framework from individual schemes in June 2014. By then OAuth 2.0 had moved the problem elsewhere: from October 2012, software could present a token that expires instead of a password that does not.
+Newer schemes reuse the header. RFC 9577, written by engineers from Apple, Google and Cloudflare and published in June 2024, lets a site ask for a PrivateToken, which vouches for a visitor without identifying them. RFC 9728, from April 2025, adds a resource_metadata address to the challenge, so that a program meeting a service for the first time can find out where to sign in.
+Why it matters for marketing teams
+A 401 is silent at the business level. Dashboards keep showing yesterday's figures and bidding systems keep working from stale conversions, because the failure sits in a connector's log. One revoked credential can stop every account that depends on it.
+Renewal has become harder to automate. Since August 5, 2026, Google has been rolling out a rule that new refresh tokens for the Google Ads API require a passkey, so a person with the right device has to be present when a user-based connection is rebuilt. Existing tokens keep working and service accounts are exempt.
+The code also reaches server-side measurement. Microsoft's Conversions API, for one, returns a 400 or 401 with error details when an event is rejected, and its token is tied to a single tracking tag.
+Limitations and disputes
+The label is the oldest complaint. "Unauthenticated" would have been accurate, and three decades of documentation have had to explain the gap.
+Platforms also bend the rule. Under RFC 6750, a valid token that lacks access to something should meet a 403. Amazon Ads now returns 401 in that situation for accounts an advertiser has left out of an app's reach. Meta's Graph API reports an expired token as error code 190, with subcodes such as 463 for expiry and 460 for a changed password, so a developer has to read the message body and not just the status line.
+Nor is the absence of a 401 evidence of safety. Bearer tokens work for whoever holds them. In a case described by Cloudflare this month, a single read-only token was used to remove more than 28 GB of data in about 10 hours, and the token was never revoked.
+How 401 differs from adjacent codes
+- 403 Forbidden: the server knows enough about the requester and still refuses. Signing in again changes nothing.
+- 407 Proxy Authentication Required: the same challenge, issued by an intermediary proxy and not by the site.
+- 404 Not Found: nothing is there, or the server would prefer not to say.
+- 400 with invalid_grant: an OAuth error returned when a refresh token is dead.
+Recent developments
+Amazon gave the code a new meaning in a release note dated December 21, 2026, which PPC Land covered today. Advertisers can now limit outside software to as many as 100 chosen accounts. A call for an account outside that selection returns 401 even though the token is sound, and Amazon tells developers to "handle 401 per account rather than per token". Software that reads any 401 as a dead token would discard a working connection. The test Amazon suggests is whether another account still answers with the same token.
+AI agents are raising the volume. Under the July 28, 2026 version of the Model Context Protocol, the standard that connects AI assistants to outside tools, "Invalid or expired tokens MUST receive a HTTP 401 response", and an agent's first contact with a protected server is expected to be a 401 that points to the sign-in service. Amazon's ads server, which adopted that version on December 8, left its authentication unchanged, and its guides trace failed connections to expired tokens.
+Timeline
+- 1992 - Early HTTP notes by Tim Berners-Lee list "Unauthorized 401".
+- December 1993 - Ari Luotonen documents the Basic scheme and the WWW-Authenticate header at CERN.
+- May 1996 - RFC 1945 defines 401 for HTTP/1.0.
+- January 1997 - RFC 2069 introduces Digest authentication.
+- June 1999 - RFC 2617 brings Basic and Digest into one document.
+- October 2012 - RFC 6750 defines Bearer tokens and ties invalid_token to 401.
+- June 2014 - RFC 7235 sets out a general HTTP authentication framework.
+- September 2015 - RFC 7616 and RFC 7617 update Digest and Basic.
+- June 2022 - RFC 9110 becomes the current definition of 401.
+- September 2022 - RFC 9309 lets crawlers proceed when robots.txt returns any 4xx code.
+- June 2024 - RFC 9577 adds the PrivateToken scheme.
+- April 2025 - RFC 9728 adds sign-in discovery to the 401 challenge.
+- July 28, 2026 - A new Model Context Protocol version requires 401 for invalid or expired tokens.
+- August 5, 2026 - Google starts requiring a passkey for new Google Ads API refresh tokens.
+- December 21, 2026 - Amazon Ads documents 401 responses for accounts outside an advertiser's selection.
+Related PPC Land coverage
+- Amazon advertisers no longer have to hand ad software every account - Selected account access and the instruction to handle 401 per account.
+- Explaining OAuth - The delegated sign-in standard behind most advertising API tokens.
+- Service account - Non-human credentials, their token lifetimes and the Google Ads API exemptions.
+- Explaining passkey - The sign-in method Google now requires for new Ads API refresh tokens.
+- HTTP status code - The five classes of code and how search and ad systems read them.
+- Explaining MCP - The protocol linking AI assistants to ad platforms and other tools.
+- Amazon Ads adopts July's AI agent protocol update, with no deadline to switch - The December 8 release and its expired-token troubleshooting.
+- Microsoft gates its new Conversions API behind per-account pilot approval - Response codes and tag-bound tokens in server-side tracking.
+- The front door held. The hackers used the test site, Cloudflare says - A break-in carried out with a valid access token.
+- Explaining robots.txt - The crawl rules file that a 401 effectively switches off.
+- Explaining crawl budget - Which status codes slow Google's crawlers and which do not.
+Summary
+Who. Web servers, APIs and publishing systems send 401 responses. Browsers, ad crawlers, reporting connectors, conversion uploads and AI agents receiv

@@ -1,0 +1,73 @@
+URL: https://ppc.land/off-facebook-activity/
+TITLE: Off-Facebook activity
+OUTLET: PPC Land
+
+Off-Facebook activity is the information that other companies send to Meta about what a person does outside its apps, such as visiting a website, searching for a product, opening a mobile app or paying in a shop. The phrase was also the name of a tool, introduced by Facebook in August 2019, that showed people this record and let them separate it from their account. The data makes Meta's advertising work: it tells the company which ads led to a sale and which people may buy next.
+The tool was later renamed "Your activity off Meta technologies", and in 2026 Meta withdrew the ability to disconnect the data. The original phrase survives in court papers, where a downloaded off-Facebook activity report has become a standard exhibit.
+What the record contains
+Each entry begins with an event, a short message saying that something happened. Businesses send events through a set of products that Meta calls its Business Tools. The main ones are the Meta Pixel, a piece of code placed on web pages, the Conversions API, which sends the same information from a company's server, software built into mobile apps, and uploads of offline sales.
+An event has a name, such as PageView, Search, AddToCart or Purchase, a time, and often a web address or an amount. It also carries identifiers that help Meta work out whose activity it is.
+The tool showed people a summary, organised by company: the name of the business, the number of interactions and the date received. A fuller file could be downloaded, with event names and timestamps. In a lawsuit filed on December 23, 2026, two people said their reports listed identifiers, timestamps and labels such as "Search" and "Page View". The report shows what Meta received and linked to an account. It does not show what was sent but never matched.
+How an event reaches an account
+A hypothetical purchase shows the steps:
+- A shopper opens the website of an outdoor store, where the Meta Pixel is installed. The code sets a cookie named _fbp, which gives the browser an identifier.
+- The shopper searches for a tent. The browser sends Meta a Search event with the page address.
+- The shopper pays $120 and types an email address at checkout. A Purchase event goes to Meta with the value and, if the store has switched on advanced matching, a scrambled version of the email.
+- Meta compares the identifiers with its own: the scrambled email, the cookies set when the person logged in to Facebook, the internet address and the browser type.
+- If one fits, the event joins the account's record. If an ad was shown earlier, it can be counted as a conversion for the store.
+None of this requires a click on a Facebook button. A login in the same browser, or a matching email address, is enough.
+What disconnecting did
+The 2019 tool offered two choices. One cleared the past record. The other switched off the link for the future, for every company or for chosen ones.
+Neither stopped the data from arriving. Facebook engineers described the design in a post dated August 20, 2019. Each person was given a second identifier, called a separable identifier or SID, and off-site data was stored under it rather than under the account number. Disconnecting deleted the mapping between the two, typically within 48 hours, and issued a new SID. For people who opted out of future linking, the identifier changed daily.
+Advertising measurement continued in a coarser form. Disconnected users were placed in groups that shared a measurement identifier, so sales could still be counted in total without pointing to one person. Facebook promised that it would not use disconnected data to target ads on Facebook, Instagram or Messenger.
+Origin and evolution
+The idea began as a feature named Clear History, which chief executive Mark Zuckerberg announced on May 1, 2018, weeks after the Cambridge Analytica scandal. It took more than a year to build. On August 20, 2019 Off-Facebook Activity opened in Ireland, South Korea and Spain. Erin Egan, then chief privacy officer for policy, and product director David Baser wrote: "We expect this could have some impact on our business." On January 28, 2020 the tool reached everyone.
+After the company became Meta in October 2021 the setting took the name "Your activity off Meta technologies" and moved into a shared Accounts Center, where one choice could apply to linked Facebook and Instagram accounts.
+A separate switch governed the use of partner data for ads. It was known as "Data about your activity from partners" and later as "Activity information from ad partners". The two were easy to confuse. One broke the link between a person and the data, while the other limited what the data was used for.
+Why it matters for marketing
+Advertisers depend on this flow for three tasks. Measurement needs outside events to show that an ad led to a purchase. Optimization uses them to predict who else will buy. Targeting uses them to build retargeting audiences, and lookalike audiences of similar people. Each person who disconnected removed a little detail from all three.
+The scale is large. Consumer Reports, a US consumer organisation, collected files from 709 volunteers and published the results in January 2024 with The Markup. It found 186,892 companies that had sent data about them. The average participant appeared in the data of 2,230 companies, and some in more than 7,000. LiveRamp, a data broker, was present in 96% of the files. The volunteers were not a representative sample, the organisation said.
+For many businesses the report is also the first time a customer sees the company's name next to Meta's. It turns an invisible technical setting into a dated entry.
+From privacy control to court exhibit
+Lawyers noticed the value of that entry. In Osheske v. Silver Cinemas, decided on March 27, 2025, the US Court of Appeals for the Ninth Circuit described a cinema customer whose Off-Facebook Activity Report showed that a ticket purchase had been passed to Facebook. The customer lost, because the court held that a cinema is not covered by the law on video rental records, but the report itself was accepted as part of the facts alleged.
+In the federal court in San Diego alone, at least 21 lawsuits filed in 2026 mention the same law firm, the Meta Pixel and these reports. Defendants include Macy's and Nike. California law allows claims of $5,000 per violation. Companies being sued answer that labels such as "Search" and "Page View" are generic and reveal nothing private.
+Limitations and disputes
+The central criticism has been the same from the start: the control covered use, not collection. It came up in a case about hospital websites. Meta argued that patients could avoid harm by disconnecting their off-Facebook activity. Judge William Orrick rejected the argument on December 22, 2022, although the patients were denied the injunction they had sought. "During the hearing, Meta conceded that it does not enable Facebook users to prevent Meta from accessing their information," Orrick wrote.
+European courts have gone further. The Dresden Higher Regional Court ordered Meta on February 3, 2026 to pay four users €1,500 each and found that its privacy settings did not give people a proper way to consent to, or refuse, collection on other companies' sites. A month later the appeal court in Jena awarded €3,000 to one user, in a ruling that was open to appeal. Meta has said it disagrees with the Dresden decisions and complies with the law.
+The report has limits as evidence too. It relies on Meta's own matching, so an absent company may still have sent data, and an event may belong to somebody else who used the same browser.
+Commonly confused terms
+- The Meta Pixel is one tool that produces off-Facebook activity. The activity is the resulting record.
+- Ad preferences cover the topics and advertisers a person sees. They do not list the data behind them.
+- On-platform activity, such as likes and searches inside Facebook or Instagram, is recorded by Meta itself and never appeared in the tool.
+- App Tracking Transparency is Apple's permission prompt for apps on the iPhone. It limits tracking at the source, before the data reaches Meta.
+Recent developments
+On June 9, 2026 Meta announced that it was discontinuing "Your activity off Meta technologies". The remaining setting was renamed "Activity from other businesses" and widened. It now decides whether partner data shapes ads and also the main Feed and the answers of Meta AI. Meta's example was a person who buys a tent online and then sees more videos about camping. When the setting is off, the company says it "won't use this information" to personalize ads or other content. It said it was not collecting any new data.
+The change began in July 2026 in the US and a number of other countries. Tech Times listed the UK and Brazil among them and reported that the EU was being handled separately. Lena Cohen, a technologist at the Electronic Frontier Foundation, called the removal "disappointing". What is lost is the cut itself: people can still limit how the record is used, but can no longer detach it from their account.
+Meanwhile the record is becoming more complete. Since November 12, 2026 Meta has counted some website purchases on the shopper's own device, a setting that is on by default for many advertisers.
+Timeline
+- May 1, 2018: Mark Zuckerberg announces a feature called Clear History
+- August 20, 2019: Off-Facebook Activity opens in Ireland, South Korea and Spain
+- January 28, 2020: The tool becomes available worldwide
+- October 2021: Facebook, the company, is renamed Meta, and the setting later becomes "Your activity off Meta technologies"
+- December 22, 2022: Judge William Orrick rules that disconnecting does not answer complaints about collection
+- January 17, 2024: Consumer Reports and The Markup publish a study of 709 users' files
+- March 27, 2025: The Ninth Circuit decides Osheske v. Silver Cinemas, citing an Off-Facebook Activity Report
+- February 3, 2026: The Dresden Higher Regional Court orders Meta to pay four users €1,500 each
+- June 9, 2026: Meta announces the end of the disconnect option
+- July 2026: The change starts in the US and other countries
+- December 23, 2026: Two Californians cite the reports in a lawsuit against Wyyerd
+Related PPC Land coverage
+- Wyyerd sells internet access. Two visitors say its site fed Meta - A December 2026 lawsuit built on off-Facebook activity reports, with a count of similar cases.
+- Meta Pixel - The website code that produces most of these events.
+- Conversions API - The server connection that reports events without a browser.
+- Advanced matching - How scrambled customer details link an event to an account.
+- Data broker - The companies that collect and resell personal data.
+- Meta Pixel will count more conversions from Nov 12 unless advertisers opt out - Measurement on the shopper's own device.
+- German court blocks Meta's appeal, awards €1,500 for Business Tools tracking - The final Dresden rulings of February 2026.
+- Thuringia's court hits Meta with €3,000 damages for tracking without consent - The Jena ruling of March 2026.
+Summary
+Who: Meta receives the data. Websites, apps, shops and data brokers send it. Facebook and Instagram users are the people it describes.
+What: The record of a person's visits, searches, purchases and other actions outside Meta's apps, and the tool that once displayed and disconnected it.
+When: The tool opened on August 20, 2019 and reached all users on January 28, 2020. Meta announced the end of its disconnect option on June 9, 2026.
+Where: The data comes from other companies' websites, apps and stores. The remaining control sits in the settings of Facebook and Instagram, with the EU handled separately.
+Why: Meta uses the data to measure, target and price ads, and now to shape feeds and AI answers. Users, regulators and courts use the record to see what was shared.
