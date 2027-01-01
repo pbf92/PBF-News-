@@ -1,0 +1,16 @@
+URL: https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/
+TITLE: Anthropic discloses a second Claude data leak involving fraud detection vendor Sift
+OUTLET: The Decoder
+
+Anthropic discloses a second Claude data leak involving fraud detection vendor Sift
+Anthropic says it accidentally shared page URLs and the titles of Claude chats, projects, and artifacts with fraud detection provider Sift. Most titles are summaries that Claude generates automatically, but they can also quote prompts word for word. Some URLs may have included prefilled prompts or search terms. In a few cases, Sift may also have collected location data from mobile devices if users had given the Claude app permission to access it.
+Anthropic says it didn't share full conversations, API requests, or API responses. The leak affected Claude on the web and Claude Desktop from June 2024 to December 2026. It's the second data leak Anthropic has disclosed involving Claude, following Umber Finch. It also affected the web and desktop versions of Claude Code and Claude Duet, but not the API or cloud services like Bedrock and Vertex AI.
+Anthropic says it's fixing the issue and working with Sift to delete the data. According to Anthropic, Sift has confirmed that it doesn't use the titles to train its models. Anthropic is also auditing what it shares with all its other vendors.
+Meanwhile, two Claude subscribers have filed a lawsuit over Umber Finch in federal court in California. They accuse Anthropic of running checks on users' devices without adequately informing them or obtaining their consent. They're seeking damages and asking the court to require Anthropic to obtain explicit consent before running similar checks in the future.
+THE DECODER+
+Go deeper with THE DECODER+
+- All Plus articles and our complete archive
+- No banner ads
+- Six issues of Frontier Radar a year
+Prices are in USD before tax. You may be charged in your local currency.
+Already a subscriber? Sign in

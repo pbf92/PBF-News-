@@ -1,0 +1,24 @@
+URL: https://tech.yahoo.com/ai/claude/articles/anthropic-shared-claude-chat-titles-163119199.html
+TITLE: Anthropic Shared Claude Chat Titles With Fraud Vendor for Over Two Years
+OUTLET: Yahoo Tech
+
+Anthropic disclosed that it unintentionally sent chat titles, project titles, and artifact titles to Sift, a third-party fraud-detection firm, over a period spanning more than two years. Page addresses were also shared, and those addresses could contain prompt text or other user-entered material.
+The key distinction Anthropic draws is that full conversations were not shared. Because Claude auto-generates chat titles from conversation content, those titles can include words taken directly from a user's prompts.
+Mobile location data may also have been collected by Sift in limited cases. That exposure applied only to users who had granted the Claude app location access on their devices.
+Who Was Affected
+Most Claude consumer products fall within the disclosure's scope, though API users and government accounts were excluded.
+Claude on the web and Claude Desktop across all plans were affected from June 2024 through December 2026, a window of roughly two and a half years. Claude Code on the web carries a separate January through May 2026 window, while Claude Code Desktop spans January through December 2026. Claude Duet on the web and Desktop falls under a September through December 2026 window, according to Anthropic's notice.
+Mobile location data exposure applied to certain Claude app releases from September 2025 through July 2026.
+Several products were not in scope. API requests and responses, Claude Code in the terminal, Claude Desktop in third-party mode, and Claude for Government were all excluded from the disclosure.
+Sift's Role
+Anthropic says Sift did not train on the data, but deletion has not been independently verified.
+According to Anthropic, Sift assured the company that the title data was not used to train Sift's own models. Sift is working to delete the relevant records, Anthropic says.
+Neither claim has been independently verified from outside sources.
+The Company's Response
+A public apology from CTO Rahul Patil acknowledged two failures: errors in Anthropic's privacy systems and a delay in notifying users.
+Patil cited mistakes in both the company's privacy and anti-fraud systems and said Anthropic was too slow to communicate with users about what had happened. His remarks were reported as a public post attributed to Anthropic's official account.
+The company says it plans to audit its data collection practices and what it shares with outside vendors. It also says it will remove data it does not need and publish formal privacy principles. All of those commitments come from Anthropic's own statements and have not been independently assessed.
+What Remains Unknown
+Anthropic has not disclosed how many users were affected or when Sift's deletion will be confirmed.
+The company's notice does not specify how many users were affected or how many records Sift received. Anthropic says Sift is working to delete relevant data promptly, but no specific deadline has been disclosed or independently verified.
+What the sourced material confirms is narrow: certain metadata, not full conversation content, moved to an outside vendor. Anthropic says it should not have been sent, and the company has promised structural changes. Whether those changes produce measurable results remains to be seen.

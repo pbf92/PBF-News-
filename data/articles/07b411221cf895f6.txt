@@ -1,0 +1,26 @@
+URL: https://www.thekeyword.co/news/amazon-ads-api-pacing-metrics
+TITLE: Amazon Is Removing Ad Pacing Data From Its Reporting API
+OUTLET: https://www.thekeyword.co/
+
+Amazon is removing the data that shows whether an ad campaign is spending its budget on schedule from its reporting API. From 15 January, any report request that includes one of the 13 affected metrics will return an error.
+An API lets outside software collect data automatically. Agencies and software companies use this one to bring Amazon campaign results into their own dashboards. Amazon’s migration guide says the metrics have no replacement in version 1 of the reporting API.
+The Data Stopped in December
+The metrics have returned empty values since 17 December. Reports still run during this period and carry a warning, so a dashboard may show blank pacing figures without failing. Amazon’s release note on the change is dated 23 December, six days after the values stopped.
+The fix is to delete the metrics from the report request before 15 January. Amazon says nothing else in the request needs to change. The removal applies to every region, marketplace and type of advertiser.
+Why Amazon Says the Figures Were Unreliable
+The metrics describe a campaign’s current flight, which is a set period with its own budget. They include the delivery rate, projected spend, the budget at risk of going unspent and the daily spend required.
+Most reporting metrics settle on a final value for each date. These did not, because they described only the flight that was active when the report ran. They also fell to zero once that flight ended.
+Amazon gives an example. A report run on 1 December for that day shows 100. Running the same report again on 2 December shows 50, because it now picks up the newer figure. Amazon says results like these cannot be reliably reconciled, audited or shared.
+That explains why the metrics do not work as a historical record. It does not remove the reason for tracking them, since pacing is mainly useful while a campaign is still running. A team that saved the figures each day could follow how delivery changed.
+Where Advertisers Can Still See Pacing
+Amazon points advertisers to two places. One is the Pacing card on each campaign’s page in campaign manager. The other is Amazon Ads Agent, the product that combined its ad-buying platform and Ads Console in September, where a user can ask for pacing in the chat panel.
+The two do not show the same information. Amazon says the chat returns budget at risk and delivery rate, but users must open the Pacing card for projected spend.
+Both are designed for looking at one campaign at a time. Amazon’s suggested prompt asks for a single campaign ID, and the card sits on an individual campaign page. Teams that used the API to monitor many campaigns together will need another method.
+One option is to estimate pacing from data that remains. Amazon publishes the formula for delivery rate, which divides the share of the budget spent by the share of the flight that has passed. The result is capped at 100%. Total cost is still available through the API, so a team that knows its flight dates and budgets can calculate a version of this itself.
+Recap
+What is Amazon removing from its reporting API?
+Amazon is removing 13 metrics that describe how a campaign’s current flight is spending its budget. They include delivery rate, projected spend and budget at risk.
+How does the removal work?
+The metrics have returned empty values with a warning since 17 December. From 15 January, a report request that includes any of them will return an error.
+What do advertisers need to change?
+They need to delete the metrics from their report requests before 15 January. Pacing can then be checked on the Pacing card in campaign manager or by asking Amazon Ads Agent.
