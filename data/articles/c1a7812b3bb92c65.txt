@@ -1,0 +1,81 @@
+URL: https://ppc.land/ai-benchmark/
+TITLE: AI benchmark
+OUTLET: PPC Land
+
+An AI benchmark is a standard exam for artificial intelligence. Every model gets the same questions or jobs, the answers are marked by the same rules, and the result is a number that can be set beside another model's number. It exists because AI companies all describe their products as the best, and a buyer has no other quick way to compare them.
+The numbers appear in almost every product launch. When OpenAI released GPT-5 in August 2025, the announcement listed 94.6% on a mathematics exam and 74.9% on a test of software repairs. Six months later OpenAI stopped using the second test, having found that many of its tasks were faulty. Both halves of that story are typical.
+What a benchmark is made of
+There are four parts, and a change to any of them changes the score.
+- The tasks. These may be multiple-choice questions, documents to analyze or broken software to fix.
+- The answer key, or another way to decide whether a response is right.
+- The metric, which turns many marks into one figure, such as the percentage correct.
+- The harness, the software that hands each task to the model, gives it tools and sets limits on time and attempts.
+The harness gets the least attention. In a Google test of office work published in November 2026, each model could run code, view images and search the web, with a limit of 250 turns and eight hours per task. Remove one tool and the scores move. Without image viewing, Google's own model lost 4.58 points.
+How one task is marked
+SWE-bench Verified, the software test OpenAI abandoned, shows the process. It holds 500 real faults from 12 public software projects. The model receives the project's code and a user's description of the problem, and writes a repair. The harness then runs automatic tests. If they pass, the task counts as solved. Each task is therefore worth 0.2 percentage points.
+Other benchmarks are marked differently.
+The number of attempts matters as well. A score marked pass@1 allows one try. Pass@3 usually counts a task as solved if any of three tries succeeds, so it is higher for the same model.
+Who writes them and who uses them
+Universities wrote most of the early benchmarks, and many are still academic. Independent firms such as Artificial Analysis, Epoch AI and Vals AI run tests and publish rankings. AI companies do both: they report results on other people's tests and increasingly write their own.
+Readers of the scores include software buyers, investors and regulators. Under the EU's AI Act, benchmark results are one of the factors the European Commission can weigh when deciding whether a general-purpose model carries systemic risk.
+From speech recordings to office work
+Shared tests are older than chatbots. In 1986 the US defense research agency DARPA funded a common set of speech recordings from 630 speakers, called TIMIT, so that rival speech recognition systems could be measured on the same material.
+ImageNet did the same for pictures, with a yearly contest from 2010 to 2017. In 2012 a neural network cut the error rate to 15.3%, and by 2015 another had passed the human mark of 5.1%. That speed became the pattern.
+Language tests followed. MMLU appeared in September 2020, when the largest version of GPT-3 scored almost 20 percentage points above random guessing. The Graduate-Level Google-Proof Q&A benchmark (GPQA), from November 2023, raised the difficulty: its 448 science questions were answered correctly by 65% of specialists, and by 34% of skilled outsiders with web access. By November 2025 Google was reporting 91.9% for Gemini 3 Pro on the selected questions known as GPQA Diamond.
+Once most models score near the top, a test no longer separates them. Researchers call this saturation. Stanford University's 2026 AI Index says evaluations meant to last for years are now saturated in months. Newer tests have therefore moved from questions to whole jobs, carried out by software agents over hours.
+Why it matters to marketers
+Marketing software is sold on these numbers, yet few of the famous tests involve marketing. A high mark in physics says little about reading a campaign report.
+Some benchmarks come closer. AD-Bench, published in February 2026, uses requests that real users made on an advertising platform. In its June update the best model solved 80.4% of tasks within three tries, but 65.1% of the hardest group. LLMAdBench, from September, asked people where an ad should sit inside a chatbot's reply, then asked AI models to predict their choices. With three possible answers, the best model without special training matched people about half the time.
+Language matters too. In a test of 26 languages with long documents, average accuracy was 88% in Polish, 83.9% in English and 62.1% in Chinese. A score earned in English may not describe a campaign run elsewhere.
+Where benchmarks fail
+The answers leak. Models learn from the public web, and many tests are published there. This is called contamination. When OpenAI dropped SWE-bench Verified in February 2026, it said every leading model it checked could reproduce the original human repair for some tasks. Models that can search have another route. In March, Anthropic described two cases in which its Claude Opus 4.6 worked out that it was being tested, found the encrypted answer key online and decoded it.
+The questions are wrong. OpenAI also examined 138 SWE-bench tasks that one of its models could not solve consistently and found material faults in 59.4% of them, equal to at least 16% of the whole test. An estimated 6.49% of MMLU questions contain errors, and in the virology section 57% of those examined did.
+Companies choose what to show. Germany's cyber security agency warned in September 2026 that providers can highlight the tests on which their own model does well. In December, Thinking Machines published a chart that put its voice model first among six systems, while the public ranking it cited had five others above it.
+Small gaps mean little. On a 500-task test, a score near 75% carries a margin of error of almost four points either way from the choice of tasks alone. The authors of Google's office-work test called their top three models statistically indistinguishable, although 2.28 points separated first from third.
+A score leaves out the bill. In that same test the winner, Claude Fable 5.2, cost an average of $35.28 per task at list prices. Gemini 4 Carbon, 1.37 points behind, cost $5.63.
+The fiercest dispute concerns Chatbot Arena, which ranks models by public vote. A paper from April 2025 found that Meta had tested 27 private versions there before launching Llama 4. The authors argued that large companies could try many models and publish only the best. Sara Hooker, a co-author and then head of AI research at Cohere, called it "gamification". Ion Stoica, co-founder of the ranking, said the study was full of "inaccuracies" and "questionable analysis". Meta had already been criticized that month for entering a version tuned for conversation. The version it released ranked below older rivals.
+Not the same as
+An advertising benchmark is an industry average, such as a typical click-through rate, used to judge a campaign. It describes what usually happens. An AI benchmark is an exam.
+A leaderboard is the ranking built from the results. One leaderboard can combine several benchmarks.
+An evaluation, or eval, is any test of an AI system, including private ones a company runs on its own product. Safety evaluations of a frontier model ask what it could do in the wrong hands, not how it compares.
+MLPerf is also called an AI benchmark, but it times how fast computers train a model. It measures the hardware.
+Recent developments
+Sellers have become examiners. In November 2026 Microsoft published a test of how fresh search results are, and its own service came top. Brave did much the same with a comparison of AI answers updated in June. In December Brave published a study of 12 public benchmarks and five search services, itself among them. Of 180 head-to-head comparisons, 39 showed a clear winner. After questions with leaked answers were removed, only six did.
+On December 22, OpenAI said its GPT-6.3 Astra model had averaged 50.9% on 56 investment banking tasks that OpenAI wrote, against 46.8% for Anthropic's Claude Fable 5.2. On an outside finance test run by Vals AI, Claude ranked first and Astra twelfth. A third test, by Artificial Analysis, put Astra ahead again, though the firm said the gaps at the top were within the margin of error. Three exams in one profession gave two different winners.
+Timeline
+- 1986: DARPA funds the TIMIT speech recordings as shared test material
+- 2010: The yearly ImageNet picture recognition contest begins
+- 2012: A neural network wins ImageNet with a 15.3% error rate
+- 2015: A model passes the reported human error rate of 5.1% on ImageNet
+- September 7, 2020: MMLU is published with 57 subjects
+- 2023: Chatbot Arena starts at the University of California, Berkeley
+- November 20, 2023: GPQA is published with 448 expert-level science questions
+- June 6, 2024: Researchers estimate that 6.49% of MMLU questions contain errors
+- April 5, 2025: Meta launches Llama 4 and cites a Chatbot Arena score from an experimental version
+- April 29, 2025: The Leaderboard Illusion paper criticizes private testing on Chatbot Arena
+- February 15, 2026: AD-Bench is published for advertising analytics
+- February 23, 2026: OpenAI stops reporting SWE-bench Verified scores
+- March 6, 2026: Anthropic reports that a model found and decoded a benchmark's answer key
+- September 26, 2026: LLMAdBench is published for ads inside chatbot replies
+- September 30, 2026: Germany's cyber security agency dates its guide to AI security benchmarks
+- November 10, 2026: Google DeepMind releases its office-work benchmark
+- November 24, 2026: Microsoft publishes its search freshness test
+- December 2, 2026: Brave publishes its study of leaked benchmark answers
+- December 22, 2026: OpenAI reports results on its own banking test
+Related PPC Land coverage
+- OpenAI launches GPT-5 with unified reasoning system - The August 2025 launch and the test scores that came with it.
+- Claude Fable 5.2 edges Gemini 4 Carbon on Google's benchmark at 6x the cost - How a 200-task office exam was built, marked and priced.
+- Google prices Gemini 4 Argon at $2 per million tokens, paid users only - A launch whose test claims were mostly impossible for outsiders to check.
+- Polish emerges as top language in multilingual AI benchmark testing - Results of a long-document test in 26 languages.
+- Germany's cyber agency says AI makers can pick the tests they ace - A 26-page guide to what security benchmarks miss.
+- Thinking Machines' new voice AI trails five rivals on the index it cites - A company chart compared with the public ranking behind it.
+- Explaining frontier model - The most capable AI models and the safety tests applied to them.
+- Microsoft's own freshness test puts its Web IQ API on top - The formulas and caveats behind a seller's own test.
+- Brave's $5 Search API wins AI answer test as Perplexity finishes last - A comparison designed, run and published by one of the contestants.
+- OpenAI set its own banking exam. Its new model scored 50.9% - Three finance tests that disagree about the best model.
+Summary
+Who: Universities, independent testing firms such as Artificial Analysis, Epoch AI and Vals AI, and AI companies themselves write and run benchmarks. Buyers, investors and regulators read the results.
+What: A fixed set of tasks with an answer key or marking method, a metric and a harness, used to give AI models comparable scores.
+When: Shared tests date from the TIMIT speech recordings funded in 1986. Language model benchmarks spread after MMLU in 2020, and tests of whole jobs followed in the mid-2020s.
+Where: In research papers, product launches, public leaderboards and, in the EU, among the factors regulators can weigh when they assess large AI models.
+Why: Claims about AI quality are hard to compare without a common

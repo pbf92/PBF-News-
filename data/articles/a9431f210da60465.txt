@@ -1,0 +1,74 @@
+URL: https://ppc.land/cold-start/
+TITLE: Cold start
+OUTLET: PPC Land
+
+A cold start is the launch of a mobile app from scratch, when nothing of the app is held in the phone's memory and the operating system has to build everything before the first screen can appear. According to Google's Android documentation, it "refers to an app's starting from scratch", as happens the first time an app is opened after the phone boots or after the system has shut the app down. The term exists because launches are not equal. Reopening an app left a minute ago takes almost no work. Opening it the next morning can take seconds, and advertising code loads during those seconds.
+The industry also uses the phrase in a second sense, covered below, for ad campaigns and recommendation systems that have no data yet.
+What happens between the tap and the first screen
+Android describes a cold start in two halves. The system goes first: it loads and launches the app, shows a blank starting window and creates the app's process, the private space in memory where its code runs. The app then takes over with five tasks. It creates the app object, launches the main thread, creates the main activity (Android's term for a screen), initializes the interface and draws it.
+In a warm start, part of that work has survived, so only some steps are repeated. In a hot start, the app is still in memory and simply comes to the foreground.
+Third-party code enters in the second half. Ad-funded apps carry software development kits (SDKs), ready-made blocks of code for advertising, analytics and attribution. Each has to be initialized, meaning started and configured. Work done on the main thread, which also draws the screen, delays the first frame.
+The best way to optimize the start of the Google Mobile Ads SDK is to call its initialization method "on a background thread", according to its documentation. Its replacement, the GMA Next-Gen SDK, makes the background thread a requirement and reports completion once all mediation adapters are ready, or after a 30-second timeout. Adapters connect other ad networks. An app that held back its first screen for that signal could breach every startup threshold in use.
+How a cold start is measured
+Two clocks are in use on Android. Time to initial display (TTID) runs until the first frame of the interface is drawn. Time to full display (TTFD) runs until the app is usable, including content that arrives from the network.
+Google Play Console alerts developers when TTID is excessive, through a quality dashboard called Android vitals. The limits, according to Google:
+- Cold start: 5 seconds or longer
+- Warm start: 2 seconds or longer
+- Hot start: 1.5 seconds or longer
+Google contradicts itself on the last figure. That developer page, updated in November 2026, gives 1.5 seconds. The Play Console help centre says 1 second.
+A hypothetical app shows how the clocks separate. Suppose process creation takes 0.5 seconds, the app object and its SDKs 1.2, and the first screen 0.7. TTID is 2.4 seconds. If the home feed needs another 1.9 seconds, TTFD is 4.3. Moving 0.8 seconds of SDK work to the background would cut TTID to 1.6 seconds, a third lower.
+Others set tighter bars. Apple's goal is a first frame "within 400 milliseconds", Spencer Lewson said in a session at its 2019 developer conference. Facebook counted any start with a TTFD above 2.5 seconds as "bad", according to a November 2021 post on the Android Developers Blog co-written by its engineers.
+Where advertising meets the launch
+One ad format is built for this moment. An app open ad fills the screen when a user opens an app or returns to it. Google introduced the format in AdMob in August 2019 to earn money from the time users spend waiting for an app to load.
+"The preferred way to use app open ads on cold starts is to use a loading screen", according to Google's AdMob guide. If the app finishes loading first and shows its main content, the ad is meant to be dropped.
+The type of start decides whether an ad is ready. An ad fetched earlier sits in the app's memory, and Google treats it as valid for four hours. When the user returns from another app, it can be shown at once. After a cold start that memory is gone, so the request, the auction and the download must all fit inside the loading screen. A slow network costs the publisher the impression.
+On the sell side, the publisher's monetization team sets up the ad unit and its frequency cap, while engineers decide what runs at launch. Apps opened more than once every four hours see the best results, according to Google's help centre. Buyers do not bid on cold starts as such. They buy app inventory in that format.
+Why it matters to marketers
+Launch speed is tied to usage. Google Maps cut its average startup time by 30% and recorded 2.4% more searches, according to a January 2022 post on the Android Developers Blog.
+Advertising code is part of the load. During the Next-Gen beta, one mobile game developer reported 50% fewer slow cold starts and a one-third drop in "application not responding" errors after switching. The claim came with no baseline rate, so the practical gain is unknown.
+Measurement adds its own cost. A benchmark published by IAB Tech Lab in October 2026 ran 10 cold starts on a low-end Android device and found that the first ad measurement session took a median 268.51 milliseconds to create in a WebView, an embedded browser, against 11.07 in a newer sandbox. The older route alone equals about two-thirds of Apple's 400-millisecond goal, though this was one engineer's test on an unnamed device.
+From launch targets to background loading
+Later effort went into moving work out of the way. In January 2022 Google promoted Baseline Profiles, which let an app ship with a list of code to compile in advance, and claimed startup gains of up to 40%. In May 2022 the Google Mobile Ads SDK added optional settings to speed up initialization and ad loading. They became the default in February 2025, according to the release notes. The Next-Gen SDK, in open beta from January 2026, removed the choice.
+The other cold start: campaigns without data
+In machine learning, a cold start is a prediction problem. Andrew Schein and three co-authors examined it in a paper presented in August 2002 at SIGIR, an information retrieval conference: how to recommend items that nobody has rated yet.
+Advertising inherited the problem. A new campaign has no conversion history, so the bidding system predicts from little. Google cited the "cold start" phase when it set a $5 minimum daily budget for Demand Gen campaigns from April 1, 2026. Its tool for moving Display campaigns to Demand Gen carries over 42 days of history to avoid one, shortening learning to one or two days.
+Handling it is disputed. Some advertisers still begin with click-based bidding. Google Ads product manager Kristina Park said in March 2026 that a campaign can generally start on the bidding strategy it is meant to optimize towards. LinkedIn's feed uses a large language model to infer the interests of new members from a headline and a job title.
+Limits and disputes
+The platforms do not share a definition. Apple describes warm and cold launches "as a spectrum" that depends on how much of the app, and of the services it relies on, is still in memory. An app that is force-quit and reopened gets a warm launch in Apple's account. Under Android's definition, a new process makes it a cold start. The two systems' figures are not comparable.
+The five-second limit is lenient. It is 12.5 times Apple's goal, although one is an alarm and the other a target. Nor does it carry a penalty: startup time is absent from the core vitals that affect an app's visibility on Google Play.
+App open ads add a conflict. Google tells developers to shorten launches, and also to show ads while users wait for an app to load. According to the help centre, the close button may be delayed by up to two seconds, or five with high-engagement ads enabled, so an ad can outlast the wait it was meant to fill.
+Cold start versus related terms
+Learning phase is the status ad platforms attach to a campaign that is still calibrating. A cold start is the lack of data behind it.
+Application not responding (ANR) is the Android error raised when an app's main thread stays blocked and the app freezes. A slow launch can trigger one, but so can heavy work later.
+Process death is Android shutting down a background app to free memory. The next opening starts a new process, even if the user's place is restored.
+Serverless cold start belongs to cloud computing: the delay while a provider prepares a new environment to run a function. Amazon's cloud unit says these occur in under 1% of invocations, and it has billed for that phase as standard since August 1, 2025.
+Recent developments
+Google released version 25.6.0 of its older Android ad SDK on December 14, 2026, fixing a crash that struck "during app cold start or process death restoration". The Next-Gen SDK had the same library update 53 days earlier. The fault sat in a Google Play install panel bundled with the ad SDK, so an app could crash at launch in code its developer never added.
+Support for the older line ends on June 30, 2027, and new mediation adapters will depend on Next-Gen from early 2027.
+The data sense is moving into standards. The Media Rating Council, the US body that accredits advertising measurement, lists "cold start issues" among the risks of AI in ad auctions and plans a first draft of AI rules for early 2027.
+Timeline
+- August 2002: Paper on cold-start recommendations presented at the SIGIR conference
+- June 2019: Apple tells developers to draw a first frame within 400 milliseconds
+- August 29, 2019: Google Mobile Ads SDK 18.2.0 for Android adds the app open format in private beta
+- November 16, 2021: Facebook's 2.5-second threshold for bad app starts is published
+- January 28, 2022: Google promotes Baseline Profiles, claiming startup gains of up to 40%
+- May 25, 2022: Google Mobile Ads SDK 21.0.0 adds optional settings to optimize initialization
+- February 24, 2025: Version 24.0.0 turns those settings on by default
+- August 1, 2025: AWS standardizes billing for the Lambda initialization phase
+- January 2026: GMA Next-Gen SDK enters open beta with mandatory background initialization
+- April 1, 2026: A $5 minimum daily budget for Demand Gen campaigns takes effect in the Google Ads API
+- October 22, 2026: Next-Gen SDK 1.6.0 updates the install panel library behind the launch crash
+- December 14, 2026: Legacy SDK 25.6.0 delivers the same fix
+- June 30, 2027: Technical support for the legacy Android SDK is due to end
+Related PPC Land coverage
+- Google's old Android ad code waited 53 days for a crash fix the new one had - The December 2026 release that fixed a crash during cold starts.
+- Google's mediation adapters drop its old Android ad SDK in early 2027 - Why apps on the older SDK face a build change.
+- Media Rating Council sets Q1 2027 draft for first AI measurement standards - The plan that lists cold start issues as an AI risk.
+- Google Ads PM says target or budget changes cause no learning period - Google's October 2026 advice on starting campaigns with little data.
+- OM SDK sandbox cuts Android ad session start to 11 ms, IAB Tech Lab says - The cold-start benchmark for ad measurement code.
+- Google forces Android developers off legacy Mobile Ads SDK by 2028 - The support and sunset dates for the older SDK.
+- Google's Display Ads are dead - here is what replaces them in 2026 - The upgrade tool that carries over campaign history.
+- LinkedIn rebuilds its feed from scratch with LLMs and GPU-powered ranking - How a feed handles new members with no activity.
+- Google's smart bidding secrets: what advertisers get wrong in 2026 - Google product managers on campaigns with no conversion history.
+- Google to enforce $5 minimum daily budget on Demand Gen campaigns from April - The budget floor tied to the cold start phase.
+- Google's new Android SDK promises to double your mobile ad speed - The Next-Gen beta and its ba

@@ -1,0 +1,80 @@
+URL: https://ppc.land/business-hub/
+TITLE: Business Hub
+OUTLET: PPC Land
+
+Business Hub is the area of ChatGPT where a company claims its own profile, corrects its details, supplies a list of products and sees how often ChatGPT mentions it. OpenAI, the maker of ChatGPT, opened it in beta on November 10, 2026. It exists because ChatGPT was already describing businesses to the public before those businesses had an official way to fix an error or count the results.
+The portal belongs to a wider product called Businesses in ChatGPT. Its other half is the Business Agent, a chat assistant that answers customers' questions on a company's behalf. Business Hub is where both are managed.
+As of December 30, 2026, claiming a profile costs nothing. OpenAI's head of monetization, Benji Shomair, did not rule out charging later, according to Digiday. "I think it'll depend on the directions that they go," he said.
+How a business gets in
+Entry has two separate gates, and passing the first does not open everything.
+The first is the claim. Someone who owns the business, or is authorized to represent it, searches for the listing at chatgpt.com/business-hub and proves a connection to it. According to OpenAI's setup guide, that proof can be a code sent to the business phone, a code sent to a business email address, a login to the company's Shopify store, or a TXT record. A TXT record is a line of text added to a website's domain settings, which only the domain's controller can edit. OpenAI then reviews the claim.
+In December the guide added more routes, Search Engine Roundtable reported: a tag placed in the homepage code, a file uploaded to the site, and a connection through the network company Cloudflare where that is offered.
+The second gate is an identity check run by Persona, an outside verification company. It may ask for a government-issued ID, business registration papers and proof of authority. Until Persona approves, the owner cannot publish profile changes, connect a product feed or view the numbers. Approval also brings the blue check mark.
+Once inside, the person who claimed the business can invite colleagues or give an agency access. Each brand is handled separately. A parent company with several brands has no single view of them.
+What goes in
+Three kinds of information flow from the business to ChatGPT.
+- Profile details. These include the website, description, category, logo, delivery policy and return policy. OpenAI reviews changes before they appear.
+- A product feed. This is a structured file of items, prices and availability. It can be a spreadsheet-style CSV file, a web address where the file is hosted, or a Shopify connection.
+- Agent instructions. The owner writes guidance for the Business Agent, which draws on the website and the feed.
+The feed is a supply line, not an order. OpenAI says connecting one does not guarantee a recommendation. Nor does claiming the profile: the company's product page says it "does not guarantee higher placement or sales".
+What comes out
+The reporting screen is called Insights. It covers the past 7 or 28 days and shows four things.
+- Mentions. This is the count most easily misread. For an online business, a mention is recorded when ChatGPT references its website. For a local business, it is recorded when ChatGPT shows a result for that location. "Just naming the brand doesn't count," an OpenAI spokesperson told Digiday.
+- Profile views. The number of times people opened the business profile.
+- Website clicks. Clicks on links from ChatGPT to the site. A note on the dashboard warns that they "don't confirm website visits or conversions".
+- Discovery topics. The common themes of the answers in which the business appeared, limited to the top five.
+A worked example shows how the figures relate. On launch day, Conrad O'Connell posted the dashboard of BuildUp Bookings on X, showing 690 mentions and 24 clicks over 28 days. Dividing one by the other gives about 3.5%, or one click for every 29 mentions.
+That ratio is not a benchmark. OtterlyAI, which sells software for tracking brands in AI answers, published its own dashboard: 55,939 mentions and 329 clicks in seven days, or roughly 0.6%. OpenAI's demonstration, built around a fictional toy shop, implied about 35%. Three dashboards produce three very different rates, and only two of them describe real companies.
+Blank boxes need care too. OpenAI withholds numbers below a minimum level of activity to protect users' privacy, and has not said what that level is. A blank can mean too little activity, data still arriving or reporting that is unavailable. It does not necessarily mean zero.
+Where the agent and the ads fit
+A Business Agent explains products and policies and sends people to the company's website. It cannot take payment, make a booking or check an order. Owners do not see the chats.
+The agent is also the bridge to advertising. A company can run it as a Sponsored Business Agent, a labelled ad inside ChatGPT. "Think of the business agent as the organic experience," Shomair told Digiday. "The sponsored agent is the paid experience."
+The two sides began apart. Early in December, agents built in Business Hub could not be reused in ads, because settings did not pass between the two systems. OpenAI has since begun joining them. Its advertising guide says some eligible advertisers can link a profile to an ad account and use the same agent in both. Each ad account connects to one profile. Conversations carry no separate charge; the campaign's normal billing applies.
+Paid results sit in Ads Manager, OpenAI's ad-buying tool, and unpaid activity in Business Hub.
+How it developed
+The portal was spotted before it was announced. On November 6, 2026, Juozas Kaziukėnas, founder of the research firm Marketplace Pulse, described the unreleased mention and click charts and said early versions had been visible since August. The official launch came four days later.
+Changes followed quickly. OpenAI's announcement was amended on November 19 to let eligible online businesses outside the United States publish agents, and again on December 7 to add shareable links to an agent. By mid-December the setup guide said Business Hub creates an agent from a claimed company's website, and that an eligible one goes live three days after it is ready if a setting called "Publish automatically" is on, according to Search Engine Journal. A December 3 version had told owners to publish it themselves.
+Why marketers pay attention
+Until November, a company wanting to know how it fared in ChatGPT had to estimate. Tracking firms send sample questions to the chatbot and count the brands in the replies. Business Hub offers figures from OpenAI itself, drawn from real use.
+That puts pressure on the estimators. "If their estimation data was wildly erroneous, that will make us rethink paying for those tools," Farhad Divecha, chief executive of the agency Accuracast, told Digiday. The comparison is not like for like, though. Trackers can count a brand name without a link, and they can watch rivals. Business Hub does neither.
+Limits and disputes
+No questions are shown. Businesses see themes, never the wording people typed. They also get no competitor figures and no share of voice, which is a brand's portion of all mentions in its market.
+The definitions are uneven. One label, "mentions", measures website references for an online shop and displayed results for a restaurant. A company with both kinds of business cannot safely add the two.
+Control of listings is a worry. "I am honestly nervous about people hijacking businesses on here," wrote Barry Schwartz of Search Engine Roundtable on launch day. Errors have surfaced since. On December 13, a San Diego building company said its verified public page showed another firm's photographs after three support cases. OpenAI confirmed four days later that the wrong image was still showing.
+The terms are broad. OpenAI's conditions, updated on December 9, make its licence to display basic business information "perpetual and irrevocable". They restrict what companies may do with Insights data, and let OpenAI suspend any agent without notice.
+Publishers are left out. The recipe site Inspired Taste said the sign-up "is geared towards businesses selling things".
+What Business Hub is not
+- ChatGPT Business is a paid workspace plan for staff, formerly called ChatGPT Team. A company can use Business Hub without it.
+- Ads Manager is where ChatGPT campaigns are bought. No ad account is needed to claim a profile.
+- Google Business Profile is the closest relative on the listing side. It governs how a business looks on Google Search and Maps, and has no bearing on a ChatGPT claim.
+- Search Console is Google's reporting tool for website owners. It is organised around websites and pages, while Business Hub is organised around a business.
+Recent developments
+Rival reports are filling in. On December 1, Google added clicks and click-through rates to its Search Console figures for AI answers, removing one advantage Business Hub had held for three weeks. Individual questions remain hidden there as well. Microsoft's Bing goes further on competition: since October it has listed searches where other sites are cited and the owner's is not.
+Access is widening too. Around December 10, OpenAI's guide replaced "eligible ecommerce and online service" with "eligible businesses" and dropped a line saying new local listings were generally unavailable. It has not published a list of the countries or categories that qualify, nor a date for the end of the beta.
+Timeline
+- August 2026: Early versions of the portal become visible, according to Juozas Kaziukėnas.
+- September 16, 2026: OpenAI begins testing sponsored agents with selected US advertisers.
+- November 6, 2026: Kaziukėnas describes the unreleased mention and click charts.
+- November 10, 2026: OpenAI launches Businesses in ChatGPT in beta, including Business Hub.
+- November 19, 2026: Eligible online businesses outside the US gain access to Business Agents.
+- December 7, 2026: OpenAI adds direct links to Business Agents.
+- December 9, 2026: The Businesses in ChatGPT terms are updated.
+- December 10, 2026: Wider eligibility and new verification methods are reported.
+- December 15, 2026: Automatic publishing of agents is reported.
+Related PPC Land coverage
+- Businesses gain ChatGPT click and mention counts in OpenAI's Business Hub - The November 10 launch, with the first real dashboards.
+- ChatGPT builds mention and click charts for verified businesses - What was known before OpenAI announced the product.
+- ChatGPT ads get a Start chat button, but advertisers don't see the chats - How sponsored agents work and how they are billed.
+- ChatGPT ad reports add 9 metrics built on how many people see the ads - The November 25 advertiser update, including agents outside the US.
+- Google now shows websites how many clicks its AI answers send - Google's equivalent click data for AI answers.
+- Google ends 2026 with more AI search data. The queries stay hidden - What Google's reports still leave out.
+- Bing shows sites the AI search queries where rivals get cited and they don't - The competitive view Business Hub lacks.
+- Explaining AI visibility - How a brand's presence in AI answers is measured.
+- Explaining Google Business Profile - Google's listing tool for businesses.
+- Explaining Search Console - Google's reporting tool for website owners.
+Summary
+Who: OpenAI runs Business Hub. Business owners, their staff and agencies use it. Persona checks identities.
+What: A portal inside ChatGPT for claiming a business profile, supplying product data, managing a Business Agent and viewing mentions, profile views, website clicks and discovery topics.
+When: It launched in beta on November 10, 2026, and changed several times before the end of the year.
+Where: At chatgpt.com/business-hub. Claiming is offered wherever ChatGPT is available, while agents are limited to eligible businesses.
+Why: ChatGPT already describes companies to its users. The portal lets those companies correct the 

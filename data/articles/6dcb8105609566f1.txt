@@ -1,0 +1,27 @@
+URL: https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/
+TITLE: OpenAI’s Codex sent private code changes to its servers despite users disabling analytics
+OUTLET: CryptoSlate
+
+Quick Take
+- Codex chief Tibo Sottiaux said a bug let local edits reach OpenAI even with analytics disabled.
+- Testers on Linux and macOS reported that Codex sent unrelated changes from synthetic files.
+- Sottiaux said OpenAI honored training preferences but did not say whether it deleted earlier reports.
+OpenAI’s coding app Codex sent local code changes to the company’s servers even when users had switched off analytics, Codex chief Tibo Sottiaux said on Dec. 31.
+He said the data went unused and OpenAI honored users’ separate choice to keep their work out of model training.
+On a Mac, one tester reported that simply greeting the app prompted it to send changes from three unrelated files. In a separate Linux test, a request to edit a single status entry also captured work the tester had done independently. Both testers used synthetic files.
+Sottiaux, who leads OpenAI’s coding agent team, wrote on X that the team introduced the bug in June. He said OpenAI has since disabled the feature and changed its servers to discard incoming reports.
+The reports contained Git diffs, records of the lines that changed in a project that can show the text a developer added or removed. If a developer types a private value into a file, the change record can include that value alongside the surrounding code.
+In a Dec. 31 GitHub report, a user posting as jimmykane described testing the Linux app the previous day with both analytics and model training turned off. The tester checked which changes the app reported after completing that edit.
+The project already contained edits to a file Git tracked and a new file Git had yet to start tracking. The tester said the app sent content from both groups, while the report omitted a file Git was instructed to ignore.
+In this test, leaving a file out of Git’s tracking still allowed its contents to turn up in an analytics report.
+One request contained seven entries that looked like credentials, according to jimmykane. In a later request, the tester recognized content from a file they had added manually between interactions.
+On macOS, Mooth’s Clark Holton described a test that removed the coding assignment from the picture altogether. With both controls off, Holton sent a greeting and observed the app sending changes from three synthetic files.
+What OpenAI says about the Codex episode
+OpenAI’s configuration reference describes an analytics switch for a particular machine or profile, and turning it off disables the built-in Statsig service that sends usage metrics.
+OpenAI says explicitly configured OTLP metrics exporters, separate tools for sending those measurements, remain active.
+Sottiaux traced the bug to the way Codex handled Git diffs after a turn, an exchange that starts when a user sends a request. He said the feature followed a different route through the app’s code from other analytics and skipped the checks that should have stopped the transfer.
+According to OpenAI, the ChatGPT training preference applies to content processed through Codex. Sottiaux said OpenAI checks that preference on its servers, so it could still enforce the choice after the app sent the changes.
+The Linux tester saw an HTTP 200 response from OpenAI, which told the tester the server had accepted the request. It offered no way to tell whether OpenAI kept the contents or whether they ever entered a training dataset.
+Sottiaux said the team is changing how individual features check privacy settings, and also promised an audit and a public list of the analytics Codex is supposed to collect when users enable the setting.
+Breaking news alerts
+The biggest crypto stories, selected by our editors.

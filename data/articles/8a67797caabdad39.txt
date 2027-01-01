@@ -1,0 +1,20 @@
+URL: https://blog.gridinsoft.com/anthropic-hacking-attempts-claude/
+TITLE: Anthropic Says It Blocked Hacking Attempts Around the Time of the Gemini Code Theft
+OUTLET: Gridinsoft
+
+Anthropic says it stopped attempts to break into its systems around the time an intruder stole code from Google’s Gemini 4 models. In a December 30 statement, Anthropic CEO Dario Amodei said the company had avoided a compromise. He also said that fending off an attack can involve “a lot of luck.” [1] [2]
+Did anyone get access to Claude chats?
+Neither Amodei’s statement nor the Reuters report points to anyone gaining access to Claude conversations. A person familiar with the matter told Reuters that Anthropic found no signs of theft and no impact on customer or employee data, source code, models or model weights. Amodei confirmed the outcome publicly but didn’t give that breakdown. [2]
+The distinction between code and weights matters here. Code tells a computer how to run a model. Weights are the numerical values the model learned during training. Copying one doesn’t establish that someone got the other, and neither is a record of your chat history.
+What happened inside Google’s test environment
+On December 24 and 25, an intruder exploited a flaw involving a Google employee’s credentials to enter a separate cloud environment where Google was testing Gemini. By the time the security team cut off access, the intruder had copied code from Gemini 4 Hydrogen and Carbon. Google’s December 29 disclosure left open whether the copies included model weights. The company said it saw no signs of access to customer, user or training data. [3]
+Google also said it had seen attempts to obtain model code at other AI companies. It didn’t name them. Anthropic hasn’t identified an entry point or said exactly when the attempts took place. Reuters couldn’t establish whether the same people targeted both companies. [2]
+Why Amodei brought up luck
+Amodei cautioned against judging a lab’s defenses by the outcome of one attack. He said Anthropic urgently needed stronger security, even after months of moving engineers into that work. [1]
+In November, he wrote that dozens of technical employees had switched to projects including security, monitoring and safeguards. More than 100 others were in the process of moving. Those figures cover several teams, including researchers who study how to keep models behaving as intended. [4]
+On December 30, Amodei said Anthropic would give security even higher priority in January. He urged other labs to invest alongside it, even if that slowed development. His concern was how long any lead in AI could last if someone could simply steal the model. [1]
+References
+- Dario Amodei. Statement on the attacks and Anthropic’s security priorities. X, December 30, 2026.
+- AJ Vicens and Raphael Satter. Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says. Reuters via Investing.com, December 30, 2026.
+- Heather Adkins and Chris Betz. Unauthorized exfiltration from a testing environment. Google, December 29, 2026.
+- Dario Amodei. We Must Pace the Frontier, Part 2. November 2026.

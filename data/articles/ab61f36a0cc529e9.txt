@@ -1,0 +1,78 @@
+URL: https://ppc.land/text-and-data-mining/
+TITLE: Text and data mining
+OUTLET: PPC Land
+
+Text and data mining, usually shortened to TDM, is the use of software to analyse large amounts of text, images or other data in order to find patterns. In copyright law, the phrase also names an exception: a rule that lets somebody make the copies which such analysis needs without asking the owners.
+The exception exists because computers cannot read without copying. A scientist who wants to search a million articles for mentions of a protein must first download them, and every download is a reproduction. The rule was drafted with that scientist in mind. It has become the main legal basis on which developers train artificial intelligence in Europe, and the main lever by which publishers try to stop them.
+What the law says
+European Union law defines the activity broadly. Under Article 2 of the 2019 copyright directive, it is any automated analytical technique aimed at analysing text and data in digital form in order to generate information, including patterns, trends and correlations.
+The directive then creates two exceptions, which differ in who may use them and whether an owner can refuse:
+Both apply only to material to which the user has lawful access. A subscription or an open web page qualifies. A pirated copy does not.
+How the opt-out works
+Article 4 allows mining unless the owner has expressly reserved the use "in an appropriate manner, such as machine-readable means" for content published online. That statement is known as a reservation of rights.
+A mining project normally runs in four stages. Software collects the material, cleans and converts it, analyses it, and stores the results. Copies are made at each of the first three. The exception has to cover them all, which is why the moment of refusal matters: it must be visible when the crawler arrives.
+In practice a publisher has several ways to refuse:
+- robots.txt. A line in the file that tells crawlers which pages to leave alone. It is the most common method and the crudest, since it speaks to named bots and not to purposes.
+- Metadata. Tags in the page or in the file itself, including the TDM Reservation Protocol developed in a W3C community group.
+- Terms and conditions. A written ban in the website's legal notice.
+A photographer, for example, may publish a picture through an agency whose terms forbid automated programs, while the agency's robots.txt says nothing. A crawler that reads only the file will take the picture. A lawyer who reads the terms will object.
+Whether the third method is enough is one of the most disputed questions in European copyright law. A person can read a sentence, and so, by now, can a machine.
+From laboratories to language models
+The term comes from computing in the 1990s, when businesses began to look for patterns in their sales records. Researchers applied the same methods to scientific papers. Publishers asked for extra licences, and governments began to consider exceptions.
+Japan allowed copying for computer analysis in 2009 and widened the rule in 2018. Britain introduced an exception for non-commercial research in 2014, which remains in force. Singapore followed in 2021 with one that covers commercial use and cannot be excluded by contract.
+The EU directive was adopted on April 17, 2019, and member states had until June 7, 2021 to apply it. Article 4 was a late addition to the draft, and few people noticed it. ChatGPT appeared in November 2022.
+The AI Act then turned a rule about copyright into a duty of compliance. Since August 2, 2025, providers of general-purpose models must have a policy to respect reservations made under Article 4.
+Why it matters to marketers
+For publishers that live from advertising, the exception decides whether their archive is an asset or a free resource. In the EU, an openly readable article may be mined by default. A reservation reverses that. It gives a publisher something to sell, and a legal claim if the refusal is ignored.
+The market has begun to put a price on that right. The New York Times licenses its journalism to Amazon, and other publishers have joined schemes run by Microsoft and Google. A licence is worth paying for only where the alternative is not free.
+Marketing departments are on both sides. They use tools built on mined data, from sentiment analysis to image generators. They also own content, product photographs and customer reviews that others would like to collect.
+The choice has a cost. A publisher that blocks too many crawlers may vanish from the answers of AI assistants, and one that blocks too few has given its work away. Industry bodies have tried to make the choice finer. In March 2026 a Czech standard separated training from the use of articles in live answers.
+Two cases that will define it
+The photograph. In 2021 LAION, a German non-profit organisation, downloaded a photographer's picture while building a dataset of 5.85 billion images and captions. Courts in Hamburg found for LAION twice. On December 17, 2026 Germany's highest civil court put the questions to the EU's top court. Is matching a caption with a picture mining at all? Must a refusal be machine-readable, and what does that mean? Can a picture agency refuse on behalf of the photographer?
+The dolphins. A Hungarian publisher complained that Google's chatbot had summarised its article about a plan to bring dolphins to Lake Balaton. Maciej Szpunar, an adviser to the EU court, used the occasion to give his view on training on November 3, 2026. The exception does cover it, he wrote, provided that developers avoid pirate sources, respect paywalls and opt-outs, and take steps to prevent their models from reproducing particular works. His opinion does not bind the judges, and he told them that they need not answer the question.
+Terms often confused with it
+- Web scraping. The collection of data from websites. Mining is the analysis that follows. A scraper may never mine, and a miner may use a licensed archive.
+- Fair use. The American doctrine, decided case by case. In June 2025 a judge in San Francisco found that training on books was fair use, but not the keeping of pirated copies. The US has no statutory exception for mining.
+- Machine learning. One technique among several that mining can employ. Whether training a generative model is still "mining" is contested by some scholars.
+- Press publishers' right. A separate right created by the same directive. According to Szpunar, it does not reach training.
+Limits and criticism
+Authors' organisations argue that lawmakers never meant to permit commercial AI and that an exception which floods the market with imitations fails the international test for exceptions. They also object that the burden falls on the owner. A photographer whose picture has been copied to a hundred websites cannot place a reservation on any of them.
+Developers complain of uncertainty. There is no central register of refusals, and each company has used its own name for its crawler. A tool that respects one signal may miss another.
+A further gap is time. A reservation made today does not remove an article from a model trained last year.
+Recent developments
+Governments are moving in different directions. Saudi Arabia's new copyright law, in force since August 12, 2026, allows copying for AI development without payment and offers owners no way to refuse.
+Britain has stepped back. The government had favoured a European-style exception with an opt-out. In a report of March 2026 it no longer had a preferred option. In December a London court ruled against Getty Images on a different point, whether a model trained abroad is itself an infringing copy.
+A common signal is on its way. On October 30, 2026 Google, Microsoft and OpenAI said that they would honour a single line in robots.txt refusing AI training, drafted by an engineer at Anthropic. Microsoft is to begin on February 1, 2027 and Google early in the year. A general ban on all bots will not count. The site has to use the new wording.
+Until the court in Luxembourg answers the German questions, which may take well over a year, nobody can say with certainty whether a plain sentence is enough.
+Timeline
+- 2009: Japan permits copying for computer analysis
+- June 1, 2014: Britain introduces an exception for non-commercial research
+- 2018: Japan widens its rule
+- April 17, 2019: The EU adopts its copyright directive with two exceptions
+- June 7, 2021: Deadline for member states to apply it
+- November 2021: Singapore's exception for computational data analysis takes effect
+- September 27, 2024: A Hamburg court rules for LAION
+- August 2, 2025: AI Act duties on copyright begin for general-purpose models
+- December 10, 2025: The Hamburg appeal court confirms the result
+- March 2026: Britain drops its preference for an opt-out model
+- August 12, 2026: Saudi Arabia's exception takes effect
+- October 30, 2026: Large AI companies back one training opt-out in robots.txt
+- November 3, 2026: An adviser to the EU court says the exception covers AI training
+- December 17, 2026: Germany's top civil court refers the LAION case to Luxembourg
+Related PPC Land coverage
+- German top court sends LAION's 5.85bn-image dataset case to EU judges - The questions about mining and opt-outs
+- EU court adviser in Google case backs AI training on 3 conditions - The opinion on training
+- Saudi Arabia lets AI train on copyrighted work for free under 3 conditions - An exception with no opt-out
+- Czech publishers get new robots.txt shield against AI scrapers - A standard for refusals
+- Getty loses UK appeal against Stability AI over Stable Diffusion downloads - The position in Britain
+- Google, Microsoft, OpenAI and Anthropic back one AI training opt-out - The shared signal for websites
+- Court finds fair use in AI training but rejects piracy defense - The American approach
+- Explaining reservation of rights - The statement that switches the exception off
+- Explaining web scraping - The collection that precedes mining
+- Explaining robots.txt - The file most often used to refuse
+Summary
+Who: Researchers and AI developers rely on the exception. Publishers, photographers and other rights holders may opt out of the commercial version.
+What: The automated analysis of digital content, and the copyright rule that permits the copies it requires.
+When: Exceptions date from 2009 in Japan, 2014 in Britain and 2019 in the EU. The AI dispute began after 2022.
+Where: The EU, Japan, Singapore, Saudi Arabia and, for research, Britain. The US relies on fair use.
+Why: Analysis requires copying, and copying normally requires permission. The exception decides whether those who build AI models have to ask, and whether those who publish can say no.

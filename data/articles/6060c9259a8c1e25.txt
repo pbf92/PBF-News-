@@ -1,0 +1,83 @@
+URL: https://ppc.land/instalment-pricing/
+TITLE: Instalment pricing
+OUTLET: PPC Land
+
+Instalment pricing is the practice of presenting what a product costs as a series of smaller payments, such as $29.95 a month for 24 months, instead of one total. It exists for two reasons. Some buyers cannot or do not want to pay everything at once, and a small number is easier to accept than a large one.
+The first reason is about credit. The second is about advertising, and it is the one that causes trouble. American usage spells the word "installment", which is also how it appears in product feeds, the files that shops send to advertising platforms.
+The parts of an instalment price
+A complete instalment price has five elements. Leave one out and the remaining figures can mislead.
+- The cash price. What the product costs if paid for at once.
+- The down payment. Any sum due at the start. It may be zero.
+- The payment. The amount due each period, usually a month.
+- The number of payments. This turns the small figure into a total.
+- The cost of paying over time. Interest or a fee, if there is one. Interest is normally expressed as an annual percentage rate, or APR, which puts the yearly cost of credit in one comparable figure.
+The calculation is simple: down payment, plus payment multiplied by number of payments. Google's own documentation gives the example of a $900 phone sold with $200 down and 24 payments of $29.95. The payments come to $718.80. With the down payment the buyer hands over $918.80, or $18.80 more than the cash price.
+PayPal's plan on Amazon.de shows the interest-bearing version. A EUR 1,000 loan over 12 months costs EUR 88.33 a month and EUR 1,059.94 in total, at an effective annual rate of 11.49%.
+Someone has to carry the wait for the money. The seller may do so itself, or a lender may pay the shop and collect from the buyer. The advertised price can look identical in both cases.
+How it reaches an ad
+On Google, the retailer supplies the figures through Merchant Center, the tool that holds its product data. The relevant field is called installment. It has two required parts, months and amount, and an optional down payment. In a text file, six payments of EUR 50 after EUR 200 down is written as 6:50 EUR:200 EUR.
+The full amount stays in a separate field, price. That division was tightened on April 8, 2025, when Google stopped accepting down payments in the price field for products sold in instalments. Before then, a phone's listed price could be its deposit.
+Availability depends on country and product. According to Google's documentation, the field covers:
+- All product categories in Argentina, Brazil, Chile, Colombia, Mexico and Peru.
+- Phones, tablets, laptops, watches and similar devices in a longer list that includes the US, the UK and most of western Europe.
+- Vehicles in nine countries, where a plan is marked as finance or lease.
+It does not work in display ads, and Australia is excluded altogether. Sellers of wireless devices there must put the minimum total cost in the price field. Everywhere else, the plan in the feed has to match one shown on the product page. If payments rise during the plan, the highest one must be submitted.
+Vehicle ads carry more conditions. An APR is required for finance offers in six countries, including the US, France and Germany. Spain and Italy also require the total amount.
+Microsoft Advertising handles the matter differently. Its product documentation lets a phone or tablet be listed at a price of zero if the title contains a word such as "contract". The word "installment" qualifies only in the US.
+From sewing machines to feeds
+The method is older than modern advertising. In 1856 the sewing machine maker Singer asked in its own gazette, "Why not rent a sewing machine to the housewife" and count the rent towards the purchase. By the 1890s its agents were known for "dollar down, dollar a week". Harvard Business School's library says the credit plan tripled sales in a year.
+Brazil shows how far the habit can go. Shops there routinely quote a price in interest-free card instalments, known as "parcelado sem juros". In the first half of 2026 such plans made up 43% of credit card spending, or BRL 798.6 billion, according to the card industry association Abecs.
+Does a smaller number sell more?
+Research suggests that it does, with limits.
+Stephen Atlas and Daniel Bartels tested what they call periodic pricing in a 2018 paper. In a trial with a meal delivery company, 1.3% of first-time visitors bought when shown a periodic price, against 0.7% who saw a weekly total of $99. The gap rests on 81 orders and 47. Across all visitors, the increase was 19% and only marginally significant.
+A second study looked at real instalments. Stijn Maesen and Dionysius Ang used records from a large US retailer that had introduced short, interest-free plans. Customers who adopted them became about 9% more likely to buy and spent about 10% more. The authors' explanation is that instalments make people feel less financially constrained. That finding is why lenders pitch instalments to shops as a way to lift average order value.
+Neither result shows that buyers are better off. A price that feels smaller has not become smaller.
+Where it goes wrong
+The central criticism is that the small figure replaces the large one. A Polish case from this month is a clear example.
+In August 2024 the food supplement seller Juice Plus+ listed a pack of capsules at PLN 211.75 a month. That was a quarter of the PLN 847 cash price. The shop had already selected payment in four instalments, each with an extra PLN 11.75 fee, so the order came to PLN 894. On December 3, 2026 the consumer authority UOKiK announced fines of PLN 1.8 million for five practices. The pre-selected instalments accounted for PLN 500,000.
+"The full price must be known from the start, and not hide behind the amount of a single instalment," said Tomasz Chróstny, the authority's president, in PPC Land's translation. The authority classed the design as a dark pattern, an interface that steers people towards choices they might not otherwise make. The company can still appeal.
+Other weak points recur:
+- The hidden commitment. The UK's Advertising Standards Authority ruled in August 2025 against a fitness app priced at "Pay monthly £7.99". The plan ran for at least 12 months, which made the real commitment £95.88.
+- The missing deposit. The US Federal Trade Commission accused the car dealer Stream Auto Outlet of advertising prices that left out a required $3,995 down payment. The settlement was filed on November 9, 2026.
+- The product that is never owned. Apple advertises iPhones from $17.99 a month in the US, but the plan is a lease. Keeping the phone requires a further payment, and Apple's announcement did not state the amount.
+What the rules require
+United States. Under Regulation Z, the federal rule on credit disclosures, stating the amount of any payment in an ad obliges the advertiser to give the down payment, the repayment terms and the APR as well. The number of payments triggers the same duty. The rule's main definition of a creditor covers credit that carries a finance charge or runs to more than four instalments. Interest-free plans with four payments therefore generally sit outside it.
+European Union. New consumer credit rules have applied since November 20, 2026. Credit ads must carry a warning that borrowing costs money. Those that state an interest rate or a cost must add standard information, including the total payable and the instalments where applicable.
+United Kingdom. The Competition and Markets Authority accepts a monthly price for a contract with a minimum term, but only with a prominent statement of the number of months. If paying in instalments costs more, that has to be clear. Ads that quote the cost of credit may also need a representative APR.
+What it is not
+Buy now, pay later is a credit product, often four interest-free payments run by a lender such as Klarna. Instalment pricing is the way a price is displayed. One frequently appears with the other, but a shop can offer the credit and still advertise the full price.
+Subscription pricing charges for continued access and has no final payment. An instalment plan ends when the price has been paid. An annual contract billed monthly sits between them, and leaving it early can bring an early termination fee.
+Leasing charges for use. Ownership stays with the leasing company unless the customer buys the item.
+Flat-fee pricing sets one fixed amount for a service. It describes how the amount is decided, not how payment is divided.
+Recent developments
+Google has begun to treat some instalment prices as credit advertising. In November 2026 it emerged that vehicle listings with finance offers now fall under its restricted targeting policy, which blocks the use of demographics, life events and postal codes to choose who sees them. Adding a monthly payment to a car listing can therefore narrow the audience tools available.
+The Polish and American cases point the same way. In the Stream Auto Outlet settlement, any advertised amount must be accompanied by the total price as the most prominent figure. Juice Plus+ had by then rebuilt its shop. The new version still offers instalments and still charges PLN 11.75 for each, but one-time payment is selected first and the four-payment total is shown.
+Timeline
+- 1856 - Singer's gazette promotes renting a sewing machine and applying the rent to the purchase price.
+- 1890s - Singer agents are known for "dollar down, dollar a week" selling.
+- 2018 - Atlas and Bartels publish their study of periodic pricing in the Journal of Consumer Research.
+- April 9, 2024 - Google adds a down payment part to its installment field, and a credit type for vehicle ads.
+- September 1, 2024 - The study by Maesen and Ang appears online in the Journal of Marketing.
+- April 8, 2025 - Google stops accepting down payments in the price field for products sold in instalments.
+- August 27, 2025 - The UK's Advertising Standards Authority rules against a monthly price that hid a 12-month term.
+- July 28, 2026 - Apple replaces its US iPhone Upgrade Program with leases advertised by the month.
+- November 9, 2026 - The US Federal Trade Commission files its settlement with Stream Auto Outlet.
+- November 20, 2026 - The EU's new consumer credit rules begin to apply.
+- December 3, 2026 - Poland's UOKiK announces fines against Juice Plus+.
+Related PPC Land coverage
+- Juice Plus+ showed shoppers a quarter of the price. Poland wants PLN 1.8m - The old and new checkout compared, with the five fines.
+- Stream Auto Outlet settles FTC case over $3,995 down payments - What the regulator now treats as an honest price in a car ad.
+- Amazon.de gains PayPal installments up to EUR 10,000 at 11.49% APR - Terms, rates and a worked example.
+- Apple drops iPhone Upgrade Program for Klarna leases from $17.99 - Monthly lease prices set against purchase prices.
+- Google Merchant Center unveils key product data specification changes for 2025 - The change to down payments in product feeds.
+- Representative APR - The rate that UK credit ads have to show.
+- Dark pattern - Interface designs that steer people towards a choice.
+- Early termination fee - The cost of leaving a fixed term early.
+- Average order value - The basket measure that instalments are said to raise.
+- Flat-fee pricing - One fixed price for a defined service.
+Summary
+Who: Retailers, car dealers, phone sellers and lenders use it. Google and Microsoft set the terms for showing it in shopping ads, and consumer regulators police it.
+What: A way of presenting a price as several smaller payments. A complete version also gives the cash price, any down payment, the number of payments and the cost of credit.
+When: Singer promoted a version in 1856. Google separated down payments from prices in April 2025, and new EU credit advertising rules began to apply on November 20, 2026.
+Where: On product pages, at checkout, in shopping and vehicle ads, and on price tags. It is especially common in Brazil.
+Why: It make
