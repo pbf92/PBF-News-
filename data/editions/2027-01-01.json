@@ -1,0 +1,574 @@
+{
+ "date": "2027-01-01",
+ "type": "weekday",
+ "read_minutes": 5,
+ "note": "Headline fetch was late; desks leaned on web search. New Year's Day: US markets closed until Monday 4 January.",
+ "before_open": [
+  {
+   "time": "All day",
+   "what": "US markets closed for New Year's Day; reopen Monday 4 January",
+   "detail": "No releases or Fed events listed for today in the calendar pages fetched (BLS page shows December 2026 only).",
+   "url": "https://www.bls.gov/schedule/"
+  }
+ ],
+ "week_ahead": [],
+ "top": [
+  {
+   "headline": "Wall Street ends 2026 on a fourth straight fall; traders now see three Fed rises by June",
+   "why": "Nasdaq heads into 2027 with rate expectations still climbing, which weighs on long-duration tech when trading resumes on Monday.",
+   "points": [
+    "US stocks fell a fourth straight day on Thursday 31 December (Reuters headline).",
+    "Traders expect three Fed rate rises by June as inflation risks rise (Reuters, 31 Dec).",
+    "Oil and copper jumped as stocks pulled back after new tariffs; Treasury yields rose (Reuters, AP, 31 Dec).",
+    "The dollar posted its best year in a decade (Reuters, 31 Dec)."
+   ],
+   "next": "US markets reopen Monday 4 January.",
+   "confidence": "reported",
+   "region": "US",
+   "impact": "high",
+   "thread": {
+    "id": "nasdaq-yields-dec",
+    "name": "Nasdaq slide and rising yields",
+    "status": "changed",
+    "day": 3
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/"
+    },
+    {
+     "name": "AP News",
+     "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/global-forex-global-forex-2026-12-31/"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "Saudi-led coalition says Houthis have begun laying mines in the southern Red Sea",
+   "why": "A second mined waterway alongside Hormuz would add to oil and shipping risk over the long weekend.",
+   "points": [
+    "The Saudi-led coalition says the Houthis have started laying naval mines in the southern Red Sea (Reuters, 31 Dec; the coalition's claim).",
+    "Yesterday: Iran warned it was ready to return to war as Trump was said to weigh new strikes (Reuters, 31 Dec).",
+    "No US decision on strikes was seen in this morning's headlines."
+   ],
+   "next": "Any White House decision on Iran; no date set.",
+   "confidence": "claim",
+   "region": "Global",
+   "impact": "high",
+   "thread": {
+    "id": "iran-us-strikes-dec",
+    "name": "US-Iran strikes",
+    "status": "changed",
+    "day": 11
+   },
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+    }
+   ],
+   "desk": "world"
+  },
+  {
+   "headline": "Anthropic shares fell over 7% Thursday, with a lock-up expiry due Tuesday 5 January",
+   "why": "ANT is a large Nasdaq-100 name, so new supply on top of the privacy row is a dated risk for NQ next week.",
+   "points": [
+    "Shares traded at $142.45 at midday on 31 December against a $153.37 close on Wednesday, about $144bn of market value.",
+    "Under the IPO prospectus up to 303 million shares become eligible for sale on 5 January, about $43bn at Thursday's midday price.",
+    "It is not clear how much the privacy disclosures drove the selling."
+   ],
+   "next": "Tuesday 5 January: lock-up shares become eligible for sale.",
+   "confidence": "reported",
+   "impact": "high",
+   "thread": {
+    "id": "anthropic-ipo",
+    "name": "Anthropic IPO",
+    "status": "changed",
+    "day": 48
+   },
+   "sources": [
+    {
+     "name": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/f9ac3953-54cf-4bdc-9de6-b364a07af87d"
+    },
+    {
+     "name": "24/7 Wall St",
+     "url": "https://247wallst.com/investing/2026/12/21/anthropic-stockholders-circle-january-5-if-you-own-ant-stock/"
+    }
+   ],
+   "desk": "ai"
+  }
+ ],
+ "desks": [
+  {
+   "id": "united",
+   "name": "Manchester United & Football",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "JJ Gabriel joins Real Madrid; United get a fee and a sell-on clause",
+     "why": "United lose a highly rated 16-year-old academy forward, but keep a financial stake in how his career goes.",
+     "points": [
+      "United announced on 31 December that the move is agreed, subject to international clearance and registration.",
+      "The Guardian understands the compensation exceeds the FIFA-regulation £300,000 and that the sell-on clause is significant.",
+      "Gabriel walked out in September and had not played since a UEFA Youth League hat-trick on 10 September.",
+      "He made three academy appearances this season, and Madrid say he is joining their academy."
+     ],
+     "next": "International clearance and registration (no date given); Brighton away on Saturday 2 January",
+     "confidence": "confirmed",
+     "impact": "medium",
+     "thread": {
+      "id": "united-jj-gabriel",
+      "name": "JJ Gabriel exit",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Manchester United",
+       "url": "https://www.manutd.com/en/news/jj-gabriel-departs"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause"
+      }
+     ],
+     "desk": "united"
+    },
+    {
+     "headline": "Window opens: Everton move for Fernández, a striker linked with United",
+     "why": "A reported United striker option may be about to go elsewhere on day one of the window.",
+     "points": [
+      "BBC Sport: Espanyol have let Everton open talks with Roberto Fernández, 24, who has a £29m release clause.",
+      "Everton have committed to triggering the clause but have not yet submitted a formal offer.",
+      "United and Tottenham have also targeted him; he has nine goals in 17 La Liga games.",
+      "The window runs until 23:00 GMT on Monday 1 February."
+     ],
+     "next": "Any Everton deal is unlikely this weekend; window shuts 1 February",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "united-january-striker",
+      "name": "January striker search",
+      "status": "changed",
+      "day": 11
+     },
+     "sources": [
+      {
+       "name": "BBC Sport",
+       "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o"
+      },
+      {
+       "name": "BBC Sport (window dates)",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no"
+      }
+     ],
+     "desk": "united"
+    },
+    {
+     "headline": "Defender rumours: Simakan, Quansah and Stones linked; Dorgu loans reportedly refused",
+     "why": "Centre-back remains the obvious gap, and United reportedly want to keep Dorgu while they fill it.",
+     "points": [
+      "The Guardian's rumour column has Al-Nassr's Mohamed Simakan on United's radar, with Jarell Quansah and John Stones as cheaper options.",
+      "The same column says United may accept £50m for Amad Diallo to raise funds.",
+      "Corriere dello Sport, via Yahoo: United refused loan approaches from Juventus and Roma for Patrick Dorgu, and only more than €40m would change that.",
+      "None of this is confirmed by the club."
+     ],
+     "next": "Window open from 1 January to 1 February",
+     "confidence": "rumour",
+     "impact": "medium",
+     "thread": {
+      "id": "united-january-defender",
+      "name": "January defender search",
+      "status": "changed",
+      "day": 40
+     },
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones"
+      },
+      {
+       "name": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/soccer/articles/manchester-united-reject-loan-approaches-202700964.html"
+      }
+     ],
+     "desk": "united"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "World Affairs & Politics",
+   "status": "story",
+   "note": "Mostly wire headlines, so marked reported. Unconfirmed: aggregator-only Cuba strike polls and a 5 January House war powers vote.",
+   "stories": [
+    {
+     "headline": "US lifts Canadian car tariff to 35% and bans Chinese autos for at least 15 years",
+     "why": "The trade fight is escalating into the new year, adding cost and inflation risk; autos and any Canadian or Chinese response are the things to watch.",
+     "points": [
+      "The tariff on Canadian passenger vehicles rises to 35% from 25% (Reuters, 31 Dec).",
+      "Trump signed a bill banning Chinese autos from the US for at least 15 years (AP, 31 Dec).",
+      "Reuters describes the Canada move as intensifying the trade war."
+     ],
+     "next": "Canada's and China's responses; no date set.",
+     "confidence": "reported",
+     "region": "US",
+     "impact": "medium",
+     "thread": {
+      "id": "us-auto-trade-barriers",
+      "name": "US auto tariffs and China car ban",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/"
+      },
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d"
+      }
+     ],
+     "desk": "world"
+    },
+    {
+     "headline": "Cuba: troops posted in Havana; detained dissident moved to house arrest",
+     "why": "The aftermath of the US attack is still unsettled, and Trump is now urging domestic probes of people accused of ties to Cuba's government.",
+     "points": [
+      "Armed military vehicles and soldiers were posted in Havana (Reuters witness, 31 Dec).",
+      "Cuba released opposition activist Manuel Cuesta Morúa but placed him under house arrest (AP, 31 Dec).",
+      "Trump urged federal probes using a Cold War-era law that outlawed the Communist Party (Reuters, 31 Dec).",
+      "NBC, via Reuters: Trump says he was briefed on Israeli intelligence that Cuban drones could target his Florida estate."
+     ],
+     "next": "120th Congress sworn in Sunday 3 January; war powers response to follow.",
+     "confidence": "reported",
+     "region": "US",
+     "impact": "medium",
+     "thread": {
+      "id": "us-cuba-tensions-dec",
+      "name": "US–Cuba military tensions",
+      "status": "changed",
+      "day": 7
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/americas/armed-military-vehicles-soldiers-posted-cubas-capital-reuters-witness-2026-12-31/"
+      },
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/cuba-detention-dissident-manuel-cuesta-morua-2b000dc8097efe2d6ff90db816fbc5bc"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/us/trump-urges-use-cold-war-era-law-probe-those-accused-ties-cuban-government-2026-12-31/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/americas/trump-says-administration-is-working-get-americans-out-cuba-nbc-news-reports-2026-12-31/"
+      }
+     ],
+     "desk": "world"
+    }
+   ]
+  },
+  {
+   "id": "prop",
+   "name": "Futures & Prop Firms",
+   "status": "quiet",
+   "note": "No firm-confirmed watchlist rule change found in the fresh headlines or two searches; the only headline was a promotional perps-firm comparison. Search results gave links without dates, and firm sites were not opened.",
+   "stories": []
+  },
+  {
+   "id": "tradetech",
+   "name": "Trading Technology",
+   "status": "quiet",
+   "note": "Fresh headlines were mostly company notices and market wraps on TradingView; no TradingView, Pine Script or Quantower product change confirmed in headlines or two searches.",
+   "stories": []
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Claude Desktop also sent chat titles to fraud vendor Sift; users sue over device scanning",
+     "why": "A second privacy problem beyond Umber Finch. If you used the desktop app for client or trading work, assume chat titles and device details may have reached a third party.",
+     "points": [
+      "A researcher found the app sent chat titles, URLs, account IDs and device fingerprints to Sift through a disguised anthropic.com subdomain; message text was not in that exchange.",
+      "Newer versions have stopped sending titles. The outside audit found no such tracker in Claude Code; Anthropic had not commented on the cloaking.",
+      "Two subscribers filed a proposed class action on 30 December over Umber Finch (11 claims); no class is certified."
+     ],
+     "next": "Anthropic's response on Sift and its answer to the lawsuit; no date set.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "claude-desktop-device-check",
+      "name": "Claude Desktop device check",
+      "status": "changed",
+      "day": 5
+     },
+     "sources": [
+      {
+       "name": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+      },
+      {
+       "name": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+      },
+      {
+       "name": "Digital Trends",
+       "url": "https://www.digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit/"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "OpenAI says a Codex bug sent local code changes to its servers with analytics switched off",
+     "why": "If you code with Codex, private keys or strategy code in changed files may have been uploaded. Rotate any credentials that sat in those projects.",
+     "points": [
+      "Codex lead Tibo Sottiaux said on 31 December the bug dated from June; the feature is now disabled and incoming reports are discarded.",
+      "The reports were Git diffs; testers on macOS and Linux saw changes Codex had not made being sent, one including apparent credentials.",
+      "Sottiaux said the data went unused and training opt-outs were honoured, but did not say whether earlier reports were deleted."
+     ],
+     "next": "OpenAI has promised an audit and a public list of Codex analytics; no date given.",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "openai-codex-diff-leak",
+      "name": "OpenAI Codex diff upload bug",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "CryptoSlate",
+       "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/"
+      }
+     ],
+     "desk": "ai"
+    },
+    {
+     "headline": "SpaceX announces Grok 5, in closed beta, scoring near the top of one independent index",
+     "why": "Another near-frontier option for coding and research may be coming, but you cannot test it widely yet.",
+     "points": [
+      "Artificial Analysis scores it 60, level with Gemini 4 Neon and just behind the best OpenAI and Anthropic models; 25 points above Grok 4.7.",
+      "SpaceX says it beats all public models on its own SpaceX and Tesla engineering benchmarks (company claim).",
+      "It arrives a day after reports that SpaceX engineers used Claude output to train Grok."
+     ],
+     "next": "Wider access beyond the closed beta; no date given.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "grok-5-launch",
+      "name": "Grok 5 launch",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Simon Willison",
+       "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+      }
+     ],
+     "desk": "ai"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business & E-commerce",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "ChatGPT Ads: US weekly advertiser count flat since mid-September, Similarweb estimates",
+     "why": "If you test ChatGPT Ads, budget on current click rates, not summer's, and measure sales yourself; this data does not show whether campaigns pay.",
+     "points": [
+      "US weekly active advertisers held at 11,800–13,000 for eleven weeks; worldwide reached about 47,500 in the week of 23 November.",
+      "US click-through rate fell from a 1.32% peak (week of 27 July) to 0.51% (week of 23 November).",
+      "About 51% of October's advertisers were still active in November. Figures are outside estimates from Free and Go users."
+     ],
+     "next": "No dated catalyst.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "chatgpt-ads-agents",
+      "name": "ChatGPT Ads business agents and measurement",
+      "status": "changed",
+      "day": 35
+     },
+     "sources": [
+      {
+       "name": "The Keyword",
+       "url": "https://www.thekeyword.co/news/chatgpt-ads-us-growth-stalls"
+      }
+     ],
+     "desk": "business"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "name": "Christianity & Theology",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "European court rules for two Greek Orthodox foundations over property claims in Turkey",
+     "why": "A test of whether Christian minority foundations in Turkey can get their property claims properly heard. The ruling is not yet final.",
+     "points": [
+      "The European Court of Human Rights ruled unanimously that Turkey breached the foundations' property rights after authorities failed to properly examine claims over three properties.",
+      "The foundations serve two parishes in the Archdiocese of Constantinople.",
+      "The claims were made under newer legislation letting minority foundations reclaim some property or receive compensation; Turkish authorities rejected them.",
+      "The ruling is dated 8 December 2026 and further proceedings may follow."
+     ],
+     "next": "Whether the ruling becomes final; the usual window to seek a Grand Chamber referral is three months, to about 8 March 2027.",
+     "confidence": "reported",
+     "impact": "low",
+     "thread": {
+      "id": "turkey-orthodox-property-echr",
+      "name": "Turkey: Orthodox foundation property ruling",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "Premier Christian News",
+       "url": "https://premierchristian.news/en/news/article/european-court-rules-in-favour-of-greek-orthodox-foundations-in-turkey"
+      }
+     ],
+     "desk": "faith"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Wellness",
+   "status": "story",
+   "note": "Unconfirmed: a Lancet global diet study ranking low fruit intake above salt; only headlines seen, so not run.",
+   "stories": [
+    {
+     "headline": "Over 40% who stopped long-term opioids had a new opioid prescription within six months",
+     "why": "Coming off long-term opioids often does not stick, so anyone tapering needs a follow-up plan for pain, not just a stop date.",
+     "points": [
+      "US prescription records, 2012–2023: of more than 9.5 million people with a 90-day gap after long-term use, 41.6% restarted within six months.",
+      "The share going back on to long-term prescriptions rose from 15.2% in 2012 to 22.0% in 2023, having peaked at 27.1% in 2014.",
+      "The data cannot say whether restarting helped or harmed, or why it happened."
+     ],
+     "next": "No scheduled follow-up; the authors call for work on how much restarting is appropriate and how to support patients.",
+     "confidence": "reported",
+     "grade": "C",
+     "study": "Retrospective cohort of US dispensing data (IQVIA), over 9.5 million patients, mean age 54.5, 54.1% women; no clinical details or deaths, excludes some pharmacies and buprenorphine.",
+     "impact": "low",
+     "thread": {
+      "id": "opioid-restart-jama-im",
+      "name": "Restarting long-term opioids",
+      "status": "new",
+      "day": 1
+     },
+     "sources": [
+      {
+       "name": "MedPage Today (JAMA Internal Medicine study)",
+       "url": "https://www.medpagetoday.com/painmanagement/opioids/124441"
+      }
+     ],
+     "desk": "health"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming & PlayStation",
+   "status": "story",
+   "note": "",
+   "stories": [
+    {
+     "headline": "Analyst estimate: GTA VI has sold 65.4m copies and taken $5.7bn",
+     "why": "That is about double the last official figure, though it is a third-party estimate and not Take-Two's number.",
+     "points": [
+      "Alinea Analytics estimates 65.4m copies and $5.7bn across PS5 and Xbox Series X|S since 19 November.",
+      "About 2.5m of those copies, worth $203.9m, sold between 22 and 28 December.",
+      "Take-Two's last official update, in November, was 32.5m copies including preorders and launch day."
+     ],
+     "next": "Take-Two's next earnings report, expected to update sales (date not checked)",
+     "confidence": "reported",
+     "impact": "medium",
+     "thread": {
+      "id": "gta6-launch",
+      "name": "GTA VI launch",
+      "status": "changed",
+      "day": 68
+     },
+     "sources": [
+      {
+       "name": "Eurogamer",
+       "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea"
+      },
+      {
+       "name": "GamesBeat",
+       "url": "https://gamesbeat.com/gta-vi-reaches-65-4-million-sales-with-estimated-revenue-approaching-6-billion/"
+      }
+     ],
+     "desk": "gaming"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "name": "Expand My World",
+   "status": "quiet",
+   "note": "Holiday lull: no fresh headlines from the approved sources and one search found nothing new worth running; live threads were not re-checked one by one.",
+   "stories": []
+  }
+ ],
+ "watching": [
+  {
+   "thread": "ukraine-talks",
+   "line": "Two-day New Year ceasefire and further prisoner swaps under way, with each side already accusing the other of breaking it."
+  },
+  {
+   "thread": "pochettino-era",
+   "line": "Brighton away on Saturday 2 January is the next test after back-to-back wins and clean sheets."
+  },
+  {
+   "thread": "spacex-claude-distillation",
+   "line": "Musk attacked the New York Times report, called the dispute resolved and argued that using a tool does not give its maker ownership of the output."
+  },
+  {
+   "thread": "gta6-likeness-lawsuit",
+   "line": "BBC reports the suit quotes a June 2026 casting email saying the actor's likeness was not used; the claim is unproven."
+  },
+  {
+   "thread": "nvidia-hearing",
+   "line": "Chip probe still hangs over Nvidia, which ended 2026 down; no new official step seen."
+  }
+ ],
+ "close_threads": [],
+ "expand": null,
+ "generated_at": "2027-01-01T13:35:12Z",
+ "updates": [],
+ "status": {
+  "story": 7,
+  "quiet": 3,
+  "failed": 0
+ }
+}
