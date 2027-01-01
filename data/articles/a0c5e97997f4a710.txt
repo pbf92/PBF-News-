@@ -1,0 +1,87 @@
+URL: https://ppc.land/in-app-advertising/
+TITLE: In-app advertising
+OUTLET: PPC Land
+
+In-app advertising is the placing of paid messages inside a mobile application, as opposed to a web page opened in a browser. It exists because most app users will not pay for the software they use, and selling their attention is the main alternative. A free puzzle game shows a video between levels, a weather app runs a banner under the forecast, and the developer is paid each time.
+The mechanics differ from web advertising in one basic respect. A web page fetches ads through a browser that nobody in the transaction owns. An app has no browser between itself and the advertiser, so the developer builds the advertising software into the app before it is published.
+The code inside the app
+That software is a software development kit, or SDK, a package of ready-made code supplied by an ad company. The SDK requests an ad, displays it, records whether it was seen or tapped, and reports back. Because it ships inside the app, changing it means releasing a new version and waiting for users to update.
+Google's kits for AdMob, its app network, support six formats:
+- Banner: a strip that stays on screen during use.
+- Interstitial: a full-screen ad shown at a pause, such as the end of a level.
+- Rewarded: a video watched by choice in return for something in the app, typically 15 to 30 seconds long.
+- Rewarded interstitial: a reward ad that appears at a pause without being requested first.
+- Native: an ad styled to match the surrounding content.
+- App open: an ad shown while the app is loading.
+Two trade standards cover what happens inside those spaces. MRAID, written by the Interactive Advertising Bureau (IAB), lets an interactive ad ask any app to expand it, close it or turn it sideways in the same way. The Open Measurement SDK, released by the IAB Tech Lab in April 2018, lets independent firms check whether an ad was viewable without each needing its own code in every app.
+How an impression is sold
+A single opening for an ad, called an impression, is filled in well under a second.
+- The app tells its mediation SDK that a space is available.
+- The mediation platform, software that chooses between ad sources, asks several networks for a price.
+- Exchanges pass a bid request to advertisers' buying systems, usually in the OpenRTB format. It carries an app object with the app's bundle ID, its unique store name, in place of the page address a website would send.
+- The highest eligible bid wins and its creative loads in the app.
+- A user who taps goes to a website, a screen inside another app or a store page.
+Step two used to run as a waterfall, with networks called one after another in order of expected price. Most large platforms now hold a simultaneous auction, known as in-app bidding. The two still coexist, and a network placed first in a waterfall can win over a higher bid because it was asked earlier.
+On the sell side, monetisation managers choose networks and set price floors. On the buy side, user acquisition teams and media agencies set bids. Buyers check a file called app-ads.txt, which lists the companies allowed to sell an app's space. Blasto, an exchange, found it on 96% of the 3,590 apps it checked in a report on the first nine months of 2026.
+Identity without cookies
+Apps do not share browser cookies. They identify a phone by an advertising ID: Google's GAID on Android, Apple's IDFA on iPhones. The ID lets an advertiser cap how often a person sees an ad, build audiences, and connect an install to the ad that prompted it.
+Access to it now varies by phone and region. Since April 2021, Apple's App Tracking Transparency rule has required apps to ask before using the IDFA for tracking. Adjust, a measurement company, put the share of users agreeing at 38% in the first quarter of 2026, against 11% to 15% when the prompt was new. Blasto's data shows what reaches the auction. A device ID was present in 90.4% of requests in Asia-Pacific, 79.9% in the eastern United States and 68.7% in the European Union.
+Origin and evolution
+The market predates the smartphone app stores. AdMob was founded in 2006 to sell ads on mobile websites and moved into apps when Apple's App Store opened in July 2008. On November 9, 2009, Google agreed to buy it for $750 million in stock, and closed the deal the following May after a review by the Federal Trade Commission.
+Rewarded video changed the economics for games in the mid-2010s, because it paid well and annoyed few people. Apple briefly rejected apps that used it in June 2014, then narrowed its rule.
+Bidding arrived in 2018. MoPub, then owned by Twitter, began a closed trial in February and AdMob followed in March. Control of the mediation layer then became the prize. AppLovin announced its purchase of MAX in September 2018 and closed its $1.05 billion purchase of MoPub in January 2022. Unity merged with ironSource, owner of the platform now called LevelPlay, that November.
+Size and concentration
+No single figure covers the market, since estimates differ on whether social apps such as Instagram and TikTok belong in it. Trade usage tends to reserve the term for independent apps and games.
+For games alone, the research firm Sensor Tower counted 2.4 trillion ad impressions worth about $12 billion across 19 countries, which works out at roughly $5 per thousand. The industry newsletter Deconstructor of Fun regards that as a floor and says operators estimate $16 billion to $20 billion. By Sensor Tower's count, 56% of games carried ads in May 2026, up from 45% in mid-2021, and two companies dominated: AppLovin with 36% of game ad revenue and AdMob with 29%.
+Why it matters for marketers
+Apps reach people in long, frequent sessions, on a personal device, with little on screen beyond the ad. Rewarded formats add consent, since viewers choose to watch. For companies that sell apps themselves, other apps are the natural place to find users.
+The channel also needs separate planning. Web tags and cookie-based audiences do not carry over, reports come through a mobile measurement partner and not a web analytics tool, and brand safety checks work on app names and store categories, not page text.
+Limitations and disputes
+Fraud. An app controls its own screen, so it can claim ads that nobody saw. Pixalate, a fraud detection company, reported on December 8, 2026 that 197 Android apps offering cash for sleep had run 58 to 135 hidden ads an hour while the phone lay unused. It modelled the cost to advertisers at about $75 million a year. ExxonMobil, Temu and Amazon were among 31 companies whose ads appeared, and Pixalate says it has no sign that they knew.
+Resale. In Blasto's crawl, 78.2% of the app-ads.txt lines named resellers and 21.8% direct sellers. The median app listed more than 200 companies.
+Dependence. One supplier's fault can stop income everywhere. AdMob's rewarded videos failed to play in Android apps for about eight days in August 2026, with no workaround.
+Conflicts of interest. The companies running the auctions also bid in them. In November 2026 AppLovin was reported to have stopped publishers creating new waterfall lines for its network on rival mediation platforms.
+What in-app advertising is not
+- Mobile web advertising runs in a phone's browser, on pages, with cookies where the browser permits them.
+- App install advertising is defined by its goal, a download. The ads may run in apps, in search results or on social networks.
+- In-game advertising usually means ads placed within the game world, such as a billboard beside a virtual racetrack.
+- In-app purchases are sales to the user. Many apps combine them with ads, an approach called hybrid monetisation.
+Recent developments
+New sellers keep arriving. On December 1, 2026 the French games company Voodoo opened Helix, the ad network behind its own titles, to every mobile games publisher, claiming up to 15% more daily revenue per player. The figure was soon questioned by industry specialists. Roblox said on December 14 that it would show ads before free mobile games, skippable after five seconds, with 70% of the revenue going to the game's creator and no way to decline.
+Rules on identity are shifting again. Apple's notice of September 16, 2026 gave Germany, France, Italy, Poland and Romania a redesigned tracking prompt after competition authorities objected to the original. Whether more people will agree under the new wording is not yet known.
+Timeline
+- 2006 - AdMob is founded to sell advertising on mobile phones.
+- July 2008 - Apple opens the App Store.
+- November 9, 2009 - Google announces the purchase of AdMob for $750 million.
+- June 2014 - Apple briefly rejects apps that reward users for watching video ads.
+- February and March 2018 - MoPub and AdMob begin testing in-app bidding.
+- April 2018 - The IAB Tech Lab releases the Open Measurement SDK.
+- April 2021 - Apple's App Tracking Transparency prompt takes effect.
+- January 3, 2022 - AppLovin completes its purchase of MoPub.
+- November 7, 2022 - Unity completes its merger with ironSource.
+- August 20 to 28, 2026 - AdMob rewarded videos fail in Android apps.
+- December 1, 2026 - Voodoo opens its Helix ad network to outside publishers.
+- December 14, 2026 - Roblox announces ads before free mobile games.
+Related PPC Land coverage
+- AdMob - Google's app network, its formats and its history.
+- Explaining mediation platform - The software that chooses between competing ad sources.
+- Rewarded video - The opt-in format behind much of mobile games income.
+- Buyers bid more on app ads with a device ID in 3 of 4 regions, Blasto finds - Identifier, app-ads.txt and reseller data for 2026.
+- Adjust's 2026 mobile app report: finance sessions up 21%, gaming CPI jumps 30% - Tracking opt-in rates and install costs.
+- Pixalate estimates sleep-for-cash Android apps cost advertisers $75m a year - Hidden ads in apps left running overnight.
+- Google AdMob bug halts rewarded video on Android apps for eight days - The August 2026 outage.
+- AppLovin blocks new waterfall lines for apps on rival mediation - Limits on using AppLovin demand outside MAX.
+- Voodoo opens Helix, its 350-game ad network, to every mobile game publisher - A games company turned ad seller.
+- Voodoo's ad network faces doubts over a 15% revenue lift claim - The case studies behind the claim.
+- Ads now play before free Roblox mobile games, skippable after 5 seconds - Pre-roll terms for creators.
+- 5 EU countries lose Apple's standard tracking prompt for a redesigned one - The new consent wording and where it applies.
+- Explaining App Tracking Transparency - The iPhone permission that governs the advertising ID.
+- Explaining app-ads.txt - The public list of an app's authorised sellers.
+- Explaining app bundle ID - The identifier that names an app in a bid request.
+- Explaining mobile measurement partner - The firms that connect ads to installs.
+Summary
+Who. App developers sell the space, advertisers and agencies buy it, and companies such as Google, AppLovin and Unity run the software between them. Apple and Google set the rules through their operating systems.
+What. In-app advertising is the sale and display of ads inside mobile applications, using code built into the app in formats from banners to rewarded video.
+When. The business began in 2006 on mobile phones, moved into apps after July 2008, turned to live auctions from 2018 and lost automatic access to Apple's device identifier in April 2021.
+Where. Ads appear in games, utilities, news, social and other apps on iOS and Android, sold through mediation platforms and exchanges.
+Why. Advertising pays for software that users do not buy. For advertisers it offers reach on a personal device, with fraud, resale and patchy identity as the costs.

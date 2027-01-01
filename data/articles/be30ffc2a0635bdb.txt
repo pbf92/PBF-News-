@@ -1,0 +1,64 @@
+URL: https://ppc.land/stateless-api/
+TITLE: Stateless API
+OUTLET: PPC Land
+
+A stateless API is an application programming interface (API) in which the server treats every request as if it were the first. Nothing about the caller is remembered between one call and the next: not who they are, what they asked a second ago, or how far they had got. Each request therefore has to bring everything the server needs, from proof of identity to the page of results wanted. It exists because memory is expensive to share. When any request can be answered by any machine, a service can grow by adding machines, and the failure of one of them loses nothing.
+The opposite is a stateful service, which opens a session, keeps notes on it and expects the same caller to come back to the same place.
+How a stateless request works
+A programme that pulls campaign data from an ad platform shows the pattern. It sends a request over HTTP, the protocol of the web. The address names the account and the resource. A header carries an access token that proves who is asking. The body holds the query. The server checks the token, runs the query, replies and forgets.
+If the result runs to several pages, the reply includes a marker, usually called a cursor or page token. The programme sends that marker back with its next request. The server has not remembered where the caller was. The caller has told it.
+The memory has not vanished, in other words. It has moved to one of three places:
+- The client, which holds tokens, markers and identifiers and repeats them each time.
+- A shared database, which stores lasting facts such as budgets, orders and accounts. A stateless API can still change data, and most do.
+- The request itself, sometimes with a signed token whose contents the server can verify without looking anything up.
+What is ruled out is a private memory of the conversation kept on one server.
+HTTP was built this way. RFC 9110, the internet standard published in June 2022, defines it as "a stateless protocol, meaning that each request message's semantics can be understood in isolation". It adds that a server must not assume two requests on the same connection come from the same user. Cookies were the workaround. The draft standard for them says they let servers keep "a stateful session over the mostly stateless HTTP protocol".
+What it means for servers
+The practical test is what happens when a service runs on ten machines rather than one. In front of them sits a load balancer, which hands out incoming requests. With a stateless API it can send each call to whichever machine is free. With a stateful one, it has to remember which machine holds which session, an arrangement known as sticky routing, or every machine has to consult a shared session store. Both add cost and new ways to fail.
+The price of statelessness is repetition. Identity, version and context are sent every time, and the server checks them every time. Conversations with several steps need more design, because the steps have to be linked by something the client carries.
+In advertising
+Real-time bidding is stateless between the companies involved. When an impression becomes available, the exchange sends each bidder a bid request that describes the page, the device and the user, along with tmax, the number of milliseconds allowed for a reply. OpenRTB, the IAB Tech Lab standard, specifies HTTP POST for the purpose. The next request may concern a different person on a different continent. A field named buyeruid carries the bidder's own ID for the user, so that the bidder can look up what it knows.
+That look-up is the stateful part, and it is hidden inside the bidder's systems. Frequency capping, which limits how often one person sees an ad, depends on counting past impressions. The exchange's message does not hold the count.
+Reporting and campaign management interfaces follow the same pattern. Google, Meta, Amazon and Microsoft all offer APIs that agencies and software companies call with a token on every request, often through a client library that hides the repetition. For automated jobs the credentials usually belong to a service account rather than a person.
+Origin and evolution
+The word was in use for network protocols well before the web. Its place in API design comes from Roy Fielding, one of the authors of HTTP, whose doctoral dissertation at the University of California, Irvine in 2000 set out REST, short for representational state transfer. Statelessness was one of its constraints. Each request, he wrote, "must contain all of the information necessary to understand the request, and cannot take advantage of any stored context on the server".
+He listed the gains as visibility, reliability and scalability. He also named the drawback: the repeated data sent with a series of requests may reduce network performance.
+Over the next decade REST displaced heavier formats, and "stateless" became the expected answer for a public API. The term then faded into the background until AI agents brought it back.
+The MCP change
+The Model Context Protocol (MCP), published by Anthropic in November 2024, is the common way for AI assistants to use outside tools. Its remote version began with a handshake and could then hold a session, identified by a header named Mcp-Session-Id. Ad platforms that built MCP servers inherited the usual burden of keeping those sessions alive.
+The version dated July 28, 2026 removed both the handshake and the session. The specification now calls MCP "a stateless protocol" in which "all the information needed to process a request is contained in the request itself". Protocol version and client capabilities travel with every call.
+The proposal behind the change, written by Peter Alexander, argued that sessions had never worked as intended. ChatGPT, it said, created a new session for every tool call, while some desktop programmes kept one open until they were closed. A server could not know which kind of caller it had.
+Its answer is the explicit handle. Instead of quietly remembering a shopping cart, a server offers a tool called create_basket that returns an ID such as bsk_a1b2c3. The assistant passes that ID back when it adds an item. Two agents can then share one basket, or one agent can hold two.
+Limitations and disputes
+Statelessness is often claimed more loosely than the definition allows. An API can be stateless in its protocol and still depend on a login session, a rate-limit counter or a slow job that runs for an hour. Purists regard some of these as violations. Most engineers treat them as ordinary compromises.
+Security cuts both ways. Repeating credentials with each call removes the risk of a hijacked session, but each request now contains something worth stealing. A signed token that no server has to look up is also hard to cancel before it expires.
+Handles have a weakness of their own. If knowing an ID is enough to use it, a leaked basket ID exposes the basket, so the server still has to check who is asking.
+Retries need care, too. When a reply is lost, the caller cannot tell whether the order went through. HTTP defines methods such as PUT and DELETE as idempotent, meaning that a repeat has the same effect as one call. POST, used to create things, carries no such promise, which is why payment and campaign APIs often ask for a unique key with each request.
+Not the same as
+- REST API. REST requires statelessness and several other constraints, among them a uniform interface and cacheable replies. An API can be stateless without being RESTful.
+- Serverless. A way of renting computing power by the call. Serverless functions are usually stateless, but the word describes hosting, not the interface.
+- Webhook. A message that a service sends out when something happens. It reverses the direction of the call rather than the handling of memory.
+- Context window. The text an AI model can consider at once. Chat models are themselves stateless between calls, so an application resends the conversation each time.
+Recent developments
+The MCP revision has turned an architectural preference into a migration project. Companies with MCP servers for advertising accounts, Google, Amazon, Meta and Microsoft among them, face a rebuild of anything that relied on a session. The older features the revision marks as deprecated stay for at least 12 months.
+The gain for operators is ordinary web plumbing. New headers name the method and the tool in each request, so a gateway can route or limit calls without opening the message, and lists of tools carry an expiry time that lets clients store them. The switch need not be abrupt. Google's Ads MCP server, whose November 2, 2026 release added four tools that can write to accounts, still accepts older programmes that rely on a session ID, while newer ones use the sessionless version. Both kinds are likely to run side by side for some time.
+Timeline
+- 2000 - Roy Fielding's dissertation defines REST, with statelessness among its constraints.
+- June 2022 - RFC 9110 restates HTTP as a stateless protocol.
+- November 2024 - Anthropic publishes the Model Context Protocol.
+- March 11, 2026 - Peter Alexander files the proposal for a sessionless MCP.
+- May 21, 2026 - A release candidate of the stateless MCP version appears.
+- July 28, 2026 - The MCP specification removes the handshake and protocol sessions.
+- November 2, 2026 - Google releases version 0.0.6 of its Ads MCP server, which serves both older session-based clients and newer sessionless ones.
+Related PPC Land coverage
+- MCP forces ad tech to rebuild agent servers as sessions disappear - What the July 2026 revision changes for ad platforms.
+- Explaining MCP - The protocol that connects AI assistants to outside tools.
+- Explaining client library - The code packages that handle repeated API calls.
+- Service account - Credentials for software that calls an API on its own.
+- Google Ads MCP server gains 4 write tools, still can't change budgets - The growth of Google's agent interface to ad accounts.
+Summary
+Who: Platform engineers design stateless APIs; agencies, advertisers and software companies call them; Roy Fielding set out the principle for the web, and the maintainers of MCP applied it to AI agents.
+What: An interface whose server stores nothing about the conversation between calls, so that each request carries its own identity, context and position.
+When: Defined for web architecture in 2000, restated in the HTTP standard in June 2022, and adopted by the Model Context Protocol on July 28, 2026.
+Where: In HTTP itself, in OpenRTB bid requests, in the reporting and campaign APIs of the large ad platforms, and in servers built for AI assistants.
+Why: Any machine can answer any call, which makes services easier to scale and repair. The cost is repeated data and the work of carrying state explicitly.

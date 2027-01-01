@@ -1,0 +1,86 @@
+URL: https://ppc.land/in-feed-ads/
+TITLE: In-feed ads
+OUTLET: PPC Land
+
+In-feed ads are paid items that appear inside a scrolling feed, between the posts, stories, videos or products a person came to see. They take the shape of their neighbours. In a news feed the ad looks like a story card. On a social network it looks like a post. In a shop it looks like another product.
+The format exists because phones changed how people read. A desktop page has a top, a side and a margin where a banner can sit. A phone screen shows one column, and everything in it moves. The only place left for an advertisement is in the column itself.
+In-feed ads are one branch of native advertising, the wider family of ads that copy the look of their surroundings. They fill the feeds of the large social platforms, but they also run on news sites and in online shops.
+Three kinds of feed
+The Interactive Advertising Bureau (IAB), the trade body for digital advertising, sorts feeds into three groups. Its Deep Dive on In-Feed Ad Units, published in July 2015, describes them this way:
+- Content feeds carry articles, images, videos or music, on news sites and in reader apps.
+- Social feeds carry posts from people and businesses. An ad here can show likes, followers and comments.
+- Product feeds carry goods, services or apps, with prices and reviews.
+The word "feed" can mislead. It describes something a person scrolls through. It does not mean the RSS files that send headlines from one site to another, nor the spreadsheet of products a retailer uploads to an ad platform.
+Matching the design is part of the definition. The IAB's second Native Advertising Playbook, from May 2019, accepts that a standard 300x250 banner can be placed in a feed. It counts as native only if it has been adapted to the publisher's layout and fonts.
+How an ad gets into the feed
+There are two routes, and they work very differently.
+On a social platform, one company owns the feed, the auction and the ad space. The advertiser uploads an image or video, some text and a link, then sets a budget and an audience. The platform decides who sees the ad, what it costs and which posts sit on either side.
+Little of this is public. X offers a partial view, because it publishes some of its code. The files show a separate process that slots ads in among the ranked posts, with a setting whose name suggests a minimum gap of three ordinary posts. They do not show how the ads are chosen or priced.
+On an independent website, the publisher makes the space and other companies fill it. Google's AdSense is the simplest case. The publisher creates an in-feed unit, picks fonts, colours and image position to match the site, and pastes code into the list of stories. The ad then takes the width of the feed, which must be at least 250 pixels, and sets its own height.
+Larger publishers sell through real-time auctions. The ad does not travel as a finished picture. It arrives as parts: a title, an image, a sponsor's name, a short text. The publisher's page assembles them in its own style.
+The auction message also says where the ad will go. In the OpenRTB native specification, the shared language of these auctions, a field called plcmttype carries the value 1 when the slot is in the feed. The value 2 means inside an article, 3 means outside the main content and 4 means a recommendation box. A second field, context, tells the buyer whether the surroundings are editorial, social or a product listing.
+Buyers can use that information. Google's buying tool, Display & Video 360, has offered position targeting for native ads since August 2020, with in-feed as one of five choices.
+How many ads a feed can hold
+The share of a feed given over to advertising is called ad load. AdSense asks for at least three pieces of content between one in-feed ad and the next. At that limit, one item in every four is an ad, or 25% of the feed.
+Most large platforms do not publish their own figure. The trade-off is the same everywhere: more ads bring in more money today, and may drive readers away tomorrow.
+When space grows slowly, prices tend to do the work. In the third quarter of 2026, Meta showed 10% more ads than a year earlier and charged 14% more for each. Those totals cover all of its apps and formats, not feeds alone.
+Position matters as well. Everyone who opens a feed passes the first ad slot. Fewer people scroll as far as the twentieth. TikTok sells its first in-feed position separately under the name TopFeed. In 2026 it began offering that slot together with TopView, the video shown when the app opens.
+What counts as being seen
+An ad in a feed can pass by in a fraction of a second. That makes counting difficult.
+The usual test for a viewable display ad comes from the Media Rating Council (MRC), the US body that sets measurement rules. At least half of the ad's pixels must be on screen for one continuous second. In its mobile guidelines of June 2016, the MRC kept that rule for news feeds. It also created a separate category for ads seen for between half a second and one second. They can be reported, but not as viewable.
+Video has more than one answer. On YouTube, an in-feed ad is a thumbnail with text, shown among search results and recommendations. The advertiser pays when someone clicks it or, in some cases, when it plays by itself for at least 10 seconds. Meta normally counts a ThruPlay, its paid video view, at 15 seconds, and in November 2026 it was reported to have added a six-second option. A cost per view from one platform therefore says little about another.
+Where the format came from
+Facebook introduced its News Feed in September 2006. Twitter sold its first Promoted Tweets in April 2010. Facebook said in December 2011 that it would put sponsored stories in the News Feed from January 2012, starting with one per person per day, according to a SlashGear report at the time.
+The IAB listed in-feed units among six native formats in December 2013. Shared technical rules followed in 2015, when OpenRTB gained its native specification. Small publishers got access in July 2017, as Google opened in-feed and in-article units to every AdSense site.
+YouTube came to the name late. In November 2021 Google renamed its video discovery ads "in-feed video ads". The format itself hardly changed.
+What critics dispute
+The resemblance. An ad that looks like a post can be taken for one. In the US, the Federal Trade Commission considers "Ad" clear and "Promoted" ambiguous. In March 2026 Meta replaced "Sponsored" with "Ad" on Instagram. The new word is plainer but also smaller.
+The neighbours. Every person's feed is different, so an advertiser cannot know in advance which post will sit beside its ad. Outside firms can check afterwards, but only with data that the platform supplies.
+The attention. Some buyers think poorly of the format. In March 2026 one YouTube specialist described in-feed video, which plays on its own and without sound, as "trash". Others point to results. Reddit studied nearly 150,000 of its own in-feed ads and found that taller 4:5 images led to more sales or sign-ups than square or wide ones. The study compares feed ads with each other, not with other formats, and Reddit has an interest in the answer.
+What in-feed ads are not
+- In-article ads sit between the paragraphs of a single story. In-feed ads sit between separate items in a list.
+- Recommendation widgets are the boxes of links below an article, often headed "Recommended". They have their own code in the auction.
+- Standard display ads are fixed rectangles that keep the same design on every site.
+- In-stream video ads play before, during or after a video that someone chose to watch. An in-feed video has no such programme around it.
+Recent developments
+Spending is still rising. In Australia, native and in-feed advertising grew 16.7% in the September 2026 quarter compared with a year earlier, while ordinary banners grew 9.2%, according to IAB Australia figures released on December 7.
+The separate in-feed campaign is fading at the same time. Google's documentation says older YouTube campaigns built only on in-feed ads are being upgraded automatically to mixed formats from August 2026. Advertisers supply the video, and the system picks the slot.
+The largest question concerns the feed itself. On December 17, 2026 the European Commission fined TikTok €1.91bn over the design of its app and told it to disable infinite scroll. TikTok has until the end of May 2027 to present a plan. What that means for advertising is not yet clear. But a feed that ends has fewer places for an ad than one that never does.
+Timeline
+- September 2006 - Facebook introduces News Feed.
+- April 2010 - Twitter launches Promoted Tweets.
+- January 2012 - Facebook begins placing sponsored stories in the News Feed.
+- December 4, 2013 - The IAB lists in-feed units among six native ad formats.
+- 2015 - The OpenRTB native specification gives auctions a shared format for native ads.
+- July 2015 - The IAB publishes its Deep Dive on In-Feed Ad Units.
+- June 28, 2016 - The MRC issues mobile viewability guidelines with a separate category for brief views in news feeds.
+- July 2017 - Google opens in-feed units to all AdSense publishers.
+- May 2019 - The IAB's second playbook groups in-feed and in-content ads as one of three core native types.
+- August 2020 - Display & Video 360 adds position targeting for native ads.
+- November 2021 - Google renames video discovery ads as in-feed video ads.
+- March 2026 - Meta replaces "Sponsored" with "Ad" on Instagram.
+- May 13, 2026 - TikTok formally announces TopReach, which combines TopView and TopFeed.
+- August 2026 - Google begins upgrading in-feed consideration campaigns on YouTube to mixed formats.
+- December 7, 2026 - IAB Australia reports 16.7% growth in native and in-feed advertising.
+- December 17, 2026 - The European Commission fines TikTok €1.91bn and tells it to disable infinite scroll.
+Related PPC Land coverage
+- Native advertising - The wider family of formats, with its rules and disputes.
+- X gives copy-link shares a feed weight of 20, against 0.5 for likes - What X's published code shows about ads in its feed.
+- Google introduces support for Position Targeting in DV360 for native inventory - The five native positions open to buyers.
+- Meta takes $9.89bn teen settlement charge as ad revenue gains 26% - Third-quarter 2026 growth in ads shown and in their price.
+- TikTok TopReach goes public: one buy for TikTok's two top ad spots - How the first in-feed slot is sold.
+- YouTube's hidden ad complexity: what programmatic buyers get wrong - How YouTube's formats differ in billing and playback.
+- Six seconds can now count as a watched video ad on Meta - The shorter ThruPlay setting.
+- Google Native Ads now available for all publishers in Adsense - The July 2017 opening of in-feed and in-article units.
+- Google renames YouTube Video discovery ads to In-feed video ads - The 2021 change of name.
+- Ad label - The words that mark paid content, and how they have changed.
+- Content adjacency - How the posts beside an ad are checked.
+- Reddit's 2026 ad creative study: what actually moves conversion rates - Findings from nearly 150,000 in-feed ads.
+- Standard display ads - The fixed rectangles that in-feed ads are often compared with.
+- Australia's online ad spend jumped 13.4%. It still fell from June - Growth in native and in-feed spending.
+- YouTube ads aimed at Paris can now reach people who only dream of it - Includes the move of older in-feed campaigns to mixed formats.
+- EU fines TikTok €1.91bn over an app that 'functions like a slot machine' - The order to disable infinite scroll.
+Summary
+Who: Social platforms, publishers and online shops sell in-feed ads. Advertisers buy them from the platforms directly or through automated auctions. The IAB describes the format and the MRC sets the usual test for whether an ad was seen.
+What: Paid items placed between the ordinary items of a scrolling feed and designed to match them.
+When: Twitter sold its first Promoted Tweets in 2010, Facebook put sponsored stori

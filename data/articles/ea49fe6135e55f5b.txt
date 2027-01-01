@@ -1,0 +1,70 @@
+URL: https://ppc.land/platform-properties/
+TITLE: Platform properties
+OUTLET: PPC Land
+
+Platform properties are a type of property in Google Search Console, the free service that tells site owners how their pages perform in Google Search. Instead of a website, a platform property represents an account on Instagram, TikTok, X or YouTube. It shows how often that account's posts appear in Google results and how often people click on them.
+Google introduced the type in July 2026 because a growing part of what Search displays is not published on websites. A cooking channel or a news account on X can receive thousands of visits from Google without its owner ever seeing the figures. Until this year the owner of the page, in this case the platform, was the only party with access to the data.
+Three kinds of property
+In Search Console a property is the unit of ownership and reporting. Everything a user sees belongs to one property, and each must be verified.
+The first two depend on control of a site or its domain. The third depends on control of a login. A creator with no website at all can therefore use Search Console, which was not possible before.
+Setting one up
+- The user opens the property selector in Search Console and chooses to add a property.
+- A list offers the four platforms. The user picks one and follows the prompts.
+- The platform asks for permission. YouTube uses the Google account that manages the channel. The others open their own sign-in page, and Instagram requires a professional account connected through Meta, according to the software company Sendible.
+- Google confirms ownership and starts to collect data. The first figures take a few days.
+One property covers one account. A brand with separate TikTok profiles for five countries needs five. Ownership is checked again at intervals, and when a login expires the reports are closed until the user signs in again. The data collected before the interruption returns at once.
+History begins at verification. Nothing is filled in for earlier months, so an account connected in December cannot be compared with its own summer.
+What the reports contain
+Four reports are available, all limited to Google's own surfaces.
+- Performance. Clicks, impressions, average click-through rate and average position, which can be sorted by post or by search query. The default period is 28 days.
+- Insights. A summary of trends, leading posts and groups of related queries.
+- Generative AI performance. Appearances in AI Overviews, AI Mode and the AI features of Discover, with clicks. It was added on December 1, 2026.
+- Achievements. Milestones, such as reaching a number of clicks within 28 days.
+Data for Discover, the feed in Google's mobile app, and for Google News appears only if posts receive traffic there. Counting has some peculiarities. An Instagram story shown in results counts as an impression. A click is recorded even when the video opens in Google's own viewer and the person never reaches the platform.
+For analysts: the technical side
+Since December 9, 2026 the data can be read by software through the Search Console API, the interface that lets programs request figures directly. Platform properties have an address with its own prefix, for example:
+sc-creator-profile:tiktok.com/user/xyz
+The list of a user's sites now carries an extra object named platformProperty, with two fields: platform, whose value is youtube, instagram, tiktok or x, and an optional handle. Queries work as they do for a website. One new field, scope, separates generative AI results from the total. Properties cannot be added or removed through the interface, which means that an agency with 200 client accounts still has to connect each by hand.
+Sources differ on bulk export to BigQuery, Google's data warehouse. Search Engine Roundtable wrote that it can be switched on in the settings. PPC Land's report on the same day quoted Google as saying that platform properties "will also be included", without a date.
+How it came about
+Google had been moving in this direction for a year. In September 2025 Discover began to show posts from X, Instagram and YouTube Shorts. On December 8, 2025 an experiment added social channels to the Insights report of some websites. Google detected the channels itself, and only verified site owners could take part.
+The full version was announced on July 7, 2026 by Moshe Samet, product manager lead for Search Console. "Content creators and publishers use many channels beyond their own websites to reach their audiences," Google explained. The roll-out was gradual at first and was completed on July 29, when the company wrote that "platform properties are globally available to everyone".
+December brought the AI report, the API and a view named property groups. A group combines a website and its social accounts in one chart of clicks and impressions. Google forms it automatically when an account has at least two related verified properties, one of them a platform property. It relies on patterns and names to decide which belong together, and only some users have it so far.
+Why marketers pay attention
+Search and social media are usually run by different teams with different reports. This property type puts one number in common between them. A social team can see which posts people reach by searching, and a search team can see queries for which the brand's video ranks and its website does not.
+The figures also touch budgets. When a video already appears for a product query, paid search on the same words may be buying clicks the brand would have received. The opposite case is just as useful, since a query with many impressions and few clicks suggests a title or thumbnail that does not answer the question.
+AI search has raised the stakes. Google's own advice for being mentioned in AI answers includes activity on social platforms and in video, and platform properties are the only Google tool that shows whether such posts were displayed there. Publishers have a further reason. Many have lost search traffic to their sites, and their social accounts may be recovering a part of it unnoticed.
+What it does not show
+Platform activity. Views, likes and followers inside TikTok or Instagram are absent. A post seen a million times in the app and never on Google has a report full of zeros.
+Other networks. Facebook, LinkedIn, Pinterest, Reddit and Threads are not supported as of December 2026.
+Outcomes. There are no conversions, sales or audience details. The click leads to a page the creator does not control, so ordinary web analytics cannot follow it.
+Consistent totals. The summary in Insights covers all Google surfaces and the detailed lists cover web search only. The parts can therefore add up to less than the whole.
+Beneath these gaps lies a question of dependence. Google decides which posts are indexed and in what form they are shown, and is also the only source for the numbers. It owns YouTube, one of the four platforms measured, and competes with the other three for attention. No independent party checks the comparison.
+Not the same as
+- Domain property. The Search Console type for an entire website, verified through DNS.
+- Google Analytics property. A container for data about visitors to a site or app. It measures behaviour after the click.
+- Native platform analytics. YouTube Studio, TikTok Studio and similar tools, which report on activity within each network.
+- Owned and operated properties. In media sales, the sites, apps and channels that belong to one company. "Platform's properties" in that sense has nothing to do with Search Console.
+Where things stand
+The tool has gone from announcement to API in five months, which is quick for Search Console. Its weak spot is the same as on the first day: coverage of only four networks and no history before sign-up. Accounts connected in July now have almost six months of data, and those that join in 2027 will start from nothing.
+Regulation may shape what comes next. In Britain the competition authority set December 3, 2026 as the date by which Google had to give publishers more data on its AI features. Google's announcements of that week did not mention the order, but creators with a platform property now receive some of the same information.
+Timeline
+- February 2019: Search Console introduces domain properties
+- September 17, 2025: Google Discover starts to include posts from social platforms
+- December 8, 2025: An experiment shows social channel data in the Insights report of selected websites
+- July 7, 2026: Platform properties are announced for Instagram, TikTok, X and YouTube
+- July 29, 2026: They become available to all accounts worldwide
+- December 1, 2026: Generative AI reports and property groups are added
+- December 9, 2026: The Search Console API supports platform properties
+Related PPC Land coverage
+- Google adds Instagram, TikTok, X and YouTube data to Search Console - The launch, the counting rules and the limits.
+- Google now shows websites how many clicks its AI answers send - AI reports for platform properties, and property groups.
+- Google puts its AI search clicks on tap, back to May 18 - The API release and its field names.
+- Google lists five ways to be heard in AI search, from TikTok to forums - The role Google gives to social and video content.
+- Search Console - The service and its other property types.
+Summary
+Who. Google provides them. Creators, publishers, brands and agencies that manage social or video accounts use them.
+What. Search Console properties that stand for an account on Instagram, TikTok, X or YouTube.
+When. Announced on July 7, 2026, open to everyone since July 29, and extended with AI data and an API in December.
+Where. In Search Console worldwide, covering Google Search, Discover and News.
+Why. Posts on social platforms receive Google traffic that their owners could not see. The reports close that gap for four networks, on Google's terms.

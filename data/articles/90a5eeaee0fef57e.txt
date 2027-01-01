@@ -1,0 +1,72 @@
+URL: https://ppc.land/custom-store-listings/
+TITLE: Custom store listings
+OUTLET: PPC Land
+
+A custom store listing is an alternative version of an app's page in Google Play, shown to a chosen group of people in place of the standard one. It exists because the page where someone decides whether to install an app has to answer different questions for different visitors. A traveller in Brazil, a former user who deleted the app and a person who has just watched a game ad can each be shown their own title, screenshots and text, while the app behind the page stays the same.
+Google calls the standard page the main or default store listing. Developers and agencies shorten the alternatives to CSL. As of December 2026 an app can have up to 50.
+What can change
+Each custom listing can carry its own app name, icon, short and full description, and graphics, including separate screenshots for foldable phones and other devices. Three things stay common to every version: contact details, the privacy policy and the app's category.
+Language needs separate work. Google Play translates a default listing automatically for visitors who read another language, but it does not do so for custom ones. A visitor whose language has not been added sees the custom listing in its own default language.
+To stop 50 pages becoming 50 maintenance jobs, Google offers store listing groups. A group holds a base version, and each listing inside it overrides only the parts that differ. A change to the shared screenshots then reaches every listing in the group.
+Who sees which page
+A listing is defined by its audience. Google's Play Console documentation sets out these targeting options:
+- Country or region. Several countries can share a listing, but each country can belong to only one.
+- Search keyword. The page appears to people who find the app through specified search terms in Google Play.
+- Link. A listing gets its own address, made by adding a listing parameter to the ordinary store link, for use in emails, websites or social posts.
+- Google Ads campaign. The page becomes the destination for people who respond to a particular ad group.
+- Pre-registration. It is shown where the app can be reserved but not yet downloaded.
+- User state. Lapsed users have not opened the app for 28 days, and churned users have uninstalled it. There are also groups for non-buyers, one-time buyers, repeat buyers and buyers with no purchase in 180 days.
+Everyone else sees the main listing. Where two rules apply to one person, an ad-targeted page takes priority over a country page, according to Google.
+The work falls to two groups. Specialists in app store optimization (ASO), the discipline of improving store pages, handle country and keyword versions. User acquisition teams, which buy the ads, handle campaign versions and links.
+How it connects to an ad
+The advertising route has its own rules, set out on a Google Ads help page that still labels the feature an open beta.
+- The developer creates a listing in Play Console and sets its audience to a Google Ads campaign.
+- After Google's review, the listing can take up to six hours to show up in Google Ads.
+- The Play developer account and the Google Ads account must be linked, with the Play account's owner approving the request.
+- The advertiser opens an ad group in an App campaign for installs and picks the listing under advanced options.
+One ad group can use one listing, though several ad groups can share it. The listing must be live for its whole audience and not in a partial test. Its images do not flow into the ad, so matching artwork has to be uploaded separately.
+Coverage is narrower than the name suggests. Google Ads says the pages serve only on the Google Display Network, after a click on a display ad or a complete view of a video ad. Google Play's own help describes the traffic as coming from AdMob, Google's network of mobile apps, and says ads in Play search are excluded. When Google first announced the option in May 2023, it named AdMob and YouTube. An advertiser running one App campaign across Search, YouTube and Play will therefore see the tailored page used for only part of it.
+Origin and evolution
+Country versions came first. By May 8, 2019 Google Play had launched them, added pages for pre-registration and opened a trial of listings for people who had never installed an app, had it, or had removed it. The change that made the feature central came in 2022, when Google raised the ceiling to 50 listings and gave each its own analytics and link. A Google post of June 13, 2022, by group product manager Tom Grinsted, put the offer at up to 50 listings with as many as five experiments each. Apple had released its equivalent, custom product pages, the previous December with a limit of 35 per app.
+Targeting then widened year by year. On May 10, 2023, Google added listings for inactive users and store listing groups, and said support for App campaign ad groups was on the way. In November 2023 it added drafts, scheduled start and end dates, and testing on part of an audience. Keyword listings were announced in June 2024, with Play Console suggesting search terms worth a page of their own.
+Why it matters for app marketers
+The store page sits between a paid click and an install. An advertiser paying for clicks pays the same whether or not the visitor goes on to download, so the share who do decides the cost per install. A page that repeats the promise made in the ad should lose fewer people on the way.
+Evidence for the size of that effect on Android is thin. Google says matching pages can lead to a higher conversion rate and publishes no figure. The best public numbers come from Apple's store, where Adapty, a subscription software company, found that a keyword-matched page produced 7.63 downloads per 100 ad impressions instead of 6.21. Those are Apple Ads results from 2025, on a different store and mostly in search. They show what is possible, not what an Android advertiser will get.
+Use remains limited. In a study of the top 1,000 apps and games in the United States during 2025, the software company AppTweak found that 18.6% of top apps and 26.5% of top games ran at least one custom listing. Games led in every major market except India. The feature had been open to every developer at the 50-page level for more than two years by then.
+Limitations and disputes
+No effect on ranking. AppTweak says keyword listings do not influence where an app ranks in search. They change what a visitor sees after finding it, so they cannot bring in people who never reach the page.
+Reports that do not match. Google warns that its two systems count differently. A click in Google Ads, for example, leaves out people who watched a full video ad and then saw the page. Play Console hides the breakdown for listings with too few impressions, and Google Ads offers no detailed report by listing.
+Overlap. A single visitor can fit several rules at once: the country, the keyword and the ad. Google documents the priority of ads over countries, and says less about the other combinations.
+Unequal audiences. Comparing a custom listing with the default is not a fair test, because the visitors differ as well as the pages. Only an experiment that splits one audience at random can isolate the effect of the page. Play Console allows that for custom listings too, with up to two variants against the current version.
+What it is not
+- Custom product pages are the App Store equivalent. Apple allows 70, varies only screenshots, videos and promotional text, and uses them across its own search ads. Google allows fewer pages, but lets the name, icon and description change and can target former users.
+- Store listing experiments are Google Play's split tests. They show variants to randomly chosen visitors to find a winner. A custom listing is shown by rule, for as long as it runs.
+- A deep link opens a screen inside an installed app. A custom listing address opens a store page.
+- A landing page sits on the advertiser's website, under the advertiser's control. Store pages follow Google's template and pass its review.
+Recent developments
+Google has been handing more of the writing to its Gemini models. According to a post dated May 19, 2026 by Paul Feng, a vice-president at Google Play, a developer who clicks a keyword suggestion in Play Console now gets a finished custom listing for that term, ready to publish with one click. Another tool fills in translations from a spreadsheet, which removes the oldest chore attached to the format.
+The same post described Ask Play, a conversational layer in the store that recommends apps in reply to a request, and said apps would become discoverable in the Gemini app. Both shift the first impression away from the store page. Outside tools are adjusting too: SerpApi's AppTrail, launched on September 30, 2026, tracks app rankings in two stores and three AI sources, along with changes to rivals' titles, icons and screenshots.
+Timeline
+- May 8, 2019 - Google Play says country listings have launched and adds custom pages for pre-registration.
+- December 8, 2021 - Apple releases custom product pages, the App Store counterpart, with a limit of 35.
+- May 2022 - Google announces up to 50 custom store listings per app, with separate analytics and links.
+- June 13, 2022 - Google sets out the 50-listing limit and up to five experiments per listing.
+- May 10, 2023 - Listings for inactive users and store listing groups arrive, and support for App campaign ad groups is announced.
+- November 15, 2023 - Google adds drafts, scheduling and partial rollouts.
+- June 18, 2024 - Google publicises listings targeted by search keyword.
+- October 29, 2025 - Apple doubles its own limit to 70.
+- May 19, 2026 - Google says Gemini can build a keyword listing from a suggestion in Play Console.
+Related PPC Land coverage
+- Apple Ads gives Brazil 76 paid subscribers per $1,000, US gets 15 - Adapty's benchmark, including the effect of keyword-matched pages on installs.
+- SerpApi's AppTrail tracks app rankings across 2 stores and 3 AI sources - Tracking of Google Play listings and rankings.
+- Pre-registration - The Google Play sign-up period that can have its own store page.
+- Apple integrates custom product pages with Apple Search Ads - The equivalent link between store pages and ads on iOS.
+- Understanding Cost Per Install (CPI) in App Advertising - The price measure that store page conversion feeds into.
+- Conversion rate - How conversion is calculated and why definitions differ.
+- Explaining deep link - Links that open a screen inside an app and not a store page.
+Summary
+Who. Android developers, app store optimization specialists and user acquisition teams create the pages. Google runs the store, reviews each version and controls the ad system that points to it.
+What. A custom store listing is an alternative Google Play page for one app, with its own name, icon, text and graphics, shown to a defined audience in place of the main listing.
+When. The limit rose to 50 per app in 2022. Targeting by inactive users followed in May 2023, by search keyword in June 2024, and Gemini-built keyword pages in May 2026.
+Where. Listings are built in Play Console and appear in Google Play. They can be reached through search, a country setting, a link or ads on Google's Display Network.
+Why. Visitors reach a store page for different reasons, and the page decides how many install. Matching it to the audience can lower the cost of each new user, although Google has published no figures for the gain.

@@ -1,0 +1,71 @@
+URL: https://ppc.land/install-through-rate/
+TITLE: Install-through rate
+OUTLET: PPC Land
+
+Install-through rate (ITR) is the share of ad views that end with the advertised app being installed. An ad shown 100,000 times that produces 400 installs has an ITR of 0.4%. The measure exists because an app advertiser's result happens one step after the click, on a store page, and a rate that stops at the click can reward ads that attract taps and lose people immediately afterwards.
+The name is built on click-through rate and works the same way, with installs in place of clicks. It is not a standardised term. Some companies use "install rate" or ITR for installs divided by clicks, which gives a far larger number from the same campaign. The denominator has to be known before two figures can be compared.
+The arithmetic
+An app ad passes through two gates. The first is the tap, measured by click-through rate (CTR). The second is the decision on the store page, measured by click-to-install rate, often shortened to CTI or IR. Install-through rate is the product of the two.
+A large data set shows how much depends on the choice. The measurement company AppsFlyer published a study in November 2021 covering 517 billion impressions, 58 billion clicks and 2.7 billion installs across 4,500 apps. From those totals:
+- clicks per impression come to about 11%;
+- installs per click come to about 4.7%;
+- installs per impression come to about 0.52%.
+The last figure is the install-through rate. Because it is so small, the industry usually multiplies it by 1,000 and calls it installs per mille, or IPM. An ITR of 0.52% and an IPM of 5.2 are the same result written two ways. IPM is much the commoner form in reports, while ITR tends to appear in creative testing and in descriptions of bidding models.
+Where it sits in an auction
+Install-through rate matters most where the parties count different things. An advertiser wants to pay per install. The app selling the space wants to be paid per impression. Something has to translate one into the other, and that is a prediction of the rate.
+- The advertiser sets a price it will pay for an install, say $2.
+- When an ad space becomes available, the ad network estimates the chance that this user will install this app after seeing this ad.
+- The two are multiplied, then by 1,000. A predicted rate of 0.4% turns a $2 install into an effective bid of $8 per thousand impressions.
+- The highest effective bid wins the space.
+The result is the seller's effective CPM, or eCPM, which for install campaigns equals IPM multiplied by the price per install. Adjust, another measurement company, reported a cost of $0.56 per install for games in 2025 and an average IPM of 8.62. Multiplied, the two imply about $4.83 per thousand impressions.
+An ad that lifts its install-through rate therefore wins more auctions at the same price per install. That is why networks test dozens of versions of a video, and why the team buying the ads and the team designing the store page share responsibility for one number.
+What counts as an install
+The top half of the fraction needs a rule as well. Installs are credited to ads by attribution, which links a download to an earlier view or tap if it happens within a set time. Apple Ads, the App Store's own ad system, counts installs up to 30 days after a tap and one day after a view. Installs credited to a view alone are called view-through installs, and including them raises the rate.
+Timing varies less than those windows suggest. AppsFlyer puts about 75% of installs within an hour of the click and about 94% within a day.
+On phones outside Apple's and Google's own ad systems, the count is made by a mobile measurement partner, a neutral firm whose code sits in the app. Some also record an install only when the app is first opened, so a download that is never opened disappears from their figures and stays in the store's.
+Typical values
+Rates depend on the app, the format and the phone so heavily that averages mislead. Unity, which runs a large games ad network, says there is no universal benchmark for a good install rate.
+Published figures collected by Playio, a games platform, give a sense of range. Per thousand impressions, Adjust recorded 8.62 installs for all games in 2025, 16.2 for racing games and 5.13 for casino games. Singular, a rival, found 4.58 on Android and 0.78 on iPhones in the second quarter of 2024. For shopping apps, Adjust's 2026 report put the global figure at 3.42, up from 3.06, or about one install for every 292 ads shown.
+Search is a different world, since the person has already asked for something. In Adapty's study of Apple Ads campaigns during 2025, a 9.7% tap rate and a 63.9% install rate combined to give 6.21 downloads per 100 impressions. That is an install-through rate roughly 18 times the shopping app average. It says more about the place than about the ads.
+Origin and evolution
+No single inventor or date is documented. The measure grew out of cost-per-install buying, which spread after Apple's App Store opened in July 2008 and gave advertisers a countable result.
+Two changes raised its importance. Video and playable ads made taps less reliable, because a full-screen ad can send someone to the store through a mistimed touch. Then Apple's App Tracking Transparency rule, in force since April 2021, cut off much of the user-level data that had linked installs to later spending. Measures built from totals, such as installs per impression, kept working when individual tracking did not. Apple's own SKAdNetwork system began to credit views as well as taps in the same release, iOS 14.5.
+Limitations and disputes
+It ignores quality. An ad that misrepresents a game can have a high install-through rate and fill it with people who leave the same day. Marketers pair the rate with retention and return on ad spend for that reason.
+It mixes three causes. A weak figure can come from the ad, the audience or the store page. Splitting it into CTR and click-to-install rate shows which gate is losing people.
+The definition moves. Apple Ads divides total installs, including those from views, by taps, and calls the result a conversion rate. The ad network Vungle's glossary defines conversion rate as installs divided by impressions. Unity divides installs by clicks and calls it install rate. Three companies, three fractions, and names that overlap.
+Fraud distorts it. In click flooding, a dishonest source reports masses of false clicks in the hope of being credited with installs that would have happened anyway. AppsFlyer lists an unusually low click-to-install rate among the warning signs. A rate that looks too good can be equally suspicious if users were paid to install.
+Averages do not multiply. Medians for price and rate come from different campaigns. Adjust's shopping data shows a median impression price of $3.19 per thousand and an IPM of 3.42, which would imply $0.93 per install. The reported median is $1.08.
+How it differs from adjacent terms
+- Click-through rate stops at the tap. It measures the ad alone, and says nothing about whether anyone installed.
+- Click-to-install rate begins at the tap. It mostly measures the store page and the honesty of the ad.
+- Installs per mille is install-through rate multiplied by 1,000.
+- Store conversion rate in Apple's App Store Connect divides downloads and pre-orders by the unique devices that saw the app in the store, whether or not an ad was involved.
+- Cost per install is a price, not a rate. It falls when install-through rate rises and the price of impressions stays level.
+Recent developments
+Both stores have been working on the second gate. Apple doubled its limit on custom product pages to 70 per app in October 2025, and Adapty found that a page matched to the search keyword raised installs from 6.21 to 7.63 per 100 impressions. Google said in May 2026 that its Gemini models could build a tailored Google Play page from a keyword suggestion.
+Attribution rules are tightening at the same time. On January 12, 2026 Meta withdrew its 7-day and 28-day view-through windows from its reporting interface and left a one-day window, which removes some installs that used to be credited to ads nobody tapped. Comparisons with 2025 rates on that platform need care.
+Costs supply the pressure. Adjust found that the price of an install for shopping apps in the UK and Ireland rose 80% to $3.85 in the first half of 2026. Where impressions grow dearer, a better install-through rate is one of the few ways to hold the price of a new user steady.
+Timeline
+- July 2008 - Apple opens the App Store, giving app advertisers a countable result.
+- April 2021 - App Tracking Transparency takes effect with iOS 14.5, and SKAdNetwork starts crediting ad views.
+- November 3, 2021 - AppsFlyer publishes a study of 517 billion impressions and 2.7 billion installs.
+- October 29, 2025 - Apple raises the limit on custom product pages to 70 per app.
+- January 12, 2026 - Meta removes 7-day and 28-day view-through windows from its reporting interface.
+- February 18, 2026 - Adjust reports a cost per install of $0.56 for games in 2025.
+- July 7, 2026 - Adapty publishes tap and install rates for more than 1 million Apple Ads ad groups.
+- August 27, 2026 - PPC Land reports Adjust's 2026 shopping app data, with 3.42 installs per thousand impressions.
+Related PPC Land coverage
+- UK and Ireland app install costs gain 80% to $3.85, highest Adjust tracks - Install prices and installs per thousand impressions for shopping apps.
+- Apple Ads gives Brazil 76 paid subscribers per $1,000, US gets 15 - Adapty's downloads per 100 impressions and what happened after the install.
+- Adjust's 2026 mobile app report: finance sessions up 21%, gaming CPI jumps 30% - Cost per install by app category.
+- eCPM - The seller's side of the calculation, including the install-priced formula.
+- Understanding Cost Per Install (CPI) in App Advertising - The price that install-through rate helps to determine.
+- Conversion rate - How definitions and view-through windows differ between platforms.
+- Explaining mobile measurement partner - The companies that count installs and assign credit.
+Summary
+Who. App advertisers, ad networks and the publishers selling them space rely on the rate. Measurement companies such as AppsFlyer, Adjust and Singular count the installs.
+What. Install-through rate is installs divided by ad impressions, shown as a percentage. Multiplied by 1,000 it becomes installs per mille. Some companies use the name for installs divided by clicks.
+When. It followed the growth of cost-per-install advertising after 2008 and gained weight from April 2021, when Apple limited user-level tracking.
+Where. It appears in ad network auctions, creative tests and campaign reports for iOS and Android apps.
+Why. Advertisers want installs and publishers sell impressions. The rate connects the two, decides who wins an auction, and shows whether an ad and its store page work together.

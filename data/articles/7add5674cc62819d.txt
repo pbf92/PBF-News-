@@ -1,0 +1,75 @@
+URL: https://ppc.land/reject-button/
+TITLE: Reject button
+OUTLET: PPC Land
+
+A reject button is the option on a cookie banner that lets a visitor say no to all optional tracking with one click. It stands, or ought to stand, beside the button that accepts. European law says consent to tracking must be freely given, and regulators reasoned that a choice is hardly free when agreeing takes one click and refusing takes five. The button is their answer.
+Its wording varies: Reject all, Decline, Only necessary, Continue without accepting. So does its behaviour. Two questions have followed it from Paris to Seattle. Must a site show it on the first screen? And when it is pressed, does the tracking actually stop?
+What happens after the click
+The button is a small part of a larger system, usually supplied by a consent management platform, software that shows the banner and stores the answer.
+- The visitor opens a page. The banner appears, and optional tags should wait.
+- The visitor presses Reject. The software records a refusal for every purpose that needs consent, such as advertising, measurement or personalised content.
+- It saves the decision in a first-party cookie, along with the date and the version of the text shown.
+- It informs the tags. Under the advertising industry's Transparency and Consent Framework, the answer is an encoded string with every consent set to zero. Google's tags receive signals such as ad_storage: denied.
+- Tags that depend on consent stay silent or send reduced messages without identifiers.
+- On the next visit the banner stays away until the decision expires, commonly after six or twelve months.
+One detail surprises many. Some companies in the framework do not rely on consent for every purpose. They claim a legitimate interest, a separate ground in European law, for tasks such as measuring ads, and on certain banners a refusal of consent leaves that claim untouched unless the visitor objects in a second screen.
+Strictly necessary cookies are not affected. A shop may still remember a basket, balance traffic between servers and store the refusal itself.
+Everything after step two is invisible to the visitor. A banner can record a refusal faithfully while a tag, added by hand outside the consent system, fires as before. Most of the court cases concern that gap.
+Where the law stands
+No European statute mentions a reject button. The obligation has been derived from two texts: the ePrivacy Directive, which demands consent before information is stored on a device, and the General Data Protection Regulation (GDPR), which defines consent as a free and unambiguous choice that is as easy to withdraw as to give.
+France went first. Its data protection authority, the CNIL, said in guidance published in October 2020 that refusing had to be as easy as accepting. It fined Google EUR 150 million and Facebook EUR 60 million at the end of 2021 because their French sites offered one click to agree and several to refuse. Both added a button within months.
+Britain followed. In November 2023 the Information Commissioner's Office wrote to 53 of the country's 100 most visited websites with the same demand, and 38 had changed their banners by the end of January 2024.
+Other authorities have been less uniform. A task force of the European Data Protection Board reported in January 2023 that the vast majority of its members regarded the lack of a refusal option on the first layer as an infringement. A few disagreed, since the directive does not mention one. German judges have come close to settling the point. In March 2025 the administrative court in Hanover ruled against a newspaper publisher whose banner pushed visitors towards acceptance, without deciding that a button is required in every design.
+In the US the starting point is different. Tracking is generally allowed until a person objects, so a banner is often optional. California's rules demand symmetry once choices are offered: the path to the more private option "shall not be longer or more difficult or time-consuming" than the path to the other.
+The art of the banner
+Since a missing button is easy to spot, disputes have moved to its design. Regulators have objected to several habits.
+- Colour. A bright Accept beside a grey Reject that looks switched off.
+- Placement. Refusal hidden in a line of text or behind a button called Settings.
+- Wording. Labels such as Manage preferences, which do not say what they do.
+- Repetition. A refusal forgotten after a few days, while an acceptance lasts a year.
+These are examples of what the trade calls a dark pattern, a design that steers people into a choice they would not otherwise make. A few publishers go in another direction and replace the button with a price: accept tracking or pay a subscription. Authorities have accepted some of these models and attacked others.
+How many people press it
+Fewer than the argument suggests, and the figure is hardly growing. Data from TAGGRS, a Dutch supplier of server-side tagging, showed full consent falling from 71.3% to 65.2% of European visitors between January and September 2026. Refusals did not rise. They slipped from 13.9% to 12.6%. What grew was the group that never answered, treated as a refusal by default, from 6.9% to 9.7%. Italians refused most often, at 21%.
+Sample and method matter here. Banners with an equal button on the first layer produce far more refusals than those without, and a company that sells consent tools has an interest in how the numbers are read.
+On the buy side, every refusal removes a person from remarketing lists and leaves a conversion without a source. Platforms fill part of the gap with statistical estimates. On the sell side, an impression without consent sells for less, because bidders cannot recognise the reader, and publishers in countries with strict designs feel it in revenue. That gives each party in the chain a motive to keep the button small, and none of them a motive to test whether it works.
+When no does not mean no
+Recent cases concentrate on the second question. In October 2026 the CNIL fined the retailer Fnac EUR 7 million because its app went on tracking users who had refused.
+American plaintiffs have turned the same facts into a business. Working banners are not compulsory in most states, but a banner that promises something and does another thing may amount to deception or wiretapping. Ace Hardware and AccuWeather are among the companies accused of it. Judges disagree on whether the visitors suffered harm. Courts let such claims proceed in 2026 in cases involving Lulu and Georgia and Campbell's, while one against Timex failed for lack of injury.
+The evidence is easy to collect. A lawyer's assistant opens the site with the browser's developer tools running, presses the button and records which companies receive a request in the seconds that follow. No inside knowledge is needed, and the recording goes into the complaint.
+The defence is usually technical. Tags are added by different teams over many years, and a refusal reaches only those connected to the consent software. For the visitor the result is the same, whatever the cause, and nothing on the screen gives it away.
+Not the same as
+- Close button. The X that dismisses a banner. In several countries closing must count as refusal, never as agreement.
+- Opt-out link. The line Do Not Sell or Share My Personal Information on US websites. It ends a practice already under way.
+- Global Privacy Control. A browser signal that says no to every site automatically, without a banner.
+- Withdrawal of consent. Changing an earlier yes. The GDPR requires that it be as easy as giving it.
+Recent developments
+T-Mobile is the newest defendant. Four visitors filed a proposed class action in Seattle on December 23, 2026, saying that they rejected cookies and were tracked anyway by Meta, Microsoft, X, The Trade Desk, Snap and Google. The claims are untested, and the company had not answered them in court.
+In Brussels the button may finally enter the law. The Digital Omnibus, a package of changes proposed by the European Commission in November 2025, would oblige sites to offer refusal in a single click and to leave the visitor alone for six months afterwards. The member states agreed in October 2026 on four months instead. Negotiations with the European Parliament had not ended as of December 2026.
+Timeline
+- October 1, 2019: The EU's top court rules that a pre-ticked box is not consent
+- October 2020: The CNIL says refusing must be as easy as accepting
+- December 31, 2021: The CNIL fines Google and Facebook over missing refusal buttons
+- January 17, 2023: A European task force reports broad but not unanimous support for a first-layer button
+- March 19, 2025: The Hanover court rules on manipulative banner design
+- November 2025: The European Commission proposes one-click refusal in the Digital Omnibus
+- September 2026: Measured full consent in Europe stands at 65.2%
+- October 21, 2026: EU member states agree on a four-month pause after a refusal
+- October 2026: The CNIL fines Fnac for tracking after refusal
+- December 23, 2026: Four visitors sue T-Mobile over its reject button
+Related PPC Land coverage
+- T-Mobile has a reject button. Four visitors say the trackers ignored it - The complaint filed in December 2026.
+- Fewer yeses, no more noes: EU cookie consent falls to 65.2% - Rates of consent and refusal by country.
+- CNIL fines Fnac EUR 7m after its app tracked users who refused consent - A penalty for ignoring a refusal.
+- German court clarifies cookie banner compliance requirements - The Hanover ruling on banner design.
+- Ace Hardware sued for tracking users who opted out of cookies - An American class action.
+- AccuWeather faces lawsuit claiming it tracked visitors who rejected cookies - A similar claim.
+- Cookie consent in Europe is changing - what marketers need to know - The proposed rules on refusal.
+- EU Council agrees 4-month cookie re-ask wait for Digital Omnibus talks - The position of the member states.
+- Explaining consent management platform - The software behind the banner.
+- Explaining dark pattern - Designs that push people towards a choice.
+Summary
+Who. Website and app operators display the button, consent software records it, and regulators such as the CNIL and American plaintiffs test whether it is honoured.
+What. A one-click refusal of all tracking that needs consent, shown on a cookie banner.
+When. Common in Europe since the French fines of December 2021 and central to US lawsuits in 2026.
+Where. On the first screen of most European banners and on a growing number of American ones.
+Why. Consent has value only if it can be withheld. The button makes withholding it simple, and its weak point is the machinery behind it.

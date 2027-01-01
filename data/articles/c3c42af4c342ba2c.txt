@@ -1,0 +1,69 @@
+URL: https://ppc.land/remote-monitoring/
+TITLE: Remote monitoring
+OUTLET: PPC Land
+
+Remote monitoring is the observation of people or equipment from a distance, using devices and software that record activity and send it to someone who is not in the room. In the workplace sense, which is the one that fills regulatory decisions in Europe, it means an employer's ability to follow what staff do through email logs, vehicle location, cameras, handheld scanners or computer software. Companies use it to dispatch a patrol, protect a warehouse, secure a network or measure output. The difficulty is that a tool installed for any of those purposes can also show how individual employees behave.
+Italian law gives the idea its most precise wording. Article 4 of the Workers' Statute covers audiovisual systems and other tools from which "la possibilità di controllo a distanza dell'attività dei lavoratori" may arise - the possibility of remote monitoring of workers' activity. Possibility is the operative word. Nobody needs to have been watched for the rule to apply.
+How remote monitoring works
+Most systems follow the same six steps.
+- Capture. A tool the worker uses or passes records an event: a message sent, a parcel scanned, a location fix, a mouse click.
+- Transmission. The record travels over a network to a server run by the employer or its supplier.
+- Storage. The event is kept in a log, with a time stamp, for a set period.
+- Identification. A user name, badge number or shift register links the record to a person.
+- Presentation. Software turns the log into a map, a dashboard, a score or an alert.
+- Decision. Someone, or an automated rule, acts on it: a new route, a warning, a disciplinary file.
+A case decided in Italy in November 2026 shows the chain at work. Sicuritalia, a private security company, gave its guards phones running an app called NavNet. From July 2017 the app recorded each device's position every 120 seconds, according to the decision of the Garante, Italy's data protection authority. That interval produces 30 location fixes an hour, or 240 over an eight-hour shift. The company argued that the data did not point directly to anyone, because a guard code had to be matched against device registers held separately. Records were meant to be deleted after 24 hours, although the company acknowledged that deletion had not been fully automated.
+On November 25, 2026, the authority imposed a fine of 2,055,000 euros, finding that the app made remote monitoring possible even though dispatch and guard safety were legitimate aims.
+The tools and the data they hold
+Email and messaging logs record sender, recipient, time and size without the text of the message. Microsoft's Message Trace, a delivery-tracking tool for administrators, is a typical example. From January 8, 2027, organisations will be able to shorten how long those logs are kept to 21 or seven days instead of the default 90. The setting covers the entire organisation, and each change locks it for 365 days.
+Handheld scanners turn physical work into data. In Amazon's French warehouses, three indicators were at issue: items scanned less than 1.25 seconds apart, scanner inactivity of more than ten consecutive minutes, and short gaps around breaks and shift changes.
+Location systems follow vehicles or phones. Cameras cover premises. Endpoint software, installed on a computer, can log keystrokes, capture screens or list the applications in use. A newer category infers rather than records. Myndoor, an Italian start-up, offered a plug-in for Slack and Microsoft Teams that estimated stress levels from messages and gave employers weekly aggregate reports covering at least ten active users.
+Who operates it
+The employer decides why the system exists and is normally the data controller, the party legally responsible for the processing. A software supplier usually acts on its behalf. That split does not move the blame when a supplier's default settings are too generous. Fined 50,000 euros in April 2025, partly over 90 days of email metadata, the Lombardy region pointed to periods set by Microsoft; according to the Garante's decision, the duty to check rests in every case with the employer.
+Inside a company, the IT department tends to hold the logs, while human resources, security and line managers ask for them. Works councils, trade unions and labour inspectorates sit on the other side of the table. Agencies, media owners and ad tech vendors are in the same position as any other employer: the staff email, chat and project software they run keeps activity records.
+What the law asks for
+Three questions recur in the European cases.
+The first is purpose and procedure. Under Article 4 as amended, monitoring-capable tools may be used only for organisational and production needs, workplace safety or the protection of company assets. They also require a union agreement or, failing that, authorisation from the labour authorities, before installation. Sicuritalia had applied for permission in 2019 and received no answer. Silence did not count as consent, the Garante held.
+The second is whether the equipment is simply a work tool. Article 4 exempts tools employees use to do their jobs, along with attendance registers. Piaggio, the scooter maker, argued that corporate email fell under the exemption; the authority replied that systems storing and searching mail are not indispensable to the work and fined the company 460,000 euros in June 2026.
+The third is proportion, a principle of the General Data Protection Regulation (GDPR), the EU's privacy law. France's Council of State accepted in December 2025 that Amazon could use its three scanner indicators. Keeping all of them for 31 days was another matter, and a reduced penalty of 15 million euros stood.
+In Germany, technology able to monitor staff needs the agreement of the works council, the elected body that represents employees.
+Notice alone can be enough elsewhere. New York requires private employers to give written notice on hiring before monitoring phone calls, email or internet use, with civil penalties starting at 500 dollars, according to the state's Civil Rights Law.
+From factory cameras to software
+The Italian statute dates from May 20, 1970. Its original Article 4 banned audiovisual equipment used for the purpose of remote monitoring outright, and allowed equipment with a monitoring side effect only by agreement. By November 2015 the text had been rewritten: the flat prohibition was gone, and the exemption for work tools had been added.
+In Copland v United Kingdom, decided on April 3, 2007, a college had tracked an employee's phone, email and internet use. According to the European Court of Human Rights, this breached her right to respect for private life, even though the email tracking concerned addresses, dates and times.
+Software that logs keystrokes and mouse movements, captures screens or switches on webcams was called disproportionate in a June 2017 opinion of EU data protection authorities. Employees, it said, are "seldom in a position to freely give, refuse or revoke consent".
+Why it matters for marketing
+Marketing technology can become monitoring technology without anyone planning it. In December 2016, Germany's Federal Labour Court treated a company's Facebook page as a technical device for monitoring employees, because visitors could post comments about identifiable staff.
+Advertising tags raise the same issue. Five complaints filed in October 2026 by noyb, an Austrian privacy group, say that Scale AI's Outlier platform exposed freelance AI trainers to tracking by TikTok, LinkedIn and Facebook pixels, plus session replay software that records on-screen activity. A LinkedIn pixel fired when a worker clicked "Start task". Scale AI denies wrongdoing, and no authority has ruled. Tools built to measure customers behave differently, in legal terms, once the visitor is a worker.
+Retention is the other link. Piaggio had built a backup, not a surveillance system, yet the backup made a retrospective search possible.
+Limits and disputes
+A location fix shows where a phone is, not what its carrier is doing, and an idle scanner may mean a blocked aisle.
+Legal classification remains contested. Sicuritalia argued that satellite positioning was a necessary work tool in private security; the national labour inspectorate disagreed in February 2026, then authorised the system in June with a ban on continuous, generalised or indiscriminate monitoring.
+Aggregation does not settle the matter either. Myndoor's reports covered groups, but the Garante still warned in May 2026 that the product could breach EU law. The AI Act has prohibited inferring emotions at work, with narrow medical and safety exceptions, since February 2, 2025.
+What remote monitoring is not
+Remote patient monitoring is the healthcare meaning, and a common one in the United States. Patients use connected devices to send readings such as blood pressure or glucose levels to a clinician, according to the Centers for Medicare & Medicaid Services. The patient's consent is required.
+Remote monitoring and management, or RMM, is software that IT teams and their suppliers use to maintain computers from afar. Attackers misuse it too, as US agencies warned in a January 2023 advisory.
+Screen monitoring in digital out-of-home advertising checks whether a display is working and logs what it showed. The logs feed proof of play, the evidence that an advertisement ran.
+General monitoring is a term from internet regulation. It describes an obligation on platforms to check everything users post, which EU law forbids governments and courts from imposing.
+Recent developments
+Since October 5, 2026, employers in Spain have had to inform each employee in writing when algorithmic or automated decision-making systems exist, and to explain the criteria where they affect hours, tasks, pay or dismissal.
+Email logs are the next test. The Garante said on December 22, 2026, that analysing them can reveal aspects of workers' activity and relationships, and Microsoft's shorter retention options arrive on January 8. Italian guidance from June 2024 treats 21 days as an indicative limit for general collection, beyond which the Article 4 procedure applies. The default stays at 90 until an administrator changes it.
+Timeline
+- May 20, 1970 - Italy adopts Law 300, the Workers' Statute, whose Article 4 bans equipment used for remote monitoring of workers
+- April 3, 2007 - The European Court of Human Rights rules in Copland v United Kingdom on the tracking of an employee's phone, email and internet use
+- November 2015 - The amended Article 4, covering "other tools" and exempting work tools, is in force
+- December 2016 - Germany's Federal Labour Court treats a company Facebook page as a technical device for monitoring employees
+- June 8, 2017 - EU data protection authorities adopt Opinion 2/2017 on data processing at work
+- July 2017 - Sicuritalia's app begins recording guards' positions every 120 seconds
+- December 27, 2023 - France's data protection authority fines Amazon France Logistique 32 million euros
+- June 6, 2024 - The Garante adopts guidance on email metadata with an indicative limit of 21 days
+- February 2, 2025 - The AI Act's ban on inferring emotions at work starts to apply
+- April 29, 2025 - The Lombardy region is fined 50,000 euros over email metadata, browsing logs and helpdesk data
+- December 23, 2025 - France's Council of State cuts the Amazon fine to 15 million euros
+- June 18, 2026 - Piaggio is fined 460,000 euros over access to staff email
+- October 5, 2026 - Spain's Royal Decree 723/2026 enters into force
+- November 25, 2026 - The Garante fines Sicuritalia 2,055,000 euros over GPS tracking of guards
+- January 8, 2027 - Microsoft's shorter Message Trace retention options are due to become available
+Related PPC Land coverage
+- Microsoft gives employers one shot a year to cut staff email logs to 7 days - The new Message Trace retention options, the 365-day lock and the Italian guidance behind them.
+- Italy fines Piaggio 460,000 euros over 

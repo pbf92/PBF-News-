@@ -1,0 +1,69 @@
+URL: https://ppc.land/play-age-signals-api/
+TITLE: Play Age Signals API
+OUTLET: PPC Land
+
+The Play Age Signals API is an interface through which an Android app can ask Google's Play store how old its user roughly is. The answer is a band, for example 13 to 15, and never a date of birth. It also says how well the age has been checked and, where the law requires it, whether a parent has agreed to a significant change in the app. An API, or application programming interface, is a fixed way for one program to put a question to another.
+Google offers it because lawmakers in several American states and in Brazil have made app stores responsible for passing on ages. Apple has a counterpart called Declared Age Range. Between them the two cover nearly every smartphone, so what began as a compliance tool for a few regions is becoming an ordinary feature of mobile software. Advertisers feel it as well, although they are expressly forbidden to use it.
+One question, three replies
+The current version works in two stages, according to Google's documentation.
+- The app asks for access. If nobody has decided yet, the Play store shows the user a prompt.
+- The reply is one of three. SHARED means that the app may go on. NOT_SHARED means that the user or a parent has refused, or has not been asked. VERIFICATION_REQUIRED appears where the law demands a checked age and there is none, in which case the user has to visit the Play store.
+- With access, the app requests the signals and receives a small set of fields.
+An adult who dismisses the prompt sees it a few more times before it is suppressed. For children in a supervised account the parent decides in Family Link, Google's app for parental controls. In places where sharing is mandatory there is no choice to make.
+Reading the answer
+- ageLower and ageUpper give the limits of the band. The usual ones are 0 to 12, 13 to 15, 16 to 17 and 18 or over. For the highest band the upper limit is empty.
+- ageRangeSource grades the evidence in four tiers. Tier A is an age that the user stated, whether or not Google has confirmed it. In tier B a parent manages the age. Tier C rests on a check by credit card, email address, selfie, identity document or tax number. Tier D combines an identity document with a selfie, or uses a digital identity. The two upper tiers are returned only where verification is compulsory, as in Texas.
+- significantChangeStatus says whether a parent has approved, declined or not yet answered a request about a major update.
+- installId is a number for a supervised installation. The developer needs it to recognise a notice that a parent has withdrawn permission.
+A developer whose product has other thresholds could define up to three in the Play Console, at least two years apart, under the version in use until autumn 2026. The same documentation says that a stored band is updated between two and eight weeks after a birthday. The delay is deliberate, since a change on the exact day would reveal the date.
+A worked example
+A 14-year-old in Texas, whose account was opened in the summer of 2026, starts a drawing app. The Play store has checked the ages and linked the account to a parent's. The app asks and receives the limits 13 and 15, tier B, and the status APPROVED. It switches off public galleries and personalised advertising.
+In November the developer adds voice chat and tells Google through the Play Console that this is a significant change. The parent gets a request. Until an answer comes the status reads PENDING. Google does not block the app in the meantime. It leaves that to the developer, who has to read the status and act on it.
+The same app on the phone of a 40-year-old in Spain receives NOT_SHARED, because the owner closed the prompt. The developer learns nothing and may not conclude anything.
+Off limits to advertising
+Google's terms for the service are unusually plain. The information may be used only "to provide age-appropriate content and experiences in compliance with laws", and not for advertising, marketing, user profiling or analytics. It may not be passed to other apps. A breach can cost the developer access to the interface and the app its place in the store.
+On the buy side there is accordingly no segment to purchase and no report to read. The effect is an absence: fewer personalised impressions in apps with a young audience.
+On the sell side the rule leaves a narrow path. An app that knows its user is a minor has to treat ad requests accordingly, and Google's own ad tools have had separate values for children and teenagers since May 2026. Setting such a value restricts advertising and serves a legal duty. Building an audience of 16-year-olds would do neither.
+Knowledge also creates obligations. Under California's act a developer that receives an age signal is treated as knowing the user's age, and penalties run to $7,500 for each affected child if a violation is intentional.
+From Texas to everywhere
+The interface was published as a beta in the autumn of 2025, ahead of the Texas App Store Accountability Act, which was to start on January 1, 2026. A court suspended that law in December. Brazil therefore came first. Signals were returned there from March 17, 2026 under the country's law on children and digital services. Texas followed for accounts created after May 28, 2026.
+On July 29, 2026 Paul Feng, a vice-president of product management at Google Play, announced a worldwide release. Australia and Canada were to follow by mid-August and all other markets by the end of the year. The announcement marked a change of purpose. Outside the regulated regions, sharing would be voluntary and off by default.
+A new version, numbered 0.0.6, went with it and replaced the earlier labels, such as VERIFIED and SUPERVISED, with the tiers described above. Google's documentation set December 11, 2026 as the date from which it would answer for all users. The low number is telling. The product is still called a beta, and developers have had to rewrite their code more than once.
+Weak points
+Silence. Where sharing is voluntary, the most frequent reply may be none. An app cannot treat an adult who refuses as a child, nor a child who refuses as an adult.
+Coverage. The interface works for apps that are installed and updated through Google Play. Other Android stores, websites and many devices sold in China are outside it.
+Trust. Tier A may be nothing more than the year of birth typed in when an account was opened. Google passes it on with the label attached and leaves the judgement to the app.
+Shared devices. The signal describes the account and not the person holding the tablet. A child using a parent's phone is 38 years old.
+Concentration. Critics of store-level checks object that Google and Apple gain another function that other companies depend on. Google itself argued against central verification by app stores in June 2025, when Meta was campaigning for it.
+Not the same as
+- Declared Age Range. Apple's equivalent for iPhones, with its own fields and rules. Approval of significant changes is handled there by a separate framework.
+- Tag for age treatment. Google's label on an ad request. It is set by the publisher and tells the ad server how to behave.
+- Google's age estimation. A model that judges from searches and viewing whether an account probably belongs to a minor. It works inside Google's services.
+- Content rating. The label on the app in the store. It says for whom the app is suitable, not who is using it.
+Recent developments
+The next step is California. From January 2027 the interface returns bands there on a mandatory basis, according to Google's page on regional rules, last updated on December 15, 2026. Brazil moves to the same footing in the same month. In Alabama, whose law also starts on January 1, Google will begin only after the state's attorney general has adopted rules on acceptable checks, which it expects in mid-2027. Apple has put its own system there on hold.
+Store rules are tightening beside it. In Australia, Britain, the European Economic Area and several other markets the Play store already stops users identified as minors from downloading apps rated for adults. A growing number of decisions about who may see what are thus made before an app has been opened.
+Timeline
+- October 2025: Google sets the terms of service for the beta version
+- December 23, 2025: A court suspends the Texas law for which the interface was built
+- March 17, 2026: Signals become available in Brazil
+- May 28, 2026: Accounts created in Texas after this date are covered
+- July 29, 2026: Google announces a worldwide release
+- August 2026: Australia and Canada are due to be added
+- November 18, 2026: Documentation describes version 0.0.6 with four tiers of evidence
+- December 11, 2026: Date set for responses to all users
+- January 2027: Sharing becomes mandatory in California and Brazil
+- Mid-2027: Alabama's rules on age checks are expected
+Related PPC Land coverage
+- California gets Apple's age checks on January 1. Alabama gets a pause - Includes Google's plans for both states.
+- Explaining Declared Age Range - Apple's version of the same idea.
+- Google's new TFAT signal kills TFCD and TFUA - and finally adds a TEEN tier - The label used in ad requests.
+- Google Search begins age verification system for users - Google's estimate of age from behaviour.
+- Apple pauses Texas age verification rules after court injunction - The case that delayed the start.
+- Google executive criticizes Meta's age verification approach as risky for children - The argument over who should check.
+Summary
+Who. Google runs the interface through its Play store. Developers of Android apps query it, and adults or parents decide on sharing where the law leaves them a choice.
+What. An API that returns an age band, the quality of the evidence and a parent's decision on significant changes.
+When. In beta since autumn 2025, live in Brazil since March 2026 and intended for all users from December 11, 2026.
+Where. On Android phones and tablets that use Google Play, with mandatory sharing in Texas and, from January 2027, in California and Brazil.
+Why. States want stores to tell apps about minors. The interface does so with little personal detail, and keeps the answer out of the hands of advertisers.
