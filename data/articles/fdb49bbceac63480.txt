@@ -1,0 +1,79 @@
+URL: https://ppc.land/cross-context-behavioral-advertising/
+TITLE: Cross-context behavioral advertising
+OUTLET: PPC Land
+
+Cross-context behavioral advertising is the name California law gives to the most familiar kind of online ad: the one that follows a person from a shop to a news site because somebody noted what they looked at. The ad is chosen from behaviour, and the behaviour was observed somewhere else. That second half is what the words "cross-context" are for.
+The phrase is not used by marketers in conversation. It matters because a set of duties hangs on it. A company that passes personal data to another for this purpose is "sharing" it, whether or not money changes hands, and must let Californians refuse.
+The definition, taken apart
+The California Consumer Privacy Act (CCPA), in the version in force since 2023, defines the term as "the targeting of advertising to a consumer based on the consumer's personal information" obtained from activity across businesses, distinctly branded websites, applications or services, other than the one with which the consumer intentionally interacts. Four elements have to come together.
+- Advertising is being targeted. Fraud checks and page counts are outside.
+- Personal information is used. The law counts cookies, device identifiers and IP addresses.
+- The information comes from another context: a different business, or a differently branded site of the same group.
+- The person did not intentionally interact with that other context in order to be shown the ad. Hovering over, muting or closing a piece of content does not count as intention.
+The third element reaches further than many companies expect. A group that owns a hotel chain and a car-rental brand under different names crosses contexts when it uses bookings at one to advertise the other.
+Sharing without selling
+Before 2023 the law gave people the right to stop the sale of their data. Advertising companies replied that they sold nothing. A shop that installed a tracker received a service, they argued, and the tracker's owner received data, with no payment either way.
+Voters closed that route. The amended law created a separate verb. To share is to disclose or make available "a consumer's personal information by the business to a third party for cross-context behavioral advertising", whether or not for money.
+In practice the chain looks like this.
+- A shopper views a coat at shop.example.
+- A pixel from an advertising company sends the page address and a cookie identifier to that company.
+- The company adds the shopper to a list of people interested in coats.
+- The shopper opens a news site. An auction takes place, the identifier is recognised, and an ad for the coat wins.
+Step two is the sharing. The shop is responsible for it, even though the ad appears on somebody else's page and is bought through somebody else's system.
+What stays outside
+The line leaves a good deal untouched.
+- Contextual advertising, chosen from the page being read, uses nothing about past behaviour.
+- First-party advertising draws on what a company learned on its own service, under its own brand.
+- Non-personalised advertising, based only on the current visit and without precise location, has a definition of its own.
+- Measurement by a contractor that works solely for the business can qualify as a service, not as sharing.
+The last point is a trap. The California regulations say that "a service provider or contractor cannot contract with a business to provide cross-context behavioral advertising". A clever contract does not turn the activity into a mere service. The rules give an example. A social network may show a company's ads to women aged 18 to 30 in Los Angeles. It may not take the company's list of customer emails and find those people among its users, unless it is treated as a third party and the customers can opt out.
+That example describes customer list matching, among the most widely used products in advertising. On the buy side, it means that an uploaded list has to be cleaned of everyone who opted out. On the sell side, publishers that let exchanges place identifiers in bid requests are generally sharing too, and have to pass the refusal on to every company in the auction, usually through the industry's Global Privacy Platform string.
+How a person refuses
+A business that shares must place a link on its site, Do Not Sell or Share My Personal Information, or a permitted shorter version. It must also obey an automatic signal from the browser, the Global Privacy Control, without asking for confirmation. Consent is not required beforehand, except for children. For anyone known to be under 16 the rule is reversed, and sharing needs a yes.
+Google, Meta and others offer advertisers a restricted mode that switches off personalisation for such visitors. The advertiser has to trigger it. When it does not, the liability is its own, as several of the penalties below show.
+Where the words come from
+Regulators had a term already. The Federal Trade Commission described online behavioral advertising in a staff report of February 12, 2009 as "the practice of tracking an individual's online activities in order to deliver advertising tailored to his or her interests". It left out contextual ads and those based on a single site, and it relied on companies regulating themselves.
+California's first privacy act, passed in 2018 and in force from January 2020, spoke only of selling. The new phrase arrived with the California Privacy Rights Act, approved by voters as Proposition 24 on November 3, 2020 and in effect since January 1, 2023.
+Other states chose targeted advertising, and the difference is more than style. The laws of Virginia, Colorado, Utah and Connecticut speak of activity observed over time and used to predict preferences. California's text has neither condition, as the lawyer David Zetoony pointed out in a comparison published in May 2022. A single visit can therefore be enough in California and arguably not in Virginia.
+Enforcement
+For two years the concept was mostly tested on paper. Penalties have since multiplied.
+Healthline, a health publisher, agreed in July 2025 to pay $1.55 million after it went on sending data to advertisers about readers who had opted out. Disney paid $2.75 million in February 2026 over opt-outs that did not carry across its services. Hertz paid $1.55 million in November.
+FedEx is the clearest case on the definition itself. Its privacy policy said that it did not sell or share personal data. California's privacy agency found trackers from Meta, LinkedIn, Google and Adobe on its website and ordered it to pay $2,975,000, in a decision announced on November 10, 2026. The company must scan its site every quarter for three years. The case covered business customers as well as private ones.
+Objections
+Advertisers say the definition treats a small shop's retargeting campaign like the trade of a data broker. Privacy groups reply that the right to refuse is weak when so few people use it, and prefer the European rule of asking first.
+There is also a structural complaint. Large platforms with many services under one brand can use what they learn internally without crossing a context. A small publisher that needs partners to do the same thing cannot. The law, on this view, rewards size.
+Finally, the term travels badly. A national advertiser faces about twenty state laws, each with its own wording, and usually applies the strictest to everyone.
+Not the same as
+- Retargeting. One technique, showing ads to earlier visitors. It normally falls under the term when a third party does it.
+- Targeted advertising. The equivalent in most other state laws, with narrower conditions.
+- Sale of data. An exchange for money or other value. The same transfer can be both.
+- Profiling. The evaluation of a person by automated means, for ads or for anything else.
+Recent developments
+The phrase has entered the vocabulary of artificial intelligence. OpenAI's privacy policy of April 30, 2026 uses the California term to describe data exchanged with advertisers for ChatGPT, and accepts the browser signal as a refusal.
+From January 1, 2027 browsers offered in California must include a switch that sends such a signal, which should raise the number of refusals. A federal bill introduced on April 21, 2026, the SECURE Data Act, would replace the state laws, California's definition included. It had not passed as of December 2026, and California's representatives have resisted earlier attempts to override their state's law from Washington.
+Timeline
+- February 12, 2009: The Federal Trade Commission defines online behavioral advertising
+- January 1, 2020: The California Consumer Privacy Act takes effect
+- November 3, 2020: Voters approve Proposition 24, which introduces the term
+- January 1, 2023: The definition and the right to stop sharing take effect
+- July 1, 2025: Healthline agrees to pay $1.55 million
+- February 2026: Disney settles for $2.75 million
+- April 21, 2026: A federal bill to replace state laws is introduced
+- April 30, 2026: OpenAI adopts the term in its privacy policy
+- November 10, 2026: California announces a $2,975,000 penalty against FedEx
+- January 1, 2027: Browsers in California must offer an opt-out setting
+Related PPC Land coverage
+- FedEx said it didn't share personal data. California fines it $2.975m - Trackers that contradicted a privacy policy.
+- California fines Hertz $1.55m over unprocessed browser opt-out signals - A signal that was not obeyed.
+- Disney faces $2.75 million fine for broken streaming privacy controls - Opt-outs lost between services.
+- Healthline settles largest CCPA violation case for $1.55 million - The first large case on opt-outs from sharing.
+- OpenAI's privacy policy now lets advertisers send purchase data - The term applied to ChatGPT.
+- California forces browsers to add a privacy opt-out switch from January 2027 - The next change to refusals.
+- House Republicans unveil SECURE Data Act to replace US state privacy laws - A proposal for one national rule.
+- Explaining GPC - The browser signal that expresses a refusal.
+Summary
+Who. Businesses that disclose data to advertising companies, the companies that receive it and Californians who may refuse. The state's privacy agency and attorney general enforce the rule.
+What. Targeting ads with personal information drawn from a person's activity on other companies' sites, apps or services.
+When. Defined by Proposition 24 in November 2020 and in force since January 1, 2023.
+Where. In California law. Most other US states with privacy laws regulate the similar notion of targeted advertising.
+Why. Companies said they never sold data when they gave it to advertising partners. The term removed that argument by naming the purpose instead of the payment.

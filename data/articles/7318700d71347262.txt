@@ -1,0 +1,72 @@
+URL: https://ppc.land/normalized-data/
+TITLE: Normalized data
+OUTLET: PPC Land
+
+Normalized data is information that has been converted into a common form so that records from different sources can be combined and compared. In marketing the sources are usually advertising platforms, each with its own names, units and rules. One reports "cost", another "spend", a third an amount in millionths of a currency unit. Normalization turns them into one column with one meaning.
+It exists because platforms were never designed to agree with each other. Each built its reports for its own customers. The advertiser who buys on eight of them receives eight descriptions of the same week, and nobody can add them up until somebody has decided what each number means.
+What has to be made the same
+Differences between sources fall into five groups, roughly in order of difficulty.
+- Names. Fields and values are mapped to a shared list, so that "FB", "facebook" and "Meta" become one entry.
+- Formats. Dates such as 03/04/2026 may mean March 4 or April 3. The international form, 2026-04-03, removes the doubt.
+- Units. Currencies are converted, and percentages are written either as 0.05 or as 5, but not both. The Google Ads interface for software reports cost in micros, where 1,250,000,000 stands for 1,250 units of the account's currency. Amazon's reports add a currency code to each campaign, because one table can now hold several.
+- Boundaries. A day in a Los Angeles account ends nine hours after a day in a Madrid account. Totals for "Tuesday" cover different hours.
+- Definitions. A "view" may mean three seconds on one platform and 30 on another. A conversion may be credited up to 30 days after a click in one system and seven in the next.
+The first four are matters of conversion, and software does them well. The fifth is not. No formula turns a three-second view into a 30-second one, because the missing information was never recorded.
+A worked example
+Two platforms report on the same week.
+- Platform A: cost 1,250,000,000 micros in euros, 310,000 impressions, campaign name "ES_Shoes_Prospecting".
+- Platform B: spend $980.40, 198,000 impressions, campaign name "shoes-spain-new customers".
+Suppose that the exchange rate for the week is $1.10 to the euro. Platform A becomes EUR 1,250.00 and platform B EUR 891.27. Both campaign names are split into three fields: market (Spain), product (shoes) and aim (new customers). The cost of a thousand impressions can now be calculated on the same basis, at EUR 4.03 for A and EUR 4.50 for B.
+A person made four decisions along the way: which exchange rate to use, that the two campaigns share an aim, that an impression means the same in both places, and that the weeks begin on the same day. The final table shows none of them.
+Where it happens
+The work sits between collection and reporting. Connectors draw data from each platform. A mapping table states which source field belongs to which common one. The converted rows are stored in a data warehouse and read by dashboards, budget models or, more recently, by artificial intelligence (AI) assistants.
+Agencies and in-house analysts own the mapping. Companies such as Funnel, Improvado and Supermetrics sell software that maintains it. On the other side, platforms and publishers decide what they release, and can change it without asking. A field renamed in March breaks a report in April. Past figures can also be revised after publication, so a table normalized on Monday may no longer match its source on Friday.
+Some platforms do part of the job for their own products. Amazon's unified reporting uses one set of names across its ad types. Google Analytics introduced a Source Group field to merge the many spellings of a traffic source. Neither covers a rival's data.
+Normalizing identities
+Customer records need the same treatment, with less tolerance for error. When an advertiser shares a customer list, email addresses are usually converted into a scrambled code known as a hash. The slightest difference gives a different code. "Jane.Doe@Example.com" and "jane.doe@example.com" belong to one person and would fail to match.
+The address is therefore cleaned first. Spaces are removed and letters made lower case. Phone numbers lose brackets and gain a country code. IAB Tech Lab, which writes technical standards for digital advertising, set shared rules for this in ECAPI 1.0, finalised in May 2026. Google has moved the step to its own side since November 16, 2026, accepting encrypted lists that it cleans and matches itself.
+Origin and evolution
+The word came from database design. Edgar Codd, a researcher at IBM, set out the relational model in 1970, and "normalization" became the name for arranging tables so that each fact is stored once. Statisticians had their own use for it: putting measurements on a common scale.
+Marketing borrowed both ideas and loosened them. In the 2000s an advertiser could compare two search engines in a spreadsheet. The spread of social, video, retail and streaming platforms made that impractical, and a software category grew around the task.
+Industry bodies have tried to fix the problem at its source. IAB Tech Lab drafted a naming standard called OpenData 1.0 in December 2021. On May 14, 2026 the Interactive Advertising Bureau (IAB) published Campaign Data Standards 1.0 for comment, with common classes for placements, formats and media types and a list of required fields. "Every campaign ends up with its own version of the truth," said Rachel Mervis, director of programmatic at the agency Quigley-Simpson.
+Why it matters for marketers
+Budgets are moved on the strength of comparisons. If one platform's costs include tax and another's do not, the cheaper one may only look cheaper. The same holds for any model that measures how channels contribute to sales, since it treats the numbers it receives as alike.
+AI has raised the stakes. An assistant asked which channel performed best will answer from whatever table it finds. It has no way to know that two columns called "conversions" were counted under different rules, unless the data says so.
+Published benchmarks depend on it too. When a vendor reports typical costs across thousands of accounts, currencies, seasons and definitions have been normalized before the reader sees anything, and the method is often summarised in a line.
+Limitations and disputes
+False equivalence. The greatest risk is success. Once "views" from five platforms share a column, they look like the same thing. Careful teams keep the original name beside the common one.
+Lost detail. Mapping 40 campaign types to six categories makes a chart readable and removes the reason one of them worked.
+Double counting. Normalization puts conversions in one format. It does not notice that two platforms have claimed the same sale. That requires deduplication, a separate task.
+Hidden assumptions. Exchange rates, time zones and category choices change the outcome. Converting at a monthly average or at the daily rate can produce different winners in a volatile month.
+Limited agreement. Standards are voluntary. The IAB says its version replaces no system and requires no particular method of measurement, which makes it easy to accept and easy to ignore.
+How it differs from adjacent terms
+- Database normalization arranges tables to avoid storing a fact twice. Reporting tables for marketing often do the reverse, repeating values so that queries run faster.
+- Indexing expresses values relative to a base, such as Google Trends' scale of 0 to 100. It is normalization in the statistical sense.
+- Reconciliation compares two records of the same thing, such as an invoice and a platform report, and explains the gap.
+- Data cleaning removes errors and duplicates within one source. Normalization aligns several sources that may each be correct.
+Recent developments
+The final version of the IAB's Campaign Data Standards was expected in the fourth quarter of 2026. Its first draft was the opening release of Project Eidos, a wider effort to restructure campaign data. The IAB's own survey of more than 400 senior decision-makers, published in February, found that up to 75% of marketers thought their measurement approaches underperformed.
+Comparability remains hard even inside one company. In December, PPC Land set several reports on Amazon advertising side by side and found that they disagreed on whether spending rose or fell. Amazon had changed the date to which it assigns conversions during the year, and Prime Day had moved from one quarter to another. Each panel's data was tidy. The periods and definitions beneath were not the same.
+Timeline
+- 1970 - Edgar Codd publishes the relational model, from which database normalization develops.
+- December 2021 - IAB Tech Lab drafts OpenData 1.0 to align field names.
+- November 11, 2025 - Amazon opens unified reporting in beta with common metric names.
+- February 2026 - The IAB reports that up to 75% of marketers find their measurement wanting.
+- May 3, 2026 - IAB Tech Lab finalises ECAPI 1.0, with rules for cleaning identifiers.
+- May 14, 2026 - The IAB releases Campaign Data Standards 1.0 for comment.
+- November 16, 2026 - Google Ads Data Manager stops requiring advertisers to hash customer data.
+Related PPC Land coverage
+- IAB's campaign data standards want to end the reconciliation nightmare - The proposal for common campaign fields.
+- Google Analytics adds Source Group field to fix messy cross-channel data - Merging variants of a traffic source.
+- Amazon launches unified reporting system across advertising products - Shared metric names within one company.
+- Explaining ECAPI - The standard that sets cleaning rules for customer identifiers.
+- Google Ads Data Manager stops requiring hashed customer data November 16 - Cleaning and matching moved to the platform.
+- CommerceIQ's brands cut Amazon ads 21%. Tinuiti's big brands spent 35% more - Tidy data sets that cannot be compared.
+- Campaign currency code - The label that says which money a row is counted in.
+- Reconciliation - Explaining the gap between two records.
+Summary
+Who. Analysts, agencies and software vendors normalize data. Platforms supply it in their own formats, and the IAB and IAB Tech Lab write shared rules.
+What. Normalized data has been converted to common names, formats, units and boundaries, so that sources can be combined.
+When. The term goes back to database research of the 1970s. Marketing adopted it as the number of ad platforms grew, and industry standards were drafted in 2021 and 2026.
+Where. The work takes place between collection and reporting, in connectors, mapping tables and data warehouses.
+Why. Budgets depend on comparing channels that describe themselves differently. Normalization makes the comparison possible, though it cannot make different definitions equal.

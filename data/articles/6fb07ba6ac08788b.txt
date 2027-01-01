@@ -1,0 +1,18 @@
+URL: https://arxiv.org/abs/2612.49351
+TITLE: Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss
+OUTLET: arXiv cs.AI
+
+Computer Science > Artificial Intelligence
+Title:Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss
+View PDF HTML (experimental)
+            Abstract:Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classes that executes an environment and prices missed defects and false alarms on one expected-loss scale. On a development corpus of 33 environments with 54 planted defects it lowers expected loss from 474.0 for flagging everything to 57.0 (saving 417.0), but 25 of those environments are ours, and on the 8 third-party ones the saving is 76.0 (95% CI -4 to 121). In a registered held-out pilot on 87 inspect_evals tasks the battery made no finding and caught none of 40 labelled defects. A narrower rebuild check outside the battery, registered the same way on 234 tasks, caught 29 labelled tasks with 2 false alarms but did not beat flagging every task (saving 59.0, CI -66 to 167). Against 62 $\tau^2$-bench defects an independent team fixed, recall is 0.339 (p=0.486 against random flagging at the same rate). Restating these results post hoc, we note that a binary auditor beats both constant policies only when the cost of a miss, counted in false alarms, lies between its false-to-true finding ratio and its true-negative-to-miss ratio, a band that is empty unless its diagnostic odds ratio exceeds one. On $\tau^2$-bench that band is 1.57-1.68. Code and every registration are public.
+    
+Current browse context:
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

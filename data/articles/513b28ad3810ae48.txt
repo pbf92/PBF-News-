@@ -1,0 +1,78 @@
+URL: https://ppc.land/deprecated/
+TITLE: Deprecated
+OUTLET: PPC Land
+
+Deprecated describes something that still works but should no longer be used. A company puts the label on a feature, an ad format or a version of its software when a replacement exists or the old one has become a burden. It is a warning issued before a removal. For the moment nothing breaks, and that is precisely why the word is so often ignored.
+The term comes from programming and has spread through advertising. Release notes from Google, Meta and Amazon use it every month, about report types, bidding strategies and campaign settings. It is regularly read as "switched off". In most cases it means the opposite: running today, gone at some later date.
+A stage, not an ending
+Products retire in steps, and the label marks one of them.
+- Current. The feature is supported, documented and improved.
+- Deprecated. It keeps working, receives no new functions and is marked in the documentation. New users are steered to the successor.
+- Restricted. New campaigns or accounts can no longer select it, while existing ones carry on.
+- Sunset. On a fixed date it stops. Requests fail, or campaigns are paused or converted.
+Not every company follows the order. Some announce both dates at once, others deprecate a feature and leave it running for ten years, and a few skip the warning. Google moved the Measurement Protocol of its analytics product into maintenance mode in June 2026 through a banner on a help page. That is a gentler relative of deprecation, with no end date attached.
+How a machine says it
+A person reads a blog post. Software needs a signal it can detect, and several exist.
+In code, a marker placed beside a function makes the programmer's tools strike it through or print a warning. In numbered releases, the widely used convention called semantic versioning asks that a feature be marked as deprecated in a minor release before it is removed in a major one.
+On the web, a server can add a line to its answers. The Deprecation header, standardised in March 2025 as RFC 9745, states the date from which the service is considered deprecated. A second header, Sunset, defined in RFC 8594 in May 2019, gives the date on which it is likely to stop answering. The two are meant to be used together, and the second date may not come before the first. In the words of the standard, "The act of deprecation does not change any behavior of the resource."
+Advertising platforms rarely use either. Meta sends its own warning in the responses to calls made to an old version of its Marketing API, the interface through which outside software manages campaigns.
+One version, from launch to silence
+The Google Ads API shows the full cycle in practice. Version 19 was released on February 26, 2025. Newer versions followed, and it became the oldest one supported. Google confirmed its end on December 15, 2025, and all requests to it began to fail on February 11, 2026.
+The life of a version is therefore about a year, with four major versions alive at any time. A bidding tool that connects to it must be rewritten at least once in that period. Since January 2026 the company has released updates monthly, though the number of major versions a year stays at four.
+Notice varies. The desktop file format of Display & Video 360, Google's buying tool for large advertisers, received about seven months for a version that ends on January 28, 2027. Android developers have been given until June 30, 2028 to leave the old advertising kit for apps. Google Ads version 25 removed two resources in July 2026 with no transition at all.
+What it means for campaigns
+Ad formats go the same way as code. Google said in October 2025 that call ads, which consisted of little more than a phone number, could no longer be created from February 2026, with existing ones running for a further year. Search results lost seven types of structured data after an announcement on June 12, 2025. The markup on websites did no harm after that date. It simply had no effect.
+On the buy side, the work falls on agencies and on makers of campaign tools, who have to find every place where the old item is used. Reports are a typical casualty. Amazon has told advertisers that reports left in its old tools will be lost after January 31, 2027.
+On the sell side, publishers and app developers depend on software kits and connectors from several companies at once, each with a calendar of its own. An app that carries six mediation adapters has six sets of dates to follow.
+Industry standards have no owner who can pull a plug, so there the label works only by agreement. The IAB Tech Lab, which writes shared rules for advertising technology, deprecated its US Privacy String on January 31, 2024 in favour of a broader format called the Global Privacy Platform. Almost three years later the old string is still sent by some websites, and Google's systems still read it. A deprecated standard fades at the pace of its slowest users.
+The word and its history
+It comes from the Latin deprecari, to ward off by prayer. In ordinary English it meant to express disapproval, a sense that survives in "self-deprecating". Programmers adopted it for things they wished others would stop using.
+The web made it familiar. When the World Wide Web Consortium prepared HTML 4.0 in 1997, it labelled a group of elements for fonts and centring as deprecated, since style sheets did the job better. Browsers were asked to go on supporting them. The same document reserved another word, obsolete, for elements with no such promise. Almost thirty years later browsers still display the font tag.
+Advertising platforms took up the term with their programming interfaces in the 2000s. It moved from there into announcements for people who never write code, where "sunset", "retire" and "legacy" compete with it.
+The case for and the complaints
+Retiring old parts has real benefits. Each supported version has to be tested, secured and documented, and an old one can hold back a change that most customers want. A date in public, with a tolerable delay, is better than a silent removal.
+The criticism concerns power and cost. The platform chooses the date, and the customer pays for the work. A replacement is not always equal: advertisers moved from exact controls to automated ones have complained that the successor does something else. Small companies often discover a deprecation when a report goes blank.
+There is also a problem of volume. A large advertiser may use a dozen platforms, and each publishes its own notices in a developer blog, a help page, an email and a message inside the product, not always with the same date. Few organisations have one person whose job is to read them all. Warnings addressed to developers seldom reach the marketing team whose campaign depends on the feature.
+The label can also turn out to be wrong. Google announced the end of third-party cookies in Chrome in January 2020, delayed it three times and in April 2025 decided to keep them. Companies had spent five years preparing. Six months later it was the replacements, a set of tools called the Privacy Sandbox, that were mostly withdrawn.
+Not the same as
+- Sunset. The date on which the thing stops. Deprecation comes first and changes nothing by itself.
+- Obsolete. Outdated and generally unsupported. Software can be obsolete without anyone having announced it.
+- Depreciated. An accounting term for the falling value of an asset. The two words differ by one letter and are often confused in print.
+- Legacy. An informal name for whatever came before. It carries no promise about dates.
+Recent developments
+The turn of the year is crowded. Structured Data Files version 9 in Display & Video 360 ends on January 28, 2027, and Amazon's old reports go three days later. Google's own mediation adapters stop supporting the older Android kit in early 2027, more than a year ahead of the kit's final date. An app can thus lose part of its advertising while the software it relies on is only deprecated.
+Assistants that write code add a new difficulty. They learned from years of published examples, many of which use functions since deprecated, and they repeat them with confidence. A label works only if the reader, human or not, sees it in time.
+Timeline
+- November 1997: The draft of HTML 4.0 distinguishes deprecated from obsolete elements
+- May 2019: RFC 8594 defines the Sunset header
+- January 2020: Google announces the end of third-party cookies in Chrome
+- March 2025: RFC 9745 defines the Deprecation header
+- April 22, 2025: Google drops the plan to remove third-party cookies
+- June 12, 2025: Google Search deprecates seven types of structured data
+- October 2025: Google retires most of the Privacy Sandbox
+- February 11, 2026: Requests to version 19 of the Google Ads API begin to fail
+- June 2026: The Measurement Protocol of Google Analytics enters maintenance mode
+- January 28, 2027: Version 9 of Structured Data Files is due to end
+- January 31, 2027: Amazon's unmigrated reports are due to be lost
+- June 30, 2028: Google's older advertising kit for Android is due to stop
+Related PPC Land coverage
+- Explaining sunset (API) - The switch-off that follows a deprecation.
+- Google preparing to shut down Ads API v19 in February 2026 - One version's complete life cycle.
+- Google Ads API shifts to monthly releases starting January 2026 - A faster rhythm of updates.
+- Google Ads API v25 kills two lifecycle goal resources, forcing code rewrites - A removal without transition.
+- Google forces DV360 advertisers off SDF v9 within seven months - The January 2027 deadline.
+- Google forces Android developers off legacy Mobile Ads SDK by 2028 - A long goodbye for app software.
+- Google's mediation adapters drop its old Android ad SDK in early 2027 - Partners that leave earlier.
+- Google ends call ads in February 2026, shifts advertisers to RSA format - The retirement of an ad format.
+- Google deprecates seven structured data types to simplify search results - Markup that lost its effect.
+- Amazon advertisers will lose unmigrated reports on January 31, 2027 - Data at risk in old tools.
+- GA4 Measurement Protocol enters maintenance mode - A status short of deprecation.
+- Facebook announces auto-upgrade feature to streamline Marketing API versioning - Warnings and automatic moves at Meta.
+- Google keeps cookies - An announced removal that never happened.
+- Chrome kills most Privacy Sandbox technologies after adoption fails - The replacements retired instead.
+Summary
+Who. Platforms and standards bodies apply the label. Developers, agencies and publishers who rely on the item carry out the move.
+What. A status for something that still functions but is discouraged, frozen and expected to be removed.
+When. In general use on the web since 1997, and expressible in a standard header since March 2025.
+Where. In release notes, documentation, code warnings and help pages for advertising platforms, browsers and software kits.
+Why. It gives users time to leave before the door closes. How much time, and whether the replacement is as good, are decided by the platform.

@@ -1,0 +1,23 @@
+URL: https://www.sofx.com/anthropic-faces-lawsuit-over-claude-desktop-device-checks-and-data-sharing/
+TITLE: Anthropic Faces Lawsuit Over Claude Desktop Device Checks and Data Sharing
+OUTLET: The SOFX Report
+
+Takeaways Up Front
+1. A cryptography researcher compared the module to malware because it could check antivirus status, disk encryption and open ports.
+2. Anthropic says the Claude API, cloud platform versions and Claude for Government were not part of the data sharing with its fraud vendor.
+3. CrowdStrike Chief Executive George Kurtz summed up the fallout in one line, writing “Trust. Earned in drips. Lost in buckets.”
+Anthropic is facing a proposed class action in federal court in Northern California after users discovered a device-inspection module in its Claude Desktop app. The suit, filed Dec. 30, alleges privacy violations and unauthorized computer access under California, Texas and Michigan law and seeks damages along with limits on future device inspections.
+The module, known as Umber Finch, surfaced after a developer reverse-engineered the Windows app and found an encrypted file that ran 153 system queries and assembled a 136-field report. Anthropic describes it as a fraud-prevention test aimed at account farms and people reselling access to Claude, run from Dec. 15 to 27 on fewer than 10% of personal-plan accounts.
+According to the company, the test gathered device identifiers, hardware details, security and network settings and region data. Independent developers also reported five-second counts of keyboard and mouse activity, a detail missing from Anthropic’s own list of collected data. Anthropic acknowledges the test was broader than necessary, has removed the code from Claude Desktop and is deleting the data it collected.
+The company later confirmed that its iPhone and Android apps carried code for a similar experiment on phones. Anthropic has switched that code off as well and plans app updates to strip it out, though it has not disclosed how many mobile users took part, when the test ran or what the phones sent back.
+Days later, Anthropic disclosed a second problem. For about two and a half years, the web and desktop versions of Claude sent the titles of users’ chats, projects and artifacts to fraud-prevention vendor Sift, along with page addresses that could contain parts of prompts. The company maintains that full conversations were not shared and is working with Sift to delete the data.
+Some paying users canceled their subscriptions over the backlash, and the episode comes amid wider security questions around Claude, including a WIRED report that an Accenture contractor ran a Claude Code agent on a Pentagon network for about two months. Chief Technology Officer Rahul Patil apologized for both data incidents and committed to publishing privacy principles, auditing the company’s data collection and auditing what it shares with every vendor.
+Sources
+- GadgetReview, “Proposed Class Action Accuses Anthropic of Using “Umber Finch” in Claude Desktop to Quietly Inspect Users’ Computers,” Alex Barrientos, Jan. 1, 2027.
+- Cybernews, “Anthropic caught hiding device-scanning module in Claude Desktop, faces backlash,” Ernestas Naprys, Dec. 28, 2026.
+- Forbes, “Anthropic Shuts Down Claude Tracking Tool After Users Cancel Subscriptions,” Mary Whitfill Roeloffs, Dec. 29, 2026.
+- Decrypt, “Anthropic Admits ‘Spyware’ in Claude Desktop Was on Your Smartphone Too,” Jose Antonio Lanz, Dec. 29, 2026.
+- The Hacker News, “Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years,” Ravie Lakshmanan, Jan. 1, 2027.
+- SOFX, “Accenture Contractor Ran Banned Claude AI Agent on Pentagon Network, Report Alleges,” SOFX Editor Staff, Nov. 2, 2026.
+Stay Ahead of Global Conflict, Security, and Technology.
+Get the #1 daily intel report for decision-makers on global conflict, security, and technology. Over 72,000 leaders trust The SOFX Report to deliver apolitical, fact-based news on issues impacting their lives.

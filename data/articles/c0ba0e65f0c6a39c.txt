@@ -1,0 +1,85 @@
+URL: https://ppc.land/ad-preview/
+TITLE: Ad preview
+OUTLET: PPC Land
+
+An ad preview is a simulated view of an advertisement as it should look in the place where it will run, shown to the people responsible for it and not to the public. It may be a panel inside the buying platform, a link sent to a client or a web page handed to another piece of software. It exists because advertisers rarely see their ads in the wild, and because a mistake is cheaper to fix before money is spent.
+The need has grown with the way ads are now made. An advertiser no longer uploads one finished picture. It supplies parts - some headlines, a few images, a video - and the platform arranges them differently for each screen. A square photo that looks right in a news feed may lose its top and bottom in a narrow slot. The preview is where that becomes visible.
+Two kinds of preview
+The same words describe two different tools.
+- Creative preview answers the question "what will the ad look like?" It takes the parts of an ad and draws them in a chosen placement, such as a feed, a video player or a banner of 300 by 250 pixels. Nearly every buying platform has one.
+- Search preview answers a different question: "does the ad appear, and if not, why?" The best-known example is Google's Ad Preview and Diagnosis tool, which runs a simulated search and shows the results page.
+The second kind solves a specific problem. Advertisers like to search Google for their own ads, and each look counts as an impression, the unit that records that an ad was shown. A look without a click lowers the click-through rate, the share of viewers who click. The tool "avoids accumulating ad impressions and impacting your performance statistics", according to Google's help page. It takes a search term, a location, a language, a device and, since 2018, an audience. If the ad is missing, it gives a reason, for example that a more relevant keyword in the same account has taken its place.
+How a creative preview is made
+The process is similar across platforms.
+- Selection. A person opens an ad in the platform's editor, or software names it by its identification number. Meta's interface for developers also accepts a description of an ad that has not been saved.
+- Settings. The placement, device, language and size are chosen. Meta's published software kit lists 76 preview formats, from the Facebook desktop feed to Instagram Stories and WhatsApp Status.
+- Rendering. The platform fills its own template for that placement with the ad's text, image or video. Images are cropped and long text is cut, much as they would be in delivery.
+- Display. The result appears on screen, or is returned as code for another page to show.
+- Decision. Someone approves the ad, or changes it and starts again.
+Amazon's newest version shows the exchange at its plainest. Software sends the ID of an existing ad and receives the preview as a web page. Size, language, country and the position of the ad choices icon can be set for the preview alone. "Previews don't change the ad and aren't stored," Amazon says, so seeing one twice takes two requests.
+Consider a shoe retailer with one square photo, on which the price is printed in the lower corner. In the feed preview the ad looks fine. In the full-screen version for phones, the "Shop now" button sits on top of the price. The designer moves the price, the agency sends a link to the retailer's legal team, and the ad goes live a day later. The fault never reached a customer, and the preview cost nothing.
+Sharing and approval
+Much of the recent work has gone into letting outsiders look. A client or a lawyer often has no login to the buying platform, and screenshots of every version take hours.
+- Google added a link to Performance Max previews that opens without a Google Ads account in February 2024. Performance Max is its campaign type that runs across all of the company's properties. In August 2024 its programming interface began to produce such links for software, each with an expiry date. Later versions can also show an ad inside YouTube and its television app, for up to 10 ads or asset groups per request.
+- Microsoft brought its Ad Preview Hub to its own Performance Max campaigns on July 28, 2026. It covers MSN, Bing Search and Outlook. The link is public, view-only and expires after 30 days.
+- TikTok has allowed advertisers in its automated Smart+ campaigns to see every possible combination before launch since January 21, 2026.
+- Amazon returns the page itself and leaves hosting and sharing to the software that asked for it.
+"Rather than needing to take screenshots or import in files to third party tools, you can share a single link directly with approvers," wrote Navah Hopkins, Microsoft's ads liaison, when the hub was announced.
+Origin and evolution
+Google launched its Ad Preview Tool in September 2006, according to Search Engine Land. It showed how an ad looked in the search results of a chosen place. On February 28, 2011 the company merged it with a separate diagnostic tool, so that one screen could show an ad or explain its absence.
+Social networks and new formats brought different needs. In August 2019 Facebook released a preview tool for playable ads, the small interactive games that advertise bigger ones. It checked the file for errors and confirmed that the button worked, even before the file was uploaded.
+Automated campaigns changed the question again from about 2021. With the platform choosing the combinations, a preview had to show a sample of what might run, and to a wider circle of people.
+Why it matters for marketing
+For companies in finance or health care, the preview is a compliance step. A disclosure that is present in the text but cut off on a phone screen may not count as a disclosure at all. For agencies it is the document on which a client says yes.
+Automation has raised the stakes. In June 2026 the outdoor retailer REI was criticised for an ad showing a bicycle with impossible parts. The photograph had come from a real shoot, and Meta's software altered it after it was uploaded. REI had been enrolled in the feature automatically. A check of the original photo would have shown nothing wrong. Meta's software kit can preview some single enhancements, such as animated images, but only for those who know to ask.
+Who answers for such changes is unsettled. Meta drafted terms in October 2026 that would have made advertisers solely responsible for what its AI does to their ads, and paused them on November 5.
+Limits and disputes
+A preview is a prediction, and platforms describe its accuracy in uneven terms. Microsoft's help page says that previews "reflect what your customers will see during ad delivery". The same documentation warns that "ads may differ from their previews as placements update".
+The larger problem is arithmetic. A responsive search ad, Google's standard text format, can be built from 15 headlines and four descriptions. Those 19 lines can form 32,760 different full-length ads. No client will read them all, so previews show examples, and the version that runs may be one that nobody saw.
+Other limits are practical:
+- Drafts. Amazon's new tool works only for ads that already exist, although an older Amazon call accepts unsaved ones.
+- Confidentiality. A public link can be forwarded, and it may reveal a product or a price before launch.
+- Context. A preview shows the ad and a sample page. It says nothing about which article or video the ad will appear beside.
+Commonly confused terms
+- Ad review is the check of an ad against a platform's rules. A perfect preview can belong to an ad that is later rejected. Amazon runs the two separately: since December 18, 2026 it has offered a review of an ad's text, images and links before the ad exists.
+- Ad libraries, such as those of Meta and Google, show the public ads that have run or are running. A preview is private and usually comes first.
+- Mock-ups are drawn by a designer to sell an idea. A preview is produced by the platform's own software from the real parts.
+- App previews are short videos on an app's page in Apple's App Store, a type of content and not a checking tool.
+Recent developments
+Amazon's preview tool for outside software carries the date December 17, 2026. It is an open beta, limited to display, online video and product ads bought through Amazon's demand-side platform, its software for buying ads on its own properties and elsewhere. Each request returns one ad.
+On YouTube, an older format is being trimmed. Links from the preview tool for the Masthead, the large ad at the top of its home page, can be imported with channel artwork only until December 31, 2026.
+Links that open without a login are meanwhile spreading. A Google product manager said in a video published on October 1, 2026 that shareable previews had recently reached Demand Gen, the company's campaign type for YouTube and its feeds.
+Timeline
+- September 2006: Google launches the Ad Preview Tool for search ads
+- February 28, 2011: Google merges the tool with its diagnostic tool
+- October 26, 2018: Google adds an audience filter to the Ad Preview and Diagnosis tool
+- August 2019: Facebook releases the Playable Preview Tool
+- February 22, 2024: Google adds shareable previews to Performance Max
+- March 31, 2024: Amazon improves the preview tool in its demand-side platform
+- August 7, 2024: Version 17.1 of the Google Ads API adds preview links that expire
+- January 21, 2026: TikTok announces full ad previews for Smart+ campaigns
+- July 28, 2026: Microsoft's Ad Preview Hub reaches Performance Max campaigns
+- November 5, 2026: Meta pauses terms that would have made advertisers responsible for its AI's changes to ads
+- December 17, 2026: Date of Amazon's release note for the ad previews API
+- December 31, 2026: Last day to import YouTube Masthead Preview Tool links with channel artwork
+Related PPC Land coverage
+- Amazon's new ad preview tool won't show an ad until it exists - How the December 2026 beta works, step by step, and what it leaves out.
+- Microsoft Performance Max campaigns gain ad previews across 3 publishers - The Ad Preview Hub and its 30-day links.
+- Google's Performance Max gets a Gemini Boost - The first preview link that opens without a Google Ads account.
+- Google Ads API v17_1 release brings new features for advertisers - Preview links with an expiry date for software.
+- Ad Preview on Google Ads now has a filter by audience - The 2018 change to the search preview tool.
+- TikTok just made its Smart+ automation actually usable for advertisers - Previews of every combination in automated campaigns.
+- Facebook launches a Playable Preview Tool to validate assets used in Playable Ads - A 2019 tool for interactive ads.
+- REI's AI bike ad fiasco reveals a Meta auto-enrollment setting brands missed - An ad that changed after it was uploaded.
+- Meta makes advertisers solely responsible for its AI ad edits from Oct 30 - The draft terms on AI changes.
+- Meta halts its Nov 20 terms that would let it crawl business websites - The pause of those terms.
+- Amazon's ad API now reviews ads before they exist, then forgets in an hour - Policy review of an ad's parts, a separate step from preview.
+- Google PM calls $100 a day the floor for a Demand Gen campaign - Shareable previews in Demand Gen.
+- YouTube's top TV ad slot now fits up to six videos for the price of one - The Masthead Preview Tool deadline.
+- Responsive search ads - Why one ad can have thousands of versions.
+- Click-through rate - The measure that searching for one's own ad distorts.
+- Demand-side platform - The type of software to which Amazon's tool belongs.
+Summary
+Who: Advertisers, agencies, designers and lawyers look at previews. Google, Meta, Microsoft, Amazon, TikTok and other platforms produce them.
+What: A simulated view of an ad in its placement, or a simulated search that shows whether an ad appears.
+When: Google's search version dates from September 2006. Shareable links for automated campaigns arrived from 2024, and Amazon's version for outside software is dated December 17, 202

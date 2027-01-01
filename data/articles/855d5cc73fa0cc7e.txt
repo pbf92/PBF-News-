@@ -1,0 +1,80 @@
+URL: https://ppc.land/generative-ai/
+TITLE: Generative AI
+OUTLET: PPC Land
+
+Generative AI is the family of artificial intelligence systems that create new material, such as text, images, audio, video or software code, rather than sorting or scoring material that already exists. Each system learns the statistical patterns of a large body of examples and produces fresh outputs that fit them, usually in response to a written instruction. Merriam-Webster defines it as AI that "produces new content, such as images or text, in response to a user's prompt", and dates the phrase's first known use to 1993. It exists because one model can now draft copy or render a product video in seconds, work that once needed a production budget.
+The label is an umbrella: ChatGPT, Midjourney, Google's Veo and GitHub Copilot all qualify, despite different designs and media.
+What the category covers
+Five output types account for most commercial use.
+- Text. Chat assistants, headlines and summaries, built on a large language model (LLM).
+- Images. Text-to-image tools and editors that extend a frame or place a product in a new scene.
+- Audio. Synthetic voice, dubbing and music.
+- Video. Clips generated from text or animated from a still image.
+- Code. Programming assistants that complete or write software.
+Models handling several at once are called multimodal.
+How it differs from predictive AI
+A generative model learns how the data itself is distributed, so it can produce new examples. A discriminative model learns only the boundary between categories, so it can label an example but cannot create one. Andrew Ng and Michael Jordan compared the two approaches in a 2001 paper presented at the NIPS conference, using naive Bayes as the generative case and logistic regression as the discriminative one.
+In marketing, the discriminative side usually goes by predictive AI. It estimates a number: the probability that a click converts, the likely lifetime value of a customer, or the right bid for an impression. Smart Bidding and lookalike audiences are predictive. A generative system outputs an asset. Many ad products chain the two: a generative model writes headline variants and a predictive model picks one per auction.
+How generative models work
+Three design families dominate, and the mechanics differ.
+Autoregressive transformers produce text and code one fragment at a time. Each step predicts the next token, samples it and repeats; the LLM explainer covers this, and the running cost known as inference.
+Diffusion models dominate images and video. Trained to reverse the gradual addition of random noise to pictures, the model starts from pure noise and removes it over many steps, typically 20 to 50, steered by a text encoder that converts the prompt into numbers. Working on a compressed image representation made this affordable from 2022.
+Generative adversarial networks (GANs) set two networks against each other. A generator produces samples and a discriminator tries to tell them from real data, and each improves by beating the other.
+Three consequences follow. Output is probabilistic: the same prompt usually returns a different result each time. Output is ungrounded unless the product fetches source material, so text models can state falsehoods fluently, the failure known as hallucination. And output can be marked: Google's SynthID embeds an invisible watermark, and the C2PA Content Credentials standard attaches signed metadata on how a file was made.
+Where it sits in advertising
+Generative AI operates upstream of the auction, at the creative stage. On the buy side, platforms build it into campaign setup. Google Ads added Gemini-written long headlines and sitelinks to Performance Max on February 22, 2024. Google released the Nano Banana Pro image model on November 20, 2025, and routed it into Asset Studio for Performance Max and Demand Gen creative. From September 1, 2026, Search campaigns using automatically created assets are converted to AI Max, which generates or pulls ad copy per query.
+Meta reported in April 2026 that more than 8 million advertisers used at least one of its AI creative tools, up from 4 million at the end of 2024. TikTok raised the maximum length of Symphony's AI-generated video ads from 15 to 30 seconds on August 3, 2026, with the Seedance 2.5 model. Vendors add software that acts as a creative agent.
+On the sell side, the effect runs through content and traffic. Search engines now answer queries directly. A randomised field experiment by Saharsh Agarwal and Ananya Sen found that outbound organic clicks fell 39.8% when a Google AI Overview appeared, across 68,089 searches by 1,065 users in early 2026.
+Origin and evolution
+The modern era has four milestones.
+The first came in December 2013, when Diederik Kingma and Max Welling described the variational autoencoder, followed on June 10, 2014 by the GAN paper from Ian Goodfellow and seven co-authors. The second was the transformer, published by Google researchers in June 2017, which made very large text models practical to train; GPT-3 followed in May 2020.
+The third was diffusion. Jonathan Ho, Ajay Jain and Pieter Abbeel's denoising diffusion paper of June 2020, and the latent diffusion work from Robin Rombach and colleagues in December 2021, set up the 2022 image boom. OpenAI unveiled DALL-E on January 5, 2021, and Stability AI released Stable Diffusion with downloadable weights on August 22, 2022.
+The fourth was mass adoption. ChatGPT launched on November 30, 2022 and reached an estimated 100 million monthly users by January 2023, according to a UBS analysis reported by Reuters. A McKinsey Global Institute report on June 14, 2023 estimated the technology could add $2.6 trillion to $4.4 trillion a year across 63 use cases, with marketing and sales among the four functions holding about 75% of the value.
+Regulation followed: the EU AI Act entered into force on August 1, 2024.
+Why it matters for marketers
+A brand that once produced a handful of variants per campaign can now produce hundreds, and platforms increasingly generate them unasked. The work shifts from making assets to reviewing them, often without reporting on which version ran.
+Disclosure has become a cost line. Google rolled out an AI label setting across Google Ads, Display & Video 360, Campaign Manager 360, Merchant Center and Ads Editor in July 2026, with visible overlays for campaigns targeting the EU, India and New York. By late December the labels covered eight jurisdictions, Pennsylvania and Türkiye included. Under Article 50, providers must machine-mark generated output and deployers must disclose deep fakes, with fines of up to EUR 15 million or 3% of worldwide turnover. An NYU Stern study cited by the IAB found that disclosing generative AI use cut an ad's click-through rate by 31.5%.
+Limitations and disputes
+Training data remains the largest legal question. Anthropic agreed a $1.5 billion settlement over pirated books, while a separate judge found for Meta on fair use. On September 16, 2026, the Ninth Circuit upheld dismissal of a DMCA claim against GitHub Copilot, while noting evidence of verbatim reproduction, known as regurgitation. Europe is divided too: a UK appeal court ruled in December 2026 that Stable Diffusion holds no copies of Getty's pictures, a week before Germany's top civil court asked EU judges whether building the LAION image dataset was lawful.
+Quality is a second dispute. Cheap, high-volume generated content built for ad revenue, labelled AI slop, has become a brand-safety category; an Integral Ad Science survey of 290 US media experts found 53% named adjacency to AI content a top 2026 challenge. Sameness is a third. At Cannes Lions 2026, Snap and LinkedIn executives warned that shared models pull ads towards an average.
+Trust is contested in the data. IAB research with Sonata Insights found 39% of Gen Z consumers felt negative about AI ads, against 20% of Millennials. PPC Land's headline described that as Gen Z trust "plummeting 19 points", but the underlying figures show a gap between generations at one point in time, not a decline. Misuse of synthetic likenesses is covered in the deepfake explainer.
+Not the same as
+- LLM. A large language model is one kind of generative model, specialised for text. Image and video diffusion models are generative AI but not LLMs.
+- Predictive AI. Bidding, scoring and audience models estimate probabilities. They are AI, but they do not produce content.
+- Agentic AI. An agent plans and takes actions, such as calling tools or buying media. It usually contains a generative model, but the defining feature is autonomy, not output.
+- Generative engine optimization. GEO is an SEO practice aimed at visibility inside AI answers, not a kind of AI.
+Recent developments
+Volume is the clearest change. Google said Gemini helped advertisers make more than 1.5 billion campaign assets in the third quarter of 2026, over seven times the figure a year earlier, though it did not define an asset or say how many ran.
+Platforms also began editing live ads by default. In late October OpenAI switched on creative enhancements for self-serve ChatGPT campaigns, which rewrite headlines, translate copy and resize images. Meta's revised Commercial Terms, effective October 30, make advertisers solely responsible for changes its AI features make, including features Meta switches on itself, according to Adweek.
+Marking rules tightened in parallel. The transition for generative systems already on the EU market ended on December 2, 2026. On December 10 Google said its SynthID Detector would read C2PA provenance data as well as its own watermark. A US House bill, the REVEAL Act, followed on December 16 and would require invisible tags on AI-made images, video and audio. Etsy, meanwhile, will make sellers show one unaltered photo in every listing. As of December 2026, the open questions concern disclosure, liability and measurement rather than capability.
+Timeline
+- 1993 - Earliest known use of the phrase "generative AI", according to Merriam-Webster.
+- 2001 - Andrew Ng and Michael Jordan compare generative and discriminative classifiers at NIPS.
+- December 2013 - Kingma and Welling describe the variational autoencoder.
+- June 10, 2014 - Goodfellow and co-authors publish "Generative Adversarial Nets".
+- June 2017 - Google researchers introduce the transformer.
+- February 2019 - OpenAI announces GPT-2.
+- May 28, 2020 - OpenAI describes GPT-3.
+- June 2020 - Ho, Jain and Abbeel publish denoising diffusion probabilistic models.
+- January 5, 2021 - OpenAI unveils DALL-E.
+- December 2021 - Rombach and colleagues publish latent diffusion.
+- April 2022 - OpenAI announces DALL-E 2.
+- July 2022 - Midjourney opens its public beta.
+- August 22, 2022 - Stability AI releases Stable Diffusion.
+- November 30, 2022 - ChatGPT launches.
+- January 2023 - ChatGPT reaches an estimated 100 million monthly users.
+- June 14, 2023 - McKinsey estimates $2.6 trillion to $4.4 trillion in annual value.
+- February 15, 2024 - OpenAI previews Sora.
+- February 22, 2024 - Google Ads adds Gemini text generation to Performance Max.
+- August 1, 2024 - The EU AI Act enters into force.
+- November 20, 2025 - Google announces Nano Banana Pro.
+- January 15, 2026 - IAB releases version 1 of its AI disclosure framework.
+- April 29, 2026 - Meta reports more than 8 million advertisers using its AI creative tools.
+- July 2026 - Google rolls out AI labels across five ad products.
+- August 2, 2026 - EU AI Act Article 50 transparency obligations apply.
+- August 3, 2026 - TikTok Symphony extends AI video to 30 seconds.
+- August 18, 2026 - IAB publishes version 2 of its disclosure framework.
+- September 1, 2026 - Google begins auto-upgrading Search campaigns to AI Max.
+- September 16, 2026 - Ninth Circuit rules in Doe v. GitHub.
+- October 22, 2026 - Etsy announces it will require one unaltered photo of the actual item in every listing, with no effective date given.
+- October 29-30, 2026 - ChatGPT ads creative enhancements switch on by default (OpenAI's help page and email give

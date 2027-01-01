@@ -1,0 +1,77 @@
+URL: https://ppc.land/conversational-checkout/
+TITLE: Conversational checkout
+OUTLET: PPC Land
+
+Conversational checkout is the completion of a purchase within a conversation. The shopper asks for something in a messaging app, a shop's chat window or an artificial intelligence (AI) assistant, settles the details in the same exchange, and pays without opening a separate checkout page. It exists because the last steps of an online order - forms, passwords, card numbers - are where many purchases are abandoned, and because people who are already talking to a machine about what to buy may prefer to tell it to go ahead.
+Discussing products in a chat is common. Paying there is still rare. The most prominent attempt, inside ChatGPT, lasted less than six months.
+What happens in the conversation
+A normal checkout is a form with a fixed order. A conversational one has to collect the same facts from loose sentences. The usual sequence has six steps.
+- Selection. The shopper settles on an item, including size and colour. The software must match this to one exact stock number.
+- Basket. A record of the order is opened on the merchant's system, with a price, tax and delivery options.
+- Details. Name, address and delivery choice are taken from a stored profile or asked for one at a time.
+- Confirmation. The full total is shown. This is normally a card with a button and not a line of text, since "yes, that sounds good" is weak evidence of consent.
+- Payment. A stored card or wallet is charged by means of a token, a substitute number that is useless elsewhere.
+- Receipt. The order number and later delivery notices return to the same thread.
+The Agentic Commerce Protocol, published by OpenAI and the payments company Stripe, shows what this looks like in software. The merchant hosts five operations: create a session, update it, retrieve it, complete it and cancel it. After every message the merchant sends back the whole state of the basket, and the assistant is expected to display those figures and not to calculate its own. A payment token is limited to one shop, one basket, a maximum amount and an expiry time.
+An example shows where the work lies. A shopper writes, "Get me the grey one in a medium, but only if it's here by Friday." The assistant has to resolve "the grey one" from earlier messages, check that a medium is in stock, ask the merchant for delivery options to the stored address, and compare the dates. If standard delivery arrives on Saturday and express costs $9 more, it has to say so and wait. A form would have shown all of this at once. A chat has to decide what is worth mentioning.
+Who handles what
+Three arrangements are in use.
+The shop's own chat. A retailer's assistant sits on its website or app and uses the existing payment system. The software company VTEX sells this under the name Conversational Checkout, letting shoppers complete a purchase without leaving its assistant.
+A messaging app. The conversation takes place on WhatsApp or a similar service, and the merchant or a payment partner collects the money.
+An outside AI assistant. The assistant supplies the conversation and often the stored card. The shop remains the merchant of record, the legal seller responsible for tax, delivery and refunds. Microsoft introduced this in Copilot with PayPal, Shopify and Stripe, and Google did so in Gemini, where Target and Walmart were early partners.
+Fees follow the same division. OpenAI charged merchants what it called a small fee on completed purchases in its first version and did not publish the rate. Google has listed no charge for checkout in its assistant.
+In the third arrangement the assistant sees what was asked and the shop sees what was ordered. Each side holds half of the record.
+Origin and evolution
+The idea was named before the technology was ready. Chris Messina, then at Uber, popularised "conversational commerce" in essays that included one titled 2016 will be the year of conversational commerce. On September 12, 2016 Facebook let bots in Messenger take payments without sending people to a website. The bots followed scripts and broke down when a customer said something unexpected.
+Messaging succeeded first where one app already did everything. On August 29, 2022 Meta and India's JioMart opened what they called the first end-to-end shopping service on WhatsApp, covering groceries from browsing to payment.
+Language models brought the idea back. OpenAI opened Instant Checkout in ChatGPT on September 29, 2025, beginning with US sellers on Etsy. Google launched its Universal Commerce Protocol on January 11, 2026. Then the results came in.
+The Walmart test
+Walmart put about 200,000 products into ChatGPT's checkout. Purchases completed inside the chat converted at about a third of the rate of those where the shopper clicked through to Walmart's site. Daniel Danker, the executive vice-president in charge of product and design, pointed to a practical worry. Shoppers buying one item at a time feared they would "receive five boxes" instead of one order.
+OpenAI closed the feature in March 2026. Walmart replaced it with its own assistant, Sparky, running inside ChatGPT, where the basket is shared with its website and app. The conversation stayed and the checkout went back to the shop.
+The experiment had a brighter side. Walmart said ChatGPT brought it new customers at roughly twice the rate of search engines.
+Why it matters for marketers
+A checkout page does more than take money. It offers a matching belt, asks for an email address, shows a loyalty scheme and records which advertisement led to the sale. In a chat run by someone else, those moments belong to the assistant or disappear. Tags on the retailer's site never load.
+It also shortens the distance between a recommendation and a sale, which makes the recommendation more valuable. A product that is not named in the conversation cannot be bought in it.
+Demand is easy to overstate. SparkToro found that only 6.9% of Americans' ChatGPT conversations showed an intention to buy. In a Salesforce survey of more than 2,500 shoppers, 76% were not interested in having an AI agent purchase for them.
+Limitations and disputes
+Baskets. Chats handle one item well and a weekly shop badly. Early versions allowed single items only.
+Consent. A sentence can be ambiguous, and an assistant can misread it. Who pays for a wrong order depends on what the shopper saw before confirming. Mastercard and Google proposed a system called Verifiable Intent in March 2026 to keep proof of what was authorised.
+After the sale. Returns, exchanges and tax settings lie outside the main protocols, so the shopper who bought in a chat may have to complain on a website.
+Fraud. The usual signs of a stolen card, such as an odd device or unusual browsing, are missing when software places the order.
+Claims without figures. Platforms argue that fewer steps bring more sales. Walmart's is the best-known public comparison, and it showed the opposite. No assistant has released conversion data for its current version.
+How it differs from adjacent terms
+- Native checkout means buying inside any platform without visiting the shop, including through a button on a search page or a video. Conversational checkout is the version that takes place in a dialogue.
+- Conversational commerce is the wider practice of selling through chat, whether or not payment happens there.
+- Agentic checkout is a purchase that software completes for a person, perhaps hours later when a price falls. The shopper may not be present.
+- Chat support answers questions around an order and takes no payment.
+Recent developments
+The emphasis has moved from checkouts built into a chat to assistants that can pay anywhere. Meta launched its Muse agent on September 8, 2026, buying from within WhatsApp in the US with a one-time card for each order. Muse can shop at Walmart as well, although Walmart picks the products. In November OpenAI gave its agents a wallet that conceals the real card number and works on ordinary websites.
+Both approaches leave the merchant's checkout in place and send software through it. The amounts remain unknown. Stripe said that spending through its agent wallets on Black Friday beat a record set two days earlier by 36%, and gave no total in dollars. The conversation has become a common place to choose. It has yet to prove itself as the place to pay.
+Timeline
+- January 2016 - Chris Messina predicts a year of conversational commerce.
+- September 12, 2016 - Facebook Messenger allows bots to accept payments.
+- August 29, 2022 - JioMart and Meta open grocery shopping from start to finish on WhatsApp.
+- September 29, 2025 - OpenAI and Stripe launch Instant Checkout in ChatGPT.
+- January 11, 2026 - Google launches the Universal Commerce Protocol, with checkout in Gemini.
+- March 18, 2026 - Walmart's results from ChatGPT are published.
+- March 2026 - OpenAI closes Instant Checkout, and Sparky starts running inside ChatGPT.
+- September 8, 2026 - Meta's Muse begins buying inside WhatsApp in the US.
+- November 13, 2026 - OpenAI introduces ChatGPT Wallet.
+Related PPC Land coverage
+- Walmart's ChatGPT checkout flopped. Here's what comes next - The clearest public data on buying inside a chat.
+- OpenAI launches Instant Checkout for ChatGPT with Stripe partnership - How the first version worked.
+- Microsoft launches checkout inside Copilot as AI commerce battle intensifies - The equivalent in Copilot.
+- Target and Walmart bring checkout directly into Google's AI assistant - Checkout in Gemini.
+- Google brings UCP checkout out of AI Mode into main search results - The same payment flow without a conversation.
+- Meta puts an AI agent that buys things inside WhatsApp, US only - An assistant that orders with one-time cards.
+- Meta's Muse AI can now shop at Walmart, but Walmart picks the products - The division of control between assistant and shop.
+- OpenAI hands its AI agents a wallet without the real card number in it - Payment on ordinary websites by software.
+- Black Friday AI agent spending on Stripe's Link beat the old record by 36% - Growth without a published base.
+- Only 6.9% of Americans' ChatGPT chats show intent to buy, SparkToro finds - How often shopping comes up at all.
+- 76% of shoppers don't want AI agents buying for them, Salesforce finds - Attitudes towards delegated purchases.
+Summary
+Who. Shoppers, merchants and the companies that run the conversation, among them OpenAI, Google, Microsoft and Meta. Payment firms such as Stripe and PayPal move the money.
+What. Conversational checkout is ordering and paying within a chat, with the shop usually remaining the legal seller.
+When. Bots could take payments in Messenger from 2016. AI assistants added the function from September 2025, and ChatGPT's version closed in March 2026.
+Where. It is found in messaging apps, in chat windows on shop websites and inside AI assistants.
+Why. It promises fewer steps between a decision and a purchase. The best-known public test found fewer completed sales, which has pushed payment back towards the merchant.
