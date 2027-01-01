@@ -1,0 +1,47 @@
+URL: https://www.androidpolice.com/gemini-live-background-tasks/
+TITLE: I wanted an assistant I didn't have to explain things to twice; Gemini Live came close
+OUTLET: Android Police
+
+Everyone wants a personal assistant until they realize they'll have to explain every errand twice.
+That's how phone assistants have always felt to me. You ask for one thing, wait, then ask for the next, keeping your eyes on the screen the whole time.
+But as of December 14, Google's personal assistant can run multistep tasks in the background across connected apps, and it keeps working after the screen goes dark.
+So this week I tested whether Gemini Live could be the assistant you brief once and leave it alone. Here's how things went.
+You need the right account in the right country
+Free, but with a few strings attached
+The upgrade is free and works on both Android and iOS in more than 70 languages and dialects.
+However, background tasks aren't available in the European Economic Area, the UK, Switzerland, and Nigeria.
+You need a personal Google account; it doesn't work with a business or school account.
+You also have to be at least 18. Gemini's History setting must be on, and the apps you want it to use must be connected.
+Background web errands run on Google Cloud, on dedicated infrastructure called the Agent Compute Engine.
+The service is free with a quota. Tasks count toward Gemini's compute-based usage limits, which refresh every five hours until you hit a weekly cap.
+I did all of my errands in one go
+Prompts you can copy
+Background tasks work with Gmail, Calendar, Drive, Docs, Sheets, and the open web.
+My first prompt tested whether Gemini could cross-reference my data without hand-holding.
+                        Search my Gmail for the flight confirmation from Jetstar for next week, check my Calendar to see if there are any meeting conflicts on the morning of the flight, and start a new document in Docs with a packing list for the Tasmania trip.
+I also mixed in some local web research with some formatting I didn't want to babysit.
+                        Also, find three highly rated and must-visit cafés in Melbourne on Thursday, and put their names, addresses, and walking distances into a new Google Sheet.
+After the screen goes dark, Gemini keeps working on the request. You can follow along in the Gemini app's new Activity panel.
+With the screen locked, the phone stayed silent until the work was done. Then a standard notification popped up on the lock screen. Tapping it opened the chat thread, where my new Docs and Sheets files were waiting for review.
+Both errands came back right. To be fair, I wasn't stress-testing it, and most AI agents can handle requests like these. Still, it was nice to see Gemini pull it off while the phone sat in my pocket.
+Nothing goes out without your say-so
+One tap or a voice confirmation
+Giving an assistant free rein over your main inbox is a security risk. Google has built the system to pause and wait for a human before doing anything consequential.
+On my walk, I asked Gemini to draft a reply to a contractor and send it. The draft was spot on, but it didn't go out.
+The task paused in the Activity panel. Gemini is designed to ask before it sends an email, edits a shared document, or updates a calendar invite.
+You can usually approve by voice or with a tap, but some actions need the tap.
+Anything touching money gets the same treatment. Gemini is designed to get your confirmation or pre-approval before it buys anything.
+On a locked phone, that meant pulling it out, unlocking it, and tapping approve myself. The idea is that the software can't go rogue and buy something you didn't want or fire off a bad email to a colleague.
+If you have routine errands you trust completely, an Always allow option skips the pause for some of them. Sensitive actions like sending email still need your okay.
+What about prompt injection?
+Google's answer comes in layers
+Google says it guards against mistakes and abuse with a defense-in-depth security setup.
+To stop prompt injection, safety classifiers check search results and web pages before the planner reads them. The Policy Guardian checks shell commands and scripts before they run and blocks destructive actions.
+Fixed rules for outbound links work with Google Safe Browsing to limit which URLs the agent can open. That helps keep an untrusted site from siphoning off your private data.
+Background web work runs in hardware-isolated microVMs on the Agent Compute Engine, walled off from other users, with storage that sticks around. No long-lived credentials are stored inside that sandbox.
+In the US, Google Password Manager on Android and the web can fill in logins on sites you approve without showing the model your password. Otherwise, you take over and sign in yourself.
+And again, when an action is consequential, an Action Safety Agent pauses and asks you to confirm.
+Hand over the boring work
+Errands worth handing off are the ones where the information is scattered across apps. Checking a flight against my calendar and starting a packing list in one breath was nice.
+It kept everything tidy in my test, but I'd still skim anything before sharing it. Keep client emails and final purchases manual for now. Even when the draft is spot on.
+Give it the tedious research and scheduling lookups, and you can keep walking while the work gets done in the cloud.

@@ -1,0 +1,137 @@
+URL: https://shattered.io/ps6-handheld-amd-driver-leak-scanner-python-12-steps/
+TITLE: PS6 Handheld Leak: Scan AMD Code in 12 Steps, 60 Min
+OUTLET: shattered.io
+
+Two AMD GPU entries called ATLite1 (with a B0 tag) and ATLite3 lit up the latest round of PS6 handheld talk on December 29 and 30. Notebookcheck’s December 30 coverage describes AMD chips that may be PS6 console and handheld parts, and the strings reportedly sit in AMD driver files. Neither Sony nor AMD has confirmed that reading, and Sony has not announced a PS6 handheld, its specs, its price or its release date.
+A driver string is something you can check yourself. You can clone the public repositories, search them, read the commit history, and see who wrote a line and when. litewatch is a small Python tool that does exactly that. It greps AMD GPU code for the codenames you list, traces the first commit that mentions each one, scores how solid the evidence looks, and tells you what changed since the last run. It works alongside a claim checker for Sony’s own pages, which covers the other half of the job: what the company has actually said.
+Plan on about 60 minutes. You need Python 3.11 or newer and a recent Git. No paid accounts, no API keys, and no leaked material. Every input is a public repository, and the scanner never writes to any of them.
+What the PS6 Handheld Leak Claims, and What It Cannot Prove
+Start by separating three layers, because the coverage blurs them. The first layer is confirmed fact from Sony. The second is a reported observation, such as a string in a driver. The third is interpretation, where commentators decide the string belongs to a console or a handheld. The scanner you are about to build only ever touches the second layer. It can tell you whether a string exists, where it lives, and who committed it. It cannot tell you whose product it is.
+The reporting itself is cautious in places. Wccftech’s write-up frames a B0 revision as the kind of step that usually follows a first physical version of a chip, which is an inference about silicon maturity rather than a statement about Sony. TBreak’s PS6 explainer takes the more useful approach of sorting what Sony has said from what is rumour. Both treat the driver clue as a hint, not a launch plan.
+Timing guesses vary widely. HandheldQuest’s roundup of 2027 handhelds notes that outside estimates differ, with PC Gamer guessing late 2027 at the earliest and the leaker KeplerL2 pointing to 2028. None of that comes from Sony. If you want a running log of how those claims shift week to week, the PS6 rumor tracker project handles the feed side, and the PS6 handheld rumors versus Switch 2, Steam Deck and ROG Ally X20 comparison puts the rumored device next to hardware you can buy today.
+Here is the idea that shapes the whole build. Public GPU enablement code can mention a codename long before a product exists, and a codename can map to a PC part, a workstation part, an embedded part or a custom part for a customer. A string like ATLite3 therefore sets a ceiling on what you can say. You can say a codename appears in public AMD enablement code. You cannot say a console exists, who will sell it, or what it costs. litewatch bakes that ceiling into every report it prints, so the output cannot be quoted as more than it is.
+Why scan at all if the press already did? Because secondhand coverage drifts. Two outlets can quote the same string with different tags, one says ATLite1 B0 and another says only ATLite, and you cannot tell whether the difference is a typo or new information. A scanner gives you the file, the commit, the date and the author domain in one table. When the next batch of codenames shows up, you add one line to a config file and rerun.
+Prerequisites and Versions for the Scanner
+The project has no third-party runtime dependencies. It uses the standard library plus the git command line. I ran everything below on Linux with the versions in the table. The same commands should work on macOS and on Windows through Git Bash or WSL, though I did not test those.
+Three public repositories make a sensible starting watchlist. The reports describe the entries only as being in AMD driver files and RDNA 5 drivers, and they do not say which repository holds them, so casting a net across the layers of the Linux graphics stack is the safe move. The kernel’s AMD GPU driver is one layer, Mesa’s AMD code is the userspace layer, and the AMDGPU backend inside LLVM is the compiler layer. New silicon often shows up in more than one of them, which is exactly the cross-repository signal the scorer rewards later.
+Be clear about what stays out of scope. Do not feed this tool leaked firmware, dumped files or anything behind a login. Public commit history is enough to answer the questions that matter here, and it keeps the project on solid legal and ethical ground. If your real interest is measuring hardware for handheld-class power budgets instead of chasing codenames, the PS6 handheld specs benchmark tutorial covers that side with your own rig.
+Finally, pick your own time horizon. The config in Step 2 carries a since date, which limits how far back the history search looks. Starting at the beginning of 2026 keeps the first run quick, and you can push the date back later if the early scans come up empty.
+Steps 1 to 3: Workspace, Watchlist and Clones
+Step 1: Create the project workspace
+Make a folder, a virtual environment and the package skeleton. The only package you install is pytest.
+mkdir litewatch && cd litewatch
+python3 -m venv .venv
+source .venv/bin/activate        # Windows Git Bash: source .venv/Scripts/activate
+python -m pip install pytest
+mkdir -p litewatch tests
+touch litewatch/__init__.py
+Confirm the interpreter before you go further, because tomllib exists only from Python 3.11. Run python –version and expect 3.11 or higher. An older interpreter fails later with a confusing import error, so it pays to check now.
+Step 2: Write the watchlist config
+All behavior lives in one TOML file. The patterns list holds regular expressions, the since field bounds the history search, vendor_domains lists the email domains that count as the chip vendor’s own engineers, and each repo block names a clone URL and the paths to search. Create watch.toml in the project root.
+[watch]
+patterns = ["ATLite[0-9]*"]
+since = "2026-01-01"
+vendor_domains = ["amd.com"]
+workdir = "work"
+db = "state/litewatch.db"
+[[repo]]
+name = "linux"
+url = "https://github.com/torvalds/linux.git"
+paths = ["drivers/gpu/drm/amd"]
+[[repo]]
+name = "mesa"
+url = "https://gitlab.freedesktop.org/mesa/mesa.git"
+paths = ["src/amd"]
+[[repo]]
+name = "llvm"
+url = "https://github.com/llvm/llvm-project.git"
+paths = ["llvm/lib/Target/AMDGPU"]
+The pattern ATLite[0-9]* catches ATLite, ATLite1, ATLite3 and any later numbered sibling in one pass. Keep patterns narrow. A bare word like Lite appears in thousands of unrelated places, and Pitfall 2 below shows what that does to your signal. Now the loader that turns the file into typed objects, saved as litewatch/config.py.
+import tomllib
+from dataclasses import dataclass
+from pathlib import Path
+@dataclass(frozen=True)
+class Repo:
+    name: str
+    url: str
+    paths: tuple
+@dataclass(frozen=True)
+class Config:
+    patterns: tuple
+    since: str
+    vendor_domains: tuple
+    workdir: Path
+    db: Path
+    repos: tuple
+def load(path="watch.toml"):
+    raw = tomllib.loads(Path(path).read_text())
+    w = raw["watch"]
+    repos = tuple(
+        Repo(r["name"], r["url"], tuple(r["paths"])) for r in raw["repo"]
+    )
+    return Config(
+        patterns=tuple(w["patterns"]),
+        since=w["since"],
+        vendor_domains=tuple(w["vendor_domains"]),
+        workdir=Path(w["workdir"]),
+        db=Path(w["db"]),
+        repos=repos,
+    )
+Step 3: Clone the repositories without downloading everything
+A full clone of the Linux kernel is heavy, and you only need one directory of it. The trick is a blobless partial clone. Git downloads the full commit and tree graph up front and fetches file contents only when a command needs them. Because you run git grep against a tree and a pickaxe log against one path, Git pulls just the blobs under your watched paths. Save this as litewatch/gitops.py.
+import subprocess
+def git(*args, cwd=None):
+    r = subprocess.run(
+        ["git", *args], cwd=cwd, capture_output=True, text=True, check=False
+    )
+    if r.returncode not in (0, 1):  # git grep exits 1 when nothing matches
+        raise RuntimeError(f"git {' '.join(args)} failed: {r.stderr.strip()}")
+    return r.stdout
+def ensure_clone(repo, workdir):
+    dest = workdir / repo.name
+    if dest.exists():
+        git("fetch", "--quiet", "origin", cwd=dest)
+        git("reset", "--soft", "FETCH_HEAD", cwd=dest)
+    else:
+        workdir.mkdir(parents=True, exist_ok=True)
+        git("clone", "--quiet", "--filter=blob:none", "--no-checkout",
+            repo.url, str(dest))
+    return dest
+Two details deserve a second look. The git helper accepts exit code 1 as success because git grep returns 1 when nothing matches, and a clean no-match must not crash the run. The second detail is the update path. On later runs the function fetches and moves the branch pointer with a soft reset, so there is no working tree to merge and nothing that can conflict. The clone also skips the checkout entirely, which saves disk space.
+You can try the clone logic by hand before wiring the rest. Run this and expect no output, since the quiet flag suppresses progress.
+git clone --quiet --filter=blob:none --no-checkout https://gitlab.freedesktop.org/mesa/mesa.git work/mesa
+git -C work/mesa rev-parse --short HEAD
+The second command prints a short commit hash, which proves the clone has a usable HEAD. If it errors, jump to the troubleshooting table.
+Steps 4 to 6: Scan HEAD, Trace History and Store Snapshots
+Step 4: Search the current tree with git grep
+git grep can search a commit directly, which means the scanner never needs a checked-out working tree. Pass HEAD as the revision and the output lines carry a HEAD: prefix, then the path, the line number and the matching text. The flags matter. The -n flag adds line numbers, -I skips binary files, -i ignores case because codenames show up as ATLITE in macros and atlite in string tables, and -E enables extended regular expressions so your config patterns work as written.
+$ git -C work/linux grep -n -I -i -E -e 'ATLite[0-9]*' HEAD -- drivers/gpu/drm/amd
+HEAD:drivers/gpu/drm/amd/amdgpu/ids.h:1:#define ASIC_ATLITE1_B0 1
+HEAD:drivers/gpu/drm/amd/amdgpu/ids.h:2:// ATLite3 placeholder
+That output comes from a two-repository toy setup I built for this walkthrough, not from AMD’s real code. The toy mimics the shape of real hits so you can verify your own install before pointing it at the live repositories. Now wrap the command in Python and turn each line into a Hit record. Save this as litewatch/scan.py.
+import re
+from dataclasses import dataclass
+from .gitops import git
+@dataclass(frozen=True)
+class Hit:
+    repo: str
+    path: str
+    line: int
+    text: str
+    token: str
+def grep_head(repo, repo_dir, patterns):
+    rx = "|".join(patterns)
+    out = git("grep", "-n", "-I", "-i", "-E", "-e", rx, "HEAD", "--",
+              *repo.paths, cwd=repo_dir)
+    token_rx = re.compile(rx, re.IGNORECASE)
+    hits = []
+    for raw in out.splitlines():
+        _, path, line, text = raw.split(":", 3)
+        m = token_rx.search(text)
+        if m:
+            hits.append(Hit(repo.name, path, int(line), text.strip()[:200],
+                            m.group(0).upper()))
+    return hits
+The split on the first three colons gives you four fields, and the text field keeps any colons that follow. The tool upper-cases the matched token so ATLite3 and ATLITE3 collapse into one key, which matters when you count files and repositories later.
+Step 5: Find the first commit that mentions each token
+Knowing a string exists today is half the story. When it first appeared and who wrote it carries more weight. Git’s pickaxe option does this. The -S flag lists commits where the number of occurrences of a string changed, and with –pickaxe-regex the string is treated as a pattern. A
