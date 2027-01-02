@@ -1,0 +1,9 @@
+URL: https://www.iclarified.com/104865/anthropic-says-it-mistakenly-shared-claude-chat-titles-with-sift
+TITLE: Anthropic Says It Mistakenly Shared Claude Chat Titles With Sift
+OUTLET: iClarified
+
+Anthropic says it mistakenly sent Claude chat, project, and artifact titles to Sift, a vendor it uses to detect fraud and fake accounts. In its disclosure, the company said some titles could contain the exact words of a user's prompt. It also shared mobile location data in limited cases.
+The title sharing affected every plan on Claude's website and desktop app from June 2024 through December 2026, including Team and Enterprise. It also affected Claude Code and Claude Duet on the web and desktop during shorter periods. Anthropic says full conversations were never shared with Sift.
+Some page addresses could also contain part of a prompt, such as when a user opened a link that prefilled a message. Mobile location data may have been collected from users who granted Claude location access on app versions released from September 2025 through July 2026.
+The disclosure follows Anthropic's removal of a device scanner from Claude Desktop after a developer publicized what it could check. Anthropic says it is fixing the data sharing and working with Sift to delete the records. Sift told the company it doesn't use chat titles to train its models.
+Anthropic recommends updating Claude on iPhone or Android to version 1.260709 or later, refreshing open Claude or Claude Duet browser tabs, and restarting Claude Desktop. The company says it is also auditing the data it shares with other vendors.

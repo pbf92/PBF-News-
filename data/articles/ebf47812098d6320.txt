@@ -1,0 +1,78 @@
+URL: https://ppc.land/http-headers/
+TITLE: HTTP headers
+OUTLET: PPC Land
+
+HTTP headers are short lines of information that travel with every message between a browser and a website. Each has a name, a colon and a value, such as Content-Type: text/html. They describe the message without being part of it, much as the label on a parcel states the sender, the weight and the handling instructions. The page itself, the image or the data comes afterwards.
+Visitors never see them. Yet headers carry the cookie, the name of the browser, the page a person came from, the instruction to a search engine not to index a file and the signal that a Californian does not want data sold. Much of the machinery of measurement and privacy is written in these lines.
+The shape of a message
+HTTP, the Hypertext Transfer Protocol, works in pairs. A browser sends a request and a server returns a response, and both start with headers. A simplified exchange for a news page looks like this.
+- The browser sends GET /news, followed by Host: paper.example, User-Agent, Accept-Language: de, Referer: https://search.example/ and Cookie: id=a1b2.
+- The server reads the language and the cookie and picks the German edition.
+- It answers with a status, 200 for success, then Content-Type: text/html, Cache-Control: max-age=60 and Set-Cookie: visits=4.
+- An empty line follows, and then the page.
+- The browser obeys: it stores the cookie, keeps a copy for 60 seconds and draws the page.
+A single page view repeats this for each image, script and tracker, often more than seventy times. Names are not sensitive to capital letters, and an unknown header is supposed to be ignored. That tolerance has allowed companies to add their own for thirty years.
+The ones that matter in marketing
+About the visitor. User-Agent names the browser and operating system. Accept-Language gives preferred languages. Cookie returns whatever the site stored earlier. Browsers based on Chrome also send Client Hints, a set of separate lines with the brand, the version and the type of device.
+About the journey. Referer states the page that led here. The missing letter is original: the word was misspelt in the first specification in 1996 and could never be corrected. A site can limit what is passed on through a referrer policy, and browsers now trim the address to its domain by default when the visitor moves to another site.
+About permission. Sec-GPC: 1 announces that Global Privacy Control is on. California and other states treat it as a valid request to stop the sale of data.
+About search. The X-Robots-Tag header tells crawlers not to index or quote a file. It is the only way to say so for a PDF or a video, which have no place for a tag inside, and it is among the methods Google listed in October 2026 for keeping content out of its results.
+About storage. Cache-Control decides how long a copy may be reused. Tracking pixels are sent with no-store, so that each view produces a fresh request and is counted.
+Where headers sit in an ad auction
+The auction for an ad slot runs on the same protocol. On the sell side, an exchange receives the visitor's headers when the page calls it, copies the browser name and the IP address into a bid request and forwards them to bidders. Under OpenRTB 2.6, the industry's standard for these requests, the version number itself is announced in a header, x-openrtb-version: 2.6. Another, accept-encoding: gzip, tells the bidder that a compressed answer is welcome.
+On the buy side, bidders and verification companies compare the headers with other evidence. A request that claims to come from Chrome on Windows but lacks the lines Chrome always sends is suspect. So is one whose language and location never agree.
+Small mistakes cost money here. Authorised seller lists, the ads.txt files that publishers host, are expected to be delivered as plain text, and a server that labels one as a web page may see it ignored. A tracker sent with an overly generous Cache-Control line may be answered from a stored copy, and the impressions behind it go uncounted. A font or script fetched from another domain fails altogether unless that domain sends Access-Control-Allow-Origin, the header by which one site permits another to read its files.
+From four lines to hundreds
+The first web protocol, in 1991, had no headers at all. They arrived with HTTP/1.0, documented in May 1996 in RFC 1945, and were borrowed from the format of email, which is why both use a name, a colon and a value.
+HTTP/1.1, in 1997 and again in 1999, made one of them compulsory. Host lets a server tell apart many sites sharing one address, and without it cheap web hosting would hardly exist. Companies marked private inventions with the prefix X-, until the Internet Engineering Task Force advised against the habit in 2012, since temporary names tended to become permanent.
+Volume then became a burden. The same bulky lines were repeated for every image. HTTP/2, in May 2015, introduced compression that sends a repeated header as a short number, and HTTP/3 kept the idea in June 2022. The rules shared by all versions were gathered in RFC 9110 in the same month.
+Rules a site can set
+Since about 2010 headers have also become a way for a site to restrict the browser.
+- Strict-Transport-Security demands encrypted connections.
+- Content-Security-Policy lists the sources from which scripts may be loaded.
+- Permissions-Policy switches off features such as the camera or location for embedded frames.
+- X-Content-Type-Options stops the browser guessing at file types.
+Adoption is patchy. The Web Almanac for 2025, a yearly survey by the HTTP Archive, found the first on 36% of mobile pages, the second on about 22% and Permissions-Policy on 3.7%. Advertising is part of the reason. An ad slot may call dozens of domains that the publisher cannot name in advance, and a strict list would block paying advertisers, so sites that live on advertising tend to leave the policy loose or absent.
+Weak points
+Nothing is verified. A request header is a claim made by the sender. Any script can present itself as an iPhone, or as Google's crawler. Integral Ad Science described desktop apps in 2026 that rewrote Client Hints to match an ordinary copy of Chrome, which made their hidden traffic look like people browsing.
+They identify. The combination of browser, language and accepted formats narrows a crowd, even with cookies off. Browser makers have cut back what is sent for that reason, and Safari and Firefox decline to send Client Hints.
+They have limits. Many servers refuse requests whose headers pass 8 or 16 kilobytes in total. A site that sets too many cookies can lock out its own visitors, and the error disappears only when the cookies are deleted.
+They vanish in transit. Proxies, security filters and content networks add, change and drop lines. When a referrer goes missing, a visit is recorded as direct. Google acknowledged such a loss in 2025, after clicks from its AI Mode arrived without a referrer.
+Not the same as
+- Request body. The data itself, placed after the headers.
+- Status code. The three-digit result on the first line of a response, such as 404. It sits above the headers and is not one of them.
+- Page header. The strip with a logo and menu at the top of a website, or the head section of its code. Both share only the word.
+- URL parameters. Information written into the address, where anyone can read it.
+Recent developments
+Privacy law keeps adding readers to one small line. Safari 27.3, released on December 14, 2026, gained a setting for Global Privacy Control, off by default, and with it Apple's browser can send the signal for the first time without an extension. The same release accepts a header named Origin-Agent-Cluster, which gives a site firmer separation from its own subdomains.
+Google is testing another. In a trial that began with Chrome 154, the header Sec-Private-Verification-Token carries one bit of reassurance that a private visitor was trusted earlier. It would let a site tell people from programs without learning who they are.
+Programming interfaces use headers to announce their own end. A standard line called Deprecation, defined in March 2025, warns that a service will be withdrawn, while Meta puts a version warning in its responses when an advertiser's software calls an outdated release.
+Timeline
+- 1991: The first version of HTTP works without headers
+- May 1996: RFC 1945 documents HTTP/1.0 with headers, including the misspelt Referer
+- January 1997: HTTP/1.1 makes the Host header compulsory
+- June 2012: Engineers advise against new names starting with X-
+- May 2015: HTTP/2 introduces compression of headers
+- August 2020: Chrome 85 trims the referrer to the domain for visits to other sites
+- March 2021: Chrome 89 starts sending Client Hints by default
+- June 2022: RFC 9110 unifies the rules, and HTTP/3 is published
+- March 2025: RFC 9745 defines the Deprecation header
+- September 2026: Chrome 154 starts a trial of a token header for private visitors
+- December 14, 2026: Safari 27.3 adds Global Privacy Control as an optional setting
+Related PPC Land coverage
+- Explaining referrer policy - How a site limits what the next one learns.
+- Explaining GPC - The privacy signal sent in the Sec-GPC header.
+- Explaining X-Robots-Tag - Instructions to crawlers for files of any type.
+- Explaining HTTP status code - The result that opens each response.
+- Google lists 7 ways to keep content out of Search, AI opt-out included - Where the header fits among other controls.
+- Hidden reading app clicks ran nearly 25x above other traffic, IAS says - Apps that altered browser signals.
+- Google to fix AI Mode tracking bug affecting referrer data - Clicks that arrived without a source.
+- Safari 27.3 lifts a 7-day cookie cap for google.com subdomains - The release that added the privacy setting.
+- Chrome tests a one-bit signal telling sites an Incognito visitor is human - A new header on trial.
+- Facebook announces auto-upgrade feature to streamline Marketing API versioning - Version warnings in response headers.
+Summary
+Who. Browsers, servers, crawlers and ad exchanges write and read headers. The Internet Engineering Task Force keeps the shared rules, and browser makers decide much of what is sent.
+What. Named lines at the start of each web message that describe it and state how it should be handled.
+When. Part of the web since HTTP/1.0 in 1996, compressed since 2015 and unified in one standard since June 2022.
+Where. At the top of every request and response, between the first line and the content, invisible unless developer tools are opened.
+Why. Two machines that have never met need to agree on format, language, identity and permission before any content is exchanged. Headers are where they do it, on trust alone.

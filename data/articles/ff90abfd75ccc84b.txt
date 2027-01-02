@@ -1,0 +1,26 @@
+URL: https://frenchbreaches.com/en/blog/claude-anthropic-private-data-conversations-sift
+TITLE: Claude: the AI shared user data without their knowledge for two and a half years
+OUTLET: FrenchBreaches
+
+Claude, ChatGPT's competitor, transmitted confidential data to an external company
+Do you use Claude to draft your documents, ask personal questions, or work on professional projects? Information related to your exchanges with the artificial intelligence may have been transmitted to a third-party company for two and a half years. Anthropic, the American giant behind Claude, acknowledges having mistakenly shared conversation titles and, in some cases, location data.
+Two and a half years of data transmission to a vendor
+In an official notification published on December 31, 2026, Anthropic acknowledges having communicated information to Sift, a company specializing in fraud and fake account detection.
+For Claude users on the web and on desktop, the period concerned runs from June 2024 to December 2026. All subscription plans are affected, including offerings for professionals and businesses.
+Claude Code on the web and on desktop, as well as Claude Duet, are also affected over shorter periods in 2026.
+What types of data were transmitted?
+- Titles of conversations with Claude;
+- Project titles;
+- Titles of documents and content generated in workspaces called "artifacts";
+- Addresses of certain pages, which may contain text entered by users;
+- Location data from mobile devices, in some cases.
+Anthropic specifies that the exchanges in their entirety were not transmitted to Sift. Claude API requests and responses are not affected either.
+Personal, medical, or professional information potentially revealed
+Conversation titles are generally generated automatically from the questions asked to Claude. Some may, however, directly reproduce the words entered by users.
+A discussion about a health issue, a legal case, a financial situation, or a business project could thus reveal confidential information through its title alone.
+The number of people affected has not been disclosed. Anthropic has also not published a geographic breakdown that would make it possible to determine how many French users are affected.
+Anthropic apologizes and announces an audit
+According to the company, Sift did not need all the information that was transmitted to it. Anthropic says it is working with its vendor to delete the data concerned and fix the problem for all users.
+Sift has also assured Anthropic that it does not use conversation titles to train its models.
+In a statement reported on January 1 by Reuters, Rahul Patil, head of engineering at Anthropic, apologized and announced an audit of the company's data collection practices as well as its relationships with vendors.
+This matter constitutes a privacy incident acknowledged by Anthropic. No hacking of Claude or Sift has been established in connection with this incident.

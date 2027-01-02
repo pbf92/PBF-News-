@@ -1,0 +1,74 @@
+URL: https://ppc.land/third-party-application/
+TITLE: Third-party application
+OUTLET: PPC Land
+
+A third-party application is a program that belongs neither to the advertising platform nor to the advertiser, but has been let into the advertiser's account. It may be a bidding tool, a reporting dashboard, a feed manager or an assistant based on artificial intelligence (AI). The first party is the platform, such as Amazon or Google, and the second is the advertiser. The category exists because platforms provide one general console for everyone, while many advertisers want something faster, more specialised or able to handle several platforms at once.
+The application works through an application programming interface (API), a set of commands that a platform opens to software. It never sees a screen. It asks for last week's costs, receives a table, and may send back 400 new bids before anyone in the office has sat down.
+Three kinds of tool
+Google's rules for developers divide such programs by what customers can do with them, and the division fits other platforms as well.
+- Full-service tools let an advertiser or agency run entire campaigns without opening the platform's console.
+- Reporting tools collect figures and show them, often next to those of competing platforms.
+- Internal tools are built by one advertiser or agency for its own staff, and nobody outside uses them.
+The first group carries the heaviest duties. A full-service tool with the highest level of access has to offer a set of functions for creating, managing and reporting on campaigns that Google calls Required Minimum Functionality. A reporting tool has to meet only the reporting part, and an internal one is exempt.
+Two permissions
+Two separate approvals are needed, and they are often confused.
+The platform approves the developer. A software company has to register its program and state what it will do. Amazon asks companies that serve clients to join its Partner Network before they apply. It turns down requests for reasons that include an unverifiable company name, an email address that does not match the business and earlier violations of its rules. Google sorts applicants into access levels, and since September 10, 2026 it attaches them to a project in Google Cloud instead of to a code called a developer token.
+The advertiser approves the application. This happens through OAuth, a standard for lending access without giving away a password. The advertiser signs in on the platform's own page, sees the name of the program and agrees. The program receives a token, a digital key that can be withdrawn.
+A tool with only the first approval is a legitimate program with no data. One with only the second is a customer's wish that the platform will refuse. Both have to stand for a single bid to change.
+Whose powers it has
+Consider an agency whose media manager connects a bid optimiser. The manager has editing rights in ten Amazon Ads accounts. From that moment the software has the same rights in the same ten accounts, because, in the words of Amazon's help centre, an application "receives the same level of access" as the user who approves it.
+Three consequences follow.
+- The software may do more than its owner needs. A tool bought to print reports can also raise budgets if the person who connected it could.
+- Its access depends on a person. If the manager loses the role, or is removed from the account, the software goes too.
+- Several tools may sit behind one name. Removing that user from an Amazon account removes all of them together.
+Advertisers can draw the limits more tightly. The oldest method is to create a separate user with fewer rights and connect the tool from there. Since December 2026 Amazon has offered another, a choice of up to 100 accounts that a program may see. Both serve the principle of least privilege, under which nobody should hold more rights than the task demands.
+Finding and removing one
+Platforms keep a register. At Amazon it is a tab called Third-Party Applications, which administrators have been able to open since January 2022. Each line shows a program and the person who authorised it.
+Removal is less simple than it looks. Only the person who approved an application can withdraw it, through a page in their own Amazon user account. An administrator who wants a colleague's tool gone has to ask that colleague, or else remove the colleague from the advertising account altogether.
+What has already been copied stays copied. Amazon's help page warns that a removed application can no longer collect information, but that the advertiser "may need to request that they delete the data they already have". Ending access and erasing data are two acts, and the platform performs only the first.
+How the rules hardened
+Access levels began as a matter of capacity, since they set how many requests a program may send in a day. The newer rules are about identity and responsibility.
+Google moved furthest in 2026. On August 31 it banned programmatic proxies, services that pass on the requests of many businesses under a single identity. Its reasoning was that a shared intermediary hides who is acting and that a leak in one place exposes every customer. Each integration now needs a Google Cloud project of its own. Ten days later the company closed all pending applications for its Basic level and asked developers to apply again, this time after a check of their brand. A second safeguard concerns people. Software that adds or removes users in a Google Ads account now has to wait until a second administrator agrees.
+Amazon has added time limits. The keys that allow a program to renew its access used to last until somebody cancelled them. Those issued since July 30, 2026 expire after 365 days, so that a forgotten connection will end by itself.
+Why it matters to marketers
+Much of an agency's working day passes through such programs. When a dashboard goes blank on a Monday, the reason is often an authorisation and not a fault: a key has expired, a person has left, or an account has been excluded.
+They also shape responsibility. If a tool triples a budget by mistake, the platform has done no more than carry out the request of an approved program. Who bears the loss is a question for the contract with the supplier.
+The choice has a commercial side as well. An application that works with five platforms gives an advertiser one view of its spending, which none of the five has much interest in providing. The price is dependence on a supplier that has to follow every change in five interfaces.
+Where the model falls short
+The largest hole is the record of what was done. Amazon's console shows which programs hold keys. It does not show what each did with them. The company's interface for the history of campaign changes covers 90 days and two types of ad, and its documentation says plainly that it "doesn't return information about who made the change". A person, a bidding tool and an AI agent leave the same trace.
+A second gap is documentation. On November 14, 2026 Amazon took down the help page for a log that recorded actions by user. The page had covered only actions in the console, so work done by outside software was missing from it in any case.
+The third is breadth. Permission is usually given for an account as a whole. An advertiser can seldom say that a tool may change bids but not budgets, or act on weekdays but not at night. Limits of that kind have to be set inside the tool, by the supplier whose power they are meant to restrict.
+Not the same as
+- Advertising agency is a company whose people work in the account. The agency may use an application, and each needs its own permission.
+- Programmatic proxy is an intermediary that hides many users behind one identity. Google has banned the practice, not outside software as such.
+- Platform tool is made by the platform itself. Amazon's own agent and Google's bidding systems need no approval of this kind.
+- Third-party data is information about people bought from another company. The two share an adjective and nothing else.
+Recent developments
+AI assistants are the newest applicants. Amazon opened a connection for them in a closed beta in November 2025, and Google's 2026 policy names such connections alongside ordinary interfaces. They pass through the same two approvals as a dashboard, although they behave differently, because an assistant decides for itself what to ask next.
+Amazon's selection of accounts, described in a release note of December 21, 2026, is the first answer that reduces reach instead of adding paperwork. Connections made before then are unaffected and keep every account that they had.
+Timeline
+- January 20, 2022: Amazon adds a page that lists connected applications and the users who authorised them
+- November 13, 2025: Amazon opens a closed beta for outside AI assistants
+- July 30, 2026: Amazon's new refresh tokens begin to expire after 365 days
+- August 31, 2026: Google bans programmatic proxies and requires a separate Cloud project for each integration
+- September 10, 2026: Google moves access levels from developer tokens to Cloud projects
+- November 14, 2026: Amazon's help page for its account log is no longer available
+- Week of December 7, 2026: Google changes how its interface handles requests that need a second administrator
+- December 21, 2026: Amazon describes access limited to selected accounts
+Related PPC Land coverage
+- Amazon advertisers no longer have to hand ad software every account - The option to limit an application to chosen accounts.
+- Google bans programmatic proxies from Ads API access - The policy of August 2026 and its reasons.
+- Google drops developer tokens from Ads API access decisions - How Google now approves developers.
+- Google Ads API sets December 7 deadline for user access approval changes - The rule that a second administrator must agree.
+- Amazon's AI makes more ad decisions. Its change log can't say who made them - The missing author in the history of changes.
+- Amazon Ads drops the help page for its account audit log - What the withdrawn page had described.
+- Amazon launches closed beta for AI agent advertising integration - The connection for outside assistants.
+- Explaining programmatic proxy - The shared intermediary that Google prohibits.
+- Explaining least privilege access - The principle behind narrow permissions.
+- Explaining OAuth - The standard through which permission is given.
+Summary
+Who. Software companies build the applications. Advertisers and agencies authorise them, and platforms approve the developers.
+What. Outside software that reads or changes an advertising account through the platform's API, with the powers of the person who connected it.
+When. Access begins with an approval and lasts until it is withdrawn, the person loses the role or the key expires.
+Where. In the accounts of platforms such as Amazon Ads and Google Ads. Amazon lists the programs under account access and settings.
+Why. Advertisers want functions, speed and comparisons across platforms that the platforms' own consoles do not offer.

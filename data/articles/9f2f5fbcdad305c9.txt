@@ -1,0 +1,96 @@
+URL: https://shattered.io/gemini-cli-install-api-key-gemini-md-preflight-12-steps/
+TITLE: Gemini CLI Install: 12 Steps, 60 Min on v0.74.1
+OUTLET: shattered.io
+
+Gemini CLI still installs with one npm command, but Google’s own documentation says the free route moved. The Gemini CLI quota page carries a banner stating that unpaid-tier and Google One users were moved to Antigravity CLI on June 18, 2026. Paid API keys, Vertex AI and Code Assist licences remain supported, and the latest stable build is v0.74.1, a patch that followed v0.74.0 of December 15, 2026.
+That split decides whether a Gemini CLI install is worth your hour. If you pay per token through an API key or use Code Assist at work, the setup below gives you a pinned binary, clean authentication and a rulebook the agent reads on every run. If you relied on a free Google login, read the Gemini CLI vs Antigravity CLI breakdown first, because the login path you remember may no longer work for you.
+The finished setup has twelve steps and takes about 60 minutes. You end up with Node 22 and Gemini CLI 0.74.1 pinned, a key that never touches git, a GEMINI.md file, categorized settings, a Python preflight checker and a read-only headless reviewer that refuses to send secrets. The scripts ran against a test harness before publication, and the script outputs shown come from those runs.
+Gemini CLI Install in 2027: What Still Works
+Google describes the tool plainly. The project documentation calls Gemini CLI “an open-source AI agent that brings the power of Gemini directly into your terminal.” Taylor Mullen, who created it, said in a Google Cloud Agent Factory recap that trust and security drove the open-source decision, adding “We want people to see exactly how it operates…” That transparency is the reason to audit the install yourself instead of trusting a one-line script.
+The status changed in 2026, though. The Gemini CLI homepage now says the tool is being replaced by Antigravity, which it calls the successor, and it says enterprise Code Assist and paid API-key users keep reference access during the transition window. The quota page adds that Gemini CLI has not been optimized for Gemini 4 Neon, so Neon users are pointed to Antigravity. Meanwhile the repository still ships builds: v0.74.0 landed on December 15, 2026, a v0.74.1 patch followed on December 17, and v0.76.0 nightlies kept appearing into the new year. Nightlies are prereleases, so stay off them for daily work.
+The practical result is a routing question. Each sign-in route below carries Google’s own wording, without invented quotas. Check the current quota page before you commit a team to any row, because the page still lists free-tier figures next to the banner that retires the unpaid tier.
+For cost comparisons against other terminal agents, the token prices for Claude Code, Codex and Gemini CLI are worth a look before you pick a default.
+Prerequisites and Versions for a Clean Gemini CLI Install
+Pin the versions now and every later step behaves the same on your machine as it did in testing. The twelve steps assume the versions below. Node 22 is the safe choice because the v0.74.0 release modernized the container sandbox to Node 22, and the install documentation sets Node 20 as the minimum.
+The Gemini CLI changelog on gradually.ai lists v0.74.1 as a patch release without detail notes, so treat the v0.74.0 changes as the real delta: a timeout and abort handling for web search, the Node 22 container sandbox, and stricter handling of credentials and workspace or MCP security. Other guides in the Coding & Dev Tools section cover sibling agents if you compare tools.
+You also need a terminal you control. The CLI runs in Bash, Zsh or PowerShell, and it needs an internet connection. Have a scratch git repository ready, because Steps 10 to 12 modify files and you want an easy way to undo changes.
+Steps 1 to 3: Check Node, Install, and Pin the Version
+Step 1: Check Node. Confirm the runtime before you install anything. A Node version below 20 is the top cause of cryptic syntax errors on first launch.
+node --version
+npm --version
+If the first command prints anything below v20, install a current LTS through your version manager or the official installer, then open a fresh terminal so the shell picks up the new binary.
+Step 2: Install the package. The official installation guide lists npm, Homebrew, MacPorts and Anaconda. The npm route works everywhere. Do not prefix it with sudo. If npm refuses to write to the global prefix, change the prefix to a folder you own rather than escalating privileges, because a root-owned global install causes update failures later.
+# npm (all platforms)
+npm install -g @google/gemini-cli
+# Homebrew (macOS and Linux)
+brew install gemini-cli
+# Try it without installing anything
+npx @google/gemini-cli
+Step 3: Pin the version. A Gemini CLI install that floats on the latest tag can change behavior between Monday and Friday. The project publishes stable, preview and nightly channels, and stable is the default. Pin the exact build you tested so your scripts and your team stay aligned.
+npm install -g @google/[email protected]
+gemini --version
+Expected output:
+0.74.1
+Do not install the nightly or preview tags on a work machine. Google warns that previews are not fully vetted and nightlies carry pending validations. If you also run another terminal agent, the Codex CLI setup steps follow the same pin-then-verify pattern. Cloud Shell and Cloud Workstations ship with Gemini CLI preinstalled, so skip the install there and go straight to authentication.
+Steps 4 and 5: Authenticate With an API Key or Vertex AI
+Step 4: Create and export an API key. Generate a key in Google AI Studio, then export it as GEMINI_API_KEY. Put the export in your shell profile or a secrets manager, not in a file inside the repository. Quote characters and trailing newlines are the classic copy-paste damage, and the preflight checker in Step 12 catches both.
+# macOS or Linux, add to ~/.zshrc or ~/.bashrc
+export GEMINI_API_KEY="YOUR_GEMINI_API_KEY"
+# Windows PowerShell
+$env:GEMINI_API_KEY="YOUR_GEMINI_API_KEY"
+Reload the profile with source ~/.zshrc, then verify the variable exists without printing it: test -n "$GEMINI_API_KEY" && echo set. Never paste the value into a chat, a ticket or a settings.json file.
+Step 5: Use Vertex AI instead, if your company requires it. Vertex AI authentication needs a Google Cloud project with the Vertex AI API enabled and a location. Set three variables and the CLI routes requests through your cloud project, which gives you enterprise data governance and cloud billing in place of a personal key.
+export GOOGLE_GENAI_USE_VERTEXAI=true
+export GOOGLE_CLOUD_PROJECT="your-project-id"
+export GOOGLE_CLOUD_LOCATION="us-central1"
+Google’s quota page is blunt about API-key economics. You pay per token or call, which can cost more for many small requests, but it is the only route that keeps your workflow from stopping when a free quota runs out. Pricing also moved on January 1, 2027. Google’s Gemini Developer API pricing page lists rate changes effective that day, and Tray.ai’s pricing roundup cites one rate rising from $0.075 to $0.15 per million tokens. Separate trackers report paid Flash rates doubling to $1.50 input and $7.50 output per million tokens, so treat any old budget as stale. The Gemini CLI vs Claude Code token comparison shows how those rates stack against a competitor.
+Once you are in a session, type /stats model. Google’s docs say it shows token usage for the session and the limits tied to your current quota, which makes it your first stop whenever requests slow down or fail.
+Steps 6 and 7: Write GEMINI.md and .geminiignore
+Step 6: Write the project rulebook. Gemini CLI loads context files into memory at the start of a session, and the default file name is GEMINI.md. Short, concrete rules outperform a long essay. State the test command, the style constraints, and the actions that are off limits.
+# Project rules
+## Commands
+- Run tests with: python3 -m pytest -q
+- Format with: python3 -m black .
+## Conventions
+- Python 3.10+, standard library first, type hints on public functions.
+- Fix the source, never edit a test to make it pass.
+## Boundaries
+- Never read or print .env files or anything under secrets/.
+- Never run git push, git reset --hard or package publish commands.
+- Ask before adding a dependency.
+The /init command can draft this file for you. Per the command reference, it analyzes the current directory and generates a tailored context file, which you then trim to the rules that matter. Inside a session, /memory list shows which GEMINI.md files are in use and /memory show prints the full context the agent holds. Run both once after you create the file, because a misplaced or misnamed file fails silently and you only notice when the agent ignores your rules.
+Step 7: Exclude sensitive paths. Create a .geminiignore file beside GEMINI.md. Per the configuration reference, both .gitignore and .geminiignore are respected by default when the CLI searches files, so secrets already listed in git stay out of its file tools.
+# .geminiignore
+.env
+.env.*
+secrets/
+*.pem
+*.key
+node_modules/
+dist/# .gitignore (add if missing)
+.env
+.env.*
+reports/
+Treat this file as a guardrail, not a security boundary. It steers the file-reading tools. A shell command the agent proposes can still read a path those tools skip, which is why approval prompts and the sandbox in the advanced section matter more than any ignore list.
+Steps 8 and 9: Settings, Models, and Approval Modes
+Step 8: Write categorized settings. The configuration reference now organizes settings.json into categories such as general, ui, context, model and tools. Older tutorials use flat keys like theme and checkpointing, and copying them gives you settings that appear to save but do nothing. Put this in .gemini/settings.json for the project, or in ~/.gemini/settings.json for all projects.
+{
+  "general": { "checkpointing": { "enabled": true } },
+  "ui": { "theme": "GitHub" },
+  "context": { "fileName": ["GEMINI.md"] },
+  "model": { "maxSessionTurns": 30 },
+  "tools": { "sandbox": "docker" }
+}
+The docs mark several of these as requiring a restart, including checkpointing. Quit and relaunch after every edit. If Docker is not installed, set sandbox to false for now and return to it in the advanced section.
+Step 9: Choose a model deliberately. Set a default with the GEMINI_MODEL environment variable, pass -m for one run, or open the /model dialog inside a session. Do not guess model IDs from memory. Model names rotate quickly, and a deprecated ID can be rerouted to a newer model without any change on your side.
+The newest model Google announced is Gemini Helium, introduced on December 18, 2026. ToolAsk’s coverage describes it as a faster, lower-latency model for high-volume work including coding, rolling out in the Gemini API, AI Studio and Antigravity. Google says it uses over 40% fewer output tokens than Gemini Hydrogen and cuts live coding costs by up to 30%. Whether the CLI exposes it to your account depends on your sign-in route, so read the IDs the CLI lists for you rather than typing one from a blog post.
+Steps 10 and 11: First Session, Built-in Tools, and Headless Mode
+Step 10: Launch and inspect the tools. Start the CLI from the root of your scratch repository. On first launch it asks you to pick a theme and an authentication method. Choose the API key or Vertex path you configured. Then list the built-in tools so you know what the agent can touch.
+cd ~/scratch/demo
+gemini
+Inside the session, run /tools. The official codelab shows the built-in set including ReadFile, WriteFile, Edit, SearchText, FindFiles, ReadFolder, Shell, WebFetch and GoogleSearch, plus skill and subagent tools. Anything that writes files or runs shell commands asks for permission first. You can refuse, allow once or allow always. Choose once until you trust the workflow.
+> /tools
+> /memory show
+> /stats model
+> Summarize this repository in five bullets. Do not edit anything.
+Expect a short reply that lists the files it read. If the answer mentions files you never gave it, run /memory show
