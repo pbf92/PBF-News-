@@ -1,0 +1,24 @@
+URL: https://hacked.com/news/claude-chat-titles-sift-privacy/
+TITLE: Claude AI chat titles sent to fraud prevention firm could reveal users’ exact words
+OUTLET: Hacked.com
+
+Anthropic says it accidentally sent the titles of Claude conversations to Sift, a fraud prevention company that helps it spot fake accounts. The sharing affected every plan on the web and in Claude Desktop from June 2024 through December 2026.
+“Sift doesn't need all this data, and we shouldn't have sent it,” Anthropic said in a notice to Claude users.
+Anthropic says it did not share full conversations. Claude usually generates a short summary as the title, which users can edit. A few words can be enough to reveal why someone opened the chat.
+Consider a person who asks Claude to help negotiate a job offer. A title such as “Salary negotiation” reveals the subject. Add the prospective employer’s name and the salary figure, and that single line could give away the most private details in the exchange.
+How a link could reveal a prompt
+Anthropic also sent project names and the titles of artifacts, the documents, presentations and other work Claude creates alongside a chat. A consultant could have left a client’s name out of every prompt and still included it in the project name.
+Even a link could carry a user’s words. If someone opened Claude with a prompt already filled in, the prompt itself could appear in the web address that went to Sift.
+For developers, that creates a gap in what they can learn from their own records. Anthropic excluded requests and responses sent through its programming interface, the Claude API. But a developer testing an idea in Claude Console could share a Playground link with a colleague. The address could contain the beginning of the test prompt. Other Console addresses could include search terms or filters used to check usage.
+Which Claude apps shared titles?
+Two people using Claude Code on the same day could get different answers. In July 2026, for example, the desktop version was still sharing titles. For the web version, the sharing period ended in May. Anthropic says the terminal version did not share titles with Sift.
+These are the periods Anthropic identified for each product.
+Anthropic also excluded Claude for Government, Claude Desktop in third-party mode and access through Amazon Bedrock, Google Vertex AI and Microsoft Foundry. Its notice does not say how many people were affected or which individual titles Sift received.
+When a phone’s location could have been shared
+Anthropic says Sift may also have collected a phone’s location in limited cases. That was possible only if the user had given Claude permission to access the device’s location and was using a version of the app released between September 2025 and July 2026.
+The dates refer to the version installed on the phone. They don’t establish that Sift collected a particular user’s location.
+What Claude users can do now
+Anthropic advises iPhone and Android users to check that they have version 1.260709 or later. If you use Claude or Claude Duet on the web, refresh any open tabs. If you use Claude Desktop, restart the app.
+For confidential work, look at the chat and project names first. If a title identifies a client or an unannounced deal, tell your privacy team which app you used and roughly when. You can raise the concern without forwarding the conversation or sharing a link that may itself contain the prompt.
+Sift told Anthropic it does not use chat titles to train its models. Whether Sift still holds a copy of a particular title is a separate question, one that renaming the chat cannot answer.
+As of 20:50 UTC on January 1, 2027, Anthropic said it was working with Sift to delete the data and reviewing what it sends to other vendors. It gave no date for completing the deletion.

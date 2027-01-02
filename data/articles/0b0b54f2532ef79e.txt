@@ -1,0 +1,12 @@
+URL: https://www.dukagjini.com/en/2027/1/anthropic-claude-user-data-unintentionally-shared-sift/
+TITLE: Anthropic says some Claude user data was unintentionally shared with Sift
+OUTLET: dukagjini.com
+
+Anthropic says chat, project and artifact titles and certain page addresses were sent to Sift.
+Anthropic disclosed that some Claude user data was unintentionally sent to Sift, the fraud-detection vendor it uses. Engadget reported that the company made the disclosure in a Claude support article, saying it had recently discovered that chat, project and artifact titles were sent to the vendor. Page addresses from links containing a pre-filled prompt were also shared, reports Dukagjini.
+The company identified several affected products and periods. Claude on the web and Claude Desktop, on all plans, were affected from June 2024 through December 2026. Claude Code on the web was affected from January 2026 through May 2026; Claude Code on Claude Desktop, from January 2026 through December 2026; and Claude Duet on the web and in Claude Desktop, from September 2026 through December 2026.
+Anthropic said Sift assured it that chat titles were not used to train Sift’s models. It also said chat titles were not shared with Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal, Claude Desktop in third-party mode or Claude for Government. That assurance concerned chat titles specifically.
+“Sift doesn't need all this data, and we shouldn't have sent it,” Anthropic said. The company added: “We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.” The fix and deletion were described as ongoing.
+Anthropic urged users to make sure its Claude apps on iOS and Android were updated to version 1.260709 or later. It also advised Claude and Claude Duet users on the web or in Claude Desktop to refresh all open tabs and restart Desktop.
+Anthropic said it was auditing the data it shares with its other vendors and would provide updates as they became available. The disclosure gave no figure for how many users were affected and did not say whether they would be notified directly.
+This article has been edited with AI assistance.

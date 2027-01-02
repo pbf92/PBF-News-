@@ -1,0 +1,54 @@
+URL: https://tech.yahoo.com/ai/claude/articles/anthropic-hides-device-scanner-claude-233042238.html
+TITLE: Anthropic Hides Device Scanner In Claude Desktop
+OUTLET: Yahoo Tech
+
+At first glance, it looks like gibberish. Then, parsing it out, you might think of a small brown bird perched on a branch. But if you're hip to the latest in AI news, the name represents a discovery by Claude users that raises questions about privacy, security and surveillance at Anthropic.
+Umber Finch is apparently a piece of spyware that runs quietly in the background on Claude's desktop. Here's the summary I got from Google:
+"Chinese developer WildVariable and the open‑source group LiteLoaderCC identified an encrypted file named umber-finch.bin bundled in Claude Desktop. The module was not visible in the app's normal interface and required a remote 'device check' token from Anthropic's servers to activate. After a 30‑second login delay, Claude Desktop would request this token, receive a challenge and a key, then run 153 system queries and send back a 136‑field JSON report."
+Let's unpack this a little bit.
+Three Terms
+First, what is a "remote device check token?"
+The remote device check token is a digital credential used by an online service to verify information about a device accessing its platform. It's on companies to explain why they are using these. Umber Finch was supposed to have been an anti-fraud application, but some users are critical of this explanation, especially since Anthropic is now apparently removing the finch.
+As for a 136-field JSON report, JavaScript Object Notation is how the data gets passed along, and 136 fields is, well, a lot of fields. And what were the 136 fields? In analyzing the super-query, pros have categorized the search terms into the following headings: machine identification hardware specifications, operating system and localization, security configuration, network configuration, user identity and activity, and virtualization and monitoring tools, where in the latter segment, the system checks for evidence of various virtualization, debugging, cloud hosting and sandboxing technologies, scrutinizing:
+- VMware
+- VirtualBox
+- QEMU
+- Parallels
+- Xen
+- AWS
+- Google Compute Engine
+- Microsoft Azure
+- Frida
+- MinHook
+- EasyHook
+- Detours
+- Sandboxie
+- Proxychains
+- Proxifier
+- Faketime
+- Hypervisor indicators
+I'm not going to list the rest of the 136 fields. It's too tedious. You get the idea.
+The Discovery
+So, then, what is LiteLoaderCC?
+LiteLoaderCC is an unofficial, open-source plugin framework for Anthropic's Claude Desktop application, developed by a Chinese programmer known as WJZ-P.
+WJZ-P is this person's handle, and as English speakers, if you don't know how to read Chinese, you don't know a whole lot more about this person. Apparently, they have a personal web site.
+You're welcome.
+WJZ-P was apparently able to reverse engineer aspects of Claude and discovered Umber Finch lurking in the background.
+In some ways, Umber Finch is just another KYC debate. But the depth and complexity of the query is giving some people heartburn, especially right now, as we battle for privacy and end user empowerment.
+In the aftermath, an Anthropic engineer named Addy Osmani from Ireland took to X to explain:
+"This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy," Osmani wrote. "It didn't read your chats, and we've turned off the test. We'll share more about how it works if we decide to make this part of our abuse prevention."
+It looks like Anthropic will not be making Umber Finch part of its "abuse prevention," or anything else, and subsequently, Osmani has spoke out distancing himself from the feature's implementation.
+"For several days, Addy Osmani was the closest thing Anthropic had to a spokesperson on the Umber Finch controversy," writes an unnamed author at OfficeChai. "Now the Claude Code engineer is making it clear that he had nothing to do with the code itself, and that he thinks it went too far."
+The post quotes Osmani this way:
+"I had zero involvement in this change being shipped and pushed for it to be removed as soon as I learned what happened," Osmani wrote (later) on X. "I feel it was overzealous in what was being collected. For folks who have followed me, I deeply care about developer experience and have asked that we hold a way higher bar here."
+In the absence of a formal explanation by the company, Osmani's early response became the main acknowledgement of Umber Finch's existence. OfficeChai notes that he "became a lightning rod for the anger" of critical users, and that "some of it got personal." Some also note that Osmani is a relatively new transplant to Anthropic with 14 years in at Google, if that makes any difference in anything.
+From the Horse's Mouth
+Since I couldn't find any relevant musings on Reddit, I went over to Hacker News (at YC) to look for individual developers popping off about Umber Finch.
+"Whether or not the actual data it was sending back was malicious, this is... a pretty godawful way to ship something to users, irrespective of intent," posted tekacs. "As an end user, I would've had an un-inspectable binary on my computer, readable only if they enabled it from their side, which would send arbitrary unknown content from my computer to them."
+"Why would you want to continue using them after learning all this?" asked irthomasthomas.
+A poster with the handle "leptons" said what a number of people who I've talked to are thinking:
+"I trust Sam Altman even less, and Elon Musk even less than that."
+"Both are sort of despicable, because they are clearly money grab (sic)," chimed in pigpag. "But Dario has a long-term 'vision', which is way more scary."
+There's a lot more in there if you dig around.
+It seems that Umber Finch has become, in some senses, a canary, as a harbinger of uberveillance that people want to address, to litigate how companies ship products. Stay tuned for more.
+This article was originally published on Forbes.com

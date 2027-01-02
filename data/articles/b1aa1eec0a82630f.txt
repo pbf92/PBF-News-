@@ -1,0 +1,17 @@
+URL: https://www.tradingview.com/chart/EURUSD/OBCkqerA-When-a-Breakout-Closes-Above-Resistance-and-Still-Fails/
+TITLE: When a Breakout Closes Above Resistance and Still Fails for OANDA:EURUSD by Dr_Quant_Ai
+OUTLET: TradingView
+
+EURUSD closed 3 pips above resistance. Fifteen minutes later, it was 4.4 pips below it. If your rule was “wait for a candle close,” you did exactly that. So what failed?
+READ THE CHART FROM LEFT TO RIGHT
+On the OANDA 15-minute chart for December 31, 2026, the blue line marks 1.06009, the local ceiling on the rebound after 09:00 UTC. All times below refer to the start of each candle.
+09:45 UTC — Price traded as high as 1.06109, ten pips above the line. The candle closed at 1.06039. Seven of those ten pips had already been given back, but the close still qualified as a breakout.
+10:00 UTC — The next candle closed at 1.05965. It erased the entire three-pip margin and finished back below the level. That is the first point at which we know the breakout failed the two-close test.
+ONE CHART, TWO RULES
+Cover the red candle and everything to its right. At the close of the green candle, a one-close rule says “confirmed.” A rule requiring two consecutive closes above the same line says “pending.” Reveal the next candle and the second rule resets.
+The cost of waiting is easy to miss in this example. If price had kept moving higher, the second rule would have confirmed later, potentially at a worse price. This example shows how the rules differ. It cannot tell us which performs better.
+For a fair comparison, mark each level before the breakout, keep it fixed, and record both failed breaks and moves that continued without a retest. How often does waiting save a false signal, and how much of the move does it cost when the breakout holds?
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.
+Disclaimer
+The information and publications are not meant to be, and do not constitute, financial, investment, trading, or other types of advice or recommendations supplied or endorsed by TradingView. Read more in the Terms of Use.

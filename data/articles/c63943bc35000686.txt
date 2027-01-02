@@ -1,0 +1,23 @@
+URL: https://tech.yahoo.com/ai/claude/articles/claude-spyware-umber-finch-reverse-152432801.html
+TITLE: Claude’s Spyware Umber-Finch Reverse Engineered, Fully Interactive Map of Its 185 Different Spying Capabilities Created
+OUTLET: Yahoo Tech
+
+Symbolic Software reverse-engineered Umber Finch and published what the code appears capable of examining. Which of those fields Anthropic requested in production, and what data was retained, remains unresolved by the map alone.
+What the Code Can Do Is Not the Same as What It Did
+A reverse-engineered capability map raises legitimate privacy questions, but it stops well short of proving data collection.
+Symbolic Software has published a detailed map of Umber Finch, a WebAssembly system-inspection module embedded in Claude Desktop version 20.3155.1. The map catalogs 185 fields describing what the module's code paths appear capable of inspecting across Windows, macOS, and Linux.
+185 Fields, Nine Categories, One Evidentiary Limit
+The scope of the map is wide; the scope of what it proves is narrower.
+Symbolic Software grouped the mapped fields into nine areas: session and input, processes and tools, device and user identifiers, network, security and licensing, drives and displays and power, hardware and firmware, OS and application, and virtual machines. An offline Windows test produced 136 fields from that total. The categories describe the terrain the code appears to cover, not confirmed transmission targets or server requests.
+Counting Clicks, Not Capturing Keystrokes
+One specific field tracks input events inside Claude's window over five seconds, with stated limits on what it records.
+Among the mapped fields, one counts keyboard presses, mouse-button clicks, pointer movement, and scroll-wheel events within Claude's main window during a five-second interval. According to Symbolic Software, the field's code description specifies it does not record typed characters or pointer coordinates. That distinction matters: event counting and keystroke logging are meaningfully different capabilities.
+Hosts Files, Remote Access, and Stripe
+Other mapped fields appear to examine running processes, local system configurations, and hosts-file entries.
+Additional fields in the map appear to check for screen and input permissions, remote-access services, and running processes and tools. The map also includes local hosts-file entries referencing Anthropic, CAPTCHA services, telemetry providers, and Stripe, according to Symbolic Software. These represent code paths the module appears capable of examining, not a confirmed list of what gets sent anywhere. Such capability mapping echoes concerns raised by real-world cases involving a surveillance app built to inspect targeted users' systems.
+Capability Mapping Has Limits
+Code-path analysis tells you what code can reach, not what a server asked for or what left the device.
+Both the Symbolic Software post and a separate Indian Express analysis flag the same evidence gap: reverse-engineering a module's code paths establishes potential capability, not confirmed behavior. Determining what data Anthropic requested, what was transmitted, and what was retained requires evidence beyond code-path analysis. The Indian Express analysis reaches the same conclusion: absent server logs or a transparency report from Anthropic, that gap cannot be closed from the outside.
+Questions Remain About Production Behavior
+Key operational questions are not answered by the capability map, including which fields are active in deployed versions of the app.
+Anthropic has described the experiment publicly and stated it would delete collected data, subject to legal-retention requirements. Indian Express reporting indicates the company identified categories of information gathered, including device identifiers, hardware specifications, OS and security settings, and remote or managed-device indicators. Even so, the capability map does not establish which of the 185 mapped fields Anthropic requested in production, what the module transmits under normal conditions, or how retention decisions were applied across users. The broader stakes of such questions are underscored by cases of apps secretly tracking users without their knowledge. Until those specifics are addressed, the distance between what Umber Finch can inspect and what it actually did in any given session remains a question the map alone cannot answer.
